@@ -468,6 +468,15 @@ function bonecoEm(g,a,st,t){
   const topo=Y-(parado.bb?124-parado.bb.y0:108);st.topo=topo;
   if(st.pose==="trabalha"&&!st.andando&&!st.passo&&!temTrab){for(let i=0;i<3;i++){const on=((t/250|0)%4)>i;g.fillStyle=on?"#9ff0dc":"#ffffff44";g.fillRect(X-6+i*5,topo-8,3,3)}}
   if(st.pose==="dorme"&&!st.passo){const z=((t/700)|0)%3;g.fillStyle="#e8eefc";g.font="bold 10px monospace";g.fillText("z",X+12+z*3,topo-2-z*5)}}
+/* profundidade no grid: quem está dentro de uma sala vem logo depois dela; quem está no corredor fica
+   entre as salas de trás e as da frente. Assim ninguém some atrás da própria sala ao entrar ou sair. */
+const ocupa={};
+function casaDe(x,y){const u=(y-PR.O.y)/(G.CH/2),v=(x-PR.O.x)/(G.CW/2);return{i:(u-v)/2,j:(u+v)/2}}
+function profundidade(st){
+  const{i,j}=casaDe(st.x,st.y);const r=Math.floor(i),c=Math.floor(j),fi=i-r,fj=j-c;
+  const id=Object.keys(PR.salas).find(k=>PR.salas[k].r===r&&PR.salas[k].c===c);
+  if(id&&fi>.04&&fi<.96&&fj>.04&&fj<.96)return r+c+1+.001+(i+j)/1e4;
+  return i+j}
 function desenhaPredio(t){
   const g=CX,W=PR.W,H=PR.H;g.imageSmoothingEnabled=false;
   const[c1,c2]=ceuCor(t);const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.fillRect(0,0,W,H);
@@ -476,9 +485,9 @@ function desenhaPredio(t){
   g.drawImage(PISO.c,0,0);
   // ordem de pintura: do fundo para a frente. Salas pela casa; bonecos pelo pé (quem está dentro de uma sala vem logo depois dela)
   const itens=[];
-  for(const id in PR.salas){const b=PR.salas[id];itens.push({z:b.frente.y,tipo:"sala",id})}
-  for(const a in AG){const st=AG[a];const dentro=st.local&&!st.passo&&PR.salas[st.local];itens.push({z:dentro?PR.salas[st.local].frente.y+.5+st.y/1e5:st.y,tipo:"bon",a})}
-  itens.sort((p,q)=>p.z-q.z);
+  for(const id in PR.salas){const b=PR.salas[id];itens.push({z:b.r+b.c+1,tipo:"sala",id})}
+  for(const a in AG)itens.push({z:profundidade(AG[a]),tipo:"bon",a});
+  itens.sort((p,q)=>p.z-q.z||(p.tipo==="sala"?-1:1));
   const porSala={};for(const a in AG){const st=AG[a];if(st.local&&!st.passo)(porSala[st.local]=porSala[st.local]||[]).push(a)}
   for(const it of itens){
     if(it.tipo==="sala"){const b=PR.salas[it.id];const o=img(b.s.cenario);const aqui=porSala[it.id]||[];const trab=aqui.some(a=>AG[a].pose==="trabalha");
@@ -758,6 +767,7 @@ montar();ligarCfg();LUG=lugares();buscar();
 for(const k of ["hall_fechado","hall_aberto","sala_portaria","predio_telhado","predio_rua"])img(k);
 for(const a in CFG.agentes){img(CFG.agentes[a].sprite);img(CFG.agentes[a].sprite+"_anda");img(CFG.agentes[a].sprite+"_trab")}
 if(matchMedia("(prefers-reduced-motion:reduce)").matches)CFG.velocidade=Math.min(CFG.velocidade,.6);
+window.__esc={AG,profundidade,get PR(){return PR}};   // só para testes
 requestAnimationFrame(quadro);
 setInterval(()=>{LUG=lugares();if(D){tick();if(erroRede>2)$("chipDados").textContent="sem conexão com o GitHub, tentando de novo"}},1000);
 setInterval(()=>{if(D)render()},60000);
