@@ -1,0 +1,35 @@
+{
+ "duracao": 65.13,
+ "resolucao": "1080x1920",
+ "volume_lufs": -13.8,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.42,
+ "duracao_das_cenas": [
+  4.9,
+  8.5,
+  4.6,
+  6.3,
+  2.9,
+  6.2,
+  7.7,
+  5.8,
+  4.3,
+  4.7,
+  5.6
+ ],
+ "gancho_segundos": 4.9,
+ "gancho_texto": "Um rei pagou o maior resgate da história. E mesmo assim, foi morto.",
+ "titulo": "O resgate de 6 toneladas de ouro que não salvou o rei inca #shorts",
+ "formato": "misterio",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "t4-CDNN9ghM",
+ "revisado": "2026-12-06T17:28:59+00:00",
+ "alertas": [
+  "gancho longo (4.9s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 2"
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "horses-galloping": {
   "descricao": "horses galloping",
-  "usos": 1,
+  "usos": 2,
   "criado": "2026-12-06T02:49:54+00:00"
  },
  "heavy-running-breathing": {
@@ -16,7 +16,7 @@
  },
  "wind-canyon-rope-creak": {
   "descricao": "wind canyon rope creak",
-  "usos": 1,
+  "usos": 2,
   "criado": "2026-12-06T07:03:35+00:00"
  }
 }

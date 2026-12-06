@@ -4,74 +4,218 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:06+00:00",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-06T15:29:06+00:00",
+   "quando": "2026-12-06T17:29:14+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (4.9s); o ideal é até ~3s; cena(s) longa(s) demais: 2.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:12+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/t4-CDNN9ghM vai ao ar 06/12 17:28 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 06/12 às 17:28. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (65.1s) ✔",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:27:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:26:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:23:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 61.5s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (61.5s)",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:22+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:22:03+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: cena(s) longa(s) demais: 9.",
@@ -567,155 +711,153 @@
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
    "quando": "2026-12-06T07:03:13+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T07:03:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "erro: Argos barrou: duração 67.1s fora do limite de Shorts",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "argos",
-   "acao": "problemas: duração 67.1s fora do limite de Shorts",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:15+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:52:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (67.1s) ✔",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:52:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:51:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:48:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "compondo uma trilha nova pra biblioteca",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "criando efeito novo: conch shell horn",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "criando efeito novo: heavy running breathing",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (63.5s)",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:46:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:46:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:46:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T05:46:43+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T15:29:03+00:00",
+ "atualizado": "2026-12-06T17:29:12+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "sherazade",
+   "para": "iris",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "sherazade",
+   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Chiquinha Gonzaga: a mulher que criou o hino do carnaval”: cena(s) longa(s) demais: 9. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "sherazade",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Duração ideal perto de 1 minuto; pode passar um pouco.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T17:29:15+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O resgate de 6 toneladas de ouro que não salvou o rei inca” pra 06/12 às 17:28. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:14+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (4.9s); o ideal é até ~3s; cena(s) longa(s) demais: 2. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:29:13+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:28+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 06/12 às 17:28. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:17+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:17+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 65.1s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:28:00+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 61.5s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:23+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (62s), 2 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:23+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:05+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:05+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa tarde, Da Vinci! O próximo é “O resgate de 6 toneladas de ouro que não salvou o rei inca”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T17:22:04+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",
