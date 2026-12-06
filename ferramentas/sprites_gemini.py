@@ -227,9 +227,15 @@ def folha(img, linhas=4, colunas=6, altura=106, cores=40):
     # escala pela altura das fileiras de andar/parado (o trabalho pode levantar o braço)
     def alt(c):
         y0, y1, x0, x1 = c; ys = np.where((~fundo[y0:y1, x0:x1]).any(1))[0]; return ys.max() - ys.min() + 1
-    base = [alt(c) for fila in celulas[:3] for c in fila]
-    esc = altura / float(np.median(base))
-    partes = [[_reduzir(a[y0:y1, x0:x1], fundo[y0:y1, x0:x1], esc) for y0, y1, x0, x1 in fila] for fila in celulas]
+    # cada fileira na sua própria escala: o Gemini às vezes desenha uma fileira maior que as outras,
+    # e o boneco não pode mudar de tamanho quando passa de andar para parado ou trabalhando
+    meds = [float(np.median([alt(c) for c in fila])) for fila in celulas]
+    ref = float(np.median(meds[:3]))
+    for i, m in enumerate(meds):
+        if abs(m / ref - 1) > .06:
+            print(f"  aviso: fileira {i + 1} veio {m / ref:.0%} do tamanho das outras; ajustei a escala")
+    partes = [[_reduzir(a[y0:y1, x0:x1], fundo[y0:y1, x0:x1], altura / m) for y0, y1, x0, x1 in fila]
+              for fila, m in zip(celulas, meds)]
     _paleta([p for fila in partes for p in fila], cores)
     saida = {}
     for nome, fila in zip(FILEIRAS, partes):
