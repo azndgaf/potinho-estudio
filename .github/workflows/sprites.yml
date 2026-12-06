@@ -1,0 +1,59 @@
+name: Bonecos do escritório
+
+# Busca bonecos gerados no Gemini (conversa compartilhada, fundo magenta), converte para pixel art 128x128
+# e grava em painel_site/sprites/. Não usa crédito nenhum.
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "link público da conversa (share.gemini.google/...)"
+        required: true
+      nomes:
+        description: "nome:número da imagem (ex.: iris:2,minerva:3)"
+        required: true
+      altura:
+        description: "altura do boneco em pixels"
+        default: "110"
+      testar:
+        description: "só testar (não grava)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sprites
+  cancel-in-progress: false
+
+jobs:
+  sprites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt numpy playwright && python -m playwright install --with-deps chromium > /dev/null
+      - name: Buscar e converter
+        env:
+          LINK: ${{ inputs.link }}
+          NOMES: ${{ inputs.nomes }}
+          ALTURA: ${{ inputs.altura }}
+          TESTAR: ${{ inputs.testar && '--testar' || '' }}
+        run: python ferramentas/sprites_gemini.py "$LINK" "$NOMES" "$ALTURA" $TESTAR
+      - name: Gravar
+        if: ${{ !inputs.testar }}
+        env:
+          NOMES: ${{ inputs.nomes }}
+        run: |
+          git config user.name "Da Vinci"
+          git config user.email "davinci@users.noreply.github.com"
+          git add painel_site/sprites
+          git diff --cached --quiet && { echo "nada novo"; exit 0; }
+          git commit -qm "bonecos: $NOMES"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
