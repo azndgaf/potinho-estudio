@@ -32,21 +32,24 @@ a{color:var(--teal)}
 .engrenagem{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:21px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:transform .4s}
 .engrenagem:hover{transform:rotate(60deg);border-color:var(--acc)}
 .legenda{margin:14px 2px 0;color:var(--soft);font-size:14px}
-/* o prédio: cada sala é um diorama isométrico em pixel art */
-.escritorio{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px;padding:18px;border-radius:20px;background:
-  radial-gradient(120% 80% at 50% 0%,#1f2a44 0%,#121a2a 55%,#0b1019 100%);border:1px solid var(--line);box-shadow:0 30px 60px #0008}
-.sala{position:relative;border-radius:14px;background:radial-gradient(90% 70% at 50% 60%,#27324a,#161e2e);border:1px solid #2a3650;overflow:hidden;container-type:inline-size}
-.sala.ativa{border-color:color-mix(in srgb,var(--c) 70%,#fff 0%);box-shadow:0 0 0 1px var(--c),0 0 24px color-mix(in srgb,var(--c) 35%,transparent)}
-.sala canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
-.sala .rod{position:absolute;left:10px;right:10px;bottom:8px;display:flex;gap:8px;align-items:center;justify-content:space-between;pointer-events:none}
-.placa{font:700 12.5px/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:6px solid var(--c,#2b3442);border-radius:4px;padding:5px 8px 4px;white-space:nowrap;box-shadow:0 2px 0 #000a;overflow:hidden;text-overflow:ellipsis;max-width:62%}
-.status{font:600 12px/1.25 "Manrope",sans-serif;color:#e6ecf5;background:#0b1019cc;border-radius:8px;padding:4px 8px;text-align:right;max-width:46%}
-.info{position:absolute;top:8px;right:8px;font:700 11.5px/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:7px;padding:4px 7px;text-align:right;pointer-events:none;max-width:60%}
-.nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(10px,3.6cqw,13px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
+/* o prédio em corte: 2 salas por andar, hall com elevador no meio */
+.escritorio{position:relative}
+.andares{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.andares button{background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:5px 11px;font:700 12px "Manrope",sans-serif;cursor:pointer}
+.andares button:hover{color:var(--ink);border-color:var(--acc)}
+.rolaPredio{max-height:86vh;overflow:auto;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:#0a0e15;overscroll-behavior:contain}
+.predio{position:relative;width:100%;max-width:1040px;margin:0 auto;container-type:inline-size}
+.predio canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.placa2{position:absolute;font:700 clamp(8px,1.25cqw,13px)/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:5px solid var(--c,#2b3442);border-radius:4px;padding:4px 7px 3px;white-space:nowrap;box-shadow:0 2px 0 #000a;pointer-events:none;z-index:1}
+.info2{position:absolute;transform:translateX(-100%);font:700 clamp(8px,1.15cqw,12px)/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:6px;padding:3px 6px;white-space:nowrap;pointer-events:none;z-index:1}
+.numAndar{position:absolute;transform:translateX(-50%);font:700 clamp(7px,1.05cqw,11px)/1 "Pixelify Sans",monospace;color:#3a3020;background:#f6dc97;border-radius:3px;padding:3px 6px;white-space:nowrap;pointer-events:none;letter-spacing:.06em}
+.letreiro{position:absolute;transform:translate(-50%,0);width:28.5%;height:clamp(16px,4.2cqw,40px);display:grid;place-items:center;pointer-events:none}
+.letreiro b{font:700 clamp(9px,2.3cqw,22px)/1 "Sora",sans-serif;letter-spacing:.3em;color:#f6dc97;text-shadow:0 0 8px #f6dc9766}
+.nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(8px,1.25cqw,13px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
 .nome.on{color:#9ff0dc}
-.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(74%,240px);background:#fffdf8;color:#1a2230;font:600 12.5px/1.32 "Manrope",system-ui,sans-serif;padding:7px 9px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
-.balao b{font:700 11.5px "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
-@media(max-width:640px){.escritorio{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px}.placa{font-size:9.5px;padding:3px 5px 2px;border-left-width:4px;max-width:100%}.status{display:none}.info{font-size:9.5px;top:4px;right:4px}.sala .rod{left:5px;right:5px;bottom:5px}.balao{font-size:10.5px;padding:5px 7px;max-width:94%}.balao b{font-size:10px}}
+.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(30cqw,260px);background:#fffdf8;color:#1a2230;font:600 clamp(9px,1.3cqw,13px)/1.32 "Manrope",system-ui,sans-serif;padding:6px 9px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
+.balao b{font:700 clamp(8px,1.2cqw,12px) "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
+@media(max-width:640px){.balao{max-width:46cqw}.rolaPredio{max-height:80vh}}
 .balao::after{content:"";position:absolute;left:var(--px,50%);bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fffdf8;transform:translateX(-50%)}
 /* painel de configuração */
 .cfg{position:fixed;inset:0 0 0 auto;width:min(440px,100vw);background:#0f1522;border-left:1px solid var(--line);box-shadow:-20px 0 50px #0009;z-index:50;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .25s}
@@ -317,6 +320,66 @@ function victorPresente(){const m=((D&&D.conversa)||[]).find(m=>m.de==="victor")
 
 /* ================= onde cada um está ================= */
 const AG={}; // estado de animação de cada boneco
+/* ================= o prédio: 2 salas por andar, hall com elevador, corredor com portas ================= */
+const G={PAREDE:14,BOX:336,HALL:150,TETO:96,RUA:70,CORR:26,LAJE:10,ALT:250};
+G.ANDAR=G.ALT+G.CORR+G.LAJE;
+const OFF_COPA=[[-.26,.03],[0,.03],[.26,.03],[-.13,.11],[.13,.11]];
+let PR={W:0,H:0,NF:1,salas:{}};
+let LUG={L:{},S:{modo:"folga"},gc:[],reu:null};
+let CV=null,CX=null;
+function geometria(){
+  const n=CFG.salas.length,NF=Math.max(1,1+Math.ceil(Math.max(0,n-1)/2));
+  const W=G.PAREDE*2+G.BOX*2+G.HALL,H=G.TETO+NF*G.ANDAR+G.RUA;
+  const salas={};
+  CFG.salas.forEach((s,i)=>{const f=i===0?0:1+Math.floor((i-1)/2);const lado=i===0?"e":((i-1)%2===0?"e":"d");
+    salas[s.id]={s,f,lado,x0:lado==="e"?G.PAREDE:G.PAREDE+G.BOX+G.HALL}});
+  PR={W,H,NF,salas,shaftX:G.PAREDE+G.BOX+G.HALL/2};
+  if(CV&&(CV.width!==W||CV.height!==H)){CV.width=W;CV.height=H}
+}
+const topoAndar=f=>G.TETO+(PR.NF-1-f)*G.ANDAR;           // y do teto do andar f (0 = térreo)
+const corrY=f=>topoAndar(f)+G.ALT;                         // topo do corredor
+const pe=f=>corrY(f)+G.CORR-7;                             // linha dos pés no corredor
+function caixaSala(id){ // retângulo da imagem da sala
+  const P=PR.salas[id];if(!P)return null;const o=img(P.s.cenario);
+  const w=o&&o.ok?o.im.naturalWidth:260,h=o&&o.ok?o.im.naturalHeight:G.ALT;
+  return{x:Math.round(P.x0+(G.BOX-w)/2),y:corrY(P.f)-h+6,w,h,f:P.f,lado:P.lado}}
+function porta(id){const P=PR.salas[id];return{x:P.lado==="e"?P.x0+G.BOX-4:P.x0+4,y:pe(P.f),f:P.f}}
+function pontoNaSala(id,a,lista){
+  const b=caixaSala(id),s=salaPorId(id);let[fx,fy]=s.spot||[.5,.8];
+  const i=Math.max(0,lista.indexOf(a)),n=lista.length;
+  if(s.tipo==="copa"){const o=OFF_COPA[i%OFF_COPA.length];fx+=o[0];fy+=o[1]}else if(n>1){fx+=(i-(n-1)/2)*.2;fy+=(i%2)*.04}
+  return{x:b.x+fx*b.w,y:b.y+fy*b.h}}
+
+/* ---------- elevador ---------- */
+const EL={y:0,andar:0,estado:"parado",abre:0,alvo:0,fila:[],dentro:[],ate:0,init:false,dir:0};
+const LOTACAO=4;
+function chamar(a,de,para){if(!EL.fila.some(r=>r.a===a)&&!EL.dentro.includes(a))EL.fila.push({a,de,para})}
+function proximoAlvo(){ // destino mais próximo de quem está dentro; senão, quem chamou primeiro
+  const paras=EL.dentro.map(a=>AG[a]&&AG[a].passo?AG[a].passo.para:EL.andar);
+  if(paras.length){const cima=paras.filter(f=>f>EL.andar),baixo=paras.filter(f=>f<EL.andar);
+    if(EL.dir>=0&&cima.length)return Math.min(...cima);if(EL.dir<=0&&baixo.length)return Math.max(...baixo);
+    return cima.length?Math.min(...cima):baixo.length?Math.max(...baixo):EL.andar}
+  return EL.fila.length?EL.fila[0].de:null}
+function elevador(dt,t){
+  if(!EL.init){EL.y=pe(0);EL.init=true}
+  const vel=230*CFG.velocidade*dt/1000;
+  if(EL.estado==="parado"){const al=proximoAlvo();if(al!==null){if(al===EL.andar)EL.estado="abrindo";else{EL.alvo=al;EL.estado="indo";EL.dir=Math.sign(al-EL.andar)}}}
+  else if(EL.estado==="indo"){
+    const alvoY=pe(EL.alvo);const d=alvoY-EL.y;
+    // passa por um andar com gente esperando e ainda cabe alguém: para lá também
+    const atual=Math.round((pe(0)-EL.y)/G.ANDAR);
+    if(EL.dentro.length<LOTACAO&&atual!==EL.alvo&&Math.abs(EL.y-pe(atual))<vel+1&&EL.fila.some(r=>r.de===atual&&Math.sign(r.para-atual)===EL.dir)){EL.y=pe(atual);EL.andar=atual;EL.estado="abrindo"}
+    else if(Math.abs(d)<=vel){EL.y=alvoY;EL.andar=EL.alvo;EL.estado="abrindo"}else EL.y+=Math.sign(d)*vel}
+  else if(EL.estado==="abrindo"){EL.abre=Math.min(1,EL.abre+dt/380);if(EL.abre>=1){EL.estado="aberto";EL.ate=t+800;
+      for(const a of [...EL.dentro]){const st=AG[a];if(!st||!st.passo||st.passo.para===EL.andar){if(st){st.dentro=false;st.x=PR.shaftX;st.y=pe(EL.andar);st.andar=EL.andar;proximoPasso(st)}EL.dentro=EL.dentro.filter(q=>q!==a)}}
+      for(const r of EL.fila.filter(r=>r.de===EL.andar)){if(EL.dentro.length>=LOTACAO)break;const st=AG[r.a];if(st){st.dentro=true;EL.dentro.push(r.a)}EL.fila=EL.fila.filter(q=>q!==r)}}}
+  else if(EL.estado==="aberto"){if(t>EL.ate)EL.estado="fechando"}
+  else if(EL.estado==="fechando"){EL.abre=Math.max(0,EL.abre-dt/380);if(EL.abre<=0){const al=proximoAlvo();
+      if(al===null)EL.estado="parado";else if(al===EL.andar)EL.estado="abrindo";else{EL.alvo=al;EL.dir=Math.sign(al-EL.andar);EL.estado="indo"}}}
+  EL.dentro.forEach((a,i)=>{const st=AG[a];if(st){st.x=PR.shaftX-12+(i%2)*14;st.y=EL.y-2-(i>1?3:0)}});
+}
+
+/* ---------- quem vai pra onde ---------- */
 function lugares(){
   const t=Date.now(),S=estadoCena(),gc=genteNaCopa(S,t),reu=quemNaReuniao();const L={};
   const copa=CFG.salas.find(s=>s.tipo==="copa"),reun=CFG.salas.find(s=>s.tipo==="reuniao");
@@ -328,35 +391,182 @@ function lugares(){
     L[a]={sala,pose}}
   for(const a in CFG.agentes){const g=CFG.agentes[a];if(g.visitante&&a==="victor"&&victorPresente()&&salaPorId(g.sala))L[a]={sala:g.sala,pose:"espera"}}
   return{L,S,gc,reu}}
-const OFF_COPA=[[-.26,.03],[0,.03],[.26,.03],[-.13,.11],[.13,.11]];
-function destinoBase(a,info,lista){
-  const s=salaPorId(info.sala);let[fx,fy]=s.spot||[.5,.8];
-  const i=lista.indexOf(a),n=lista.length;
-  if(s.tipo==="copa"){const o=OFF_COPA[i%OFF_COPA.length];fx+=o[0];fy+=o[1]}
-  else if(n>1){fx+=(i-(n-1)/2)*.2;fy+=(i%2)*.04}
-  return[fx,fy]}
-
-/* ================= desenho ================= */
-const SALAS_EL={};
-let LUG={L:{},S:{modo:"folga"},gc:[],reu:null};
-function montar(){
-  const box=$("escritorio");box.innerHTML="";for(const k in SALAS_EL)delete SALAS_EL[k];
-  if(!CFG.salas.length){box.innerHTML=`<div class="vazioEsc"><b>Escritório vazio.</b><br>Abra a engrenagem ⚙ e adicione a primeira sala. Depois coloque personagens nela.</div>`;return}
-  for(const s of CFG.salas){
-    const el=document.createElement("div");el.className="sala";el.style.setProperty("--c",s.cor);
-    const cv=document.createElement("canvas");cv.width=260;cv.height=250;el.appendChild(cv);
-    const tags=document.createElement("div");el.appendChild(tags);
-    const info=document.createElement("div");info.className="info";info.hidden=true;el.appendChild(info);
-    const rod=document.createElement("div");rod.className="rod";rod.innerHTML=`<span class="placa">${esc(s.nome)}</span><span class="status"></span>`;el.appendChild(rod);
-    box.appendChild(el);SALAS_EL[s.id]={el,cv,g:cv.getContext("2d"),tags,info,status:rod.querySelector(".status")}}
+function proximoPasso(st){st.passo=st.plano.shift()||null;if(!st.passo){st.local=st.destino;st.andando=false;st.prox=Date.now()+4000+Math.random()*6000}}
+function planejar(st,a,dest,lista){
+  const plano=[];let f=st.andar;
+  if(st.local&&PR.salas[st.local]){const p=porta(st.local);plano.push({a:"ir",x:p.x,y:p.y});f=PR.salas[st.local].f}
+  const B=PR.salas[dest],pb=porta(dest);
+  if(B.f!==f){plano.push({a:"ir",x:PR.shaftX,y:pe(f)});plano.push({a:"elev",de:f,para:B.f})}
+  plano.push({a:"ir",x:pb.x,y:pb.y});
+  plano.push({a:"sala",id:dest});
+  st.plano=plano;st.destino=dest;st.local=null;proximoPasso(st)}
+const INICIO=Date.now();
+function atualiza(dt,t){
+  if(!D&&t-INICIO<4000)return;
+  elevador(dt,t);
+  const pos={};for(const a in LUG.L)(pos[LUG.L[a].sala]=pos[LUG.L[a].sala]||[]).push(a);
+  for(const a in LUG.L){const info=LUG.L[a];if(!PR.salas[info.sala])continue;const lista=pos[info.sala];
+    let st=AG[a];
+    if(!st){ // primeira vez: já aparece no lugar (o Victor chega pela porta da rua)
+      if(a==="victor"&&CFG.agentes[a].visitante){st=AG[a]={x:PR.W-G.PAREDE-30,y:pe(0),andar:0,local:null,destino:null,plano:[],passo:null,dir:-1,fase:rnd(a.length)*9000,pose:"espera",prox:0};planejar(st,a,info.sala,lista)}
+      else{const p=pontoNaSala(info.sala,a,lista);st=AG[a]={x:p.x,y:p.y,andar:PR.salas[info.sala].f,local:info.sala,destino:info.sala,plano:[],passo:null,dir:-1,fase:rnd(a.length)*9000,pose:info.pose,prox:t+3000+rnd(a.length*3)*6000}}}
+    st.pose=info.pose;
+    if(st.destino!==info.sala&&!st.dentro&&!(st.passo&&st.passo.a==="elev"))planejar(st,a,info.sala,lista);
+    // executa o passo atual
+    const v=46*CFG.velocidade*dt/1000;
+    if(st.passo){
+      if(st.passo.a==="ir"||st.passo.a==="sala"){
+        const alvo=st.passo.a==="ir"?st.passo:pontoNaSala(st.passo.id,a,lista);
+        const dx=alvo.x-st.x,dy=alvo.y-st.y,d=Math.hypot(dx,dy);st.andando=true;
+        if(Math.abs(dx)>.5)st.dir=dx>0?1:-1;
+        if(d<=v){st.x=alvo.x;st.y=alvo.y;if(st.passo.a==="sala")st.andar=PR.salas[st.passo.id].f;proximoPasso(st)}else{st.x+=dx/d*v;st.y+=dy/d*v}}
+      else if(st.passo.a==="elev"){st.andando=false;if(!st.dentro){chamar(a,st.passo.de,st.passo.para);st.dir=1}else st.andar=EL.andar}}
+    else if(st.local===info.sala){ // na sala: trabalha, descansa ou dá uma voltinha
+      const base=pontoNaSala(info.sala,a,lista);const tipo=salaPorId(info.sala).tipo;
+      if(st.alvoLivre){const dx=st.alvoLivre.x-st.x,dy=st.alvoLivre.y-st.y,d=Math.hypot(dx,dy);st.andando=true;if(Math.abs(dx)>.5)st.dir=dx>0?1:-1;
+        if(d<=v){st.x=st.alvoLivre.x;st.y=st.alvoLivre.y;st.alvoLivre=null;st.andando=false;st.prox=t+5000+rnd(t+a.length)*9000}else{st.x+=dx/d*v*.7;st.y+=dy/d*v*.7}}
+      else if(st.pose!=="espera"||tipo==="reuniao"){if(Math.hypot(st.x-base.x,st.y-base.y)>1)st.alvoLivre={x:base.x,y:base.y}}
+      else if(t>st.prox){const b=caixaSala(info.sala);const r=tipo==="copa"?.05:.11;st.alvoLivre={x:base.x+(rnd(t+a.length*7)*2-1)*r*b.w,y:base.y+(rnd(t+a.length*7+1)*2-1)*r*.35*b.h}}
+      else if(Math.hypot(st.x-base.x,st.y-base.y)>40)st.alvoLivre={x:base.x,y:base.y}}
+  }
+  for(const a in AG)if(!LUG.L[a]){delete AG[a];EL.fila=EL.fila.filter(r=>r.a!==a);EL.dentro=EL.dentro.filter(q=>q!==a)}
 }
-function fundoProvisorio(g,w,h,cor){ // enquanto a sala não tem cenário: um piso isométrico simples
-  g.fillStyle="#1d2638";g.fillRect(0,0,w,h);
+
+/* ---------- desenho ---------- */
+function fundoProvisorio(g,w,h,cor){
   const cx=w/2,cy=h*.62,rx=w*.42,ry=h*.22;
   g.fillStyle="#3a4660";g.beginPath();g.moveTo(cx,cy-ry);g.lineTo(cx+rx,cy);g.lineTo(cx,cy+ry);g.lineTo(cx-rx,cy);g.closePath();g.fill();
   g.fillStyle=cor+"55";g.fillRect(cx-rx,cy-ry-60,rx,60);g.fillStyle=cor+"33";g.fillRect(cx,cy-ry-60,rx,60)}
+function ceuCor(t){const h=horaBRT(t)+minBRT(t)/60;
+  if(h<5.5||h>=20)return["#0b1230","#18224a"];if(h<7)return["#f3b58c","#8fb4d8"];if(h>=17.5)return["#f29a5c","#5a6aa8"];return["#7cc4ef","#bfe4f7"]}
+function bonecoEm(g,a,st,t){
+  const k=CFG.agentes[a];if(!k)return;
+  const parado=img(k.sprite),anda=img(k.sprite+"_anda"),trab=img(k.sprite+"_trab");
+  if(!parado||!parado.ok)return;
+  const X=Math.round(st.x),Y=Math.round(st.y);
+  g.fillStyle="rgba(0,0,0,.28)";g.beginPath();g.ellipse(X,Y,14,4,0,0,Math.PI*2);g.fill();
+  g.save();g.translate(X,Y+1);
+  const temTrab=st.pose==="trabalha"&&!st.andando&&!st.passo&&trab&&trab.ok;
+  if(st.andando&&anda&&anda.ok){if(st.dir<0)g.scale(-1,1);const q=((t/(160/CFG.velocidade))|0)%4;g.drawImage(anda.im,q*128,0,128,128,-64,-124,128,128)}
+  else if(temTrab){const q=((t/(240/CFG.velocidade))|0)%4;g.drawImage(trab.im,q*128,0,128,128,-64,-124,128,128)}
+  else{const bb=parado.bb||{y0:16,y1:123};const cintura=Math.round(bb.y0+(bb.y1-bb.y0)*.6);
+    const per=st.pose==="dorme"?4200:2600;const off=Math.sin((t+st.fase)/per*Math.PI*2)>0.2?1:0;
+    g.drawImage(parado.im,0,cintura,128,128-cintura,-64,-124+cintura,128,128-cintura);
+    g.drawImage(parado.im,0,0,128,cintura,-64,-124+off,128,cintura);
+    if(off)g.drawImage(parado.im,0,cintura-1,128,1,-64,-124+cintura,128,1)}
+  g.restore();
+  const topo=Y-(parado.bb?124-parado.bb.y0:108);st.topo=topo;
+  if(st.pose==="trabalha"&&!st.andando&&!st.passo&&!temTrab){for(let i=0;i<3;i++){const on=((t/250|0)%4)>i;g.fillStyle=on?"#9ff0dc":"#ffffff44";g.fillRect(X-6+i*5,topo-8,3,3)}}
+  if(st.pose==="dorme"&&!st.passo){const z=((t/700)|0)%3;g.fillStyle="#e8eefc";g.font="bold 10px monospace";g.fillText("z",X+12+z*3,topo-2-z*5)}}
+function desenhaPredio(t){
+  const g=CX,W=PR.W,H=PR.H;g.imageSmoothingEnabled=false;
+  // céu e rua
+  const[c1,c2]=ceuCor(t);const gr=g.createLinearGradient(0,0,0,H);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.fillRect(0,0,W,H);
+  const noite=c1==="#0b1230";if(noite)for(let i=0;i<40;i++){g.fillStyle=`rgba(255,255,240,${.3+.5*((t/900+i)%2>1?1:.4)})`;g.fillRect((rnd(i)*W)|0,(rnd(i+9)*G.TETO*.8)|0,1,1)}
+  // telhado
+  const yTop=G.TETO-20;g.fillStyle="#2b3446";g.fillRect(4,yTop,W-8,20);g.fillStyle="#3a465c";g.fillRect(4,yTop,W-8,4);
+  g.fillStyle="#4a5670";g.fillRect(W-120,yTop-34,52,34);g.fillStyle="#5b6884";g.fillRect(W-120,yTop-34,52,5);for(let k=0;k<3;k++){g.fillStyle="#3a4660";g.fillRect(W-116+k*16,yTop-26,10,22)}
+  g.fillStyle="#6b778f";g.fillRect(60,yTop-60,3,60);g.fillRect(48,yTop-42,27,2);g.fillStyle=((t/700)|0)%2?"#ff4d4d":"#5a1a1a";g.fillRect(58,yTop-64,7,5);
+  g.fillStyle="#1d2433";g.fillRect(W/2-150,yTop-46,300,40);g.fillStyle="#f6dc97";g.fillRect(W/2-150,yTop-46,300,3);g.fillRect(W/2-150,yTop-9,300,3);
+  g.fillStyle="#5b6884";g.fillRect(W/2-120,yTop-6,4,6);g.fillRect(W/2+116,yTop-6,4,6);
+  // casca do prédio
+  const yC=G.TETO,yF=H-G.RUA;
+  g.fillStyle="#1a2131";g.fillRect(0,yC,W,yF-yC);
+  g.fillStyle="#2b3446";g.fillRect(0,yC,G.PAREDE,yF-yC);g.fillRect(W-G.PAREDE,yC,G.PAREDE,yF-yC);
+  for(let y=yC;y<yF;y+=8)for(const x0 of [0,W-G.PAREDE]){g.fillStyle="#232b3c";g.fillRect(x0,y,G.PAREDE,1);g.fillRect(x0+((y/8)%2?3:9),y,1,8)}
+  // poço do elevador (atravessa os andares)
+  const sx=PR.shaftX;g.fillStyle="#141a26";g.fillRect(sx-30,yC,60,yF-yC);for(const x of [sx-26,sx+24]){g.fillStyle="#2a3346";g.fillRect(x,yC,2,yF-yC)}
+  g.fillStyle="#6b778f";g.fillRect(sx-1,yC,1,EL.y-yC-70);g.fillRect(sx+1,yC,1,EL.y-yC-70);
+  // andares
+  for(let f=0;f<PR.NF;f++){
+    const y0=topoAndar(f),yc=corrY(f);
+    // parede do hall
+    g.fillStyle="#d9d0bf";g.fillRect(G.PAREDE+G.BOX,y0,G.HALL,G.ALT);g.fillStyle="#cbc1ae";for(let y=y0+6;y<yc;y+=12)g.fillRect(G.PAREDE+G.BOX,y,G.HALL,1);
+    g.fillStyle="#141a26";g.fillRect(sx-30,y0,60,G.ALT);
+    // porta do elevador neste andar (vidro: a cabine aparece atrás)
+    const dy=pe(f)-78;const ab=EL.andar===f&&Math.abs(EL.y-pe(f))<1?EL.abre:0;
+    g.fillStyle="#8a94a8";g.fillRect(sx-30,dy-6,60,6);g.fillRect(sx-30,dy,4,78);g.fillRect(sx+26,dy,4,78);
+    const larg=Math.round(26*(1-ab));g.fillStyle="rgba(170,190,215,.35)";g.fillRect(sx-26,dy,larg,78);g.fillRect(sx+26-larg,dy,larg,78);
+    g.fillStyle="rgba(255,255,255,.35)";if(larg>2){g.fillRect(sx-26+larg-1,dy,1,78);g.fillRect(sx+26-larg,dy,1,78)}
+    // mostrador e botão
+    g.fillStyle="#10151f";g.fillRect(sx-12,dy-22,24,12);g.fillStyle="#ff9d3a";g.font="bold 9px monospace";g.textAlign="center";g.fillText(String(Math.round((pe(0)-EL.y)/G.ANDAR)===0?"T":Math.round((pe(0)-EL.y)/G.ANDAR)),sx,dy-13);g.textAlign="left";
+    const chamado=EL.fila.some(r=>r.de===f);g.fillStyle="#3a4458";g.fillRect(sx+36,dy+30,8,14);g.fillStyle=chamado&&((t/300)|0)%2?"#ffd166":"#9aa7ba";g.fillRect(sx+38,dy+33,4,3);g.fillRect(sx+38,dy+38,4,3);
+    // planta e número do andar no hall
+    g.fillStyle="#7a5a3a";g.fillRect(G.PAREDE+G.BOX+14,yc-16,14,14);g.fillStyle="#3f8a4a";g.fillRect(G.PAREDE+G.BOX+10,yc-34,22,20);g.fillStyle="#57a85f";g.fillRect(G.PAREDE+G.BOX+15,yc-40,10,12);
+    // salas deste andar
+    for(const lado of ["e","d"]){const P=Object.values(PR.salas).find(p=>p.f===f&&p.lado===lado);const bx=lado==="e"?G.PAREDE:G.PAREDE+G.BOX+G.HALL;
+      g.fillStyle="#222a3b";g.fillRect(bx,y0,G.BOX,G.ALT);
+      if(!P){ // térreo do lado direito: portaria com a porta da rua
+        g.fillStyle="#e6e0d2";g.fillRect(bx,y0,G.BOX,G.ALT);g.fillStyle="#d6cfbf";for(let y=y0+8;y<yc;y+=14)g.fillRect(bx,y,G.BOX,1);
+        g.fillStyle="#2b3442";g.fillRect(bx+G.BOX-96,yc-120,82,120);g.fillStyle="rgba(150,200,230,.5)";g.fillRect(bx+G.BOX-90,yc-114,34,114);g.fillRect(bx+G.BOX-54,yc-114,34,114);
+        g.fillStyle="#f6dc97";g.fillRect(bx+G.BOX-92,yc-136,74,12);g.fillStyle="#1a2230";g.font="bold 9px monospace";g.fillText("ENTRADA",bx+G.BOX-78,yc-127);
+        g.fillStyle="#8a5a3a";g.fillRect(bx+30,yc-26,90,8);g.fillRect(bx+34,yc-18,6,18);g.fillRect(bx+110,yc-18,6,18);
+        g.fillStyle="#3f8a4a";g.fillRect(bx+150,yc-46,26,30);g.fillStyle="#7a5a3a";g.fillRect(bx+154,yc-18,18,18);continue}
+      const b=caixaSala(P.s.id),o=img(P.s.cenario);
+      g.save();g.translate(b.x,b.y);if(o&&o.ok)g.drawImage(o.im,0,0);else fundoProvisorio(g,b.w,b.h,P.s.cor);g.restore()}
+    // corredor e laje
+    g.fillStyle="#b88a5e";g.fillRect(G.PAREDE,yc,W-2*G.PAREDE,G.CORR);for(let x=G.PAREDE;x<W-G.PAREDE;x+=24){g.fillStyle="#a97c52";g.fillRect(x,yc,1,G.CORR)}g.fillStyle="#d1a576";g.fillRect(G.PAREDE,yc,W-2*G.PAREDE,2);
+    g.fillStyle="#2b3446";g.fillRect(0,yc+G.CORR,W,G.LAJE);g.fillStyle="#3a465c";g.fillRect(0,yc+G.CORR,W,2);
+    // paredes entre salas e hall, com porta
+    for(const x of [G.PAREDE+G.BOX,G.PAREDE+G.BOX+G.HALL]){const px=x-5,topoP=pe(f)-86;
+      g.fillStyle="#3b4458";g.fillRect(px,y0,10,topoP-y0);g.fillStyle="#7a5232";g.fillRect(px-3,topoP-4,16,5);g.fillRect(px-3,topoP,3,pe(f)-topoP);g.fillRect(px+10,topoP,3,pe(f)-topoP);
+      const perto=Object.values(AG).some(st=>Math.abs(st.x-x)<34&&Math.abs(st.y-pe(f))<16);
+      g.fillStyle="#9a6a3e";if(perto)g.fillRect(px+(x<PR.shaftX?-12:12),topoP+1,10,pe(f)-topoP-1);else g.fillRect(px,topoP+1,10,pe(f)-topoP-1);
+      g.fillStyle="#e7c46a";if(!perto)g.fillRect(px+(x<PR.shaftX?7:1),topoP+44,2,3)}
+  }
+  // rua
+  g.fillStyle="#5d6474";g.fillRect(0,yF,W,10);g.fillStyle="#3c4250";g.fillRect(0,yF+10,W,G.RUA-10);for(let x=10;x<W;x+=60){g.fillStyle="#d8d2bf";g.fillRect(x,yF+38,28,3)}
+  for(const lx of [40,W-40]){g.fillStyle="#2b3446";g.fillRect(lx,yF-70,3,70);g.fillRect(lx-6,yF-72,15,4);g.fillStyle=noite?"#ffe39a":"#cfd6e2";g.fillRect(lx-4,yF-68,11,3)}
+  // efeitos e luz por sala, com os bonecos
+  const porSala={};for(const a in AG){const st=AG[a];if(st.local&&!st.passo)(porSala[st.local]=porSala[st.local]||[]).push(a)}
+  for(const id in PR.salas){const b=caixaSala(id);const aqui=porSala[id]||[];const s=PR.salas[id].s;
+    const trab=aqui.some(a=>AG[a].pose==="trabalha");g.save();g.translate(b.x,b.y);efeitos(g,b.w,b.h,s,t,aqui.length>0,trab);g.restore()}
+  // cabine do elevador (com quem está dentro)
+  const cy=EL.y;g.fillStyle="#c9ced8";g.fillRect(sx-24,cy-80,48,80);g.fillStyle="#e9ecf1";g.fillRect(sx-22,cy-78,44,74);g.fillStyle="#ffe8a8";g.fillRect(sx-14,cy-78,28,3);
+  const fora=Object.keys(AG).filter(a=>!AG[a].dentro).sort((p,q)=>AG[p].y-AG[q].y);
+  for(const a of EL.dentro)if(AG[a])bonecoEm(g,a,AG[a],t);
+  g.fillStyle="#aab2c0";g.fillRect(sx-24,cy-2,48,3);
+  for(const a of fora)bonecoEm(g,a,AG[a],t);
+  // luz do horário e sala vazia
+  for(const id in PR.salas){const b=caixaSala(id);const aqui=porSala[id]||[];
+    g.save();g.translate(b.x,b.y);luzDoDia(g,b.w,b.h,t,aqui.length>0,aqui.some(a=>AG[a].pose==="trabalha"),aqui.length&&aqui.every(a=>AG[a].pose==="dorme"));g.restore()}
+  if(noite){g.fillStyle="rgba(10,16,48,.18)";g.fillRect(0,0,W,G.TETO)}
+}
+function montar(){
+  const box=$("escritorio");box.innerHTML="";geometria();
+  if(!CFG.salas.length){box.innerHTML=`<div class="vazioEsc"><b>Escritório vazio.</b><br>Abra a engrenagem ⚙ e adicione a primeira sala. Depois coloque personagens nela.</div>`;CV=null;return}
+  box.innerHTML=`<div class="andares" id="andares"></div><div class="rolaPredio" id="rolaPredio"><div class="predio" id="predioBox"><canvas id="cvPredio"></canvas><div id="sobre2"></div><div id="nomes2"></div></div></div>`;
+  CV=$("cvPredio");CX=CV.getContext("2d");CV.width=PR.W;CV.height=PR.H;$("predioBox").style.aspectRatio=`${PR.W}/${PR.H}`;
+  for(const a in AG)delete AG[a];EL.fila=[];EL.dentro=[];EL.init=false;EL.andar=0;EL.estado="parado";EL.abre=0;
+  // atalhos de andar
+  let h="";for(let f=PR.NF-1;f>=0;f--)h+=`<button data-f="${f}">${f===0?"Térreo":f+"º"}</button>`;$("andares").innerHTML=h;
+  for(const b of $("andares").querySelectorAll("button"))b.addEventListener("click",()=>{const r=$("rolaPredio"),k=r.scrollHeight/PR.H;r.scrollTo({top:Math.max(0,(topoAndar(+b.dataset.f)-20)*k),behavior:"smooth"})});
+  placas()}
+const P2=(x,y)=>`left:${(x/PR.W*100).toFixed(2)}%;top:${(y/PR.H*100).toFixed(2)}%`;
+function placas(){if(!CV)return;let h=`<div class="letreiro" style="${P2(PR.W/2,G.TETO-64)}"><b>${esc((CFG.titulo||"").split("·")[0].trim().toUpperCase()||"ESCRITÓRIO")}</b></div>`;
+  for(const id in PR.salas){const P=PR.salas[id],s=P.s;h+=`<div class="placa2" style="--c:${s.cor};${P2(P.x0+8,topoAndar(P.f)+8)}">${esc(s.nome)}</div><div class="info2" data-i="${id}" style="${P2(P.x0+G.BOX-8,topoAndar(P.f)+8)}" hidden></div>`}
+  for(let f=0;f<PR.NF;f++)h+=`<div class="numAndar" style="${P2(PR.shaftX,topoAndar(f)+10)}">${f===0?"TÉRREO":f+"º ANDAR"}</div>`;
+  $("sobre2").innerHTML=h}
+let ultimo=performance.now(),ultTags=0;
+function quadro(ts){
+  const dt=Math.min(120,ts-ultimo);ultimo=ts;const t=Date.now();
+  if(CV){geometria();atualiza(dt,t);desenhaPredio(t);if(t-ultTags>120){etiquetas();ultTags=t}}
+  requestAnimationFrame(quadro)}
+function etiquetas(){
+  const fala=falaAtual();let h="";
+  if(CFG.nomes)for(const a in AG){const st=AG[a];h+=`<div class="nome${st.pose==="trabalha"&&!st.passo?" on":""}" style="${P2(st.x,(st.topo||st.y-108)-7)}">${esc(nomeDe(a))}</div>`}
+  if(fala&&AG[fala.quem]){const st=AG[fala.quem];const x=Math.min(PR.W-150,Math.max(150,st.x));
+    h+=`<div class="balao" style="--c:${corDe(fala.quem)};--px:${Math.round(50+(st.x-x)/2.4)}%;${P2(x,(st.topo||st.y-108)-(CFG.nomes?20:6))}"><b>${esc(nomeDe(fala.quem))}</b>${esc(fala.texto)}</div>`}
+  const N=$("nomes2");if(N&&N._h!==h){N.innerHTML=h;N._h=h}
+  // informação real no canto de cada sala
+  const {S}=LUG;const c=(S&&S.c)||canal();
+  for(const el of document.querySelectorAll(".info2")){const s=salaPorId(el.dataset.i);if(!s)continue;let inf="";
+    if(s.tipo==="recepcao")inf=`${(c.fila||[]).length} na fila`;
+    else if(s.tipo==="publicacao")inf=S&&S.ag?`no ar às ${BRT(S.ag.quando)}`:`${(c.publicados||[]).length} no ar`;
+    else if(s.tipo==="servidores")inf=D&&D.turno?"turno rodando":`turno às ${BRT(proxTurno())}`;
+    else if(s.tipo==="gerencia"){const vm=((D&&D.conversa)||[]).find(m=>m.de==="minerva");if(vm)inf=/^(Parei|Atenção)/.test(vm.texto)?"✖ barrou":"✔ aprovado"}
+    el.hidden=!inf;if(el.textContent!==inf)el.textContent=inf}}
 
-/* efeitos de ambiente: quando o cenário não tem pontos marcados, usa só os gerais (poeira e luz) */
 const FX_PADRAO={
  sala_servidores:[{t:"luzes",x:.04,y:.12,w:.22,h:.55},{t:"luzes",x:.27,y:.1,w:.24,h:.55},{t:"tela",x:.75,y:.5,w:.07,h:.05,sempre:1}],
  sala_copa:[{t:"vapor",x:.76,y:.42},{t:"brilho",x:.12,y:.36,r:.09}],
@@ -392,95 +602,6 @@ function luzDoDia(g,w,h,t,ocupada,trabalhando,dorme){
   if(cor){g.fillStyle=cor;g.fillRect(0,0,w,h)}
   if(!ocupada||dorme){g.fillStyle="rgba(8,12,30,.28)";g.fillRect(0,0,w,h)}
   if(trabalhando){g.fillStyle="rgba(255,214,150,.06)";g.fillRect(0,0,w,h)}
-}
-function boneco(g,a,st,t,w,h){
-  const k=CFG.agentes[a];if(!k)return;
-  const parado=img(k.sprite),anda=img(k.sprite+"_anda"),trab=img(k.sprite+"_trab");
-  if(!parado||!parado.ok)return;
-  const X=st.x*w,Y=st.y*h; // pés
-  // sombra
-  g.fillStyle="rgba(0,0,0,.28)";g.beginPath();g.ellipse(X,Y,15,4.5,0,0,Math.PI*2);g.fill();
-  g.save();g.translate(Math.round(X),Math.round(Y));
-  // as folhas de caminhada olham pra direita: espelha só quando anda pra esquerda; parado fica na pose original
-  if(st.andando&&anda&&anda.ok&&st.dir<0)g.scale(-1,1);
-  const temTrab=st.pose==="trabalha"&&!st.andando&&trab&&trab.ok;
-  if(st.andando&&anda&&anda.ok){const q=((t/(150/CFG.velocidade))|0)%4;g.drawImage(anda.im,q*128,0,128,128,-64,-124,128,128)}
-  else if(temTrab){const q=((t/(240/CFG.velocidade))|0)%4;g.drawImage(trab.im,q*128,0,128,128,-64,-124,128,128)}
-  else{
-    const bb=parado.bb||{y0:16,y1:124};const cintura=Math.round(bb.y0+(bb.y1-bb.y0)*.6);
-    let off=0;
-    if(st.andando)off=((t/150)|0)%2; // sem folha de caminhada: só o balanço
-    else{const per=st.pose==="dorme"?4200:2600;off=Math.sin((t+st.fase)/per*Math.PI*2)>0.2?1:0}
-    // pernas paradas, tronco e cabeça sobem e descem 1 px (respiração)
-    g.drawImage(parado.im,0,cintura,128,128-cintura,-64,-124+cintura,128,128-cintura);
-    g.drawImage(parado.im,0,0,128,cintura,-64,-124+off,128,cintura);
-    if(off)g.drawImage(parado.im,0,cintura-1,128,1,-64,-124+cintura,128,1)}
-  g.restore();
-  const topo=Y-((parado.bb?124-parado.bb.y0:108));
-  if(st.pose==="trabalha"&&!st.andando&&!temTrab){for(let i=0;i<3;i++){const on=((t/250|0)%4)>i;g.fillStyle=on?"#9ff0dc":"#ffffff44";g.fillRect((X-6+i*5)|0,(topo-8)|0,3,3)}}
-  if(st.pose==="dorme"){const z=((t/700)|0)%3;g.fillStyle="#e8eefc";g.font="bold 10px monospace";g.fillText("z",X+12+z*3,topo-2-z*5)}
-  st.topo=topo}
-function atualizaAnim(dt,t){
-  const pos={};for(const a in LUG.L)(pos[LUG.L[a].sala]=pos[LUG.L[a].sala]||[]).push(a);
-  for(const a in LUG.L){const info=LUG.L[a];const lista=pos[info.sala];
-    let st=AG[a];const[bx,by]=destinoBase(a,info,lista);
-    if(!st||st.sala!==info.sala){ // chegou numa sala: entra pela frente andando até o lugar
-      st=AG[a]={sala:info.sala,x:bx+(rnd(a.length)>.5?.28:-.28),y:Math.min(.95,by+.08),alvo:[bx,by],rumoBase:true,andando:true,dir:1,fase:rnd(a.charCodeAt(0))*9000,prox:t+4000+rnd(a.length*3)*6000,pose:info.pose}}
-    st.pose=info.pose;st.base=[bx,by];if(st.rumoBase)st.alvo=[bx,by];
-    if(!st.andando&&!st.rumoBase&&st.pose==="espera"&&Math.hypot(st.x-bx,st.y-by)>.2){st.alvo=[bx,by];st.rumoBase=true;st.andando=true}
-    const tipo=(salaPorId(info.sala)||{}).tipo;
-    if(!st.andando&&st.pose==="espera"&&t>st.prox&&tipo!=="reuniao"){ // passeia um pouco pela sala
-      const r=tipo==="copa"?.05:.12;st.alvo=[bx+(rnd(t+a.length*7)*2-1)*r,by+(rnd(t+a.length*7+1)*2-1)*r*.35];st.rumoBase=false;st.andando=true}
-    if(!st.andando&&(st.pose==="trabalha"||st.pose==="dorme")&&Math.hypot(st.x-bx,st.y-by)>.01){st.alvo=[bx,by];st.rumoBase=true;st.andando=true}
-    if(st.andando&&st.alvo){const dx=st.alvo[0]-st.x,dy=st.alvo[1]-st.y,d=Math.hypot(dx,dy*1.6);const v=.07*CFG.velocidade*dt/1000;
-      if(d<=v){st.x=st.alvo[0];st.y=st.alvo[1];st.andando=false;st.rumoBase=false;st.prox=t+5000+rnd(t)*9000;if(st.pose!=="espera"||tipo==="copa")st.dir=tipo==="copa"?(st.x>bx?-1:1):-1}
-      else{st.x+=dx/d*v;st.y+=dy/d*v;if(Math.abs(dx)>.002)st.dir=dx>0?1:-1}}}
-  for(const a in AG)if(!LUG.L[a])delete AG[a];
-}
-let ultimo=performance.now();
-function quadro(ts){
-  const dt=Math.min(200,ts-ultimo);ultimo=ts;const t=Date.now();
-  atualizaAnim(dt,t);
-  for(const s of CFG.salas){const E=SALAS_EL[s.id];if(!E)continue;
-    const fundo=img(s.cenario);let w=260,h=250;
-    if(fundo&&fundo.ok){w=fundo.im.naturalWidth;h=fundo.im.naturalHeight}
-    if(E.cv.width!==w||E.cv.height!==h){E.cv.width=w;E.cv.height=h}
-    const g=E.g;g.imageSmoothingEnabled=false;g.clearRect(0,0,w,h);
-    if(fundo&&fundo.ok)g.drawImage(fundo.im,0,0);else fundoProvisorio(g,w,h,s.cor);
-    const aqui=Object.keys(AG).filter(a=>AG[a].sala===s.id).sort((p,q)=>AG[p].y-AG[q].y);
-    const trab=aqui.some(a=>AG[a].pose==="trabalha"),dorme=aqui.length&&aqui.every(a=>AG[a].pose==="dorme");
-    efeitos(g,w,h,s,t,aqui.length>0,trab);
-    for(const a of aqui)boneco(g,a,AG[a],t,w,h);
-    luzDoDia(g,w,h,t,aqui.length>0,trab,dorme);
-    E.el.classList.toggle("ativa",trab)}
-  if(t-ultTags>250){etiquetas();ultTags=t}
-  requestAnimationFrame(quadro)}
-let ultTags=0;
-
-/* nomes, balão e textos por cima de cada sala */
-function etiquetas(){
-  const t=Date.now(),{S,gc}=LUG;const c=S.c||canal();
-  const fala=falaAtual();
-  for(const s of CFG.salas){const E=SALAS_EL[s.id];if(!E)continue;const w=E.cv.width,h=E.cv.height;
-    const aqui=Object.keys(AG).filter(a=>AG[a].sala===s.id);let html="";
-    if(CFG.nomes)for(const a of aqui){const st=AG[a];html+=`<div class="nome${st.pose==="trabalha"?" on":""}" style="left:${(st.x*100).toFixed(1)}%;top:${((st.topo||st.y*h-108)/h*100-3).toFixed(1)}%">${esc(nomeDe(a))}</div>`}
-    if(fala&&aqui.includes(fala.quem)){const st=AG[fala.quem];const lx=50;
-      html+=`<div class="balao" style="--c:${corDe(fala.quem)};--px:${Math.min(92,Math.max(8,50+(st.x*100-50)*1.15)).toFixed(0)}%;left:${lx.toFixed(1)}%;top:${((st.topo||st.y*h-108)/h*100-(CFG.nomes?6:2)).toFixed(1)}%"><b>${esc(nomeDe(fala.quem))}</b>${esc(fala.texto)}</div>`}
-    if(E.tags._h!==html){E.tags.innerHTML=html;E.tags._h=html;
-      const b=E.tags.querySelector(".balao");if(b&&b.offsetTop-b.offsetHeight<4)b.style.top=(b.offsetHeight+4)+"px"}
-    // status no rodapé
-    let st="";const dono=equipe().filter(a=>CFG.agentes[a].sala===s.id);
-    if(aqui.length){const p=aqui.map(a=>AG[a].pose);st=aqui.length===1?`${nomeDe(aqui[0])} · ${p[0]==="trabalha"?"trabalhando":p[0]==="dorme"?"dormindo":"por aqui"}`:`${aqui.length} pessoas · ${p.includes("trabalha")?"trabalhando":"conversando"}`}
-    else if(dono.length){const a=dono[0];const tp=LUG.L[a]&&(salaPorId(LUG.L[a].sala)||{}).tipo;st=LUG.L[a]?`${nomeDe(a)} está ${tp==="copa"?"na copa":tp==="reuniao"?"na reunião":"fora"}`:"vazia"}
-    else st="vazia";
-    if(E.status.textContent!==st)E.status.textContent=st;
-    // informação real no canto
-    let inf="";
-    if(s.tipo==="recepcao")inf=`${(c.fila||[]).length} na fila`;
-    else if(s.tipo==="publicacao")inf=S.ag?`no ar às ${BRT(S.ag.quando)}`:`${(c.publicados||[]).length} no ar`;
-    else if(s.tipo==="servidores")inf=D&&D.turno?"turno rodando":`turno às ${BRT(proxTurno())}`;
-    else if(s.tipo==="gerencia"){const vm=((D&&D.conversa)||[]).find(m=>m.de==="minerva");if(vm)inf=/^(Parei|Atenção)/.test(vm.texto)?"✖ barrou":"✔ aprovado"}
-    E.info.hidden=!inf;if(E.info.textContent!==inf)E.info.textContent=inf}
 }
 function falaAtual(){
   if(!D)return null;const t=Date.now(),{S,gc}=LUG;const r=recado();const c=S.c||canal();
@@ -646,7 +767,8 @@ function ligarCfg(){
       mudou(false)}
     else if(camp.dataset.sala){const s=salaPorId(camp.dataset.sala);const k=el.dataset.k;if(!k)return;
       if(k==="sx")s.spot=[+el.value,s.spot[1]];else if(k==="sy")s.spot=[s.spot[0],+el.value];else s[k]=el.value;
-      if(k==="nome"||k==="cor"){const E=SALAS_EL[s.id];if(E){E.el.querySelector(".placa").textContent=s.nome;E.el.style.setProperty("--c",s.cor)};camp.parentElement.style.setProperty("--c",s.cor)}
+      if(k==="nome"||k==="cor"){placas();camp.parentElement.style.setProperty("--c",s.cor)}
+      if(k==="sx"||k==="sy"){for(const a in AG)if(AG[a].local===s.id&&!AG[a].passo)AG[a].alvoLivre=null}
       mudou(false)}
     else{CFG.titulo=$("cTitulo")?$("cTitulo").value:CFG.titulo;CFG.subtitulo=$("cSub")?$("cSub").value:CFG.subtitulo;
       if($("cNomes"))CFG.nomes=$("cNomes").checked;if($("cFx"))CFG.efeitos=$("cFx").checked;if($("cDia"))CFG.luzDoDia=$("cDia").checked;if($("cVel"))CFG.velocidade=+$("cVel").value;
