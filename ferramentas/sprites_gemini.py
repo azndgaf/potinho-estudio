@@ -20,8 +20,11 @@ def mascara_fundo(a):
     """True onde é fundo: preenchimento a partir das bordas, só por pixels com o tom do fundo (inclui a sombra).
     Cores parecidas DENTRO do contorno do boneco (blusa rosa, por exemplo) não são tocadas."""
     h, w, _ = a.shape
-    bg = np.median(np.concatenate([a[:6, :6].reshape(-1, 3), a[:6, -6:].reshape(-1, 3),
-                                   a[-6:, :6].reshape(-1, 3), a[-6:, -6:].reshape(-1, 3)]), axis=0)
+    # cor do fundo = a cor mais comum na borda (o asfalto ou o chão podem encostar nas bordas, então a mediana dos cantos falha)
+    borda = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]]).astype(np.int32)
+    k = (borda[:, 0] >> 3 << 10) | (borda[:, 1] >> 3 << 5) | (borda[:, 2] >> 3)
+    v, c = np.unique(k, return_counts=True); m = v[c.argmax()]
+    bg = np.median(borda[k == m], axis=0)
     f = a.astype(np.float32)
     perto = ((f - bg) ** 2).sum(-1) < 50 ** 2
     s = f.sum(-1, keepdims=True) + 1
