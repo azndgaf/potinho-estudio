@@ -142,14 +142,15 @@ a{color:var(--teal)}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D=null,ultimoOk=0,erroRede=0;
-const ORDEM=["minerva","herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","hermes"];
-const NOMES={minerva:"Minerva",herodoto:"Heródoto",sherazade:"Sherazade",tome:"Tomé",davinci:"Da Vinci",orfeu:"Orfeu",lumiere:"Lumière",argos:"Argos",hermes:"Hermes"};
-const PAPEL={minerva:"gerência"};
+const ORDEM=["minerva","iris","herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","hermes"];
+const NOMES={minerva:"Minerva",iris:"Íris",herodoto:"Heródoto",sherazade:"Sherazade",tome:"Tomé",davinci:"Da Vinci",orfeu:"Orfeu",lumiere:"Lumière",argos:"Argos",hermes:"Hermes"};
+const PAPEL={minerva:"gerência",iris:"comunidade"};
 const LOOK={herodoto:{r:"#7a4a2a",c:"#d9cfc0",b:"#e8e2d6",h:"#c9c2b5"},sherazade:{r:"#6b3a8c",c:"#c08a5a",b:null,h:"#1f1410",o:"#e7b54a"},
  tome:{r:"#2f6b4a",c:"#d9a87a",b:null,h:"#5a3a22",g:1},davinci:{r:"#9b2f2a",c:"#e0b28a",b:"#8a8478",h:"#7a1f1a",cap:"#2a1f1a"},
  orfeu:{r:"#2d5a8c",c:"#c99a70",b:null,h:"#3a2414",o:"#6abf5a"},lumiere:{r:"#222",c:"#e6bd95",b:null,h:"#111",cap:"#111",s:1},
  argos:{r:"#c4722a",c:"#b98a60",b:null,h:"#2a1a10"},hermes:{r:"#d8dde3",c:"#d9a77a",b:null,h:"#c8a040",w:1},
- minerva:{r:"#34506b",c:"#e2b48c",b:null,h:"#2a1a12",o:"#e7c46a",g:1}};
+ minerva:{r:"#34506b",c:"#e2b48c",b:null,h:"#2a1a12",o:"#e7c46a",g:1},
+ iris:{r:"#f15bb5",c:"#c98d62",b:null,h:"#3a1f2a",o:"#fbe4f1"}};
 const SALAS={
  herodoto:{setor:"PAUTAS",x:0,y:0,topo:1,cor:"#e07a5f"},
  sherazade:{setor:"ROTEIRO",x:120,y:0,topo:1,cor:"#9b5de5"},
@@ -159,7 +160,7 @@ const SALAS={
  lumiere:{setor:"EDIÇÃO",x:120,y:240,topo:0,cor:"#ef476f"},
  argos:{setor:"QUALIDADE",x:240,y:240,topo:0,cor:"#06d6a0"},
  hermes:{setor:"PUBLICAÇÃO",x:360,y:240,topo:0,cor:"#ffd166"}};
-const COR={...Object.fromEntries(Object.entries(SALAS).map(([k,v])=>[k,v.cor])),minerva:"#7aa2c8"};
+const COR={...Object.fromEntries(Object.entries(SALAS).map(([k,v])=>[k,v.cor])),minerva:"#7aa2c8",iris:"#f15bb5"};
 const TZ="America/Sao_Paulo";
 const BRT=t=>new Date(t).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:TZ});
 const DIA=t=>new Date(t).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit",timeZone:TZ});
@@ -434,7 +435,7 @@ function reuniao(gente,C,turno,f){
   luz(X,Y,Wd,88,turno||gente?"espera":"dorme",C.noite,false);
   vidro(X,Y,Wd,88,228,252);
 }
-function recepcao(C,f){
+function recepcao(C,f,st){
   const X=344,Y=104;
   ladrilho(X,Y,216,136,"#ebe6dc","#e0d9cc",10);for(let k=X;k<X+216;k+=10)R(k,Y,1,136,"#d6cebf33");
   // painel da marca
@@ -451,7 +452,8 @@ function recepcao(C,f){
     else if(k==="fila"){R(qx,qy,8,10,"#4a5568");R(qx+1,qy+1,6,8,"#2b3442")}
     else{R(qx,qy,8,10,"#252e3c")}}
   R(350,184,34,2,"#00000033");
-  // balcão
+  // balcão (Íris atende aqui)
+  cadeira(450,166);if(st.aqui)pessoa(x,444,151,LOOK.iris,st.pose,f);
   R(402,166,96,6,"#fbfaf7");R(402,172,96,14,"#222c3d");R(402,176,96,2,"#e7c46a");R(404,186,92,2,"#00000033");
   R(408,154,19,13,"#1b2230");R(409,155,17,11,"#0f2a2a");R(416,167,3,1,"#6b7280");
   R(436,163,4,3,"#e7c46a");R(437,162,2,1,"#e7c46a");R(470,160,5,6,"#cfe8f0");R(471,156,1,4,"#3f8a4a");R(469,154,3,3,"#ef476f");R(472,155,3,3,"#ffd166");
@@ -465,6 +467,7 @@ function recepcao(C,f){
   R(536,166,18,38,"#7a2f2a");R(538,168,14,34,"#9a3f36");
   R(556,162,4,46,"#9fd8e0");R(556,184,4,2,"#2b3442");R(556,162,4,2,"#2b3442");R(556,206,4,2,"#2b3442");
   if(C.noite){x.fillStyle="rgba(8,12,30,.14)";x.fillRect(X,Y,216,136)}
+  if(st.pose==="dorme"&&st.aqui){const z=f%6;R(456+z,136-z,3,1,"#f4f1ea");R(457+z,137-z,1,1,"#f4f1ea");R(456+z,138-z,3,1,"#f4f1ea")}
 }
 function corredor(C){
   ladrilho(0,104,344,136,"#a7adb3","#9fa5ab",12);
@@ -476,8 +479,8 @@ function corredor(C){
 }
 
 /* posições, rotas e envelope */
-function assento(a){if(SALAS[a])return[SALAS[a].x+60,SALAS[a].y+50];if(a==="minerva")return[72,160];if(a==="reuniao")return[240,150];return null}
-function porta(a){if(SALAS[a])return SALAS[a].topo?[SALAS[a].x+60,104]:[SALAS[a].x+60,240];if(a==="minerva")return[72,212];if(a==="reuniao")return[240,212];return null}
+function assento(a){if(SALAS[a])return[SALAS[a].x+60,SALAS[a].y+50];if(a==="minerva")return[72,160];if(a==="iris")return[450,152];if(a==="reuniao")return[240,150];return null}
+function porta(a){if(SALAS[a])return SALAS[a].topo?[SALAS[a].x+60,104]:[SALAS[a].x+60,240];if(a==="minerva")return[72,212];if(a==="iris")return[450,200];if(a==="reuniao")return[240,212];return null}
 function corr(a){return SALAS[a]&&SALAS[a].topo?114:226}
 function rota(de,para){
   const A=assento(de),B=assento(para),pa=porta(de),pb=porta(para);if(!A||!B)return null;
@@ -487,7 +490,7 @@ function rota(de,para){
 function ponto(pts,k){let L=0;const seg=[];for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L+=d}
   let alvo=k*L;for(let i=0;i<seg.length;i++){if(alvo<=seg[i]){const t=seg[i]?alvo/seg[i]:0;return[pts[i][0]+(pts[i+1][0]-pts[i][0])*t,pts[i][1]+(pts[i+1][1]-pts[i][1])*t]}alvo-=seg[i]}return pts[pts.length-1]}
 function recado(){const m=(D.conversa||[])[0];if(!m)return null;const idade=Date.now()-new Date(m.quando);return{m,idade}}
-function quemNaReuniao(){const r=recado();if(r&&r.m.para==="equipe"&&r.idade<18e4&&(SALAS[r.m.de]||r.m.de==="minerva"))return r.m.de;return null}
+function quemNaReuniao(){const r=recado();if(r&&r.m.para==="equipe"&&r.idade<18e4&&(SALAS[r.m.de]||r.m.de==="minerva"||r.m.de==="iris"))return r.m.de;return null}
 
 let F=0;
 function poseDe(a,S,t){
@@ -501,7 +504,7 @@ function desenha(){
   R(0,0,W,H,"#1b2230");
   if(!D){x.fillStyle="#0d121b";x.fillRect(0,0,W,H);return}
   const S=estadoCena(),C=ceu(t),turno=S.modo==="turno",naReuniao=quemNaReuniao();
-  corredor(C);recepcao(C,F);
+  corredor(C);recepcao(C,F,{pose:poseDe("iris",S,t),aqui:naReuniao!=="iris"});
   for(const a in SALAS)quarto(a,SALAS[a],{pose:poseDe(a,S,t),aqui:naReuniao!==a},C,F);
   copa(C,turno,F);servidores(C,turno,F);
   gerencia({pose:poseDe("minerva",S,t),aqui:naReuniao!=="minerva"},C,F);
@@ -525,7 +528,8 @@ function tags(){
   h+=`<div class="placa vidro" style="--c:#7aa2c8;${P(240,124)}">SALA DE REUNIÃO</div>`;
   h+=`<div class="placa" style="--c:#8a9aa8;${P(520,104)}">COPA</div>`;
   h+=`<div class="placa" style="--c:#4fd1c5;${P(520,240)}">SERVIDORES</div>`;
-  h+=`<div class="placa" style="--c:#e7c46a;${P(450,196)}">RECEPÇÃO</div>`;
+  h+=`<div class="placa" style="--c:#f15bb5;${P(450,201)}">RECEPÇÃO · COMUNIDADE</div>`;
+  if(naReuniao!=="iris")h+=`<div class="nome${poseDe("iris",S,t)==="trabalha"?" on":""}" style="${P(450,187)}">${esc(nomeDe("iris"))}</div>`;
   if(naReuniao!=="minerva")h+=`<div class="nome${poseDe("minerva",S,t)==="trabalha"?" on":""}" style="${P(72,186)}">${esc(nomeDe("minerva"))}</div>`;
   if(naReuniao)h+=`<div class="nome on" style="${P(206,151)}">${esc(nomeDe(naReuniao))}</div>`;
   const c=canal();

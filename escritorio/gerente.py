@@ -6,7 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
-from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva
+from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 
@@ -100,6 +100,10 @@ def publicar(c):
         aprendizado.coletar(c, hermes.youtube(c))
     except Exception as ex:
         comum.painel("hermes", f"não consegui medir os vídeos agora ({str(ex)[:100]})", cid, None, "alerta")
+    try:
+        iris.turno(c, hermes.youtube(c))
+    except Exception as ex:
+        comum.painel("iris", f"comunidade ficou pra depois ({str(ex)[:100]})", cid, None, "alerta")
     agendado = hermes.conferir_agendados(c)
     if agendado:
         hora = agendado.astimezone(hermes.BRT).strftime("%H:%M")

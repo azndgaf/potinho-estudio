@@ -20,6 +20,7 @@ AGENTES = {
     "lumiere": "Lumière · edição",
     "hermes": "Hermes · publicação",
     "minerva": "Minerva · gerência",
+    "iris": "Íris · comunidade",
 }
 
 
