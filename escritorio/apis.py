@@ -67,6 +67,10 @@ def claude_json(c, papel, sistema, mensagens, max_tokens=4000, temperatura=None)
         corpo["temperature"] = temperatura
     h = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
     r = _post("https://api.anthropic.com/v1/messages", headers=h, json=corpo)
+    if r.status_code == 400 and "tool_choice" in r.text:   # modelo não aceita forçar a ferramenta: pede com "auto"
+        corpo["tool_choice"] = {"type": "auto"}
+        corpo["messages"] = mensagens[:-1] + [_reforco(mensagens[-1])]
+        r = _post("https://api.anthropic.com/v1/messages", headers=h, json=corpo)
     if r.status_code != 200:
         raise RuntimeError(f"Claude {r.status_code}: {r.text[:500]}")
     d = r.json()
@@ -79,7 +83,14 @@ def claude_json(c, papel, sistema, mensagens, max_tokens=4000, temperatura=None)
             if isinstance(v, str):
                 v = json_de(v)
             return v
-    raise RuntimeError("Claude não devolveu a resposta estruturada")
+    return json_de("".join(b.get("text", "") for b in d["content"] if b["type"] == "text"))
+
+
+def _reforco(msg):
+    aviso = "\n\nIMPORTANTE: entregue a resposta chamando a ferramenta `responder`."
+    if isinstance(msg["content"], str):
+        return {"role": msg["role"], "content": msg["content"] + aviso}
+    return {"role": msg["role"], "content": list(msg["content"]) + [{"type": "text", "text": aviso}]}
 
 
 def _contar(c, modelo, d):
