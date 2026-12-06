@@ -7,44 +7,59 @@ from . import comum, apis, argos
 EXT = (".jpg", ".jpeg", ".png", ".webp", ".mp4")
 
 
-def _gh(*args):
-    return subprocess.run(["gh", *args], capture_output=True, text=True)
+def _git(*args, cwd=None):
+    return subprocess.run(["git", *args], capture_output=True, text=True, cwd=cwd or comum.RAIZ)
+
+
+# Cada lote vive num branch próprio "lote/<id>" (imagens + narração). Depois de publicado, o branch é apagado
+# e o GitHub descarta os arquivos: o histórico principal continua leve.
+def tag(vid):
+    return f"lote/{vid}"
 
 
 def lotes_disponiveis():
-    """Tags de release lote-* existentes (cada lote = imagens de um vídeo)."""
-    r = _gh("release", "list", "--limit", "200", "--json", "tagName")
-    if r.returncode:
-        return set()
-    return {x["tagName"] for x in json.loads(r.stdout or "[]") if x["tagName"].startswith("lote-")}
-
-
-def tag(vid):
-    return f"lote-{vid}"[:120]
+    r = _git("ls-remote", "--heads", "origin", "lote/*")
+    return {l.split("refs/heads/", 1)[1] for l in r.stdout.splitlines() if "refs/heads/" in l}
 
 
 def baixar_lote(cid, vid):
     destino = comum.TRAB / cid / vid / "lote"
     if destino.exists() and any(destino.iterdir()):
         return destino
-    destino.mkdir(parents=True, exist_ok=True)
-    r = _gh("release", "download", tag(vid), "-D", str(destino), "--clobber")
+    r = _git("fetch", "--depth", "1", "origin", f"refs/heads/{tag(vid)}")
     if r.returncode:
         return None
-    for z in destino.glob("*.zip"):
-        shutil.unpack_archive(z, destino); z.unlink()
+    destino.mkdir(parents=True, exist_ok=True)
+    arq = subprocess.run(["git", "archive", "FETCH_HEAD"], capture_output=True, cwd=comum.RAIZ).stdout
+    subprocess.run(["tar", "-x", "-C", str(destino)], input=arq, check=True)
     return destino
 
 
-def guardar_no_lote(vid, arquivo):
-    """Anexa um arquivo ao lote do vídeo (cria o lote se ainda não existir)."""
-    if _gh("release", "view", tag(vid)).returncode:
-        _gh("release", "create", tag(vid), "--title", tag(vid), "--notes", "arquivos de trabalho do vídeo", "--prerelease")
-    _gh("release", "upload", tag(vid), str(arquivo), "--clobber")
+def guardar_no_lote(vid, *arquivos):
+    """Acrescenta arquivos ao branch do lote (cria se não existir)."""
+    import tempfile
+    tmp = Path(tempfile.mkdtemp())
+    wt = tmp / "wt"
+    existe = _git("fetch", "--depth", "1", "origin", f"refs/heads/{tag(vid)}").returncode == 0
+    if existe:
+        _git("worktree", "add", "--detach", str(wt), "FETCH_HEAD")
+    else:
+        _git("worktree", "add", "--detach", str(wt))
+        _git("checkout", "--orphan", "lote-tmp", cwd=wt)
+        _git("rm", "-rfq", ".", cwd=wt)
+    for a in arquivos:
+        shutil.copy(a, wt / Path(a).name)
+    _git("add", "-A", cwd=wt)
+    _git("-c", "user.name=Da Vinci", "-c", "user.email=davinci@users.noreply.github.com",
+         "commit", "-qm", f"lote {vid}", cwd=wt)
+    r = _git("push", "-q", "origin", f"HEAD:refs/heads/{tag(vid)}", cwd=wt)
+    _git("worktree", "remove", "--force", str(wt))
+    _git("branch", "-D", "lote-tmp")
+    return r.returncode == 0
 
 
 def apagar_lote(vid):
-    _gh("release", "delete", tag(vid), "--yes", "--cleanup-tag")
+    _git("push", "-q", "origin", "--delete", tag(vid))
 
 
 def _normalizar(src, dst):
