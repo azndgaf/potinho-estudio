@@ -110,11 +110,14 @@ def conferir_agendados(c):
         comum.mudar_estado(cid, e["id"], "publicado", publicado_em=e["publicar_em"], privacidade=status or "public",
                            comentario_pendente=False)
         comum.painel("hermes", f"foi ao ar: youtu.be/{e['youtube_id']}", cid, e["id"])
+        comum.conversa("hermes", "equipe", f"“{(e.get('titulo') or '').replace(' #shorts', '')}” foi ao ar no horário marcado"
+                       + (" e o comentário está fixado." if not e.get("comentario_pendente") else "."), cid, e["id"])
     return futuro
 
 
 def proximo_horario(c):
-    """Último horário no ar + 7h40..8h20 (aleatório, ao minuto). Nunca menos de 40 min a partir de agora."""
+    """Próximo horário de ir ao ar: um minuto aleatório dentro da próxima janela livre (horário de Brasília).
+    Janelas padrão: 06h-07h, 12h-13h e 17h-18h. Um vídeo por janela; nunca menos de 40 min a partir de agora."""
     import random
     agora = datetime.now(timezone.utc)
     ult = None
@@ -123,12 +126,27 @@ def proximo_horario(c):
         if t:
             t = datetime.fromisoformat(t)
             ult = max(ult, t) if ult else t
-    base_min = c.get("intervalo_minutos", 480)
-    folga = c.get("variacao_minutos", 20)
-    desvio = 0
-    while abs(desvio) < 3:                         # nunca exatamente 8h
-        desvio = random.randint(-folga, folga)
-    alvo = (ult or agora) + timedelta(minutes=base_min + desvio, seconds=random.randint(0, 59))
-    if alvo < agora + timedelta(minutes=40):
-        alvo = agora + timedelta(minutes=random.randint(40, 95), seconds=random.randint(0, 59))
-    return alvo.replace(microsecond=0)
+    base = agora + timedelta(minutes=40)
+    if ult and ult + timedelta(minutes=90) > base:
+        base = ult + timedelta(minutes=90)
+    janelas = []
+    for j in c.get("janelas", ["06:00-07:00", "12:00-13:00", "17:00-18:00"]):
+        a, b = j.split("-")
+        janelas.append((int(a[:2]) * 60 + int(a[3:]), int(b[:2]) * 60 + int(b[3:])))
+    dia0 = base.astimezone(BRT).replace(hour=0, minute=0, second=0, microsecond=0)
+    for d in range(4):
+        for ini_m, fim_m in sorted(janelas):
+            ini_t = dia0 + timedelta(days=d, minutes=ini_m)
+            fim_t = dia0 + timedelta(days=d, minutes=fim_m)
+            de = max(ini_t + timedelta(minutes=2), base)
+            ate = fim_t - timedelta(minutes=2)
+            if (ate - de).total_seconds() < 300:
+                continue
+            seg = random.randint(0, int((ate - de).total_seconds()))
+            alvo = de + timedelta(seconds=seg)
+            if alvo.minute in (0, 30):
+                alvo += timedelta(minutes=random.choice([3, 7, 11]))
+                if alvo > ate:
+                    alvo -= timedelta(minutes=14)
+            return alvo.astimezone(timezone.utc).replace(microsecond=0)
+    return (base + timedelta(minutes=random.randint(5, 50))).replace(microsecond=0)

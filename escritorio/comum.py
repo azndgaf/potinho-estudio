@@ -100,6 +100,14 @@ def mudar_estado(cid, vid, novo, **extra):
     return e
 
 
+def anotar(cid, vid, **extra):
+    """Guarda detalhes no estado do vídeo sem mudar a etapa (ex.: voz usada, estilo de legenda)."""
+    e = estado(cid, vid)
+    if e:
+        e.update(extra)
+        gravar_json(pasta(cid, vid) / "estado.json", e)
+
+
 # ---------- painel ao vivo ----------
 def painel(agente, acao, cid=None, vid=None, nivel="info"):
     """Registra o que cada agente está fazendo. O painel ao vivo lê painel/status.json."""
@@ -110,6 +118,33 @@ def painel(agente, acao, cid=None, vid=None, nivel="info"):
                      + st["eventos"])[:80]
     st["atualizado"] = agora()
     gravar_json(PAINEL / "status.json", st)
+    _vitrine()
+
+
+def _vitrine(forcar=False):
+    try:
+        from . import vitrine
+        vitrine.publicar(forcar)
+    except Exception as e:
+        print(f"[vitrine] {str(e)[:120]}", flush=True)
+
+
+def conversa(de, para, texto, cid=None, vid=None):
+    """Um agente fala com outro (ou com a "equipe"). Aparece no chat do painel ao vivo."""
+    print(f"[{de} → {para}] {texto}", flush=True)
+    st = ler_json(PAINEL / "status.json", {"agentes": {}, "eventos": []})
+    st["conversa"] = ([{"de": de, "para": para, "texto": texto, "canal": cid, "video": vid, "quando": agora()}]
+                      + st.get("conversa", []))[:120]
+    gravar_json(PAINEL / "status.json", st)
+    _vitrine()
+
+
+def turno_status(acao=None):
+    """Marca no painel que um turno está rodando (acao) ou que terminou (None)."""
+    st = ler_json(PAINEL / "status.json", {"agentes": {}, "eventos": []})
+    st["turno"] = {"desde": agora(), "acao": acao} if acao else None
+    gravar_json(PAINEL / "status.json", st)
+    _vitrine(forcar=True)
 
 
 def descansar(agente):

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escritório do Potinho · ao vivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: brincalhão e preciso, um videogame de escritório que mostra dados reais.
+   IDEA: a sala do escritório do Potinho vista de cima, como num jogo de pixel art.
+   PICTURE: a sala inteira em pixel art, com os 8 agentes nas mesas, potes nas prateleiras e a janela no horário real.
+   COLOUR and TYPE: madeira escura, papel envelhecido e verde-vidro de pote; Pixelify Sans para títulos e Work Sans para o texto.
+   LAYOUT: sala no topo, contagem até o próximo vídeo, depois fila, publicados, agentes e diário. */
+:root{color-scheme:dark;--bg:#1b130e;--wood:#2a1d15;--card:#251a13;--line:#3d2c20;--ink:#f1e4cb;--soft:#bba88a;--glass:#5ad1b4;--amber:#f2a640;--rose:#e2735a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.px{font-family:"Pixelify Sans","Work Sans",monospace;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:24px;margin:0 0 12px}
+.band{padding:clamp(20px,3.5vw,48px) max(4vw,14px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--glass)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;justify-content:space-between;margin-bottom:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font:600 13px "Work Sans",system-ui,sans-serif;padding:6px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.chip b{color:var(--glass)}
+.chip.off b{color:var(--rose)}
+.sala{position:relative;border-radius:14px;overflow:hidden;border:3px solid #120c08;box-shadow:0 10px 0 #120c08;background:#0e0a07;aspect-ratio:320/190}
+.sala canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.tag{position:absolute;transform:translateX(-50%);font:700 clamp(9px,1.25vw,14px) "Pixelify Sans",monospace;color:#fff6e4;text-shadow:0 2px 0 #000;white-space:nowrap;pointer-events:none}
+.balao{position:absolute;transform:translate(-50%,-100%);max-width:min(46%,260px);background:#fff6e4;color:#241811;font:600 clamp(10px,1.2vw,13px)/1.3 "Work Sans",system-ui,sans-serif;padding:6px 9px;border-radius:8px;box-shadow:0 3px 0 #000;pointer-events:none}
+.balao::after{content:"";position:absolute;left:50%;bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fff6e4;transform:translateX(-50%)}
+.legenda{margin:10px 2px 0;color:var(--soft);font-size:13px}
+</style>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div><h1>Escritório do Potinho</h1><div class="legenda" id="canalNome">Um Potinho de História</div></div>
+    <div class="chips"><span class="chip" id="chipLigado">● <b>ligado</b></span><span class="chip" id="chipDados">dados de —</span><span class="chip" id="chipTurno">próximo turno —</span></div>
+  </div>
+  <div class="sala" id="sala"><canvas id="cv" width="320" height="190"></canvas><div id="tags"></div></div>
+  <p class="legenda" id="cena">—</p>
+</div></section>
+
+<style>
+.agora{background:var(--glass);color:#0d1f1a}
+.agora .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px 40px;align-items:center}
+.agora .k{font:700 13px "Work Sans",system-ui,sans-serif;text-transform:none;opacity:.75}
+.relogio{font:700 clamp(40px,8vw,80px)/1 "Pixelify Sans",monospace;white-space:nowrap}
+.agora .tit{font:600 19px/1.35 "Work Sans",system-ui,sans-serif;margin-top:6px}
+.agora a{color:#0d1f1a;font-weight:700}
+@media(max-width:700px){.agora .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band agora"><div class="wrap">
+  <div><div class="k" id="agoraRotulo">Próximo vídeo vai ao ar em</div><div class="relogio" id="relogio">—</div></div>
+  <div><div class="k" id="agoraQuando">—</div><div class="tit" id="agoraTitulo">—</div></div>
+</div></section>
+
+<style>
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lista li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.pote{font:700 11px "Pixelify Sans",monospace;background:#f1e4cb;color:#2a1d15;border-radius:4px;padding:3px 6px;white-space:nowrap}
+.lt{font-weight:600;font-size:15px;line-height:1.3}
+.sub{grid-column:2/4;color:var(--soft);font-size:13px}
+.est{font:600 12px "Work Sans",system-ui,sans-serif;padding:3px 8px;border-radius:999px;white-space:nowrap;background:#1a3a33;color:var(--glass)}
+.est.esp{background:#3a2a16;color:var(--amber)}
+.vazio{color:var(--soft);font-size:14px;background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:14px}
+</style>
+<section class="band"><div class="wrap grade">
+  <div><h2>Fila de produção</h2><ul class="lista" id="fila"></ul></div>
+  <div><h2>Já publicados</h2><ul class="lista" id="publicados"></ul></div>
+</div></section>
+
+<style>
+.agentes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.ag{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+.ag canvas{width:44px;height:52px;image-rendering:pixelated;grid-row:1/4}
+.ag .n{font:700 17px "Pixelify Sans",monospace}
+.ag .p{color:var(--soft);font-size:13px}
+.ag .u{font-size:14px;line-height:1.35}
+.ag .u small{color:var(--soft)}
+</style>
+<section class="band" style="background:var(--wood)"><div class="wrap">
+  <h2>Quem faz o quê</h2>
+  <div class="agentes" id="agentes"></div>
+</div></section>
+
+<style>
+.chat{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chat li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.4}
+.chat canvas{width:28px;height:40px;image-rendering:pixelated}
+.cq{font-size:13px;color:var(--soft)}.cq b{color:var(--ink);font-family:"Pixelify Sans",monospace;font-size:15px}.cq span{margin-left:6px}
+.lic{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lic li{background:#1a3a33;border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:4em minmax(0,1fr);gap:10px;font-size:15px}
+.lic li.alerta{background:#3a2a16}.lic .h{color:var(--soft);font-size:13px}
+</style>
+<section class="band" style="background:var(--wood)"><div class="wrap grade">
+  <div><h2>Conversa da equipe</h2><ul class="chat" id="chat"></ul></div>
+  <div><h2>O que a equipe aprendeu</h2><ul class="lic" id="licoes"></ul>
+  <p class="legenda">Hermes mede cada vídeo 24h e 72h depois de ir ao ar. Com isso a equipe compara formatos, vozes, legendas e horários, e passa a usar o que funciona melhor, sem parar de testar o resto. Erros também viram lição.</p></div>
+</div></section>
+
+<style>
+.diario{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.diario li{padding:6px 0 6px 14px;display:grid;grid-template-columns:7.5em 7em minmax(0,1fr);gap:10px;font-size:14px}
+.diario .h{color:var(--soft);white-space:nowrap}
+.diario .q{font-weight:600;white-space:nowrap}
+.diario li.alerta .a{color:var(--amber)}
+.custos{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;color:var(--soft);font-size:14px}
+.custos b{color:var(--ink)}
+.barra{height:10px;width:220px;max-width:100%;background:var(--card);border-radius:6px;overflow:hidden;margin-top:6px}
+.barra i{display:block;height:100%;background:var(--glass)}
+@media(max-width:600px){.diario li{grid-template-columns:minmax(0,1fr)}.diario .h,.diario .q{font-size:12px}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Diário do escritório</h2>
+  <ul class="diario" id="diario"></ul>
+  <div class="custos" id="custos"></div>
+  <p class="legenda" id="rodape">Tudo aqui vem direto do escritório no GitHub. Durante um turno o painel atualiza a cada 4 segundos.</p>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let D=null,ultimoOk=0,erroRede=0;
+const ORDEM=["herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","hermes"];
+const LOOK={herodoto:{r:"#7a4a2a",c:"#d9cfc0",b:"#e8e2d6",h:"#c9c2b5"},sherazade:{r:"#6b3a8c",c:"#c08a5a",b:null,h:"#1f1410",o:"#e7b54a"},
+ tome:{r:"#2f6b4a",c:"#d9a87a",b:null,h:"#5a3a22",g:1},davinci:{r:"#9b2f2a",c:"#e0b28a",b:"#8a8478",h:"#7a1f1a",cap:"#2a1f1a"},
+ orfeu:{r:"#2d5a8c",c:"#c99a70",b:null,h:"#3a2414",o:"#6abf5a"},lumiere:{r:"#222",c:"#e6bd95",b:null,h:"#111",cap:"#111",s:1},
+ argos:{r:"#c4722a",c:"#b98a60",b:null,h:"#2a1a10"},hermes:{r:"#d8dde3",c:"#d9a77a",b:null,h:"#c8a040",w:1}};
+const MESAS=ORDEM.map((a,i)=>({a,x:18+(i%4)*76,y:i<4?96:148}));
+const BRT=t=>new Date(t).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"});
+const DIA=t=>new Date(t).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit",timeZone:"America/Sao_Paulo"});
+const atras=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);if(m<1)return"agora";if(m<60)return`há ${m} min`;const h=Math.floor(m/60);return h<24?`há ${h}h${String(m%60).padStart(2,"0")}`:`há ${Math.floor(h/24)} d`};
+const ESTADO={pauta:"pauta",roteiro:"roteiro",checado:"checado",pronto_para_imagens:"esperando imagens",imagens_ok:"imagens prontas",voz_ok:"narrado",renderizado:"editado"};
+
+const FONTE="https://raw.githubusercontent.com/azndgaf/azndgaf.github.io/dados/painel.json";
+const API="https://api.github.com/repos/azndgaf/azndgaf.github.io/contents/painel.json?ref=dados";
+async function buscar(){
+  try{let r=await fetch(FONTE+"?t="+Date.now(),{cache:"no-store"});
+    if(!r.ok)r=await fetch(API,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store"});
+    if(!r.ok)throw new Error(r.status);
+    const d=await r.json();const mudou=!D||d.gerado!==D.gerado;D=d;ultimoOk=Date.now();erroRede=0;if(mudou)render();
+  }catch(e){erroRede++}
+  setTimeout(buscar,D&&D.turno?4000:30000);
+}
+function turnoAgora(){const now=Date.now();const H=4*36e5;const base=Date.UTC(2026,0,1,0,37);const k=Math.floor((now-base)/H);return base+k*H}
+function estadoCena(){
+  const c=D.canais[0]||{fila:[],agendados:[],publicados:[]};const now=Date.now();
+  const ag=(c.agendados||[]).find(v=>new Date(v.quando)>now);
+  if(!D.ligado&&!D.turno)return{modo:"off",ag,c};
+  if(D.turno)return{modo:"turno",ag,c};
+  return{modo:ag?"espera":"folga",ag,c};
+}
+
+/* ---------- pixel art ---------- */
+const cv=$("cv"),x=cv.getContext("2d");
+const R=(X,Y,w,h,c)=>{x.fillStyle=c;x.fillRect(X|0,Y|0,w,h)};
+function pessoa(ctx,X,Y,L,pose,f){
+  const P=(a,b,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(X+a,Y+b,w,h)};
+  const dy=pose==="dorme"?3:0;
+  P(1,8,10,9,L.r);P(0,9,1,6,L.r);P(11,9,1,6,L.r);
+  if(L.s){for(let i=0;i<3;i++)P(2,10+i*2,8,1,"#eee")}
+  if(L.o)P(2,8,8,1,L.o);
+  P(3,1+dy,6,6,L.c);P(3,0+dy,6,2,L.h);P(2,1+dy,1,4,L.h);P(9,1+dy,1,4,L.h);
+  if(L.b)P(3,5+dy,6,3,L.b);
+  if(L.cap)P(2,-1+dy,8,2,L.cap);
+  if(L.w){P(1,1+dy,1,2,"#fff");P(10,1+dy,1,2,"#fff");P(3,-1+dy,6,1,"#e8d070")}
+  if(pose==="dorme"){P(4,4+dy,1,1,"#3a2a20");P(7,4+dy,1,1,"#3a2a20")}
+  else{P(4,3,1,2,"#1a1210");P(7,3,1,2,"#1a1210");if(L.g){P(3,3,3,1,"#ddd");P(6,3,3,1,"#ddd")}}
+  if(pose==="trabalha"){const k=f%2;P(-1,12-k,2,2,L.c);P(11,11+k,2,2,L.c)}
+}
+function objeto(a,X,Y,on,f){
+  const g=on?(f%2?"#9ff0dc":"#5ad1b4"):"#2c4a44";
+  if(a==="herodoto"){R(X+30,Y+2,14,6,"#e8d9b0");R(X+30,Y+2,2,6,"#b99c62");R(X+42,Y+2,2,6,"#b99c62")}
+  if(a==="sherazade"){R(X+30,Y+1,13,8,"#7a2a3a");R(X+36,Y+1,1,8,"#e7b54a")}
+  if(a==="tome"){R(X+32,Y+1,7,7,"#cfd8dc");R(X+33,Y+2,5,5,g);R(X+38,Y+7,4,2,"#6b4a2a")}
+  if(a==="davinci"){R(X+33,Y-10,12,12,"#f3e7cf");R(X+35,Y-8,4,4,"#d06a4a");R(X+40,Y-5,3,4,"#4a8ad0");R(X+38,Y+2,2,6,"#6b4a2a")}
+  if(a==="orfeu"){R(X+34,Y-6,2,9,"#999");R(X+32,Y-9,6,4,"#555");if(on)R(X+40,Y-8-(f%3),2,2,"#e7b54a")}
+  if(a==="lumiere"){R(X+28,Y-7,18,10,"#111");R(X+29,Y-6,16,8,g);R(X+36,Y+3,4,3,"#333")}
+  if(a==="argos"){R(X+31,Y-6,14,10,"#111");R(X+32,Y-5,12,8,g);R(X+36,Y-3,4,4,"#fff");R(X+37,Y-2,2,2,"#2a6ad0")}
+  if(a==="hermes"){R(X+31,Y-3,12,10,"#6b4a2a");R(X+33,Y-1,8,2,"#1a1210");R(X+29,Y-2,3,3,"#fff");R(X+42,Y-2,3,3,"#fff")}
+}
+function sala(t,S){
+  const h=+new Date(t).toLocaleString("en-US",{hour:"numeric",hour12:false,timeZone:"America/Sao_Paulo"});
+  const noite=h<6||h>=19,tarde=h>=17&&h<19,manha=h>=6&&h<8;
+  R(0,0,320,190,"#2e2119");R(0,0,320,74,"#3b2a1e");for(let i=0;i<320;i+=16)R(i,0,1,74,"#33251b");
+  const ceu=noite?"#0f1838":tarde?"#e08a4a":manha?"#f0b98a":"#8ec8ee";
+  for(const wx of[24,120,216]){R(wx,10,56,36,"#1a120d");R(wx+3,13,50,30,ceu);R(wx+27,13,2,30,"#1a120d");R(wx+3,27,50,2,"#1a120d");
+    if(noite){for(let s=0;s<6;s++)R(wx+6+((s*17+wx)%44),15+((s*7)%10),1,1,"#fff8d0")}
+    else R(wx+40,16,6,6,tarde?"#ffd27a":"#fff3b0")}
+  if(noite)R(150,16,6,6,"#f4f0d8");
+  R(0,50,320,3,"#5a3f2c");
+  const lbl=["EGITO","ROMA","INCA","GELO","GATOS","VIKING","MODA","OURO","MÚSICA","GRAAL"];
+  for(let i=0;i<20;i++){const jx=6+i*16;R(jx,40,9,10,"#9fd8cc55");R(jx+1,39,7,2,"#b89a50");R(jx+2,44,5,3,"#f1e4cb")}
+  R(0,74,320,116,"#5c3d27");for(let y=74;y<190;y+=9){R(0,y,320,1,"#4b311f");for(let k=(y*7)%40;k<320;k+=40)R(k,y,1,9,"#4b311f")}
+  R(298,52,18,40,"#2a1a10");R(300,54,14,36,"#6b4a2a");R(311,72,2,2,"#e7b54a");
+  R(270,56,12,12,"#f1e4cb");R(275,58,1,5,"#222");R(275,62,4,1,"#222");
+  if(S.modo==="off"){x.fillStyle="#00000088";x.fillRect(0,0,320,190)}
+}
+let F=0;
+function desenha(){
+  if(!D){R(0,0,320,190,"#2e2119");return}
+  const S=estadoCena();const t=Date.now();sala(t,S);
+  const ultimo=(D.eventos||[])[0];
+  if(!D){x.fillStyle="#000a";x.fillRect(0,0,320,190);return}
+  for(const m of MESAS){
+    const a=D.agentes[m.a]||{};let pose="dorme";
+    if(S.modo==="turno")pose="espera";
+    if(m.a==="hermes"&&S.modo==="espera")pose="espera";
+    if(S.modo==="turno"&&a.nivel&&a.nivel!=="folga"&&t-new Date(a.quando)<4*6e4)pose="trabalha";
+    R(m.x+20,m.y+13,40,4,"#00000055");
+    pessoa(x,m.x+26,m.y-8,LOOK[m.a],pose,F);
+    R(m.x+14,m.y+4,50,10,"#8a5a34");R(m.x+14,m.y+4,50,2,"#a7724a");R(m.x+16,m.y+14,3,8,"#6b4426");R(m.x+59,m.y+14,3,8,"#6b4426");
+    objeto(m.a,m.x+12,m.y-2,pose==="trabalha",F);
+    if(pose==="dorme"){const z=(F+m.x/4)%6|0;const Z=(zx,zy)=>{R(zx,zy,3,1,"#f1e4cb");R(zx+1,zy+1,1,1,"#f1e4cb");R(zx,zy+2,3,1,"#f1e4cb")};Z(m.x+38+z,m.y-12-z);if(z>2)Z(m.x+43+z,m.y-18-z)}
+  }
+  if(S.modo==="turno")bilhete();
+}
+function bilhete(){
+  const m=(D.conversa||[])[0];if(!m||Date.now()-new Date(m.quando)>12e4)return;
+  const A=MESAS.find(k=>k.a===m.de),B=MESAS.find(k=>k.a===m.para);if(!A||!B)return;
+  const k=(F%12)/12;const X=A.x+40+(B.x-A.x)*k,Y=A.y-10+(B.y-A.y)*k-Math.sin(k*Math.PI)*18;
+  R(X,Y,6,4,"#fff6e4");R(X,Y,6,1,"#d8c8a8");
+}
+function tags(){
+  const S=estadoCena();let h="";
+  for(const m of MESAS){const a=D.agentes[m.a]||{};h+=`<div class="tag" style="left:${(m.x+40)/3.2}%;top:${(m.y+22)/1.9}%">${esc(a.nome||m.a)}</div>`}
+  let fala=null,quem=null;const ult=(D.conversa||[])[0];
+  if(S.modo==="turno"&&ult){quem=ult.de;fala=ult.texto}
+  else if(S.modo==="espera"){quem="hermes";fala=`Agendado: sai às ${BRT(S.ag.quando)}`}
+  else if(S.modo==="off"){quem="hermes";fala="Escritório desligado"}
+  else{quem="herodoto";fala=(S.c.fila||[]).length?"Fila pronta, esperando o próximo turno":"Fila vazia: precisamos de roteiros e imagens"}
+  if(!MESAS.find(k=>k.a===quem))quem="hermes";
+  const m=MESAS.find(k=>k.a===quem);
+  h+=`<div class="balao" style="left:${Math.min(80,Math.max(20,(m.x+40)/3.2))}%;top:${(m.y-24)/1.9}%">${esc(fala)}</div>`;
+  $("tags").innerHTML=h;
+  const txt={espera:`Hermes está com o próximo vídeo agendado no YouTube; o resto da equipe descansa até o turno das ${BRT(turnoAgora()+4*36e5)}.`,
+    turno:`Turno em andamento agora (começou às ${D.turno?BRT(D.turno.desde):"—"}). Quem está trabalhando aparece digitando; os bilhetes voando são as mensagens reais entre eles.`,
+    folga:"Equipe descansando. No próximo turno, se não houver vídeo agendado, eles produzem o próximo da fila.",
+    off:"O escritório está desligado (arquivo LIGADO no GitHub)."}[S.modo];
+  $("cena").textContent=txt;
+}
+function lista(id,itens,vazio,fn){$(id).innerHTML=itens.length?itens.map(fn).join(""):`<li class="vazio" style="display:block">${esc(vazio)}</li>`}
+function render(){
+  if(!D)return;
+  const S=estadoCena();const c=S.c;
+  $("chipLigado").className="chip"+(D.ligado?"":" off");$("chipLigado").innerHTML=`● <b>${D.ligado?"ligado":"desligado"}</b>`;
+  $("chipDados").textContent=D.turno?"🔴 ao vivo: turno rodando":`atualizado ${atras(D.gerado)}`;
+  $("chipTurno").textContent=`próximo turno ${BRT(turnoAgora()+4*36e5)}`;
+  lista("fila",c.fila||[],"Fila vazia. Hora de uma sessão de imagens.",v=>`<li><span class="pote">${esc(v.pote||"POTE")}</span><span class="lt">${esc(v.titulo)}</span><span class="est${v.imagens?"":" esp"}">${v.imagens?"pronto":esc(ESTADO[v.estado]||v.estado)}</span><span class="sub">${v.imagens?"Roteiro checado e imagens salvas":"Sem imagens ainda"}</span></li>`);
+  const pubs=[...(c.agendados||[]).map(v=>({...v,ag:1})),...(c.publicados||[])];
+  lista("publicados",pubs,"Nada publicado ainda.",v=>{const u=/^[\w-]{6,20}$/.test(v.youtube||"")?`https://youtube.com/shorts/${v.youtube}`:null;
+    return`<li><span class="pote">${esc(v.pote||"POTE")}</span><span class="lt">${u?`<a href="${u}">${esc(v.titulo)}</a>`:esc(v.titulo)}</span><span class="est${v.ag?" esp":""}">${v.ag?"agendado":"no ar"}</span><span class="sub">${v.ag?"sai":"saiu"} ${DIA(v.quando)} às ${BRT(v.quando)}${v.views!=null?` · ${v.views} views`:""}</span></li>`});
+  $("agentes").innerHTML=ORDEM.map(a=>{const g=D.agentes[a]||{};const ult=(D.eventos||[]).find(e=>e.agente===a);
+    return`<div class="ag"><canvas width="14" height="20" data-a="${a}"></canvas><div class="n">${esc(g.nome)}</div><div class="p">${esc(g.papel)}</div><div class="u">${ult?`${esc(ult.acao)} <small>${atras(ult.quando)}</small>`:"<small>ainda sem tarefas</small>"}</div></div>`}).join("");
+  for(const k of document.querySelectorAll(".ag canvas")){const ctx=k.getContext("2d");pessoa(ctx,0,2,LOOK[k.dataset.a],"trabalha",0)}
+  $("diario").innerHTML=(D.eventos||[]).slice(0,18).map(e=>`<li class="${e.nivel==="alerta"?"alerta":""}"><span class="h">${DIA(e.quando)} ${BRT(e.quando)}</span><span class="q">${esc((D.agentes[e.agente]||{}).nome||e.agente)}</span><span class="a">${esc(e.acao)}</span></li>`).join("");
+  $("custos").innerHTML=`<div>Vídeos na fila: <b>${(c.fila||[]).length}</b></div><div>Publicados: <b>${(c.publicados||[]).length}</b></div><div>Agendados: <b>${(c.agendados||[]).length}</b></div>`;
+  $("chat").innerHTML=(D.conversa||[]).slice(0,30).map(m=>{const de=(D.agentes[m.de]||{}).nome||m.de,pa=m.para==="equipe"?"equipe":((D.agentes[m.para]||{}).nome||m.para);
+    return`<li><canvas width="14" height="20" data-a="${esc(m.de)}"></canvas><div><div class="cq"><b>${esc(de)}</b> → ${esc(pa)} <span>${DIA(m.quando)} ${BRT(m.quando)}</span></div><div>${esc(m.texto)}</div></div></li>`}).join("")||`<li class="vazio" style="display:block">A conversa começa no próximo turno.</li>`;
+  for(const k of document.querySelectorAll("#chat canvas")){if(LOOK[k.dataset.a])pessoa(k.getContext("2d"),1,2,LOOK[k.dataset.a],"espera",0)}
+  $("licoes").innerHTML=(D.licoes||[]).slice(0,10).map(l=>`<li class="${l.tipo==="erro"?"alerta":""}"><span class="h">${DIA(l.quando)}</span><span class="a">${esc(l.texto)}</span></li>`).join("")||`<li class="vazio" style="display:block">Ainda sem números suficientes. A equipe começa a tirar conclusões quando cada formato tiver pelo menos 2 vídeos medidos (24h depois de ir ao ar).</li>`;
+  tags();tick();
+}
+function tick(){
+  if(!D)return;
+  const S=estadoCena();const now=Date.now();
+  if(S.ag){const s=Math.max(0,Math.round((new Date(S.ag.quando)-now)/1e3));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),ss=s%60;
+    $("agoraRotulo").textContent="Próximo vídeo vai ao ar em";$("relogio").textContent=`${h}h ${String(m).padStart(2,"0")}m ${String(ss).padStart(2,"0")}s`;
+    $("agoraQuando").textContent=`Agendado para ${DIA(S.ag.quando)} às ${BRT(S.ag.quando)} (horário de Brasília)`;$("agoraTitulo").textContent=S.ag.titulo}
+  else{const p=(S.c.publicados||[])[0];const t=turnoAgora()+4*36e5;const s=Math.max(0,Math.round((t-now)/1e3));
+    $("agoraRotulo").textContent=(S.c.fila||[]).length?"Próximo vídeo é produzido e agendado no turno em":"Fila vazia. Próximo turno em";
+    $("relogio").textContent=`${Math.floor(s/3600)}h ${String(Math.floor(s%3600/60)).padStart(2,"0")}m`;
+    $("agoraQuando").textContent=p?`Último no ar: ${DIA(p.quando)} às ${BRT(p.quando)}`:"Nenhum vídeo no ar ainda";
+    $("agoraTitulo").textContent=(S.c.fila||[])[0]?`Próximo da fila: ${S.c.fila[0].titulo}`:"Sem vídeos prontos na fila"}
+}
+buscar();
+let last=0;const loop=ts=>{if(ts-last>320){F++;desenha();last=ts}requestAnimationFrame(loop)};
+if(matchMedia("(prefers-reduced-motion:reduce)").matches)desenha();else requestAnimationFrame(loop);
+setInterval(()=>{if(D){tick();if(erroRede>2)$("chipDados").textContent="sem conexão com o GitHub, tentando de novo"}},1000);setInterval(()=>{if(D)render()},60000);
+}
+</script>
+</body></html>

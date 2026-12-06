@@ -71,6 +71,7 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           GH_TOKEN: ${{ github.token }}
+          PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
           POTINHO_TRAB: ${{ runner.temp }}/potinho
           ROTEIROS_POR_TURNO: ${{ inputs.quantos }}
         run: python -m escritorio.gerente "${{ inputs.acao || 'turno' }}" ${{ inputs.canal }}

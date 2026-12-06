@@ -12,9 +12,8 @@ youtube_token_arquivo: segredos/youtube_potinho.enc
 
 # Postagem: um vídeo por turno. Horários do workflow ficam em .github/workflows/turno.yml.
 privacidade: public          # enquanto a API não for auditada, o YouTube força "private"
-horario_aleatorio: true      # sobe antes e agenda no YouTube: anterior + 8h ± até 20 min (nunca 8h cravado)
-intervalo_minutos: 480
-variacao_minutos: 20
+horario_aleatorio: true      # sobe antes e agenda no YouTube num minuto aleatório dentro de cada janela
+janelas: ["06:00-07:00", "12:00-13:00", "17:00-18:00"]   # horário de Brasília; 1 vídeo por janela, nunca de madrugada
 categoria_youtube: "27"      # Educação
 roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
 roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar API)

@@ -29,8 +29,9 @@ def escolher_voz(c):
         vozes = minhas or vozes
     if not vozes:
         raise RuntimeError("nenhuma voz disponível no ElevenLabs")
-    vozes.sort(key=lambda v: (dados["usos"].get(v["voice_id"], 0), random.random()))
-    v = vozes[0]
+    from . import aprendizado
+    nome, _ = aprendizado.escolher(c, "voz", [x["name"] for x in vozes])
+    v = next(x for x in vozes if x["name"] == nome)
     dados["usos"][v["voice_id"]] = dados["usos"].get(v["voice_id"], 0) + 1
     dados["nomes"] = {x["voice_id"]: x["name"] for x in vozes}
     comum.gravar_json(cache, dados)
@@ -113,6 +114,7 @@ def narrar(c, vid):
     if livres is not None and livres - custo < c.get("reserva_creditos_eleven", 3000):
         raise comum.SemVerba(f"créditos ElevenLabs baixos ({livres})")
     voz = escolher_voz(c)
+    comum.anotar(cid, vid, voz=voz["name"])
     comum.painel("orfeu", f"gravando a narração com a voz {voz['name']}", cid, vid)
     modelos = c["modelos"]["voz"]
     texto_v3 = " ".join(x["fala"].strip() for x in cenas)

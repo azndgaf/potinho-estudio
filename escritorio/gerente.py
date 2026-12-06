@@ -6,7 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
-from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes
+from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 
@@ -14,6 +14,11 @@ EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 def _erro(agente, c, vid, e):
     cid = c["id"]
     comum.painel(agente, f"erro: {str(e)[:200]}", cid, vid, "erro")
+    try:
+        aprendizado.erro(c, agente, vid, str(e))
+        comum.conversa(agente, "equipe", f"Tropecei: {str(e)[:140]}. Anotei a lição; tentamos de novo no próximo turno.", cid, vid)
+    except Exception:
+        pass
     traceback.print_exc()
     if vid:
         est = comum.estado(cid, vid) or {}
@@ -73,51 +78,102 @@ def escolher_para_publicar(c):
     return e["id"], davinci.tag(e["id"]) in lotes
 
 
+def _saudacao():
+    from datetime import datetime, timezone, timedelta
+    h = (datetime.now(timezone.utc) - timedelta(hours=3)).hour
+    return "Bom dia" if 5 <= h < 12 else "Boa tarde" if 12 <= h < 18 else "Boa noite"
+
+
+def _titulo(cid, vid):
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json", {})
+    return (r.get("titulo_youtube") or vid).replace(" #shorts", "")
+
+
 def publicar(c):
     cid = c["id"]
     token = comum.RAIZ / c.get("youtube_token_arquivo", f"segredos/youtube_{cid}.enc")
     if not token.exists():
         comum.painel("hermes", "YouTube ainda não autorizado pra este canal; não publico", cid, None, "alerta")
         return None
+    comum.painel("hermes", "conferindo a agenda do YouTube", cid)
+    try:
+        aprendizado.coletar(c, hermes.youtube(c))
+    except Exception as ex:
+        comum.painel("hermes", f"não consegui medir os vídeos agora ({str(ex)[:100]})", cid, None, "alerta")
     agendado = hermes.conferir_agendados(c)
     if agendado:
-        comum.painel("hermes", "já tem vídeo agendado para " + agendado.astimezone(hermes.BRT).strftime("%d/%m %H:%M"), cid)
+        hora = agendado.astimezone(hermes.BRT).strftime("%H:%M")
+        comum.painel("hermes", f"já tem vídeo agendado para {agendado.astimezone(hermes.BRT).strftime('%d/%m %H:%M')}", cid)
+        comum.conversa("hermes", "equipe", f"Tudo certo por aqui: o próximo já está agendado pras {hora}. Podem descansar.", cid)
         return None
     vid, tem_lote = escolher_para_publicar(c)
     if not vid:
         comum.painel("hermes", "nada pronto pra publicar neste turno", cid, None, "alerta")
+        comum.conversa("herodoto", "equipe", "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.", cid)
         return None
     if not tem_lote and c.get("sem_lote", "dominio_publico") == "esperar":
         comum.painel("davinci", "sem lote de imagens; esperando a próxima sessão de lote", cid, vid, "alerta")
         return None
+    t = _titulo(cid, vid)
+    comum.conversa("hermes", "davinci", f"{_saudacao()}, Da Vinci! O próximo é “{t}”. Separa as imagens pra gente?", cid, vid)
     agente = "davinci"
     try:
         imgs = davinci.preparar(c, vid, permitir_acervo=c.get("sem_lote") != "esperar")
         if not imgs:
+            comum.conversa("davinci", "hermes", "Não tenho imagens suficientes pra esse. Pula pro próximo da fila.", cid, vid)
             return None
+        n = len(imgs.get("imagens", {}))
+        origem = "do lote do Gemini" if comum.ler_json(comum.pasta(cid, vid) / "imagens.json", {}).get("lote") else "do acervo público"
+        comum.conversa("davinci", "orfeu", f"{n} imagens prontas, {origem}, com o pote na abertura. Orfeu, é com você.", cid, vid)
         agente = "orfeu"
         orfeu.processar(c, vid)
         audio = comum.ler_json(comum.pasta(cid, vid) / "audio.json")
+        est = comum.estado(cid, vid) or {}
+        tempos = comum.ler_json(comum.pasta(cid, vid) / "tempos.json", {})
+        dur_n = tempos.get("duracao") or 0
+        comum.conversa("orfeu", "lumiere", f"Narração gravada com a voz {est.get('voz') or tempos.get('voz', '?')}"
+                       + (f" ({dur_n:.0f}s)" if dur_n else "") + f", {len(audio.get('sons') or {})} efeitos e "
+                       + ("trilha da biblioteca." if audio.get("trilha") else "trilha leve gerada aqui.") + " Lumière, monta aí!", cid, vid)
         agente = "lumiere"
         arq, dur = lumiere.montar(c, vid, imgs["imagens"], audio["sons"], audio["trilha"])
+        est = comum.estado(cid, vid) or {}
+        comum.conversa("lumiere", "argos", f"Montado: {dur:.1f}s em 1080x1920, legenda estilo {est.get('estilo_legenda', 0) + 1}, "
+                       "fades suaves e poeira dourada. Argos, confere?", cid, vid)
         agente = "argos"
         prob = argos.conferir_video(c, vid, arq, dur)
         if prob:
+            comum.conversa("argos", "lumiere", "Barrei esse: " + "; ".join(prob) + ". Não vai pro ar assim.", cid, vid)
             raise RuntimeError("Argos barrou: " + "; ".join(prob))
+        comum.conversa("argos", "hermes", "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.", cid, vid)
         agente = "hermes"
         quando = hermes.proximo_horario(c) if c.get("horario_aleatorio", True) else None
-        yid, _ = hermes.publicar(c, vid, arq, publicar_em=quando)
+        yid, st = hermes.publicar(c, vid, arq, publicar_em=quando)
         davinci.apagar_lote(vid)          # libera o espaço das imagens/narração
+        if quando:
+            comum.conversa("hermes", "equipe", f"Subi e agendei “{t}” pra {quando.astimezone(hermes.BRT).strftime('%d/%m às %H:%M')}. "
+                           "Bom trabalho, equipe!", cid, vid)
+        else:
+            comum.conversa("hermes", "equipe", f"“{t}” está no ar! Bom trabalho, equipe!", cid, vid)
         print(f"::notice::Publicado {cid}/{vid}: https://youtu.be/{yid}")
         return yid
     except comum.SemVerba as s:
         comum.painel(agente, f"pausa: {s}", cid, vid, "alerta")
+        comum.conversa(agente, "equipe", f"Vou pausar: {s}", cid, vid)
     except Exception as ex:
         _erro(agente, c, vid, ex)
     return None
 
 
 def turno(acao="turno", so_canal=None):
+    vitrine.publicar_site()
+    comum.turno_status(acao)
+    try:
+        _turno(acao, so_canal)
+    finally:
+        comum.turno_status(None)
+
+
+def _turno(acao="turno", so_canal=None):
     for c in comum.canais():
         if so_canal and c["id"] != so_canal:
             continue

@@ -156,7 +156,10 @@ def montar(c, vid, imagens, sons, trilha_arq):
     trab = comum.TRAB / cid / vid / "edicao"; trab.mkdir(parents=True, exist_ok=True)
     narr = comum.TRAB / cid / vid / "narracao.mp3"
     rng = np.random.default_rng(zlib.crc32(vid.encode()))
-    estilo = c["estilos_legenda"][int(rng.integers(len(c["estilos_legenda"])))]
+    from . import aprendizado
+    i_estilo, _ = aprendizado.escolher(c, "estilo_legenda", list(range(len(c["estilos_legenda"]))))
+    estilo = c["estilos_legenda"][i_estilo]
+    comum.anotar(cid, vid, estilo_legenda=i_estilo)
     fim = t["duracao"] + D + 1.6
     lim = [x + D for x in t["cenas"]]          # início de cada cena (tempo do vídeo)
     n_cenas = len(r["cenas"])
