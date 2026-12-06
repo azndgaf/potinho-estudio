@@ -17,12 +17,25 @@ def tag(vid):
     return f"lote/{vid}"
 
 
-def lotes_disponiveis():
+def lotes_no_github():
+    """{branch: commit} de todos os lotes, conferidos ou não."""
     r = _git("ls-remote", "--heads", "origin", "lote/*")
-    return {l.split("refs/heads/", 1)[1] for l in r.stdout.splitlines() if "refs/heads/" in l}
+    return {l.split("refs/heads/", 1)[1]: l.split()[0] for l in r.stdout.splitlines() if "refs/heads/" in l}
+
+
+CONFERIDOS = comum.RAIZ / "painel" / "lotes_conferidos.json"
+
+
+def lotes_disponiveis():
+    """Só os lotes conferidos imagem por imagem, e só na versão exata que foi conferida.
+    Se o lote mudar depois da conferência, ele volta a não valer até ser conferido de novo."""
+    ok = comum.ler_json(CONFERIDOS, {})
+    return {b for b, sha in lotes_no_github().items() if ok.get(b[len("lote/"):], {}).get("commit") == sha}
 
 
 def baixar_lote(cid, vid):
+    if tag(vid) not in lotes_disponiveis():
+        return None     # lote ainda não conferido: não uso
     destino = comum.TRAB / cid / vid / "lote"
     if destino.exists() and any(destino.iterdir()):
         return destino

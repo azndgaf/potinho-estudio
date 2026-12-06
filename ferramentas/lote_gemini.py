@@ -15,6 +15,12 @@ from playwright.sync_api import sync_playwright
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
+def _distancia(a, b):
+    """Diferença média (0-255) entre duas imagens reduzidas a 24x42 em tons de cinza."""
+    x = a.convert("L").resize((24, 42)); y = b.convert("L").resize((24, 42))
+    return sum(abs(p - q) for p, q in zip(x.getdata(), y.getdata())) / (24 * 42)
+
+
 def imagens_da_conversa(link):
     with sync_playwright() as p:
         nav = p.chromium.launch()
@@ -57,38 +63,55 @@ def imagens_da_conversa(link):
                     continue
                 if tam[0] >= 400 and tam[1] >= 400 and base not in vistos_lh3:
                     vistos_lh3.add(base); lh3.append(base)
-        usar_rede = len(lh3) == len(lista)
-        print(f"{len(lista)} imagens na página, {len(lh3)} endereços originais" + ("" if usar_rede else " (uso a cópia da página)"))
-        dados = []
+        # 1) cópia de cada imagem NA ORDEM DA CONVERSA (o blob é da mesma origem, então o canvas funciona)
+        copias = []
         for i, a in enumerate(lista):
+            b64 = pg.evaluate("""async (u) => {
+                const img = [...document.querySelectorAll('img')].find(i => (i.currentSrc || i.src) === u);
+                if (!img) return null;
+                try {
+                    const c = document.createElement('canvas');
+                    c.width = img.naturalWidth; c.height = img.naturalHeight;
+                    c.getContext('2d').drawImage(img, 0, 0);
+                    return c.toDataURL('image/png').split(',')[1];
+                } catch (e) { return null; }
+            }""", a["src"])
+            copias.append(Image.open(BytesIO(base64.b64decode(b64))).convert("RGB") if b64 else None)
+        # 2) originais da rede (chegam em ordem qualquer). Cada original é casado com a cópia mais parecida.
+        #    Nunca confio na ordem da rede: foi isso que trocou imagens de lote antes.
+        originais = []
+        for base in lh3:
             melhor = None
-            if usar_rede:
-                for suf in ("=s0", "=d", "=s4096", ""):
-                    try:
-                        r = pg.request.get(lh3[i] + suf, timeout=60000)
-                        if r.ok and r.headers.get("content-type", "").startswith("image/"):
-                            b = r.body(); im = Image.open(BytesIO(b))
-                            print(f"  imagem {i + 1} {suf or 'padrão'}: {im.size[0]}x{im.size[1]}")
-                            if not melhor or im.size[0] > melhor[1].size[0]:
-                                melhor = (b, im)
-                    except Exception as e:
-                        print("  falhou", suf, str(e)[:80])
-            if not melhor:
-                b64 = pg.evaluate("""async (u) => {
-                    const img = [...document.querySelectorAll('img')].find(i => (i.currentSrc || i.src) === u);
-                    if (!img) return null;
-                    try {
-                        const c = document.createElement('canvas');
-                        c.width = img.naturalWidth; c.height = img.naturalHeight;
-                        c.getContext('2d').drawImage(img, 0, 0);
-                        return c.toDataURL('image/png').split(',')[1];
-                    } catch (e) { return null; }
-                }""", a["src"])
-                if b64:
-                    raw = base64.b64decode(b64); melhor = (raw, Image.open(BytesIO(raw)))
-            if not melhor:
+            for suf in ("=s0", "=d", "=s4096", ""):
+                try:
+                    r = pg.request.get(base + suf, timeout=60000)
+                    if r.ok and r.headers.get("content-type", "").startswith("image/"):
+                        b = r.body(); im = Image.open(BytesIO(b))
+                        if not melhor or im.size[0] > melhor[1].size[0]:
+                            melhor = (b, im)
+                except Exception as e:
+                    print("  falhou", suf, str(e)[:80])
+            if melhor:
+                originais.append((melhor[0], melhor[1].convert("RGB")))
+        print(f"{len(lista)} imagens na página, {len(originais)} originais baixados")
+        dados, usados = [], set()
+        for i, (a, cp) in enumerate(zip(lista, copias)):
+            if cp is None:
                 print("  não consegui ler a imagem", i + 1); continue
-            dados.append({"enviada": a["enviada"], "img": melhor[1].convert("RGB"), "bytes": len(melhor[0])})
+            esc, dist = None, None
+            for j, (b, im) in enumerate(originais):
+                if j in usados:
+                    continue
+                d = _distancia(cp, im)
+                if dist is None or d < dist:
+                    esc, dist = j, d
+            if esc is not None and dist < 12:
+                usados.add(esc); b, im = originais[esc]
+                print(f"  imagem {i + 1}: original {im.size[0]}x{im.size[1]} (diferença {dist:.1f})")
+                dados.append({"enviada": a["enviada"], "img": im, "bytes": len(b), "copia": cp})
+            else:
+                print(f"  imagem {i + 1}: uso a cópia da página {cp.size[0]}x{cp.size[1]}")
+                dados.append({"enviada": a["enviada"], "img": cp, "bytes": 0, "copia": cp})
         nav.close()
         return dados
 
@@ -115,6 +138,9 @@ def main():
         w, h = d["img"].size
         if h <= w:
             sys.exit(f"{n}: a imagem não é vertical ({w}x{h})")
+    for n, d in zip(nomes, escolhidas):
+        if _distancia(d["img"], d["copia"]) >= 12:
+            sys.exit(f"{n}: a imagem não confere com a da conversa; não gravo nada")
     if testar:
         print("teste ok; nada gravado"); return
     from escritorio import davinci
