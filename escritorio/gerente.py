@@ -124,7 +124,7 @@ def publicar(c):
             return None
         n = len(imgs.get("imagens", {}))
         origem = "do lote do Gemini" if comum.ler_json(comum.pasta(cid, vid) / "imagens.json", {}).get("lote") else "do acervo público"
-        comum.conversa("davinci", "minerva", f"{n} imagens prontas, {origem}, com o pote na abertura. Minerva, confere?", cid, vid)
+        comum.conversa("davinci", "minerva", f"{n} imagens prontas, {origem}, com a abertura do tema. Minerva, confere?", cid, vid)
         agente = "minerva"
         minerva.roteiro_e_imagens(c, vid, imgs)
         agente = "orfeu"

@@ -53,14 +53,14 @@ def roteiro_e_imagens(c, vid, imgs):
         prob.append("faltam imagens para " + ", ".join(faltam))
     pote = str(mapa.get("pote", ""))
     if not Path(pote).exists():
-        prob.append("falta a imagem do pote")
+        prob.append("falta a imagem da abertura")
     elif pote.endswith("marca.jpg"):
-        prob.append("o pote do tema não veio no lote (só o pote da marca não serve pra abertura)")
+        prob.append("a abertura do tema não veio no lote (só a da marca não serve)")
     if prob:
         _barra("davinci", prob, cid, vid)
     repetidas = len(cenas) - len({mapa.get(f"c{i:02d}") for i in range(1, len(cenas) + 1)})
     extra = f" ({repetidas} cena(s) reaproveitam a imagem vizinha)" if repetidas else ""
-    _ok("orfeu", f"Conferi: roteiro com {len(cenas)} cenas, uma imagem para cada{extra} e o pote do tema na abertura. Pode gravar, Orfeu.", cid, vid)
+    _ok("orfeu", f"Conferi: roteiro com {len(cenas)} cenas, uma imagem para cada{extra} e a abertura do tema pronta. Pode gravar, Orfeu.", cid, vid)
 
 
 def narracao(c, vid):
