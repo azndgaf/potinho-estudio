@@ -79,6 +79,23 @@ def _paleta(partes, cores):
         c &= viz > 1
 
 
+def alinhar(q):
+    """Quadro 128x128 RGBA: pés exatamente na linha 123 e centro do tronco na coluna 64.
+    Assim o boneco pisa no chão e não pula de um quadro para o outro."""
+    a = q[..., 3] > 0
+    ys, xs = np.where(a)
+    if not len(ys):
+        return q
+    y0, y1 = ys.min(), ys.max(); h = y1 - y0 + 1
+    meio = (ys >= y0 + h * .3) & (ys <= y0 + h * .75)
+    cx = int(round(xs[meio].mean())) if meio.any() else (xs.min() + xs.max()) // 2
+    dy, dx = 123 - y1, 64 - cx
+    novo = np.zeros_like(q)
+    sy0, sy1 = max(0, -dy), min(Q, Q - dy); sx0, sx1 = max(0, -dx), min(Q, Q - dx)
+    novo[sy0 + dy:sy1 + dy, sx0 + dx:sx1 + dx] = q[sy0:sy1, sx0:sx1]
+    return novo
+
+
 def _no_quadro(out, cheio, quadro=True):
     th, tw = cheio.shape
     if quadro:
@@ -86,7 +103,7 @@ def _no_quadro(out, cheio, quadro=True):
     else:
         q = np.zeros((th, tw, 4), np.uint8); ox, oy = 0, 0
     q[oy:oy + th, ox:ox + tw, :3] = out; q[oy:oy + th, ox:ox + tw, 3] = cheio * 255
-    return q
+    return alinhar(q) if quadro else q
 
 
 def pixelizar(img, altura=110, cores=32):
