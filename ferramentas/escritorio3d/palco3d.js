@@ -485,7 +485,11 @@ function quadro(ts){
   requestAnimationFrame(quadro)}
 function etiquetas(){
   const fala=falaAtual();let h="";
-  if(CFG.nomes)for(const a in AG){const st=AG[a];if(!st.tela||st.tela.atras)continue;h+=`<div class="nome${st.pose==="trabalha"&&!st.passo?" on":""}" style="left:${(st.tela.x*100).toFixed(2)}%;top:${(st.tela.y*100).toFixed(2)}%">${esc(nomeDe(a))}</div>`}
+  if(CFG.nomes){const W=R3.cont.clientWidth,H=R3.cont.clientHeight,pos=[];
+    for(const a in AG){const st=AG[a];if(!st.tela||st.tela.atras)continue;pos.push({a,st,x:st.tela.x*W,y:st.tela.y*H})}
+    pos.sort((p,q)=>q.y-p.y);const postos=[];   // nomes não se encavalam: quem está atrás sobe um pouco
+    for(const p of pos){const w=nomeDe(p.a).length*7+8;let y=p.y;for(let k=0;k<6;k++){const bate=postos.find(o=>Math.abs(o.x-p.x)<(o.w+w)/2&&Math.abs(o.y-y)<13);if(!bate)break;y=bate.y-14}
+      postos.push({x:p.x,y,w});h+=`<div class="nome${p.st.pose==="trabalha"&&!p.st.passo?" on":""}" style="left:${p.x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(nomeDe(p.a))}</div>`}}
   if(fala&&AG[fala.quem]&&AG[fala.quem].tela){const st=AG[fala.quem];const x=Math.min(.82,Math.max(.18,st.tela.x));
     h+=`<div class="balao" style="--c:${corDe(fala.quem)};--px:${Math.round(50+(st.tela.x-x)*100*2.2)}%;left:${(x*100).toFixed(2)}%;top:calc(${(st.tela.y*100).toFixed(2)}% - ${CFG.nomes?16:2}px)"><b>${esc(nomeDe(fala.quem))}</b>${esc(fala.texto)}</div>`}
   const N=$("nomes2");if(N&&N._h!==h){N.innerHTML=h;N._h=h}
