@@ -44,7 +44,7 @@ jobs:
           LINK: ${{ inputs.link }}
           NOMES: ${{ inputs.nomes }}
           ALTURA: ${{ inputs.altura }}
-          TESTAR: ${{ inputs.testar && '--testar' || '' }}
+          TESTAR: ${{ inputs.testar && '--testar --listar' || '' }}
         run: python ferramentas/sprites_gemini.py "$LINK" "$NOMES" "$ALTURA" $TESTAR
       - name: Gravar
         if: ${{ !inputs.testar }}

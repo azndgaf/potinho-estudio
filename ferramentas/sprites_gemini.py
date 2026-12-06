@@ -258,9 +258,15 @@ def main():
     from ferramentas.lote_gemini import imagens_da_conversa
     geradas = [d for d in imagens_da_conversa(link) if not d["enviada"]]
     print(f"{len(geradas)} imagens geradas na conversa")
+    if "--listar" in sys.argv:
+        for i, d in enumerate(geradas, 1):
+            print(f"  {i}: {d['img'].size[0]}x{d['img'].size[1]}")
+        return
     SAIDA.mkdir(parents=True, exist_ok=True)
     for par in nomes:
         partes = par.split(":"); nome, n = partes[0], int(partes[1])
+        if n < 0:                      # contando do fim: -1 = a última imagem da conversa
+            n = len(geradas) + 1 + n
         if not 1 <= n <= len(geradas):
             sys.exit(f"{nome}: imagem {n} não existe na conversa")
         if len(partes) > 2 and partes[2] == "folha":
