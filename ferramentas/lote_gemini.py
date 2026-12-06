@@ -19,6 +19,16 @@ def imagens_da_conversa(link):
     with sync_playwright() as p:
         nav = p.chromium.launch()
         pg = nav.new_page(viewport={"width": 1280, "height": 2000})
+        respostas = []
+        def _resp(r):
+            try:
+                if r.request.resource_type in ("image", "fetch", "xhr") and r.ok:
+                    ct = r.headers.get("content-type", "")
+                    if ct.startswith("image/"):
+                        respostas.append((r.url, r.body()))
+            except Exception:
+                pass
+        pg.on("response", _resp)
         pg.goto(link, wait_until="networkidle", timeout=90000)
         for _ in range(12):
             pg.mouse.wheel(0, 4000)
@@ -53,6 +63,17 @@ def imagens_da_conversa(link):
             raw = base64.b64decode(b64)
             im = Image.open(BytesIO(raw))
             dados.append({"enviada": a["enviada"], "img": im.convert("RGB"), "bytes": len(raw)})
+        grandes = []
+        for u, corpo in respostas:
+            try:
+                im = Image.open(BytesIO(corpo))
+                if im.size[0] >= 400 and im.size[1] >= 400:
+                    grandes.append((u, im.size, len(corpo)))
+            except Exception:
+                pass
+        print("respostas de imagem da rede:")
+        for u, sz, n in grandes:
+            print("  ", sz, n // 1024, "KB", u[:90])
         nav.close()
         return dados
 
