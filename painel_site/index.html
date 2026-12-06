@@ -514,7 +514,7 @@ function desenhaPredio(t){
   const T=img("predio_telhado");if(T&&T.ok)g.drawImage(T.im,G.MARG,PR.topo-PR.tH-2,W-2*G.MARG,PR.tH);
   else{g.fillStyle="#3a4058";g.fillRect(G.MARG-8,PR.topo-30,W-2*G.MARG+16,24)}
   const R=img("predio_rua");if(R&&R.ok)g.drawImage(R.im,0,H-PR.rH,W,PR.rH);else{g.fillStyle="#3c4250";g.fillRect(0,H-PR.rH,W,PR.rH)}
-  if(T&&T.ok){const lx=G.MARG+(W-2*G.MARG)*.08,ly=PR.topo-PR.tH*.86;if(((t/700)|0)%2){g.fillStyle="rgba(255,70,70,.9)";g.fillRect(lx-2,ly-2,4,4)}}
+  if(T&&T.ok){const lx=G.MARG+(W-2*G.MARG)*.216,ly=PR.topo-2-PR.tH+PR.tH*.135;if(((t/700)|0)%2){g.fillStyle="rgba(255,70,70,.95)";g.fillRect(Math.round(lx)-2,Math.round(ly)-2,5,5);g.fillStyle="rgba(255,90,90,.25)";g.fillRect(Math.round(lx)-5,Math.round(ly)-5,11,11)}}
   if(noite){g.fillStyle="rgba(10,16,48,.14)";g.fillRect(0,0,W,PR.topo)}
 }
 function montar(){
