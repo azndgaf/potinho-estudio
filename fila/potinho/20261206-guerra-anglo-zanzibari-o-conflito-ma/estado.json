@@ -1,0 +1,20 @@
+{
+ "id": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+ "canal": "potinho",
+ "criado": "2026-12-06T01:59:52+00:00",
+ "historico": [
+  [
+   "2026-12-06T01:59:52+00:00",
+   "pauta"
+  ],
+  [
+   "2026-12-06T01:59:52+00:00",
+   "pauta"
+  ]
+ ],
+ "estado": "pauta",
+ "tema": "Guerra Anglo-Zanzibari, o conflito mais curto da história",
+ "formato": "fato_absurdo",
+ "erros": 1,
+ "ultimo_erro": "roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjmASttq3ZGqWNHMf\"}"
+}

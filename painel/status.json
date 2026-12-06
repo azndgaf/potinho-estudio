@@ -1,0 +1,91 @@
+{
+ "agentes": {
+  "herodoto": {
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "sherazade": {
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "tome": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "davinci": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "argos": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "orfeu": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "lumiere": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  },
+  "hermes": {
+   "acao": "descansando",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "folga"
+  }
+ },
+ "eventos": [
+  {
+   "agente": "sherazade",
+   "acao": "erro: roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjm",
+   "canal": "potinho",
+   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "erro"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: Guerra Anglo-Zanzibari, o conflito mais curto da história",
+   "canal": "potinho",
+   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pauta escolhida: Guerra Anglo-Zanzibari, o conflito mais curto da história",
+   "canal": "potinho",
+   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "8 temas novos na lista",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T01:59:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pesquisando temas novos",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T01:59:45+00:00",
+   "nivel": "info"
+  }
+ ],
+ "atualizado": "2026-12-06T01:59:52+00:00"
+}

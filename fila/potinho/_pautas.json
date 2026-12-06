@@ -1,0 +1,65 @@
+[
+ {
+  "tema": "Os sapatos de salto alto usados por homens na corte persa e europeia",
+  "gancho": "Salto alto foi inventado para homens, e não para mulheres.",
+  "formato": "mito_ou_verdade",
+  "rotulo_pote": "MODA NA HISTÓRIA",
+  "epoca_local": "Pérsia, século XVI",
+  "acervo_publico": true,
+  "por_que_prende": "Contraria um senso comum que todo mundo acha que conhece."
+ },
+ {
+  "tema": "Os dias de rede de comunicação dos mensageiros do Império Inca, os chasquis",
+  "gancho": "Um mensageiro inca corria dias sem parar, passando uma mensagem adiante.",
+  "formato": "um_dia_na_vida",
+  "rotulo_pote": "IMPÉRIO INCA",
+  "epoca_local": "Cusco, século XV",
+  "acervo_publico": true,
+  "por_que_prende": "A segunda pessoa coloca o espectador dentro da corrida e cria tensão desde o início."
+ },
+ {
+  "tema": "Chiquinha Gonzaga, a compositora que enfrentou a sociedade do Rio no século XIX",
+  "gancho": "Ela escreveu o primeiro grande sucesso do carnaval brasileiro.",
+  "formato": "personagem_esquecido",
+  "rotulo_pote": "BRASIL IMPERIAL",
+  "epoca_local": "Rio de Janeiro, 1899",
+  "acervo_publico": true,
+  "por_que_prende": "Uma figura brasileira conhecida por poucos, com uma história de ruptura social."
+ },
+ {
+  "tema": "O ouro dos Incas e o caso do Tesouro de Atahualpa",
+  "gancho": "Um quarto cheio de ouro pagou um resgate que nunca foi devolvido.",
+  "formato": "misterio",
+  "rotulo_pote": "PERU COLONIAL",
+  "epoca_local": "Cajamarca, 1532",
+  "acervo_publico": true,
+  "por_que_prende": "A pergunta sobre para onde foi o ouro cria suspense e mantém o espectador até o fim."
+ },
+ {
+  "tema": "Os ratos e os gatos no Egito antigo, mumificação de animais",
+  "gancho": "Os egípcios mumificaram milhões de gatos, e isso virou negócio.",
+  "formato": "tres_coisas",
+  "rotulo_pote": "ANIMAIS NO EGITO",
+  "epoca_local": "Egito, período ptolomaico",
+  "acervo_publico": true,
+  "por_que_prende": "Animais e números grandes geram curiosidade imediata e são fáceis de visualizar."
+ },
+ {
+  "tema": "O gelo importado da Nova Inglaterra para as Índias no século XIX",
+  "gancho": "Gelo foi exportado de um lado do mundo para o outro, em navios.",
+  "formato": "fato_absurdo",
+  "rotulo_pote": "COMÉRCIO DO GELO",
+  "epoca_local": "Boston para Calcutá, 1833",
+  "acervo_publico": true,
+  "por_que_prende": "O absurdo de vender gelo para países quentes gera espanto e curiosidade sobre logística."
+ },
+ {
+  "tema": "Pão de forma e a primeira fatiadora de pão industrial",
+  "gancho": "Pão fatiado demorou décadas para ser aceito. Ninguém queria.",
+  "formato": "mito_ou_verdade",
+  "rotulo_pote": "INVENTOS DO COTIDIANO",
+  "epoca_local": "Missouri, EUA, 1928",
+  "acervo_publico": false,
+  "por_que_prende": "Um objeto do dia a dia que o público acredita ter sempre existido, o que gera surpresa."
+ }
+]
