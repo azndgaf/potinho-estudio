@@ -137,15 +137,21 @@ const DIA=t=>new Date(t).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digi
 const atras=t=>{const m=Math.round((Date.now()-new Date(t))/6e4);if(m<1)return"agora";if(m<60)return`há ${m} min`;const h=Math.floor(m/60);return h<24?`há ${h}h${String(m%60).padStart(2,"0")}`:`há ${Math.floor(h/24)} d`};
 const ESTADO={pauta:"pauta",roteiro:"roteiro",checado:"checado",pronto_para_imagens:"esperando imagens",imagens_ok:"imagens prontas",voz_ok:"narrado",renderizado:"editado"};
 
-const FONTE="https://raw.githubusercontent.com/azndgaf/azndgaf.github.io/dados/painel.json";
 const API="https://api.github.com/repos/azndgaf/azndgaf.github.io/contents/painel.json?ref=dados";
+const RAW="https://raw.githubusercontent.com/azndgaf/azndgaf.github.io/dados/painel.json";
+let pausaAPI=0;
+function aplica(d){if(!d||!d.agentes)return;if(D&&d.gerado<D.gerado)return;const mudou=!D||d.gerado!==D.gerado;D=d;ultimoOk=Date.now();erroRede=0;if(mudou)render()}
 async function buscar(){
-  try{let r=await fetch(FONTE+"?t="+Date.now(),{cache:"no-store"});
-    if(!r.ok)r=await fetch(API,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store"});
-    if(!r.ok)throw new Error(r.status);
-    const d=await r.json();const mudou=!D||d.gerado!==D.gerado;D=d;ultimoOk=Date.now();erroRede=0;if(mudou)render();
-  }catch(e){erroRede++}
-  setTimeout(buscar,D&&D.turno?4000:30000);
+  let ok=false;
+  if(Date.now()>pausaAPI){
+    try{const r=await fetch(API,{cache:"no-cache",headers:{Accept:"application/vnd.github.raw+json"}});
+      if(r.ok){aplica(await r.json());ok=true}
+      else if(r.status===403||r.status===429){const z=+r.headers.get("x-ratelimit-reset");pausaAPI=z?z*1000:Date.now()+15*6e4}
+    }catch(e){}
+  }
+  if(!ok){try{const r=await fetch(RAW+"?t="+Date.now(),{cache:"no-store"});if(r.ok){aplica(await r.json());ok=true}}catch(e){}}
+  if(!ok)erroRede++;
+  setTimeout(buscar,D&&D.turno?5000:60000);
 }
 function turnoAgora(){const now=Date.now();const H=4*36e5;const base=Date.UTC(2026,0,1,0,37);const k=Math.floor((now-base)/H);return base+k*H}
 function estadoCena(){

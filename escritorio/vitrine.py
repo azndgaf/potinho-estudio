@@ -120,10 +120,10 @@ def resumo():
 
 
 def publicar(forcar=False):
-    """Manda o resumo para o site. No máximo a cada 4 s (a não ser que forçado)."""
+    """Manda o resumo para o site. No máximo a cada 6 s (a não ser que forçado)."""
     if not ativo():
         return
-    if not forcar and time.time() - _estado["ultimo"] < 4:
+    if not forcar and time.time() - _estado["ultimo"] < 6:
         return
     try:
         _garantir_ramo()
