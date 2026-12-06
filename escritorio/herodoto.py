@@ -16,11 +16,11 @@ PEDIDO = """Temas já feitos ou na fila (NÃO repetir nem fazer parecido):
 Formatos disponíveis (use o id):
 {formatos}
 
-Proponha {n} pautas novas. Responda só com JSON, uma lista de objetos:
+Proponha {n} pautas novas. Responda pela ferramenta, com uma lista de objetos:
 [{{"tema": "frase curta do tema", "gancho": "primeira frase do vídeo, chocante e curta (até 12 palavras)",
    "formato": "id do formato", "rotulo_pote": "rótulo curto para o potinho, 1 a 3 palavras em MAIÚSCULAS, ex: EGITO ANTIGO",
    "epoca_local": "ex: Zanzibar, 1896",
-   "acervo_publico": true se existem pinturas/gravuras/fotos antigas em domínio público sobre isso,
+   "acervo_publico": true ou false (existem pinturas/gravuras/fotos antigas em domínio público sobre isso?),
    "por_que_prende": "uma frase"}}]"""
 
 
@@ -40,10 +40,12 @@ def abastecer_ideias(c, minimo=3, n=8):
     comum.painel("herodoto", "pesquisando temas novos", cid)
     feitos = [h["tema"] for h in _historico(cid)] + [i["tema"] for i in ideias]
     formatos = "\n".join(f"- {f['id']}: {f['descricao']}" for f in c["formatos"])
-    txt, _ = apis.claude(c, "leve", SISTEMA.format(nome=c["nome"]),
-                         PEDIDO.format(feitos="\n".join(f"- {t}" for t in feitos[-150:]) or "(nenhum)",
-                                       formatos=formatos, n=n), max_tokens=3000, temperatura=1.0)
-    novas = [i for i in apis.json_de(txt) if isinstance(i, dict) and i.get("tema")]
+    res = apis.claude_json(c, "leve", SISTEMA.format(nome=c["nome"]),
+                           PEDIDO.format(feitos="\n".join(f"- {t}" for t in feitos[-150:]) or "(nenhum)",
+                                         formatos=formatos, n=n), max_tokens=4000, temperatura=1.0)
+    if isinstance(res, dict):
+        res = next((v for v in res.values() if isinstance(v, list)), [])
+    novas = [i for i in res if isinstance(i, dict) and i.get("tema")]
     validos = {f["id"] for f in c["formatos"]}
     for i in novas:
         if i.get("formato") not in validos:

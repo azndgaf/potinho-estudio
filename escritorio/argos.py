@@ -16,9 +16,9 @@ def escolher_imagem(c, fala, descricao, caminhos, cid=None, vid=None):
         "mapas ilegíveis, páginas de livro, fotos modernas fora de contexto, nudez ou violência gráfica. "
         "Responda só com JSON: {\"escolha\": número ou -1, \"motivo\": \"curto\"}")})
     try:
-        txt, _ = apis.claude(c, "leve", "Você é Argos, editor de imagens rigoroso de um canal de história.",
-                             [{"role": "user", "content": conteudo}], max_tokens=200, temperatura=0)
-        e = int(apis.json_de(txt).get("escolha", -1))
+        v = apis.claude_json(c, "leve", "Você é Argos, editor de imagens rigoroso de um canal de história.",
+                             [{"role": "user", "content": conteudo}], max_tokens=300, temperatura=0)
+        e = int(v.get("escolha", -1))
     except Exception as ex:
         comum.painel("argos", f"não consegui avaliar imagens: {ex}", cid, vid, "alerta")
         return None

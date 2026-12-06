@@ -31,7 +31,12 @@ def checar(c, vid, buscas=4):
     fala = " ".join(x["fala"] for x in r["cenas"])
     txt, _ = apis.claude(c, "checagem", SISTEMA, PEDIDO.format(fatos="\n".join(f"- {f}" for f in r.get("fatos", [])), fala=fala),
                          max_tokens=3000, busca=buscas, temperatura=0)
-    v = apis.json_de(txt)
+    try:
+        v = apis.json_de(txt)
+    except Exception:   # JSON quebrado: o modelo barato só reformata o parecer (não muda o conteúdo)
+        v = apis.claude_json(c, "leve", "Você só converte texto em JSON, sem mudar o conteúdo.",
+                             "Converta este parecer de checagem em JSON com as chaves aprovado (bool), problemas "
+                             "(lista de {trecho, problema, correcao}) e fontes (lista de urls):\n\n" + txt, max_tokens=2000, temperatura=0)
     v["aprovado"] = bool(v.get("aprovado")) and not v.get("problemas")
     return r, v
 

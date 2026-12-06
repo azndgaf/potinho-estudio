@@ -31,7 +31,7 @@ REGRAS
   Vazio na maioria das cenas: no máximo 4 cenas com som.
 - "fatos": liste cada afirmação factual do roteiro (datas, números, nomes, causas) em frases curtas, para checagem.
 
-Responda só com JSON:
+Responda pela ferramenta, neste formato:
 {{"titulo_youtube": "título até 70 caracteres, curioso, sem clickbait mentiroso, termina com #shorts",
   "descricao": "2 a 3 frases que complementam o vídeo (um detalhe extra verdadeiro)",
   "hashtags": ["#historia", "..."],
@@ -51,7 +51,7 @@ PROBLEMAS:
 ROTEIRO ATUAL:
 {roteiro}
 
-Responda só com o JSON completo corrigido."""
+Responda pela ferramenta com o roteiro completo corrigido, no mesmo formato."""
 
 
 def _sons():
@@ -87,9 +87,8 @@ def escrever(c, vid):
                            rotulo=p.get("rotulo_pote", ""), sons=_sons())
     ultimo = None
     for tentativa in range(2):
-        txt, _ = apis.claude(c, "roteiro", SISTEMA.format(nome=c["nome"]), pedido, max_tokens=5000, temperatura=0.9)
         try:
-            r = validar(apis.json_de(txt), c)
+            r = validar(apis.claude_json(c, "roteiro", SISTEMA.format(nome=c["nome"]), pedido, max_tokens=6000, temperatura=0.9), c)
             break
         except Exception as e:   # roteiro fora das regras: pede de novo uma vez
             ultimo = e
@@ -108,10 +107,9 @@ def revisar(c, vid, problemas):
     cid = c["id"]
     r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
     comum.painel("sherazade", "corrigindo o roteiro com as notas do Tomé", cid, vid)
-    txt, _ = apis.claude(c, "roteiro", SISTEMA.format(nome=c["nome"]),
-                         REVISAO.format(problemas=json.dumps(problemas, ensure_ascii=False, indent=1),
-                                        roteiro=json.dumps(r, ensure_ascii=False)), max_tokens=5000, temperatura=0.4)
-    novo = validar(apis.json_de(txt), c)
+    novo = validar(apis.claude_json(c, "roteiro", SISTEMA.format(nome=c["nome"]),
+                                    REVISAO.format(problemas=json.dumps(problemas, ensure_ascii=False, indent=1),
+                                                   roteiro=json.dumps(r, ensure_ascii=False)), max_tokens=6000, temperatura=0.4), c)
     novo["formato"] = r.get("formato"); novo["tema"] = r.get("tema")
     comum.gravar_json(comum.pasta(cid, vid) / "roteiro.json", novo)
     return novo

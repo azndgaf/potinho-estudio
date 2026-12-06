@@ -5,7 +5,7 @@
   python -m escritorio.gerente publicar [canal] # só tenta publicar
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
-import sys, traceback
+import os, sys, traceback
 from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
@@ -27,6 +27,8 @@ def _erro(agente, c, vid, e):
 def abastecer(c):
     """Mantém N roteiros checados na fila, criando no máximo X por turno."""
     cid = c["id"]
+    if os.environ.get("ROTEIROS_POR_TURNO"):
+        c = dict(c, roteiros_por_turno=int(os.environ["ROTEIROS_POR_TURNO"]))
     prontos = len(comum.videos(cid, EM_PRODUCAO))
     falta = max(0, c.get("roteiros_na_fila", 6) - prontos)
     feitos = 0

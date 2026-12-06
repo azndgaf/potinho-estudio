@@ -44,14 +44,51 @@ def claude(c, papel, sistema, mensagens, max_tokens=4000, busca=0, temperatura=N
     if r.status_code != 200:
         raise RuntimeError(f"Claude {r.status_code}: {r.text[:500]}")
     d = r.json()
+    _contar(c, modelo, d)
+    texto = "".join(b.get("text", "") for b in d["content"] if b["type"] == "text")
+    return texto, d
+
+
+def claude_json(c, papel, sistema, mensagens, max_tokens=4000, temperatura=None):
+    """Pede a resposta por uma "ferramenta" com JSON livre: a API garante JSON válido (sem aspas quebradas)."""
+    if not comum.pode_gastar_claude(c):
+        raise comum.SemVerba("limite mensal do Claude atingido")
+    modelo = c["modelos"][papel]
+    if isinstance(mensagens, str):
+        mensagens = [{"role": "user", "content": mensagens}]
+    corpo = {"model": modelo, "max_tokens": max_tokens, "messages": mensagens,
+             "system": [{"type": "text", "text": sistema, "cache_control": {"type": "ephemeral"}}],
+             "tools": [{"name": "responder", "description": "Entrega a resposta final no formato pedido.",
+                        "input_schema": {"type": "object", "properties": {"resposta": {
+                            "description": "a resposta, exatamente na estrutura JSON pedida (objeto ou lista)"}},
+                            "required": ["resposta"]}}],
+             "tool_choice": {"type": "tool", "name": "responder"}}
+    if temperatura is not None:
+        corpo["temperature"] = temperatura
+    h = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
+    r = _post("https://api.anthropic.com/v1/messages", headers=h, json=corpo)
+    if r.status_code != 200:
+        raise RuntimeError(f"Claude {r.status_code}: {r.text[:500]}")
+    d = r.json()
+    _contar(c, modelo, d)
+    if d.get("stop_reason") == "max_tokens":
+        raise RuntimeError("resposta cortada (max_tokens)")
+    for b in d["content"]:
+        if b["type"] == "tool_use":
+            v = b["input"].get("resposta")
+            if isinstance(v, str):
+                v = json_de(v)
+            return v
+    raise RuntimeError("Claude não devolveu a resposta estruturada")
+
+
+def _contar(c, modelo, d):
     u = d.get("usage", {})
     p = c["precos"].get(modelo, {"entrada": 3.0, "saida": 15.0})
     ent = u.get("input_tokens", 0) + 1.25 * u.get("cache_creation_input_tokens", 0) + 0.1 * u.get("cache_read_input_tokens", 0)
     nb = (u.get("server_tool_use") or {}).get("web_search_requests", 0)
     usd = ent / 1e6 * p["entrada"] + u.get("output_tokens", 0) / 1e6 * p["saida"] + nb * c["precos"].get("busca_web", 0.01)
     comum.somar_gasto(c["id"], claude_usd=usd, buscas=nb)
-    texto = "".join(b.get("text", "") for b in d["content"] if b["type"] == "text")
-    return texto, d
 
 
 def json_de(texto):

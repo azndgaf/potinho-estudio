@@ -16,6 +16,10 @@ on:
         description: "só este canal (vazio = todos)"
         default: ""
         required: false
+      quantos:
+        description: "quantos roteiros novos neste turno (vazio = o do canal)"
+        default: ""
+        required: false
 
 permissions:
   contents: write
@@ -48,13 +52,14 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           GH_TOKEN: ${{ github.token }}
           POTINHO_TRAB: ${{ runner.temp }}/potinho
+          ROTEIROS_POR_TURNO: ${{ inputs.quantos }}
         run: python -m escritorio.gerente "${{ inputs.acao || 'turno' }}" ${{ inputs.canal }}
       - name: Guardar o progresso
         if: always()
         run: |
           git config user.name "Escritório Potinho"
           git config user.email "escritorio@users.noreply.github.com"
-          git add fila painel biblioteca segredos 2>/dev/null || true
+          for p in fila painel biblioteca segredos; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet && exit 0
           git commit -qm "Turno $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
