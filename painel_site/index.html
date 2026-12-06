@@ -41,7 +41,7 @@ a{color:var(--teal)}
 .predio{position:relative;width:100%;max-width:1040px;margin:0 auto;container-type:inline-size}
 .predio canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .placa2{position:absolute;font:700 clamp(8px,1.25cqw,13px)/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:5px solid var(--c,#2b3442);border-radius:4px;padding:4px 7px 3px;white-space:nowrap;box-shadow:0 2px 0 #000a;pointer-events:none;z-index:1}
-.info2{position:absolute;transform:translateX(-100%);font:700 clamp(8px,1.15cqw,12px)/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:6px;padding:3px 6px;white-space:nowrap;pointer-events:none;z-index:1}
+.info2{position:absolute;font:700 clamp(8px,1.15cqw,12px)/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:6px;padding:3px 6px;white-space:nowrap;pointer-events:none;z-index:1}
 .mostrador{position:absolute;transform:translate(-50%,-50%);font:700 clamp(6px,1cqw,11px)/1 "Pixelify Sans",monospace;color:#ffb44a;background:#1a1208;border-radius:2px;padding:1px 4px;text-shadow:0 0 4px #ff9d3a;pointer-events:none}
 .numAndar{position:absolute;transform:translateY(-50%);font:700 clamp(7px,1.05cqw,11px)/1 "Pixelify Sans",monospace;color:#3a3020;background:#f6dc97;border-radius:3px;padding:3px 6px;white-space:nowrap;pointer-events:none;letter-spacing:.06em}
 .letreiro{position:absolute;transform:translate(-50%,0);width:28.5%;height:clamp(16px,4.2cqw,40px);display:grid;place-items:center;pointer-events:none}
@@ -508,7 +508,7 @@ function desenhaPredio(t){
   const ordem=Object.keys(AG).sort((p,q)=>AG[p].y-AG[q].y);
   for(const a of ordem)bonecoEm(g,a,AG[a],t);
   for(const id in PR.salas){if(id==="_portaria")continue;const b=PR.salas[id];const aqui=porSala[id]||[];
-    g.save();g.translate(b.x,b.y);luzDoDia(g,b.w,b.h,t,aqui.length>0,aqui.some(a=>AG[a].pose==="trabalha"),aqui.length&&aqui.every(a=>AG[a].pose==="dorme"));g.restore()}
+    g.save();g.translate(b.x,b.y);luzDoDia(g,b.w,b.h,t,aqui.length>0,aqui.some(a=>AG[a].pose==="trabalha"),aqui.length&&aqui.every(a=>AG[a].pose==="dorme"),img(b.s.cenario));g.restore()}
   // telhado e rua
   const T=img("predio_telhado");if(T&&T.ok)g.drawImage(T.im,G.MARG,PR.topo-PR.tH-2,W-2*G.MARG,PR.tH);
   else{g.fillStyle="#3a4058";g.fillRect(G.MARG-8,PR.topo-30,W-2*G.MARG+16,24)}
@@ -529,7 +529,7 @@ const P2=(x,y)=>`left:${(x/PR.W*100).toFixed(2)}%;top:${(y/PR.H*100).toFixed(2)}
 function placas(){if(!CV)return;
   let h=`<div class="letreiro" style="${P2(PR.W/2,PR.topo-PR.tH*.64)}"><b>${esc((CFG.titulo||"").split("·")[0].trim().toUpperCase()||"ESCRITÓRIO")}</b></div>`;
   for(const id in PR.salas){if(id==="_portaria")continue;const b=PR.salas[id],s=b.s;
-    h+=`<div class="placa2" style="--c:${s.cor};${P2(b.x+b.w*(b.lado==="e"?.02:.30),b.y+4)}">${esc(s.nome)}</div><div class="info2" data-i="${id}" style="${P2(b.x+b.w*(b.lado==="e"?.70:.98),b.y+4)}" hidden></div>`}
+    const px=b.x+b.w*(b.lado==="e"?.03:.30);h+=`<div class="placa2" style="--c:${s.cor};${P2(px,b.y+4)}">${esc(s.nome)}</div><div class="info2" data-i="${id}" style="${P2(px,b.y+26)}" hidden></div>`}
   for(let f=0;f<PR.NF;f++){const hh=PR.hall[f];h+=`<div class="numAndar" style="${P2(G.MARG+6,hh.base+G.FAIXA/2-7)}">${f===0?"TÉRREO":f+"º ANDAR"}</div><div class="mostrador" data-f="${f}" style="${P2(hh.x+HALL.mostrador[0]*hh.w,hh.y+HALL.mostrador[1]*hh.h)}">T</div>`}
   $("sobre2").innerHTML=h}
 let ultimo=performance.now(),ultTags=0;
@@ -580,13 +580,18 @@ function efeitos(g,w,h,s,t,ocupada,trabalhando){
   // poeira dourada flutuando na luz
   if(ocupada)for(let i=0;i<7;i++){const k=((t/(5000+rnd(i)*4000)+rnd(i+7))%1);const px=w*(.25+rnd(i+2)*.5)+Math.sin(t/1500+i)*6,py=h*(.25+rnd(i+4)*.4)-k*30;g.fillStyle=`rgba(255,230,170,${.55*Math.sin(k*Math.PI)})`;g.fillRect(px|0,py|0,1,1)}
 }
-function luzDoDia(g,w,h,t,ocupada,trabalhando,dorme){
+const SILH=new Map();
+function silhueta(o,cor){ // a forma da sala pintada numa cor só (para escurecer/esquentar só a sala, não o retângulo)
+  const k=o.im.src+"|"+cor;let c=SILH.get(k);if(c)return c;
+  c=document.createElement("canvas");c.width=o.im.naturalWidth;c.height=o.im.naturalHeight;const g=c.getContext("2d");
+  g.drawImage(o.im,0,0);g.globalCompositeOperation="source-in";g.fillStyle=cor;g.fillRect(0,0,c.width,c.height);SILH.set(k,c);return c}
+function luzDoDia(g,w,h,t,ocupada,trabalhando,dorme,o){
   if(!CFG.luzDoDia)return;
-  const hr=horaBRT(t)+minBRT(t)/60;let cor=null;
-  if(hr<5.5||hr>=20)cor="rgba(10,16,48,.42)";else if(hr>=17.5)cor="rgba(255,140,60,.12)";else if(hr<7)cor="rgba(255,190,140,.12)";
-  if(cor){g.fillStyle=cor;g.fillRect(0,0,w,h)}
-  if(!ocupada||dorme){g.fillStyle="rgba(8,12,30,.28)";g.fillRect(0,0,w,h)}
-  if(trabalhando){g.fillStyle="rgba(255,214,150,.06)";g.fillRect(0,0,w,h)}
+  const pinta=(cor,a)=>{if(o&&o.ok){g.globalAlpha=a;g.drawImage(silhueta(o,cor),0,0);g.globalAlpha=1}else{g.globalAlpha=a;g.fillStyle=cor;g.fillRect(0,0,w,h);g.globalAlpha=1}};
+  const hr=horaBRT(t)+minBRT(t)/60;
+  if(hr<5.5||hr>=20)pinta("#0a1030",.42);else if(hr>=17.5)pinta("#ff8c3c",.12);else if(hr<7)pinta("#ffbe8c",.12);
+  if(!ocupada||dorme)pinta("#080c1e",.28);
+  if(trabalhando)pinta("#ffd696",.06);
 }
 function falaAtual(){
   if(!D)return null;const t=Date.now(),{S,gc}=LUG;const r=recado();const c=S.c||canal();
