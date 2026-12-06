@@ -42,13 +42,16 @@ def mascara_fundo(a):
 
 
 def pixelizar(img, altura=110, cores=32):
+    if altura > Q - 8:
+        cores = 48
     a = np.asarray(img.convert("RGB"))
     fundo = mascara_fundo(a)
     ys, xs = np.where(~fundo)
     y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
     esc = altura / (y1 - y0 + 1)
     tw, th = round((x1 - x0 + 1) * esc), altura
-    if tw > Q - 4:                      # boneco largo demais: reduz pela largura
+    quadro = Q if altura <= Q - 8 else None   # salas e cenários: quadro do tamanho da imagem
+    if quadro and tw > Q - 4:            # boneco largo demais: reduz pela largura
         esc = (Q - 4) / (x1 - x0 + 1); tw, th = Q - 4, round((y1 - y0 + 1) * esc)
     out = np.zeros((th, tw, 3), np.uint8); cheio = np.zeros((th, tw), bool)
     for ty in range(th):
@@ -77,8 +80,9 @@ def pixelizar(img, altura=110, cores=32):
     viz = np.zeros_like(cheio, int)
     viz[1:] += cheio[:-1]; viz[:-1] += cheio[1:]; viz[:, 1:] += cheio[:, :-1]; viz[:, :-1] += cheio[:, 1:]
     cheio &= viz > 1
-    q = np.zeros((Q, Q, 4), np.uint8)
-    ox, oy = (Q - tw) // 2, Q - 4 - th
+    QW, QH = (Q, Q) if quadro else (tw, th)
+    q = np.zeros((QH, QW, 4), np.uint8)
+    ox, oy = ((Q - tw) // 2, Q - 4 - th) if quadro else (0, 0)
     q[oy:oy + th, ox:ox + tw, :3] = out; q[oy:oy + th, ox:ox + tw, 3] = cheio * 255
     return Image.fromarray(q, "RGBA"), (tw, th)
 
