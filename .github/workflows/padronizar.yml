@@ -1,0 +1,35 @@
+name: Padronizar vídeos
+
+# Descrições e comentário do canal no padrão profissional, nos vídeos que já foram enviados. Só roda quando disparado.
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        default: potinho
+      testar:
+        description: "só mostrar o que mudaria"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  padronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          CANAL: ${{ inputs.canal }}
+          TESTAR: ${{ inputs.testar && '--testar' || '' }}
+        run: python ferramentas/padronizar_videos.py "$CANAL" $TESTAR

@@ -100,7 +100,24 @@ def publicar(c, vid, arquivo, publicar_em=None):
     return yid, status
 
 
+def comentario_do_canal(yt, yid):
+    """O comentário principal que o próprio canal já deixou no vídeo (ou None)."""
+    canal = yt.videos().list(part="snippet", id=yid).execute()["items"][0]["snippet"]["channelId"]
+    r = yt.commentThreads().list(part="snippet", videoId=yid, maxResults=100, order="time").execute()
+    for th in r.get("items", []):
+        top = th["snippet"]["topLevelComment"]
+        if top["snippet"].get("authorChannelId", {}).get("value") == canal:
+            return top
+    return None
+
+
 def comentar(yt, c, vid, yid, texto, silencioso=False):
+    try:
+        if comentario_do_canal(yt, yid):       # nunca comenta duas vezes no mesmo vídeo
+            comum.painel("hermes", "o comentário do canal já estava no vídeo", c["id"], vid)
+            return True
+    except Exception:
+        pass
     try:
         yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": yid, "topLevelComment": {
             "snippet": {"textOriginal": texto}}}}).execute()
