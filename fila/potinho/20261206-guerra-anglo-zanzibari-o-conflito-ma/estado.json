@@ -14,12 +14,21 @@
   [
    "2026-12-06T02:00:44+00:00",
    "descartado"
+  ],
+  [
+   "2026-12-06T08:04:22+00:00",
+   "roteiro"
+  ],
+  [
+   "2026-12-06T08:04:22+00:00",
+   "pronto_para_imagens"
   ]
  ],
- "estado": "descartado",
+ "estado": "pronto_para_imagens",
  "tema": "Guerra Anglo-Zanzibari, o conflito mais curto da história",
  "formato": "fato_absurdo",
  "erros": 1,
  "ultimo_erro": "roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjmASttq3ZGqWNHMf\"}",
- "motivo": "tema já publicado no canal"
+ "motivo": "tema já publicado no canal",
+ "titulo": "A guerra que acabou antes do café esfriar: 38 minutos #shorts"
 }
