@@ -1,53 +1,183 @@
 {
  "agentes": {
   "herodoto": {
-   "acao": "pauta escolhida: O ouro dos Incas e o caso do Tesouro de Atahualpa",
+   "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T02:45:07+00:00",
-   "nivel": "info"
+   "quando": "2026-12-06T02:56:30+00:00",
+   "nivel": "folga"
   },
   "sherazade": {
-   "acao": "escrevendo: O ouro dos Incas e o caso do Tesouro de Atahualpa",
+   "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T02:45:07+00:00",
-   "nivel": "info"
+   "quando": "2026-12-06T02:56:30+00:00",
+   "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:07:37+00:00",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:30+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/RnohTKO6R6c (public)",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:56:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:55:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (60.7s) ✔",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:55:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:54:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:51:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "compondo uma trilha nova pra biblioteca",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "criando efeito novo: horses galloping",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (57.1s)",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:49:36+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "sherazade",
    "acao": "escrevendo: O ouro dos Incas e o caso do Tesouro de Atahualpa",
@@ -313,5 +443,5 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T02:45:07+00:00"
+ "atualizado": "2026-12-06T02:56:28+00:00"
 }

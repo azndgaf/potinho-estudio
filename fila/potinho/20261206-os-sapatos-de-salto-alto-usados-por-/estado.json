@@ -18,12 +18,32 @@
   [
    "2026-12-06T02:04:01+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-06T02:49:36+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-06T02:49:59+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-06T02:55:59+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-06T02:56:28+00:00",
+   "publicado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "publicado",
  "tema": "Os sapatos de salto alto usados por homens na corte persa e europeia",
  "formato": "mito_ou_verdade",
  "erros": 1,
  "ultimo_erro": "roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"`temperature` is deprecated for this model.\"},\"request_id\":\"req_011ChjeXwRLgefC1rzWLekPA\"}",
- "titulo": "Salto alto nasceu pra homem, e foi na guerra #shorts"
+ "titulo": "Salto alto nasceu pra homem, e foi na guerra #shorts",
+ "youtube_id": "RnohTKO6R6c",
+ "privacidade": "public",
+ "publicado_em": "2026-12-06T02:56:28+00:00",
+ "aguardando_auditoria": false
 }
