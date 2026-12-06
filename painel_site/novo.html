@@ -44,7 +44,7 @@ a{color:var(--teal)}
 .info{position:absolute;top:8px;right:8px;font:700 11.5px/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:7px;padding:4px 7px;text-align:right;pointer-events:none;max-width:60%}
 .nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(10px,3.6cqw,13px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
 .nome.on{color:#9ff0dc}
-.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(86%,250px);background:#fffdf8;color:#1a2230;font:600 12.5px/1.32 "Manrope",system-ui,sans-serif;padding:7px 9px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
+.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(74%,240px);background:#fffdf8;color:#1a2230;font:600 12.5px/1.32 "Manrope",system-ui,sans-serif;padding:7px 9px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
 .balao b{font:700 11.5px "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
 @media(max-width:640px){.escritorio{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px}.placa{font-size:9.5px;padding:3px 5px 2px;border-left-width:4px;max-width:100%}.status{display:none}.info{font-size:9.5px;top:4px;right:4px}.sala .rod{left:5px;right:5px;bottom:5px}.balao{font-size:10.5px;padding:5px 7px;max-width:94%}.balao b{font-size:10px}}
 .balao::after{content:"";position:absolute;left:var(--px,50%);bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fffdf8;transform:translateX(-50%)}
@@ -219,7 +219,7 @@ const PADRAO={
   {id:"recepcao",nome:"RECEPÇÃO · COMUNIDADE",cor:"#f15bb5",cenario:"sala_recepcao",tipo:"recepcao",spot:[.5,.8]},
   {id:"gerencia",nome:"GERÊNCIA",cor:"#7aa2c8",cenario:"sala_gerencia",tipo:"gerencia",spot:[.5,.8]},
   {id:"reuniao",nome:"SALA DE REUNIÃO",cor:"#7aa2c8",cenario:"sala_reuniao",tipo:"reuniao",spot:[.5,.82]},
-  {id:"copa",nome:"COPA",cor:"#8a9aa8",cenario:"sala_copa",tipo:"copa",spot:[.5,.8]},
+  {id:"copa",nome:"COPA",cor:"#8a9aa8",cenario:"sala_copa",tipo:"copa",spot:[.52,.74]},
   {id:"pautas",nome:"PAUTAS",cor:"#e07a5f",cenario:"sala_pautas",tipo:"setor",spot:[.5,.8]},
   {id:"roteiro",nome:"ROTEIRO",cor:"#9b5de5",cenario:"sala_roteiro",tipo:"setor",spot:[.5,.8]},
   {id:"checagem",nome:"CHECAGEM DE FATOS",cor:"#2a9d8f",cenario:"sala_checagem",tipo:"setor",spot:[.5,.8]},
@@ -328,7 +328,7 @@ function lugares(){
     L[a]={sala,pose}}
   for(const a in CFG.agentes){const g=CFG.agentes[a];if(g.visitante&&a==="victor"&&victorPresente()&&salaPorId(g.sala))L[a]={sala:g.sala,pose:"espera"}}
   return{L,S,gc,reu}}
-const OFF_COPA=[[-.25,-.03],[0,-.08],[.25,-.03],[-.13,.07],[.13,.07]];
+const OFF_COPA=[[-.26,.03],[0,.03],[.26,.03],[-.13,.11],[.13,.11]];
 function destinoBase(a,info,lista){
   const s=salaPorId(info.sala);let[fx,fy]=s.spot||[.5,.8];
   const i=lista.indexOf(a),n=lista.length;
@@ -358,9 +358,19 @@ function fundoProvisorio(g,w,h,cor){ // enquanto a sala não tem cenário: um pi
 
 /* efeitos de ambiente: quando o cenário não tem pontos marcados, usa só os gerais (poeira e luz) */
 const FX_PADRAO={
- sala_servidores:[{t:"luzes",x:.18,y:.2,w:.3,h:.4},{t:"luzes",x:.55,y:.18,w:.28,h:.4}],
- sala_copa:[{t:"vapor",x:.3,y:.42}],
- sala_voz:[{t:"onair",x:.62,y:.2,r:.05}]};
+ sala_servidores:[{t:"luzes",x:.04,y:.12,w:.22,h:.55},{t:"luzes",x:.27,y:.1,w:.24,h:.55},{t:"tela",x:.75,y:.5,w:.07,h:.05,sempre:1}],
+ sala_copa:[{t:"vapor",x:.76,y:.42},{t:"brilho",x:.12,y:.36,r:.09}],
+ sala_voz:[{t:"onair",x:.84,y:.24,r:.08},{t:"tela",x:.25,y:.39,w:.1,h:.08}],
+ sala_imagens:[{t:"tela",x:.27,y:.37,w:.11,h:.09}],
+ sala_edicao:[{t:"tela",x:.14,y:.36,w:.2,h:.09}],
+ sala_checagem:[{t:"tela",x:.45,y:.34,w:.21,h:.09},{t:"brilho",x:.58,y:.42,r:.05}],
+ sala_qualidade:[{t:"tela",x:.21,y:.39,w:.12,h:.09},{t:"luzes",x:.9,y:.34,w:.03,h:.08}],
+ sala_publicacao:[{t:"tela",x:.31,y:.39,w:.11,h:.09}],
+ sala_pautas:[{t:"tela",x:.67,y:.44,w:.11,h:.08}],
+ sala_roteiro:[{t:"tela",x:.2,y:.4,w:.12,h:.08},{t:"brilho",x:.39,y:.36,r:.07}],
+ sala_gerencia:[{t:"tela",x:.4,y:.38,w:.08,h:.1},{t:"tela",x:.77,y:.29,w:.13,h:.15,sempre:1}],
+ sala_reuniao:[{t:"tela",x:.18,y:.25,w:.15,h:.18}],
+ sala_recepcao:[{t:"brilho",x:.64,y:.33,r:.06},{t:"tela",x:.7,y:.42,w:.06,h:.05,sempre:1}]};
 function fxDe(s){return CFG.fx[s.cenario]||FX_PADRAO[s.cenario]||[]}
 function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
 function efeitos(g,w,h,s,t,ocupada,trabalhando){
@@ -369,7 +379,7 @@ function efeitos(g,w,h,s,t,ocupada,trabalhando){
     if(f.t==="luzes"){const n=26;for(let i=0;i<n;i++){const px=X+rnd(i)*f.w*w,py=Y+rnd(i+50)*f.h*h;const on=((t/(260+rnd(i+9)*700))|0)%3!==0;
         g.fillStyle=on?(rnd(i+3)>.4?"#5dff9a":"#5ab8ff"):"#12301f";g.fillRect(px|0,py|0,2,1)}}
     else if(f.t==="vapor"){for(let i=0;i<5;i++){const k=((t/900+i/5)%1);g.fillStyle=`rgba(255,255,255,${.5*(1-k)})`;g.fillRect((X+Math.sin(k*6+i)*3)|0,(Y-k*22)|0,2,2)}}
-    else if(f.t==="tela"){if(trabalhando){const a=.18+.12*Math.sin(t/180);g.fillStyle=`rgba(160,240,220,${a})`;g.fillRect(X|0,Y|0,(f.w*w)|0,(f.h*h)|0);const ly=(Y+((t/60)%(f.h*h)))|0;g.fillStyle="rgba(255,255,255,.25)";g.fillRect(X|0,ly,(f.w*w)|0,1)}}
+    else if(f.t==="tela"){if(trabalhando||f.sempre){const a=.18+.12*Math.sin(t/180);g.fillStyle=`rgba(160,240,220,${a})`;g.fillRect(X|0,Y|0,(f.w*w)|0,(f.h*h)|0);const ly=(Y+((t/60)%(f.h*h)))|0;g.fillStyle="rgba(255,255,255,.25)";g.fillRect(X|0,ly,(f.w*w)|0,1)}}
     else if(f.t==="onair"){if(trabalhando){const a=.35+.25*Math.sin(t/200);const r=f.r*w;const gr=g.createRadialGradient(X,Y,0,X,Y,r*2);gr.addColorStop(0,`rgba(255,60,60,${a})`);gr.addColorStop(1,"rgba(255,60,60,0)");g.fillStyle=gr;g.fillRect(X-r*2,Y-r*2,r*4,r*4)}}
     else if(f.t==="brilho"){const a=.12+.08*Math.sin(t/700+f.x*9);const r=(f.r||.06)*w;const gr=g.createRadialGradient(X,Y,0,X,Y,r);gr.addColorStop(0,`rgba(255,220,150,${a})`);gr.addColorStop(1,"rgba(255,220,150,0)");g.fillStyle=gr;g.fillRect(X-r,Y-r,r*2,r*2)}}
   // poeira dourada flutuando na luz
@@ -413,14 +423,15 @@ function atualizaAnim(dt,t){
   for(const a in LUG.L){const info=LUG.L[a];const lista=pos[info.sala];
     let st=AG[a];const[bx,by]=destinoBase(a,info,lista);
     if(!st||st.sala!==info.sala){ // chegou numa sala: entra pela frente andando até o lugar
-      st=AG[a]={sala:info.sala,x:bx+(rnd(a.length)>.5?.28:-.28),y:Math.min(.95,by+.08),alvo:[bx,by],andando:true,dir:1,fase:rnd(a.charCodeAt(0))*9000,prox:t+4000+rnd(a.length*3)*6000,pose:info.pose}}
-    st.pose=info.pose;st.base=[bx,by];
+      st=AG[a]={sala:info.sala,x:bx+(rnd(a.length)>.5?.28:-.28),y:Math.min(.95,by+.08),alvo:[bx,by],rumoBase:true,andando:true,dir:1,fase:rnd(a.charCodeAt(0))*9000,prox:t+4000+rnd(a.length*3)*6000,pose:info.pose}}
+    st.pose=info.pose;st.base=[bx,by];if(st.rumoBase)st.alvo=[bx,by];
+    if(!st.andando&&!st.rumoBase&&st.pose==="espera"&&Math.hypot(st.x-bx,st.y-by)>.2){st.alvo=[bx,by];st.rumoBase=true;st.andando=true}
     const tipo=(salaPorId(info.sala)||{}).tipo;
     if(!st.andando&&st.pose==="espera"&&t>st.prox&&tipo!=="reuniao"){ // passeia um pouco pela sala
-      const r=tipo==="copa"?.05:.12;st.alvo=[bx+(rnd(t)*2-1)*r,by+(rnd(t+1)*2-1)*r*.35];st.andando=true}
-    if(!st.andando&&(st.pose==="trabalha"||st.pose==="dorme")&&Math.hypot(st.x-bx,st.y-by)>.01){st.alvo=[bx,by];st.andando=true}
+      const r=tipo==="copa"?.05:.12;st.alvo=[bx+(rnd(t+a.length*7)*2-1)*r,by+(rnd(t+a.length*7+1)*2-1)*r*.35];st.rumoBase=false;st.andando=true}
+    if(!st.andando&&(st.pose==="trabalha"||st.pose==="dorme")&&Math.hypot(st.x-bx,st.y-by)>.01){st.alvo=[bx,by];st.rumoBase=true;st.andando=true}
     if(st.andando&&st.alvo){const dx=st.alvo[0]-st.x,dy=st.alvo[1]-st.y,d=Math.hypot(dx,dy*1.6);const v=.07*CFG.velocidade*dt/1000;
-      if(d<=v){st.x=st.alvo[0];st.y=st.alvo[1];st.andando=false;st.prox=t+5000+rnd(t)*9000;if(st.pose!=="espera"||tipo==="copa")st.dir=tipo==="copa"?(st.x>bx?-1:1):-1}
+      if(d<=v){st.x=st.alvo[0];st.y=st.alvo[1];st.andando=false;st.rumoBase=false;st.prox=t+5000+rnd(t)*9000;if(st.pose!=="espera"||tipo==="copa")st.dir=tipo==="copa"?(st.x>bx?-1:1):-1}
       else{st.x+=dx/d*v;st.y+=dy/d*v;if(Math.abs(dx)>.002)st.dir=dx>0?1:-1}}}
   for(const a in AG)if(!LUG.L[a])delete AG[a];
 }
@@ -450,7 +461,7 @@ function etiquetas(){
   const fala=falaAtual();
   for(const s of CFG.salas){const E=SALAS_EL[s.id];if(!E)continue;const w=E.cv.width,h=E.cv.height;
     const aqui=Object.keys(AG).filter(a=>AG[a].sala===s.id);let html="";
-    if(CFG.nomes)for(const a of aqui){const st=AG[a];html+=`<div class="nome${st.pose==="trabalha"?" on":""}" style="left:${(st.x*100).toFixed(1)}%;top:${((st.topo||st.y*h-108)/h*100-1).toFixed(1)}%">${esc(nomeDe(a))}</div>`}
+    if(CFG.nomes)for(const a of aqui){const st=AG[a];html+=`<div class="nome${st.pose==="trabalha"?" on":""}" style="left:${(st.x*100).toFixed(1)}%;top:${((st.topo||st.y*h-108)/h*100-3).toFixed(1)}%">${esc(nomeDe(a))}</div>`}
     if(fala&&aqui.includes(fala.quem)){const st=AG[fala.quem];const lx=50;
       html+=`<div class="balao" style="--c:${corDe(fala.quem)};--px:${Math.min(92,Math.max(8,50+(st.x*100-50)*1.15)).toFixed(0)}%;left:${lx.toFixed(1)}%;top:${((st.topo||st.y*h-108)/h*100-(CFG.nomes?6:2)).toFixed(1)}%"><b>${esc(nomeDe(fala.quem))}</b>${esc(fala.texto)}</div>`}
     if(E.tags._h!==html){E.tags.innerHTML=html;E.tags._h=html;
