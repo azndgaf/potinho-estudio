@@ -3,49 +3,73 @@
   "herodoto": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "quando": "2026-12-06T01:59:52+00:00",
+   "quando": "2026-12-06T02:01:30+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "sherazade",
+   "acao": "erro: roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"`temperature` is deprecated for this model.\"},\"request_id\":\"req_011ChjeXwRLgefC1rzWLekPA\"}",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:01:30+00:00",
+   "nivel": "erro"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: Os sapatos de salto alto usados por homens na corte persa e europeia",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:01:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pauta escolhida: Os sapatos de salto alto usados por homens na corte persa e europeia",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:01:29+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "sherazade",
    "acao": "erro: roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjm",
@@ -87,5 +111,5 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T01:59:52+00:00"
+ "atualizado": "2026-12-06T02:01:30+00:00"
 }

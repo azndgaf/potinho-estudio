@@ -1,0 +1,20 @@
+{
+ "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
+ "canal": "potinho",
+ "criado": "2026-12-06T02:01:29+00:00",
+ "historico": [
+  [
+   "2026-12-06T02:01:29+00:00",
+   "pauta"
+  ],
+  [
+   "2026-12-06T02:01:30+00:00",
+   "pauta"
+  ]
+ ],
+ "estado": "pauta",
+ "tema": "Os sapatos de salto alto usados por homens na corte persa e europeia",
+ "formato": "mito_ou_verdade",
+ "erros": 1,
+ "ultimo_erro": "roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"`temperature` is deprecated for this model.\"},\"request_id\":\"req_011ChjeXwRLgefC1rzWLekPA\"}"
+}

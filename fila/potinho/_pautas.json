@@ -1,14 +1,5 @@
 [
  {
-  "tema": "Os sapatos de salto alto usados por homens na corte persa e europeia",
-  "gancho": "Salto alto foi inventado para homens, e não para mulheres.",
-  "formato": "mito_ou_verdade",
-  "rotulo_pote": "MODA NA HISTÓRIA",
-  "epoca_local": "Pérsia, século XVI",
-  "acervo_publico": true,
-  "por_que_prende": "Contraria um senso comum que todo mundo acha que conhece."
- },
- {
   "tema": "Os dias de rede de comunicação dos mensageiros do Império Inca, os chasquis",
   "gancho": "Um mensageiro inca corria dias sem parar, passando uma mensagem adiante.",
   "formato": "um_dia_na_vida",
@@ -45,15 +36,6 @@
   "por_que_prende": "Animais e números grandes geram curiosidade imediata e são fáceis de visualizar."
  },
  {
-  "tema": "O gelo importado da Nova Inglaterra para as Índias no século XIX",
-  "gancho": "Gelo foi exportado de um lado do mundo para o outro, em navios.",
-  "formato": "fato_absurdo",
-  "rotulo_pote": "COMÉRCIO DO GELO",
-  "epoca_local": "Boston para Calcutá, 1833",
-  "acervo_publico": true,
-  "por_que_prende": "O absurdo de vender gelo para países quentes gera espanto e curiosidade sobre logística."
- },
- {
   "tema": "Pão de forma e a primeira fatiadora de pão industrial",
   "gancho": "Pão fatiado demorou décadas para ser aceito. Ninguém queria.",
   "formato": "mito_ou_verdade",
@@ -61,5 +43,14 @@
   "epoca_local": "Missouri, EUA, 1928",
   "acervo_publico": false,
   "por_que_prende": "Um objeto do dia a dia que o público acredita ter sempre existido, o que gera surpresa."
+ },
+ {
+  "tema": "O gelo importado da Nova Inglaterra para as Índias no século XIX",
+  "gancho": "Gelo foi exportado de um lado do mundo para o outro, em navios.",
+  "formato": "fato_absurdo",
+  "rotulo_pote": "COMÉRCIO DO GELO",
+  "epoca_local": "Boston para Calcutá, 1833",
+  "acervo_publico": true,
+  "por_que_prende": "O absurdo de vender gelo para países quentes gera espanto e curiosidade sobre logística."
  }
 ]
