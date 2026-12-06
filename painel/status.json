@@ -57,11 +57,11 @@
    "nivel": "folga"
   },
   "minerva": {
-   "acao": "descansando",
+   "acao": "comando do Victor: fila",
    "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:31:36+00:00",
-   "nivel": "folga"
+   "video": null,
+   "quando": "2026-12-06T15:15:57+00:00",
+   "nivel": "info"
   },
   "iris": {
    "acao": "descansando",
@@ -72,6 +72,14 @@
   }
  },
  "eventos": [
+  {
+   "agente": "minerva",
+   "acao": "comando do Victor: fila",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:15:57+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: cena(s) longa(s) demais: 3, 5, 6.",
@@ -703,19 +711,27 @@
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
    "quando": "2026-12-06T02:07:03+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "tome",
-   "acao": "checando 6 fatos",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:06:42+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T09:31:33+00:00",
+ "atualizado": "2026-12-06T15:15:57+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "victor",
+   "texto": "Fila do escritório:",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:15:57+00:00"
+  },
+  {
+   "de": "victor",
+   "para": "equipe",
+   "texto": "fila",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:15:56+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",
