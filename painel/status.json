@@ -1,18 +1,18 @@
 {
  "agentes": {
   "herodoto": {
-   "acao": "descansando",
+   "acao": "pauta escolhida: O ouro dos Incas e o caso do Tesouro de Atahualpa",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:07:37+00:00",
-   "nivel": "folga"
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T02:45:07+00:00",
+   "nivel": "info"
   },
   "sherazade": {
-   "acao": "descansando",
+   "acao": "escrevendo: O ouro dos Incas e o caso do Tesouro de Atahualpa",
    "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:07:37+00:00",
-   "nivel": "folga"
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T02:45:07+00:00",
+   "nivel": "info"
   },
   "tome": {
    "acao": "descansando",
@@ -48,6 +48,22 @@
   }
  },
  "eventos": [
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: O ouro dos Incas e o caso do Tesouro de Atahualpa",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T02:45:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pauta escolhida: O ouro dos Incas e o caso do Tesouro de Atahualpa",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T02:45:07+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "tome",
    "acao": "fatos confirmados ✔",
@@ -297,5 +313,5 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T02:07:37+00:00"
+ "atualizado": "2026-12-06T02:45:07+00:00"
 }
