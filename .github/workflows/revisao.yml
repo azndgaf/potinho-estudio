@@ -1,0 +1,52 @@
+name: Revisão dos vídeos
+
+# Argos revisa os vídeos prontos (artefatos dos turnos, guardados por 3 dias): folha de contato + números.
+# Só usa ffmpeg; não gasta crédito nenhum.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: escritorio
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q -r requirements.txt
+      - name: Baixar os vídeos guardados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p videos
+          for id in $(gh api "repos/${{ github.repository }}/actions/artifacts?per_page=100" \
+                       -q '.artifacts[] | select(.expired==false and (.name|startswith("videos-"))) | .workflow_run.id' | sort -u); do
+            gh run download "$id" -D "videos/$id" || true
+          done
+          find videos -name final.mp4 | head -50
+      - name: Revisar
+        env:
+          PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
+        run: python ferramentas/revisar_artefatos.py videos
+      - name: Guardar
+        run: |
+          git config user.name "Escritório Potinho"
+          git config user.email "escritorio@users.noreply.github.com"
+          git add painel
+          git diff --cached --quiet && exit 0
+          git commit -qm "Revisão dos vídeos $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done

@@ -6,7 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
-from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris
+from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris, revisao
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 
@@ -164,6 +164,10 @@ def publicar(c):
         agente = "minerva"
         minerva.depois_de_subir(c, vid, hermes.youtube(c), yid, quando)
         agente = "hermes"
+        try:
+            revisao.revisar(cid, vid, arq)      # folha de contato + números para a revisão no chat
+        except Exception as ex:
+            comum.painel("argos", f"revisão ficou pra depois ({str(ex)[:80]})", cid, vid, "alerta")
         davinci.apagar_lote(vid)          # libera o espaço das imagens/narração
         if quando:
             comum.conversa("hermes", "equipe", f"Subi e agendei “{t}” pra {quando.astimezone(hermes.BRT).strftime('%d/%m às %H:%M')}. "
