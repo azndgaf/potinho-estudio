@@ -30,21 +30,31 @@ concurrency:
 
 jobs:
   turno:
-    # liga/desliga: variável LIGADO = sim (Settings > Secrets and variables > Actions > Variables)
-    if: github.event_name == 'workflow_dispatch' || vars.LIGADO == 'sim'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      # liga/desliga: arquivo LIGADO na raiz do repositório com "sim" (qualquer outra coisa = desligado)
+      - name: Chave liga/desliga
+        id: chave
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(tr -d '[:space:]' < LIGADO 2>/dev/null)" = sim ]; then
+            echo "ok=sim" >> "$GITHUB_OUTPUT"
+          else
+            echo "Escritório desligado (arquivo LIGADO != sim)."; echo "ok=nao" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.chave.outputs.ok == 'sim'
         with:
           python-version: "3.12"
           cache: pip
       - name: Ferramentas
+        if: steps.chave.outputs.ok == 'sim'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q -r requirements.txt
       - name: Trabalhar
+        if: steps.chave.outputs.ok == 'sim'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -55,7 +65,7 @@ jobs:
           ROTEIROS_POR_TURNO: ${{ inputs.quantos }}
         run: python -m escritorio.gerente "${{ inputs.acao || 'turno' }}" ${{ inputs.canal }}
       - name: Guardar o progresso
-        if: always()
+        if: always() && steps.chave.outputs.ok == 'sim'
         run: |
           git config user.name "Escritório Potinho"
           git config user.email "escritorio@users.noreply.github.com"
@@ -64,7 +74,7 @@ jobs:
           git commit -qm "Turno $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
       - name: Vídeo do turno (fica 3 dias pra conferência)
-        if: always()
+        if: always() && steps.chave.outputs.ok == 'sim'
         uses: actions/upload-artifact@v4
         with:
           name: videos-${{ github.run_id }}
