@@ -26,8 +26,8 @@ sem_lote: dominio_publico
 # Limites de gasto (os agentes param sozinhos ao chegar neles)
 limite_claude_usd_mes: 15
 reserva_creditos_eleven: 3000      # nunca gastar os últimos créditos do mês
-sons_novos_por_video: 2            # efeitos novos por vídeo; o resto vem da biblioteca
-trilhas_na_biblioteca: 8           # depois disso só reaproveita
+sons_novos_por_video: 0            # economia: só efeitos da biblioteca (nada novo)
+trilhas_na_biblioteca: 3          # economia: só trilhas que já temos
 
 modelos:
   roteiro: claude-sonnet-5-5
