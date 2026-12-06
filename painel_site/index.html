@@ -62,6 +62,24 @@ a{color:var(--teal)}
 </div></section>
 
 <style>
+.ordem{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px}
+.ordem form{display:flex;gap:8px;flex-wrap:wrap}
+.ordem input{flex:1 1 260px;min-width:0;background:#0d121b;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:11px 12px;font:600 15px "Manrope",sans-serif}
+.ordem button{background:var(--acc);color:#1a1205;border:0;border-radius:10px;padding:11px 16px;font:700 14px "Manrope",sans-serif;cursor:pointer}
+.ordem .atalhos{display:flex;gap:6px;flex-wrap:wrap}
+.ordem .atalhos button{background:#263349;color:var(--ink);padding:7px 11px;font-size:13px}
+.ordem p{margin:0;color:var(--soft);font-size:13px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="ordem">
+    <h2 style="margin:0">Falar com o escritório</h2>
+    <form id="formCmd"><input id="cmd" placeholder="ex.: cancelar 2 · cancelar gelo · próximo melaço · fila · pausar" autocomplete="off" maxlength="200"><button type="submit">Enviar</button></form>
+    <div class="atalhos"><button data-c="fila">ver a fila</button><button data-c="pausar">pausar</button><button data-c="ligar">ligar</button><button data-c="ajuda">ajuda</button></div>
+    <p>Abre o GitHub com o comando já escrito; é só confirmar em “Create”. A Minerva executa em menos de um minuto e responde lá e na conversa da equipe aqui embaixo.</p>
+  </div>
+</div></section>
+
+<style>
 .agora{background:linear-gradient(100deg,#ffb547,#ffcf7a);color:#1a1205}
 .agora .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 40px;align-items:center}
 .agora .k{font:700 13px "Manrope",system-ui,sans-serif;opacity:.75}
@@ -143,14 +161,15 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let D=null,ultimoOk=0,erroRede=0;
 const ORDEM=["minerva","iris","herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","hermes"];
-const NOMES={minerva:"Minerva",iris:"Íris",herodoto:"Heródoto",sherazade:"Sherazade",tome:"Tomé",davinci:"Da Vinci",orfeu:"Orfeu",lumiere:"Lumière",argos:"Argos",hermes:"Hermes"};
+const NOMES={victor:"Victor",minerva:"Minerva",iris:"Íris",herodoto:"Heródoto",sherazade:"Sherazade",tome:"Tomé",davinci:"Da Vinci",orfeu:"Orfeu",lumiere:"Lumière",argos:"Argos",hermes:"Hermes"};
 const PAPEL={minerva:"gerência",iris:"comunidade"};
 const LOOK={herodoto:{r:"#7a4a2a",c:"#d9cfc0",b:"#e8e2d6",h:"#c9c2b5"},sherazade:{r:"#6b3a8c",c:"#c08a5a",b:null,h:"#1f1410",o:"#e7b54a"},
  tome:{r:"#2f6b4a",c:"#d9a87a",b:null,h:"#5a3a22",g:1},davinci:{r:"#9b2f2a",c:"#e0b28a",b:"#8a8478",h:"#7a1f1a",cap:"#2a1f1a"},
  orfeu:{r:"#2d5a8c",c:"#c99a70",b:null,h:"#3a2414",o:"#6abf5a"},lumiere:{r:"#222",c:"#e6bd95",b:null,h:"#111",cap:"#111",s:1},
  argos:{r:"#c4722a",c:"#b98a60",b:null,h:"#2a1a10"},hermes:{r:"#d8dde3",c:"#d9a77a",b:null,h:"#c8a040",w:1},
  minerva:{r:"#34506b",c:"#e2b48c",b:null,h:"#2a1a12",o:"#e7c46a",g:1},
- iris:{r:"#f15bb5",c:"#c98d62",b:null,h:"#3a1f2a",o:"#fbe4f1"}};
+ iris:{r:"#f15bb5",c:"#c98d62",b:null,h:"#3a1f2a",o:"#fbe4f1"},
+ victor:{r:"#1f2937",c:"#d9a77a",b:"#3a2414",h:"#2a1a10",o:"#ffb547"}};
 const SALAS={
  herodoto:{setor:"PAUTAS",x:0,y:0,topo:1,cor:"#e07a5f"},
  sherazade:{setor:"ROTEIRO",x:120,y:0,topo:1,cor:"#9b5de5"},
@@ -160,7 +179,7 @@ const SALAS={
  lumiere:{setor:"EDIÇÃO",x:120,y:240,topo:0,cor:"#ef476f"},
  argos:{setor:"QUALIDADE",x:240,y:240,topo:0,cor:"#06d6a0"},
  hermes:{setor:"PUBLICAÇÃO",x:360,y:240,topo:0,cor:"#ffd166"}};
-const COR={...Object.fromEntries(Object.entries(SALAS).map(([k,v])=>[k,v.cor])),minerva:"#7aa2c8",iris:"#f15bb5"};
+const COR={...Object.fromEntries(Object.entries(SALAS).map(([k,v])=>[k,v.cor])),minerva:"#7aa2c8",iris:"#f15bb5",victor:"#ffb547"};
 const TZ="America/Sao_Paulo";
 const BRT=t=>new Date(t).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:TZ});
 const DIA=t=>new Date(t).toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit",timeZone:TZ});
@@ -590,6 +609,9 @@ function tick(){
     $("agoraQuando").textContent=p?`Último no ar: ${DIA(p.quando)} às ${BRT(p.quando)}`:"Nenhum vídeo no ar ainda";
     $("agoraTitulo").textContent=(S.c.fila||[])[0]?`Próximo da fila: ${S.c.fila[0].titulo}`:"Sem vídeos prontos na fila"}
 }
+function enviarCmd(t){t=(t||"").trim();if(!t)return;window.open("https://github.com/azndgaf/potinho-estudio/issues/new?title="+encodeURIComponent(t)+"&body="+encodeURIComponent("Comando para o escritório: confirme em Create."),"_blank","noopener")}
+$("formCmd").addEventListener("submit",ev=>{ev.preventDefault();enviarCmd($("cmd").value);$("cmd").value=""});
+for(const b of document.querySelectorAll(".atalhos button"))b.addEventListener("click",()=>enviarCmd(b.dataset.c));
 buscar();
 let ult=0,ultTags=0;
 const loop=ts=>{if(ts-ult>120){F=Math.floor(Date.now()/300);desenha();ult=ts}if(D&&ts-ultTags>10000){tags();ultTags=ts}requestAnimationFrame(loop)};

@@ -1,0 +1,57 @@
+name: Comando do Victor
+
+# Escreva um comando como título de uma issue (ou comente numa issue com o rótulo "comando"):
+#   fila · cancelar <número ou título> · próximo <número ou título> · pausar · ligar · ajuda
+# Só o dono do repositório pode mandar comandos. Não usa IA nem crédito.
+on:
+  issues:
+    types: [opened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: escritorio
+  cancel-in-progress: false
+
+jobs:
+  comando:
+    if: github.actor == github.repository_owner && !github.event.issue.pull_request
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Executar
+        env:
+          COMANDO: ${{ github.event_name == 'issue_comment' && github.event.comment.body || github.event.issue.title }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
+          RESPOSTA: ${{ runner.temp }}/resposta.md
+        run: python -m escritorio.comandos
+      - name: Guardar
+        run: |
+          git config user.name "Escritório Potinho"
+          git config user.email "escritorio@users.noreply.github.com"
+          git add -A fila painel LIGADO
+          git diff --cached --quiet && exit 0
+          git commit -qm "Comando do Victor"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      - name: Responder
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f "${{ runner.temp }}/resposta.md" ] || echo "⚠️ Não consegui executar o comando (veja o registro do Actions)." > "${{ runner.temp }}/resposta.md"
+          gh issue comment ${{ github.event.issue.number }} -R ${{ github.repository }} -F "${{ runner.temp }}/resposta.md"
+          if [ "${{ github.event_name }}" = "issues" ]; then gh issue close ${{ github.event.issue.number }} -R ${{ github.repository }} || true; fi

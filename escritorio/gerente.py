@@ -73,7 +73,7 @@ def escolher_para_publicar(c):
     if not cands:
         return None, False
     ordem = {s: i for i, s in enumerate(EM_PRODUCAO)}
-    cands.sort(key=lambda e: (-ordem[e["estado"]], davinci.tag(e["id"]) not in lotes, e.get("criado", "")))
+    cands.sort(key=lambda e: (not e.get("prioridade"), -ordem[e["estado"]], davinci.tag(e["id"]) not in lotes, e.get("criado", "")))
     e = cands[0]
     return e["id"], davinci.tag(e["id"]) in lotes
 
