@@ -3,49 +3,235 @@
   "herodoto": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "quando": "2026-12-06T02:01:30+00:00",
+   "quando": "2026-12-06T02:07:37+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "tome",
+   "acao": "fatos confirmados ✔",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 6 fatos",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "corrigindo o roteiro com as notas do Tomé",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "achou 2 problema(s); devolvendo pra Sherazade",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:07:03+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 6 fatos",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:06:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "roteiro pronto: Chiquinha Gonzaga: a mulher que criou o hino do carnaval #shorts",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:06:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: Chiquinha Gonzaga, a compositora que enfrentou a sociedade do Rio no século XIX",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:06:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pauta escolhida: Chiquinha Gonzaga, a compositora que enfrentou a sociedade do Rio no século XIX",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-06T02:06:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "fatos confirmados ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:06:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 9 fatos",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:05:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "corrigindo o roteiro com as notas do Tomé",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:05:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "achou 3 problema(s); devolvendo pra Sherazade",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:05:36+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 9 fatos",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:05:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "roteiro pronto: Um dia na vida de um chasqui, o mensageiro do Império Inca #shorts",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:05:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: Os dias de rede de comunicação dos mensageiros do Império Inca, os chasquis",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:04:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "herodoto",
+   "acao": "pauta escolhida: Os dias de rede de comunicação dos mensageiros do Império Inca, os chasquis",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T02:04:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "fatos confirmados ✔",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:04:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 8 fatos",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:03:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "corrigindo o roteiro com as notas do Tomé",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:03:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "tome",
+   "acao": "achou 2 problema(s); devolvendo pra Sherazade",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:03:34+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "tome",
+   "acao": "checando 7 fatos",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:03:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "roteiro pronto: Salto alto nasceu pra homem, e foi na guerra #shorts",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:03:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "sherazade",
+   "acao": "escrevendo: Os sapatos de salto alto usados por homens na corte persa e europeia",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T02:02:47+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "sherazade",
    "acao": "erro: roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"`temperature` is deprecated for this model.\"},\"request_id\":\"req_011ChjeXwRLgefC1rzWLekPA\"}",
@@ -111,5 +297,5 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T02:01:30+00:00"
+ "atualizado": "2026-12-06T02:07:37+00:00"
 }
