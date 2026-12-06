@@ -57,10 +57,10 @@
    "nivel": "folga"
   },
   "minerva": {
-   "acao": "comando do Victor: fila",
+   "acao": "comando do Victor: qual o proximo video? ja ta pronto pra postar?",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-06T15:15:57+00:00",
+   "quando": "2026-12-06T15:19:37+00:00",
    "nivel": "info"
   },
   "iris": {
@@ -72,6 +72,14 @@
   }
  },
  "eventos": [
+  {
+   "agente": "minerva",
+   "acao": "comando do Victor: qual o proximo video? ja ta pronto pra postar?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:19:37+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "minerva",
    "acao": "comando do Victor: fila",
@@ -703,19 +711,27 @@
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
    "quando": "2026-12-06T02:07:03+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "tome",
-   "acao": "achou 2 problema(s); devolvendo pra Sherazade",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:07:03+00:00",
-   "nivel": "alerta"
   }
  ],
- "atualizado": "2026-12-06T15:15:57+00:00",
+ "atualizado": "2026-12-06T15:19:37+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "victor",
+   "texto": "Não entendi. Comandos: fila · cancelar <número ou título> · próximo <número ou título> · pausar · ligar · ajuda",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:19:37+00:00"
+  },
+  {
+   "de": "victor",
+   "para": "equipe",
+   "texto": "qual o proximo video? ja ta pronto pra postar?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T15:19:35+00:00"
+  },
   {
    "de": "minerva",
    "para": "victor",
