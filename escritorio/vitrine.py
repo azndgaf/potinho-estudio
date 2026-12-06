@@ -135,22 +135,51 @@ def publicar(forcar=False):
         print(f"[vitrine] não consegui atualizar o painel: {str(e)[:160]}", flush=True)
 
 
+def _blob_sha(dados: bytes):
+    import hashlib
+    return hashlib.sha1(b"blob %d\0" % len(dados) + dados).hexdigest()
+
+
 def publicar_site():
-    """Leva as páginas do painel e as imagens (bonecos e salas) para azndgaf.github.io/escritorio/
-    (cada arquivo só sobe quando mudou)."""
+    """Leva as páginas do painel e as imagens/modelos para azndgaf.github.io/escritorio/ num commit só
+    (só os arquivos que mudaram; um commit por arquivo enfileirava dezenas de builds do Pages)."""
     if not ativo():
         return
     base = comum.RAIZ / "painel_site"
     try:
         ramo = requests.get(f"{API}/repos/{REPO_SITE}", headers=_h(), timeout=20).json().get("default_branch", "main")
+        ref = requests.get(f"{API}/repos/{REPO_SITE}/git/ref/heads/{ramo}", headers=_h(), timeout=20).json()["object"]["sha"]
+        arvore = requests.get(f"{API}/repos/{REPO_SITE}/git/commits/{ref}", headers=_h(), timeout=20).json()["tree"]["sha"]
+        atual = requests.get(f"{API}/repos/{REPO_SITE}/git/trees/{arvore}", params={"recursive": "1"}, headers=_h(), timeout=60).json()
+        existentes = {x["path"]: x["sha"] for x in atual.get("tree", []) if x["type"] == "blob"}
     except Exception as e:
         print(f"[vitrine] não consegui abrir o site: {str(e)[:160]}", flush=True); return
+    novos = []
     for arq in sorted(base.rglob("*")):
         if not arq.is_file() or arq.name.startswith("."):
             continue
-        rel = arq.relative_to(base).as_posix()
+        rel = "escritorio/" + arq.relative_to(base).as_posix()
+        dados = arq.read_bytes()
+        if existentes.get(rel) == _blob_sha(dados):
+            continue
         try:
-            if _put(f"escritorio/{rel}", arq.read_bytes(), ramo, f"Painel do escritório: {rel}"):
-                print(f"[vitrine] atualizado no site: {rel}", flush=True)
+            r = requests.post(f"{API}/repos/{REPO_SITE}/git/blobs", headers=_h(), timeout=60,
+                              json={"content": base64.b64encode(dados).decode(), "encoding": "base64"})
+            r.raise_for_status()
+            novos.append({"path": rel, "mode": "100644", "type": "blob", "sha": r.json()["sha"]})
         except Exception as e:
-            print(f"[vitrine] não consegui publicar {rel}: {str(e)[:160]}", flush=True)
+            print(f"[vitrine] não consegui subir {rel}: {str(e)[:160]}", flush=True)
+    if not novos:
+        print("[vitrine] site já está em dia", flush=True); return
+    try:
+        t = requests.post(f"{API}/repos/{REPO_SITE}/git/trees", headers=_h(), timeout=60, json={"base_tree": arvore, "tree": novos})
+        t.raise_for_status()
+        c = requests.post(f"{API}/repos/{REPO_SITE}/git/commits", headers=_h(), timeout=30,
+                          json={"message": f"Painel do escritório: {len(novos)} arquivo(s)", "tree": t.json()["sha"], "parents": [ref],
+                                "committer": {"name": "Escritório Potinho", "email": "escritorio@users.noreply.github.com"}})
+        c.raise_for_status()
+        u = requests.patch(f"{API}/repos/{REPO_SITE}/git/refs/heads/{ramo}", headers=_h(), timeout=30, json={"sha": c.json()["sha"]})
+        u.raise_for_status()
+        print(f"[vitrine] site atualizado: {len(novos)} arquivo(s) num commit só", flush=True)
+    except Exception as e:
+        print(f"[vitrine] não consegui gravar o commit do site: {str(e)[:200]}", flush=True)
