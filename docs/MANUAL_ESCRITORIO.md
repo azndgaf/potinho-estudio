@@ -95,6 +95,7 @@ As plaquinhas desenhadas pelo Gemini saem com letras embaralhadas. Por isso, o n
 - Elevador, em `elevador()`:
   - atende uma fila de chamadas e para nos andares do caminho onde alguém espera indo na mesma direção;
   - leva até 4 pessoas (`LOTACAO`) e deixa cada uma no seu andar.
+- Depois de trocar imagens em `sprites/`, aumente `VERSAO_IMG` no `index.html` (senão o navegador mostra a imagem antiga do cache).
 - Ao abrir a página, todos já aparecem no lugar. Só quem **muda de lugar** depois faz o trajeto.
 
 ## O criador no painel (engrenagem ⚙)

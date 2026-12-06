@@ -255,7 +255,8 @@ const salaPorId=id=>CFG.salas.find(s=>s.id===id);
 
 /* ================= imagens ================= */
 const IMG={};
-function src(k){if(!k)return null;if(k.startsWith("img:"))return CFG.imagens[k.slice(4)]||null;return"sprites/"+k+".png"}
+const VERSAO_IMG="2026120618";
+function src(k){if(!k)return null;if(k.startsWith("img:"))return CFG.imagens[k.slice(4)]||null;return"sprites/"+k+".png?v="+VERSAO_IMG}
 function img(k){const u=src(k);if(!u)return null;let o=IMG[u];
   if(!o){o=IMG[u]={im:new Image(),ok:false,falhou:false,bb:null};o.im.onload=()=>{o.ok=true;try{o.bb=caixa(o.im)}catch(e){o.bb=null}};o.im.onerror=()=>{o.falhou=true};o.im.src=u}
   return o}
