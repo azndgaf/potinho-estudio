@@ -16,7 +16,7 @@ gancho sugerido: {gancho}
 formato: {formato} -> {formato_desc}
 
 REGRAS
-- 120 a 150 palavras faladas no total (50 a 58 segundos). Primeira cena = gancho de no máximo 12 palavras.
+- 120 a 150 palavras faladas no total (50 a 58 segundos). Primeira cena = gancho de no máximo 12 palavras (não escreva "Episódio de hoje": o narrador já fala isso antes, automaticamente).
 - 8 a 12 cenas. Cada cena tem 1 ou 2 frases e uma imagem própria.
 - A última cena é exatamente: "{cta}"
 - A penúltima cena fecha a história com uma reviravolta, ironia ou dado que surpreende.
@@ -37,6 +37,7 @@ Responda pela ferramenta, neste formato:
   "hashtags": ["#historia", "..."],
   "comentario": "pergunta curta para puxar comentários",
   "rotulo_pote": "{rotulo}",
+  "episodio": "nome do episódio que o narrador fala depois da vinheta (Episódio de hoje: ...), 3 a 7 palavras, como título de série, sem emoji e sem ponto final",
   "trilha": "descrição em inglês da trilha instrumental de fundo (clima, instrumentos), sem citar artistas",
   "voz": "como a narração deve soar, 1 frase",
   "cenas": [{{"fala": "...", "destaques": ["..."], "imagem": "...", "acervo": "...", "som": ""}}],

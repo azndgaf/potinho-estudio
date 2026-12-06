@@ -95,11 +95,27 @@ def _tempos_proporcionais(arq, cenas):
     return palavras, limites
 
 
+def nome_episodio(r):
+    """Nome do episódio que o narrador fala logo depois da vinheta ("Episódio de hoje: ...")."""
+    ep = (r.get("episodio") or "").strip()
+    if not ep:
+        ep = re.split(r",|:| — | - ", (r.get("tema") or "").strip())[0].strip()
+    return ep.rstrip(".! ")
+
+
 def narrar(c, vid):
     from . import davinci
     cid = c["id"]
     r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
-    cenas = r["cenas"]
+    # a fala começa anunciando o episódio; o resto do roteiro não muda
+    # (só quando o canal tem a vinheta padrão em assets/<canal>/intro.mp4)
+    ep = nome_episodio(r) if (comum.ASSETS / cid / "intro.mp4").exists() else ""
+    cenas = [dict(x) for x in r["cenas"]]
+    n_pref = 0
+    if ep:
+        pref = f"Episódio de hoje: {ep}."
+        cenas[0]["fala"] = pref + " " + cenas[0]["fala"].strip()
+        n_pref = len(pref.split())
     trab = comum.TRAB / cid / vid; trab.mkdir(parents=True, exist_ok=True)
     arq = trab / "narracao.mp3"
     # já gravada num turno anterior: reaproveita (não paga de novo), mas só se áudio e tempos forem o mesmo par
@@ -136,7 +152,8 @@ def narrar(c, vid):
     else:
         palavras, limites = _tempos_proporcionais(str(arq), cenas)
     dur = _duracao(str(arq))
-    t = {"voz": voz["name"], "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites}
+    t = {"voz": voz["name"], "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites,
+         "prefixo": n_pref, "episodio": ep}
     comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
     # guarda áudio + tempos juntos fora do repositório, pra um turno seguinte não pagar de novo
     davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")

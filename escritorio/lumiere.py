@@ -8,7 +8,8 @@ from .orfeu import sem_tags
 
 FPS, W, H = 30, 1080, 1920
 T = 0.70          # duração das transições
-D = 2.0           # abertura da marca antes da narração
+D = 2.0           # abertura antes da narração (3,0 quando o canal tem a vinheta do pote: assets/<canal>/intro.mp4)
+D_VINHETA = 3.0
 COMUM = comum.ASSETS / "comum"
 FONTE = str(COMUM / "Anton-Regular.ttf")
 
@@ -52,6 +53,12 @@ def abertura_marca(marca, dur, arq):
     run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-i", marca, "-vf", vf, "-frames:v", str(n), *enc(arq)])
 
 
+def vinheta(intro, dur, arq):
+    """A vinheta padrão do canal (o pote da marca se abrindo), cortada no tamanho da abertura."""
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-vf", f"fps={FPS},scale={W}:{H},setsar=1,format=yuv420p",
+         "-t", f"{dur:.3f}", *enc(arq)])
+
+
 def mergulho_pote(pote, dur, arq):
     """Empurra devagar e mergulha no potinho, com um brilho quente suave no fim (sem flash)."""
     n = int(round(dur * FPS)); k = int(n * 0.40)
@@ -91,21 +98,38 @@ def blocos(palavras):
     return out
 
 
-def ass_legendas(t, roteiro, estilo, fim_total, cta_ini, primeira_imagem):
+def ass_legendas(t, roteiro, estilo, fim_total, cta_ini, primeira_imagem, ep=""):
     fonte = ImageFont.truetype(FONTE, 112)
     cor = estilo["destaque"]
     destaques = [(d.upper(), ci) for ci, c in enumerate(roteiro["cenas"]) for d in c.get("destaques", [])]
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
            f"Style: Cap,Anton,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,{estilo.get('contorno', 7)},4,2,50,50,560,1\n"
-           "Style: Ep,Anton,120,&H0066D9FF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,6,0,1,6,4,8,50,50,230,1\n\n"
+           "Style: Ep,Anton,120,&H0066D9FF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,6,0,1,6,4,8,50,50,230,1\n"
+           "Style: Nome,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,7,4,8,90,90,390,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
 
     def ts(x):
         x = max(0, x); return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
-    ass += f"Dialogue: 1,{ts(0.85)},{ts(1.98)},Ep,,0,0,0,,{{\\fad(260,180)\\fscx90\\fscy90\\t(0,500,\\fscx100\\fscy100)}}EPISÓDIO DE HOJE:\n"
+    entra = r"{\fad(260,150)\fscx90\fscy90\t(0,450,\fscx100\fscy100)}"
+    pal = t["palavras"]; npf = t.get("prefixo", 0) or 0
+    nome = (t.get("episodio") or ep or "").upper().replace("{", "(").replace("}", ")")
+    if npf and len(pal) > npf:
+        # o narrador fala "Episódio de hoje: <nome>": o texto grande acompanha a voz, sem legenda comum por cima
+        a0, a1 = pal[0]["ini"] + D, pal[min(3, npf - 1)]["ini"] + D
+        sai = pal[npf]["ini"] + D
+        ass += f"Dialogue: 1,{ts(a0)},{ts(sai)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
+        if nome:
+            ass += f"Dialogue: 1,{ts(a1)},{ts(sai)},Nome,,0,0,0,,{entra}{nome}\n"
+        pal = pal[npf:]
+    elif "vinheta" in estilo:
+        ass += f"Dialogue: 1,{ts(D + 0.05)},{ts(D + 1.9)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
+        if nome:
+            ass += f"Dialogue: 1,{ts(D + 0.35)},{ts(D + 1.9)},Nome,,0,0,0,,{entra}{nome}\n"
+    else:
+        ass += f"Dialogue: 1,{ts(0.85)},{ts(1.98)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
     pop = r"{\fad(140,60)\fscx92\fscy92\t(0,220,\fscx100\fscy100)}"
-    bl = [b for b in blocos(t["palavras"]) if b[0]["ini"] + D < cta_ini - 0.05]
+    bl = [b for b in blocos(pal) if b[0]["ini"] + D < cta_ini - 0.05]
     for k, b in enumerate(bl):
         a = b[0]["ini"] + D
         fim = (bl[k + 1][0]["ini"] + D) if k + 1 < len(bl) else cta_ini
@@ -150,7 +174,11 @@ def pad_gratis(dur, arq, seed):
 
 # ---------------- montagem ----------------
 def montar(c, vid, imagens, sons, trilha_arq):
+    global D
     cid = c["id"]
+    intro = comum.ASSETS / cid / "intro.mp4"
+    som_intro = comum.ASSETS / cid / "intro.wav"
+    D = D_VINHETA if intro.exists() else 2.0
     pasta = comum.pasta(cid, vid)
     r = comum.ler_json(pasta / "roteiro.json"); t = comum.ler_json(pasta / "tempos.json")
     trab = comum.TRAB / cid / vid / "edicao"; trab.mkdir(parents=True, exist_ok=True)
@@ -158,7 +186,9 @@ def montar(c, vid, imagens, sons, trilha_arq):
     rng = np.random.default_rng(zlib.crc32(vid.encode()))
     from . import aprendizado
     i_estilo, _ = aprendizado.escolher(c, "estilo_legenda", list(range(len(c["estilos_legenda"]))))
-    estilo = c["estilos_legenda"][i_estilo]
+    estilo = dict(c["estilos_legenda"][i_estilo])
+    if intro.exists():
+        estilo["vinheta"] = True
     comum.anotar(cid, vid, estilo_legenda=i_estilo)
     fim = t["duracao"] + D + 1.6
     lim = [x + D for x in t["cenas"]]          # início de cada cena (tempo do vídeo)
@@ -171,10 +201,19 @@ def montar(c, vid, imagens, sons, trilha_arq):
     trans = ["fade", "fade", "fadeblack", "dissolve"]
     gancho = lim[1] - lim[0]
     fim_pote = lim[0] + min(2.6, gancho - 0.9)
+    npf = t.get("prefixo", 0) or 0
+    if npf and len(t["palavras"]) > npf:      # o potinho do episódio fica na tela enquanto o narrador fala o nome
+        fim_pote = max(fim_pote, t["palavras"][npf - 1]["fim"] + D + 0.45)
+        if fim_pote > lim[1] - 0.9:
+            fim_pote = lim[1]
     if fim_pote < lim[0] + 1.2:
         fim_pote = lim[1]
-    segs = [("s00_marca", lambda d, a: abertura_marca(str(comum.ASSETS / cid / "marca.jpg"), d, a), 0.0, D - 0.6, None, None),
-            ("s01_pote", lambda d, a: mergulho_pote(imagens["pote"], d, a), D - 0.6, fim_pote, "fadeblack", None)]
+    if intro.exists():
+        segs = [("s00_vinheta", lambda d, a: vinheta(intro, d, a), 0.0, D - 0.35, None, None),
+                ("s01_pote", lambda d, a: mergulho_pote(imagens["pote"], d, a), D - 0.35, fim_pote, "fade", None)]
+    else:
+        segs = [("s00_marca", lambda d, a: abertura_marca(str(comum.ASSETS / cid / "marca.jpg"), d, a), 0.0, D - 0.6, None, None),
+                ("s01_pote", lambda d, a: mergulho_pote(imagens["pote"], d, a), D - 0.6, fim_pote, "fadeblack", None)]
     if fim_pote < lim[1]:
         segs.append(("s02_c01", None, fim_pote, lim[1], "fade", imagens["c01"]))
     for i in range(1, n_cenas - 1):
@@ -218,7 +257,8 @@ def montar(c, vid, imagens, sons, trilha_arq):
 
     # legendas + CTA + áudio
     comum.painel("lumiere", "legendas, CTA e mixagem", cid, vid)
-    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, fim_pote), encoding="utf-8")
+    from .orfeu import nome_episodio
+    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, fim_pote, nome_episodio(r)), encoding="utf-8")
     cta_p = [p for p in t["palavras"] if p["cena"] == n_cenas - 1]
     alvo = ["coment", "curt", "inscrev", "sininho"]
     t_rows = []
@@ -241,9 +281,13 @@ def montar(c, vid, imagens, sons, trilha_arq):
     mix = [f"[nar]"]
     fc += (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(D*1000)}|{int(D*1000)},apad,asplit=2[nar][sc];"
            f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{fim:.3f},volume=0.30,"
-           f"afade=t=in:st=0:d=1.2,afade=t=out:st={fim-1.6:.2f}:d=1.6[mus0];"
+           f"afade=t=in:st={(D - 1.2) if intro.exists() else 0:.2f}:d=1.2,afade=t=out:st={fim-1.6:.2f}:d=1.6[mus0];"
            f"[mus0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[mus];")
     mix.append("[mus]")
+    if intro.exists() and som_intro.exists():       # som da vinheta (trava, tampa e brilho)
+        ins += ["-i", str(som_intro)]
+        fc += f"[{nxt}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.8,apad[vin];"
+        mix.append("[vin]"); nxt += 1
     for ci, arq in (sons or {}).items():
         ci = int(ci)
         if ci >= len(lim):
