@@ -4,6 +4,8 @@ recorta o boneco, reduz para o grid de pixel real e grava painel_site/sprites/<n
 uso: python ferramentas/sprites_gemini.py <link> <nomes> [altura] [--testar]
   nomes: "iris:2,minerva:3" = nome do arquivo : número da imagem gerada na conversa
          "davinci_anda:13:4" = folha de animação com 4 quadros lado a lado (vira uma faixa 512x128)
+         "davinci:11:folha" = folha completa 4x6 -> davinci_frente, _costas, _parado, _trabalho (6 quadros cada);
+                              "davinci:11:folha:2" espelha a fileira 2 (se ela vier virada para o outro lado)
   altura: altura do boneco em pixels (padrão 110); "L300" = largura fixa de 300 px (salas com o mesmo piso)
 """
 import sys
@@ -163,6 +165,84 @@ def quadros(img, n, altura=107, cores=32):
     return Image.fromarray(faixa, "RGBA"), [c.shape[::-1] for _, c in partes]
 
 
+def _faixas(ocupado, n, minimo=6):
+    """Trechos [i0, i1) com conteúdo, separados por vãos vazios; junta ou corta até sobrar n."""
+    tr, i = [], 0
+    while i < len(ocupado):
+        if ocupado[i]:
+            i0 = i
+            while i < len(ocupado) and ocupado[i]:
+                i += 1
+            tr.append([i0, i])
+        i += 1
+    tr = [t for t in tr if t[1] - t[0] > minimo]
+    while len(tr) > n:                 # pedaço solto (pincel, sombra): junta ao vizinho mais perto
+        k = min(range(len(tr) - 1), key=lambda j: tr[j + 1][0] - tr[j][1])
+        tr[k] = [tr[k][0], tr[k + 1][1]]; del tr[k + 1]
+    return tr
+
+
+FILEIRAS = ["frente", "costas", "parado", "trabalho"]
+
+
+def _espelhar_faixa(im):
+    """Espelha cada quadro 128x128 da faixa no lugar (a ordem dos quadros não muda)."""
+    novo = Image.new("RGBA", im.size)
+    for i in range(im.width // Q):
+        novo.paste(im.crop((i * Q, 0, (i + 1) * Q, Q)).transpose(Image.FLIP_LEFT_RIGHT), (i * Q, 0))
+    return novo
+
+
+def _sem_grade(a):
+    """Linhas de grade claras (o Gemini às vezes desenha mesmo pedindo que não) viram cor de fundo,
+    senão elas fecham cada célula e o preenchimento do fundo não entra."""
+    a = a.copy(); h, w, _ = a.shape
+    claro = (a.min(-1) > 170) & (a.max(-1).astype(int) - a.min(-1) < 40)
+    borda = np.concatenate([a[2], a[-3], a[:, 2], a[:, -3]]).astype(np.int32)
+    k = (borda[:, 0] >> 3 << 10) | (borda[:, 1] >> 3 << 5) | (borda[:, 2] >> 3)
+    v, c = np.unique(k, return_counts=True)
+    bg = np.median(borda[k == v[c.argmax()]], axis=0).astype(np.uint8)
+    for y in np.where(claro.mean(1) > .5)[0]:
+        a[max(0, y - 1):y + 2] = bg
+    for x in np.where(claro.mean(0) > .5)[0]:
+        a[:, max(0, x - 1):x + 2] = bg
+    return a
+
+
+def folha(img, linhas=4, colunas=6, altura=106, cores=40):
+    """Folha completa (linhas x colunas): cada fileira vira uma faixa de quadros 128x128.
+    Mesma escala e mesma paleta para a folha inteira, pés alinhados na mesma linha.
+    Devolve {nome_da_fileira: Image} na ordem de FILEIRAS."""
+    a = _sem_grade(np.asarray(img.convert("RGB")))
+    fundo = mascara_fundo(a)
+    linhas_tr = _faixas((~fundo).sum(1) > 2, linhas)
+    if len(linhas_tr) != linhas:
+        sys.exit(f"esperava {linhas} fileiras, achei {len(linhas_tr)}")
+    celulas = []
+    for y0, y1 in linhas_tr:
+        tr = _faixas((~fundo[y0:y1]).sum(0) > 0, colunas)
+        if len(tr) != colunas:
+            sys.exit(f"fileira em y={y0}: esperava {colunas} quadros, achei {len(tr)}")
+        celulas.append([(y0, y1, x0, x1) for x0, x1 in tr])
+    # escala pela altura das fileiras de andar/parado (o trabalho pode levantar o braço)
+    def alt(c):
+        y0, y1, x0, x1 = c; ys = np.where((~fundo[y0:y1, x0:x1]).any(1))[0]; return ys.max() - ys.min() + 1
+    base = [alt(c) for fila in celulas[:3] for c in fila]
+    esc = altura / float(np.median(base))
+    partes = [[_reduzir(a[y0:y1, x0:x1], fundo[y0:y1, x0:x1], esc) for y0, y1, x0, x1 in fila] for fila in celulas]
+    _paleta([p for fila in partes for p in fila], cores)
+    saida = {}
+    for nome, fila in zip(FILEIRAS, partes):
+        faixa = np.zeros((Q, Q * len(fila), 4), np.uint8)
+        for i, (o, c) in enumerate(fila):
+            th, tw = c.shape
+            if tw > Q - 2 or th > Q - 2:
+                sys.exit(f"{nome} quadro {i + 1} grande demais ({tw}x{th})")
+            faixa[:, i * Q:(i + 1) * Q] = _no_quadro(o, c)
+        saida[nome] = Image.fromarray(faixa, "RGBA")
+    return saida
+
+
 def main():
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     link, nomes = args[0], [n.strip() for n in args[1].split(",") if n.strip()]
@@ -177,6 +257,18 @@ def main():
         partes = par.split(":"); nome, n = partes[0], int(partes[1])
         if not 1 <= n <= len(geradas):
             sys.exit(f"{nome}: imagem {n} não existe na conversa")
+        if len(partes) > 2 and partes[2] == "folha":
+            # "davinci:11:folha[:12]" = folha completa 4x6; o 4º campo diz quais fileiras espelhar
+            # (padrão: fileira 1 de frente indo para a esquerda, fileira 2 de costas indo para a esquerda)
+            fol = folha(geradas[n - 1]["img"], altura=altura)
+            espelhar = partes[3] if len(partes) > 3 else ""
+            for i, (fil, im) in enumerate(fol.items()):
+                if str(i + 1) in espelhar:
+                    im = _espelhar_faixa(im)
+                print(f"  {nome}_{fil}: {im.width // Q} quadros")
+                if "--testar" not in sys.argv:
+                    im.save(SAIDA / f"{nome}_{fil}.png", optimize=True)
+            continue
         if len(partes) > 2:            # "davinci_anda:13:4" = folha com 4 quadros
             spr, tam = quadros(geradas[n - 1]["img"], int(partes[2]), altura)
             print(f"  {nome}: imagem {n} -> {len(tam)} quadros {tam}")

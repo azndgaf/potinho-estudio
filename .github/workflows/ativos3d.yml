@@ -1,0 +1,42 @@
+name: Pacotes 3D grátis (CC0)
+
+# Baixa pacotes de modelos 3D com licença CC0 (domínio público) para ativos3d/.
+# Os arquivos brutos ficam fora do site; só os modelos usados vão para painel_site/3d/.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Baixar pacotes
+        run: |
+          set -u
+          mkdir -p ativos3d && cd ativos3d
+          pegar_kenney() {   # $1 = nome no site do Kenney
+            url=$(curl -fsSL "https://kenney.nl/assets/$1" | grep -oE 'https://kenney\.nl/media/pages/assets/[^"]+\.zip' | head -1)
+            [ -n "$url" ] || { echo "sem link: $1"; return 0; }
+            curl -fsSL "$url" -o "$1.zip" && rm -rf "kenney_$1" && unzip -q -o "$1.zip" -d "kenney_$1" && rm "$1.zip" && echo "ok $1"
+          }
+          for p in furniture-kit food-kit nature-kit holiday-kit survival-kit mini-dungeon modular-dungeon-kit city-kit-commercial; do pegar_kenney "$p"; done
+          # cópia antiga do Furniture Kit no OpenGameArt, caso o site mude o link
+          [ -d kenney_furniture-kit ] || { curl -fsSL "https://opengameart.org/sites/default/files/kenney_furniturePack.zip" -o f.zip && unzip -q -o f.zip -d kenney_furniture-kit && rm f.zip; }
+          # deixa só os formatos que usamos (glb/gltf + texturas + licença)
+          find . -type f ! \( -iname '*.glb' -o -iname '*.gltf' -o -iname '*.bin' -o -iname '*.png' -o -iname 'license*' -o -iname '*.txt' \) -delete
+          find . -type d -empty -delete
+          du -sh * || true
+      - name: Gravar
+        run: |
+          git config user.name "Da Vinci"
+          git config user.email "davinci@users.noreply.github.com"
+          git add ativos3d
+          git diff --cached --quiet && { echo "nada novo"; exit 0; }
+          git commit -qm "ativos3d: pacotes CC0 do Kenney"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
