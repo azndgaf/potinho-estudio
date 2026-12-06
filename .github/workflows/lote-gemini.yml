@@ -1,0 +1,43 @@
+name: Lote do Gemini
+
+# Busca as imagens de uma conversa compartilhada do Gemini e guarda no lote do vídeo (branch lote/<id>).
+# Não roda a equipe, não produz vídeo e não usa crédito nenhum.
+on:
+  workflow_dispatch:
+    inputs:
+      link:
+        description: "link público da conversa (share.gemini.google/...)"
+        required: true
+      video:
+        description: "id do vídeo"
+        required: true
+      nomes:
+        description: "nomes das últimas imagens, em ordem (ex.: pote  ou  c01,c02,c03)"
+        required: true
+      testar:
+        description: "só testar (não grava)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lote-${{ inputs.video }}
+  cancel-in-progress: false
+
+jobs:
+  lote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt playwright && python -m playwright install --with-deps chromium > /dev/null
+      - name: Buscar e guardar
+        run: python ferramentas/lote_gemini.py "${{ inputs.link }}" "${{ inputs.video }}" "${{ inputs.nomes }}" ${{ inputs.testar && '--testar' || '' }}
