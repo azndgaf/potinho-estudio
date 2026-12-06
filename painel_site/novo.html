@@ -76,6 +76,8 @@ a{color:var(--teal)}
 .cfg .nota{color:var(--soft);font-size:12.5px;margin:0}
 .cfg .ordem2{display:flex;gap:6px}
 .cfg .ordem2 button{background:#263349;border:0;color:var(--ink);border-radius:7px;padding:4px 9px;cursor:pointer}
+.vazioEsc{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--soft);font-size:15px;border:2px dashed var(--line);border-radius:14px}
+.vazioEsc b{color:var(--ink);font:700 18px "Sora",sans-serif}
 .veu{position:fixed;inset:0;background:#0007;z-index:40;display:none}
 .veu.on{display:block}
 </style>
@@ -212,7 +214,7 @@ const PADRAO={
   lumiere:{nome:"Lumière",cargo:"edição",cor:"#ef476f",sprite:"lumiere",sala:"edicao"},
   argos:{nome:"Argos",cargo:"qualidade",cor:"#06d6a0",sprite:"argos",sala:"qualidade"},
   hermes:{nome:"Hermes",cargo:"publicação",cor:"#ffd166",sprite:"hermes",sala:"publicacao"},
-  victor:{nome:"Victor",cargo:"chefe",cor:"#ffb547",sprite:"victor",sala:"gerencia"}},
+  victor:{nome:"Victor",cargo:"chefe",cor:"#ffb547",sprite:"victor",sala:"gerencia",visitante:true}},
  salas:[
   {id:"recepcao",nome:"RECEPÇÃO · COMUNIDADE",cor:"#f15bb5",cenario:"sala_recepcao",tipo:"recepcao",spot:[.5,.8]},
   {id:"gerencia",nome:"GERÊNCIA",cor:"#7aa2c8",cenario:"sala_gerencia",tipo:"gerencia",spot:[.5,.8]},
@@ -237,12 +239,12 @@ function carregar(){
   let c=clone(PADRAO);
   try{const s=JSON.parse(localStorage.getItem(CHAVE)||"null");
     if(s&&s.versao===1){for(const k of ["titulo","subtitulo","nomes","velocidade","efeitos","luzDoDia","fx","imagens"])if(k in s)c[k]=s[k];
-      for(const a in s.agentes||{})c.agentes[a]={...(c.agentes[a]||{}),...s.agentes[a]};
-      if(Array.isArray(s.salas)&&s.salas.length){const base=Object.fromEntries(c.salas.map(x=>[x.id,x]));c.salas=s.salas.map(x=>({...(base[x.id]||{}),...x}))}}
+      if(s.agentes&&typeof s.agentes==="object")c.agentes=s.agentes; // o que foi salvo vale inteiro (inclui quem foi apagado ou criado)
+      if(Array.isArray(s.salas)){const base=Object.fromEntries(c.salas.map(x=>[x.id,x]));c.salas=s.salas.map(x=>({...(base[x.id]||{}),...x}))}}
   }catch(e){}
   return c}
 function salvar(){try{localStorage.setItem(CHAVE,JSON.stringify(CFG))}catch(e){alert("Não consegui salvar neste navegador (espaço cheio?). Tente imagens menores.")}}
-const ORDEM=["minerva","iris","herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","hermes"];
+const equipe=()=>Object.keys(CFG.agentes).filter(a=>!CFG.agentes[a].visitante);
 const nomeDe=a=>(CFG.agentes[a]&&CFG.agentes[a].nome)||(D&&D.agentes[a]&&D.agentes[a].nome)||a;
 const corDe=a=>(CFG.agentes[a]&&CFG.agentes[a].cor)||"#9aa7ba";
 const salaPorId=id=>CFG.salas.find(s=>s.id===id);
@@ -296,7 +298,7 @@ function horaBRT(t){return+new Date(t).toLocaleString("en-US",{hour:"numeric",ho
 function minBRT(t){return+new Date(t).toLocaleString("en-US",{minute:"numeric",timeZone:TZ})}
 function acordado(t){const h=horaBRT(t);return h>=6&&h<22}
 function recado(){const m=D&&(D.conversa||[])[0];if(!m)return null;return{m,idade:Date.now()-new Date(m.quando)}}
-function quemNaReuniao(){const r=recado();if(r&&r.m.para==="equipe"&&r.idade<18e4&&CFG.agentes[r.m.de]&&r.m.de!=="victor")return r.m.de;return null}
+function quemNaReuniao(){const r=recado();if(r&&r.m.para==="equipe"&&r.idade<18e4&&CFG.agentes[r.m.de]&&!CFG.agentes[r.m.de].visitante&&CFG.salas.some(s=>s.tipo==="reuniao"))return r.m.de;return null}
 function poseDe(a,S,t){
   const g=(D&&D.agentes[a])||{};
   if(S.modo==="turno"&&g.nivel&&g.nivel!=="folga"&&g.quando&&t-new Date(g.quando)<4*6e4)return"trabalha";
@@ -306,8 +308,8 @@ function poseDe(a,S,t){
 /* quem vai pra copa: só de dia e sem turno; no máximo 5 (quem conversou lá por último primeiro) */
 const COPA_MAX=5;
 function genteNaCopa(S,t){
-  if(!(S.modo==="espera"||S.modo==="folga")||!acordado(t))return[];
-  const pode=ORDEM.filter(a=>!(a==="hermes"&&S.modo==="espera"));
+  if(!(S.modo==="espera"||S.modo==="folga")||!acordado(t)||!CFG.salas.some(s=>s.tipo==="copa"))return[];
+  const pode=equipe().filter(a=>!(a==="hermes"&&S.modo==="espera"));
   const falou=[];for(const m of (D&&D.conversa)||[]){if(m.lugar==="copa"){for(const q of [m.de,m.para])if(pode.includes(q)&&!falou.includes(q))falou.push(q)}if(falou.length>=COPA_MAX)break}
   const h=horaBRT(t),resto=pode.filter(a=>!falou.includes(a));const k=h%Math.max(1,resto.length);
   return[...falou,...resto.slice(k),...resto.slice(0,k)].slice(0,COPA_MAX)}
@@ -317,13 +319,14 @@ function victorPresente(){const m=((D&&D.conversa)||[]).find(m=>m.de==="victor")
 const AG={}; // estado de animação de cada boneco
 function lugares(){
   const t=Date.now(),S=estadoCena(),gc=genteNaCopa(S,t),reu=quemNaReuniao();const L={};
-  for(const a of ORDEM){const g=CFG.agentes[a];if(!g)continue;
+  const copa=CFG.salas.find(s=>s.tipo==="copa"),reun=CFG.salas.find(s=>s.tipo==="reuniao");
+  for(const a of equipe()){const g=CFG.agentes[a];
     let sala=g.sala,pose=poseDe(a,S,t);
-    if(reu===a){sala="reuniao";pose="espera"}
-    else if(gc.includes(a)){sala="copa";pose="espera"}
+    if(reu===a&&reun){sala=reun.id;pose="espera"}
+    else if(gc.includes(a)&&copa){sala=copa.id;pose="espera"}
     if(!salaPorId(sala))continue;
     L[a]={sala,pose}}
-  if(victorPresente()&&CFG.agentes.victor&&salaPorId(CFG.agentes.victor.sala))L.victor={sala:CFG.agentes.victor.sala,pose:"espera"};
+  for(const a in CFG.agentes){const g=CFG.agentes[a];if(g.visitante&&a==="victor"&&victorPresente()&&salaPorId(g.sala))L[a]={sala:g.sala,pose:"espera"}}
   return{L,S,gc,reu}}
 const OFF_COPA=[[-.25,-.03],[0,-.08],[.25,-.03],[-.13,.07],[.13,.07]];
 function destinoBase(a,info,lista){
@@ -337,7 +340,8 @@ function destinoBase(a,info,lista){
 const SALAS_EL={};
 let LUG={L:{},S:{modo:"folga"},gc:[],reu:null};
 function montar(){
-  const box=$("escritorio");box.innerHTML="";
+  const box=$("escritorio");box.innerHTML="";for(const k in SALAS_EL)delete SALAS_EL[k];
+  if(!CFG.salas.length){box.innerHTML=`<div class="vazioEsc"><b>Escritório vazio.</b><br>Abra a engrenagem ⚙ e adicione a primeira sala. Depois coloque personagens nela.</div>`;return}
   for(const s of CFG.salas){
     const el=document.createElement("div");el.className="sala";el.style.setProperty("--c",s.cor);
     const cv=document.createElement("canvas");cv.width=260;cv.height=250;el.appendChild(cv);
@@ -411,11 +415,12 @@ function atualizaAnim(dt,t){
     if(!st||st.sala!==info.sala){ // chegou numa sala: entra pela frente andando até o lugar
       st=AG[a]={sala:info.sala,x:bx+(rnd(a.length)>.5?.28:-.28),y:Math.min(.95,by+.08),alvo:[bx,by],andando:true,dir:1,fase:rnd(a.charCodeAt(0))*9000,prox:t+4000+rnd(a.length*3)*6000,pose:info.pose}}
     st.pose=info.pose;st.base=[bx,by];
-    if(!st.andando&&st.pose==="espera"&&t>st.prox&&info.sala!=="reuniao"){ // passeia um pouco pela sala
-      const r=info.sala==="copa"?.05:.12;st.alvo=[bx+(rnd(t)*2-1)*r,by+(rnd(t+1)*2-1)*r*.35];st.andando=true}
+    const tipo=(salaPorId(info.sala)||{}).tipo;
+    if(!st.andando&&st.pose==="espera"&&t>st.prox&&tipo!=="reuniao"){ // passeia um pouco pela sala
+      const r=tipo==="copa"?.05:.12;st.alvo=[bx+(rnd(t)*2-1)*r,by+(rnd(t+1)*2-1)*r*.35];st.andando=true}
     if(!st.andando&&(st.pose==="trabalha"||st.pose==="dorme")&&Math.hypot(st.x-bx,st.y-by)>.01){st.alvo=[bx,by];st.andando=true}
     if(st.andando&&st.alvo){const dx=st.alvo[0]-st.x,dy=st.alvo[1]-st.y,d=Math.hypot(dx,dy*1.6);const v=.07*CFG.velocidade*dt/1000;
-      if(d<=v){st.x=st.alvo[0];st.y=st.alvo[1];st.andando=false;st.prox=t+5000+rnd(t)*9000;if(st.pose!=="espera"||info.sala==="copa")st.dir=info.sala==="copa"?(st.x>bx?-1:1):-1}
+      if(d<=v){st.x=st.alvo[0];st.y=st.alvo[1];st.andando=false;st.prox=t+5000+rnd(t)*9000;if(st.pose!=="espera"||tipo==="copa")st.dir=tipo==="copa"?(st.x>bx?-1:1):-1}
       else{st.x+=dx/d*v;st.y+=dy/d*v;if(Math.abs(dx)>.002)st.dir=dx>0?1:-1}}}
   for(const a in AG)if(!LUG.L[a])delete AG[a];
 }
@@ -451,9 +456,9 @@ function etiquetas(){
     if(E.tags._h!==html){E.tags.innerHTML=html;E.tags._h=html;
       const b=E.tags.querySelector(".balao");if(b&&b.offsetTop-b.offsetHeight<4)b.style.top=(b.offsetHeight+4)+"px"}
     // status no rodapé
-    let st="";const dono=Object.keys(CFG.agentes).filter(a=>CFG.agentes[a].sala===s.id&&a!=="victor");
+    let st="";const dono=equipe().filter(a=>CFG.agentes[a].sala===s.id);
     if(aqui.length){const p=aqui.map(a=>AG[a].pose);st=aqui.length===1?`${nomeDe(aqui[0])} · ${p[0]==="trabalha"?"trabalhando":p[0]==="dorme"?"dormindo":"por aqui"}`:`${aqui.length} pessoas · ${p.includes("trabalha")?"trabalhando":"conversando"}`}
-    else if(dono.length){const a=dono[0];st=LUG.L[a]?`${nomeDe(a)} está ${LUG.L[a].sala==="copa"?"na copa":LUG.L[a].sala==="reuniao"?"na reunião":"fora"}`:"vazia"}
+    else if(dono.length){const a=dono[0];const tp=LUG.L[a]&&(salaPorId(LUG.L[a].sala)||{}).tipo;st=LUG.L[a]?`${nomeDe(a)} está ${tp==="copa"?"na copa":tp==="reuniao"?"na reunião":"fora"}`:"vazia"}
     else st="vazia";
     if(E.status.textContent!==st)E.status.textContent=st;
     // informação real no canto
@@ -497,7 +502,7 @@ function render(){
   const pubs=[...(c.agendados||[]).map(v=>({...v,ag:1})),...(c.publicados||[])];
   lista("publicados",pubs,"Nada publicado ainda.",v=>{const u=/^[\w-]{6,20}$/.test(v.youtube||"")?`https://youtube.com/shorts/${v.youtube}`:null;
     return`<li><span class="tema">${esc(v.pote||"vídeo")}</span><span class="lt">${u&&!v.ag?`<a href="${u}">${esc(v.titulo)}</a>`:esc(v.titulo)}</span><span class="est${v.ag?" esp":" no"}">${v.ag?"agendado":"no ar"}</span><span class="sub">${v.ag?"vai ao ar":"saiu"} ${DIA(v.quando)} às ${BRT(v.quando)}${v.views!=null?` · ${v.views} visualizações`:""}</span></li>`});
-  $("agentes").innerHTML=ORDEM.filter(a=>CFG.agentes[a]).map(a=>{const g=D.agentes[a]||{};const ult=(D.eventos||[]).find(e=>e.agente===a);
+  $("agentes").innerHTML=equipe().map(a=>{const g=D.agentes[a]||{};const ult=(D.eventos||[]).find(e=>e.agente===a);
     return`<div class="ag" style="--c:${corDe(a)}"><canvas width="44" height="60" data-a="${a}"></canvas><div class="n">${esc(nomeDe(a))}</div><div class="p">${esc(CFG.agentes[a].cargo||g.papel||"")}</div><div class="u">${ult?`${esc(ult.acao)} <small>${atras(ult.quando)}</small>`:"<small>ainda sem tarefas</small>"}</div></div>`}).join("");
   for(const k of document.querySelectorAll(".ag canvas"))avatar(k,k.dataset.a);
   $("diario").innerHTML=(D.eventos||[]).slice(0,18).map(e=>`<li class="${e.nivel==="alerta"?"alerta":""}"><span class="h">${DIA(e.quando)} ${BRT(e.quando)}</span><span class="q">${esc(nomeDe(e.agente))}</span><span class="a">${esc(e.acao)}</span></li>`).join("");
@@ -527,6 +532,14 @@ function tick(){
 
 /* ================= engrenagem: personalizar ================= */
 let ABA="agentes";
+const TIPOS=[["setor","sala de trabalho"],["recepcao","recepção (mostra a fila)"],["gerencia","gerência (mostra o veredito)"],["publicacao","publicação (mostra o próximo horário)"],["servidores","servidores (mostra o turno)"],["copa","copa (quem está à toa vai pra cá)"],["reuniao","reunião (avisos para a equipe)"]];
+const CORES=["#e07a5f","#9b5de5","#2a9d8f","#f4a261","#3a86ff","#ef476f","#06d6a0","#ffd166","#f15bb5","#7aa2c8","#4fd1c5"];
+const novoId=p=>p+Date.now().toString(36)+Math.floor(Math.random()*99);
+function novaSala(){const usados=new Set(CFG.salas.map(s=>s.cenario));const cen=(PADRAO.salas.find(s=>!usados.has(s.cenario))||PADRAO.salas[7]).cenario;
+  const s={id:novoId("s"),nome:"NOVA SALA",cor:CORES[CFG.salas.length%CORES.length],cenario:cen,tipo:"setor",spot:[.5,.8]};CFG.salas.push(s);return s}
+function novoAgente(){const usados=new Set(Object.values(CFG.agentes).map(g=>g.sprite));const base=Object.keys(PADRAO.agentes);
+  const sp=base.find(b=>!usados.has(b))||base[0];const id=novoId("a");
+  CFG.agentes[id]={nome:"Novo agente",cargo:"",cor:CORES[Object.keys(CFG.agentes).length%CORES.length],sprite:sp,sala:(CFG.salas[0]||{}).id||""};return id}
 function abrirCfg(){$("cfg").classList.add("aberto");$("veu").classList.add("on");desenhaCfg()}
 function fecharCfg(){$("cfg").classList.remove("aberto");$("veu").classList.remove("on")}
 function mudou(reconstruir){salvar();if(reconstruir){montar();for(const a in AG)delete AG[a]}render();if(!D){LUG=lugares()}}
@@ -543,22 +556,26 @@ function desenhaCfg(){
   for(const b of document.querySelectorAll(".abas button"))b.classList.toggle("on",b.dataset.aba===ABA);
   const C=$("cfgCorpo");let h="";
   if(ABA==="agentes"){
-    h+=`<p class="nota">Mude nome, cargo, cor, boneco e sala de cada agente. Fica salvo neste navegador.</p>`;
-    for(const a of [...ORDEM,"victor"]){const g=CFG.agentes[a];if(!g)continue;
+    h+=`<p class="nota">Mude nome, cargo, cor, boneco e sala de cada agente. Fica salvo neste navegador.</p><div class="bts"><button class="bt pri" id="novoAg">+ Novo personagem</button></div>`;
+    if(!CFG.salas.length)h+=`<p class="nota">Crie uma sala primeiro (aba Salas) para ter onde colocar os personagens.</p>`;
+    for(const a of Object.keys(CFG.agentes)){const g=CFG.agentes[a];
       h+=`<details style="--c:${g.cor}"><summary><canvas width="28" height="38" data-a="${a}"></canvas>${esc(g.nome)}<small>${esc(g.cargo||"")}</small></summary><div class="campos" data-ag="${a}">
         <div class="linha"><label>Nome<input type="text" data-k="nome" value="${esc(g.nome)}" maxlength="24"></label><label>Cargo<input type="text" data-k="cargo" value="${esc(g.cargo||"")}" maxlength="30"></label></div>
-        <div class="linha"><label>Cor<input type="color" data-k="cor" value="${esc(g.cor)}"></label><label>Sala<select data-k="sala">${CFG.salas.map(s=>`<option value="${s.id}"${s.id===g.sala?" selected":""}>${esc(s.nome)}</option>`).join("")}</select></label></div>
+        <div class="linha"><label>Cor<input type="color" data-k="cor" value="${esc(g.cor)}"></label><label>Sala<select data-k="sala">${CFG.salas.length?"":`<option value="">(nenhuma sala)</option>`}${CFG.salas.map(s=>`<option value="${s.id}"${s.id===g.sala?" selected":""}>${esc(s.nome)}</option>`).join("")}</select></label></div>
         <label>Boneco<select data-k="sprite">${opcoesSprites(g.sprite)}</select></label>
         <label>Enviar outro boneco (imagem com fundo de uma cor só)<input type="file" accept="image/*" data-envia="boneco"></label>
+        ${g.visitante?`<p class="nota">Visitante: aparece só quando manda um comando pelo painel.</p>`:""}
+        <div class="bts"><button class="bt" data-apaga-ag="${a}">Apagar personagem</button></div>
       </div></details>`}}
   else if(ABA==="salas"){
-    h+=`<p class="nota">Renomeie as plaquinhas, troque cores e cenários, mude a ordem e ajuste onde o boneco fica.</p>`;
+    h+=`<p class="nota">Renomeie as plaquinhas, troque cores e cenários, mude a ordem e ajuste onde o boneco fica.</p><div class="bts"><button class="bt pri" id="novaSala">+ Nova sala</button></div>`;
     CFG.salas.forEach((s,i)=>{h+=`<details style="--c:${s.cor}"><summary>${esc(s.nome)}<small>${i+1}º</small></summary><div class="campos" data-sala="${s.id}">
       <label>Plaquinha<input type="text" data-k="nome" value="${esc(s.nome)}" maxlength="34"></label>
       <div class="linha"><label>Cor<input type="color" data-k="cor" value="${esc(s.cor)}"></label><label>Cenário<select data-k="cenario">${opcoesCenarios(s.cenario)}</select></label></div>
       <div class="linha"><label>Lugar do boneco (lado)<input type="range" min="0.15" max="0.85" step="0.01" data-k="sx" value="${s.spot[0]}"></label><label>Lugar do boneco (fundo/frente)<input type="range" min="0.55" max="0.95" step="0.01" data-k="sy" value="${s.spot[1]}"></label></div>
       <label>Enviar outro cenário (imagem isométrica, fundo de uma cor só)<input type="file" accept="image/*" data-envia="cenario"></label>
-      <div class="ordem2"><button data-mover="-1">↑ subir</button><button data-mover="1">↓ descer</button></div>
+      <label>Tipo<select data-k="tipo">${TIPOS.map(([v,n])=>`<option value="${v}"${v===s.tipo?" selected":""}>${n}</option>`).join("")}</select></label>
+      <div class="ordem2"><button data-mover="-1">↑ subir</button><button data-mover="1">↓ descer</button><button data-apaga-sala="${s.id}" style="margin-left:auto">Apagar sala</button></div>
     </div></details>`})}
   else{
     h+=`<div class="campos" style="padding:0">
@@ -568,7 +585,7 @@ function desenhaCfg(){
       <label class="chk"><input type="checkbox" id="cFx"${CFG.efeitos?" checked":""}> Efeitos nas salas (telas, luzes, vapor, poeira)</label>
       <label class="chk"><input type="checkbox" id="cDia"${CFG.luzDoDia?" checked":""}> Luz muda com o horário (dia, fim de tarde, noite)</label>
       <label>Velocidade das animações<input type="range" id="cVel" min="0.5" max="2" step="0.1" value="${CFG.velocidade}"></label>
-      <div class="bts"><button class="bt pri" id="cExp">Exportar configuração</button><label class="bt" style="display:inline-grid">Importar<input type="file" id="cImp" accept="application/json" hidden></label><button class="bt" id="cReset">Voltar ao padrão</button></div>
+      <div class="bts"><button class="bt pri" id="cExp">Exportar configuração</button><button class="bt" id="cZero">Começar do zero</button><label class="bt" style="display:inline-grid">Importar<input type="file" id="cImp" accept="application/json" hidden></label><button class="bt" id="cReset">Voltar ao padrão</button></div>
       <p class="nota">Tudo fica salvo neste navegador. Para levar para outro aparelho, exporte aqui e importe lá.</p></div>`}
   C.innerHTML=h;
   for(const k of C.querySelectorAll("summary canvas"))avatar(k,k.dataset.a);
@@ -624,8 +641,14 @@ function ligarCfg(){
   C.addEventListener("change",e=>{const el=e.target;
     if(el.dataset.envia){const camp=el.closest(".campos");enviar(el,el.dataset.envia,camp.dataset.ag||camp.dataset.sala);return}
     if(el.id==="cImp"){const f=el.files[0];if(!f)return;f.text().then(t=>{const s=JSON.parse(t);if(s.versao!==1)throw new Error("arquivo de outra versão");localStorage.setItem(CHAVE,t);CFG=carregar();mudou(true);desenhaCfg()}).catch(er=>alert("Não consegui importar: "+er.message));return}
-    if(el.dataset.k==="sala"||el.dataset.k==="sprite"||el.dataset.k==="cenario"){mudou(false);desenhaCfg()}});
+    if(el.dataset.k==="sala"||el.dataset.k==="sprite"||el.dataset.k==="cenario"||el.dataset.k==="tipo"){mudou(false);desenhaCfg()}});
   C.addEventListener("click",e=>{const el=e.target;
+    if(el.id==="novaSala"){const s=novaSala();mudou(true);desenhaCfg();const d=C.querySelector(`[data-sala="${s.id}"]`);if(d){d.parentElement.open=true;d.parentElement.scrollIntoView({block:"center"})}return}
+    if(el.id==="novoAg"){const id=novoAgente();mudou(false);desenhaCfg();const d=C.querySelector(`[data-ag="${id}"]`);if(d){d.parentElement.open=true;d.parentElement.scrollIntoView({block:"center"})}return}
+    if(el.dataset.apagaSala){const s=salaPorId(el.dataset.apagaSala);if(!s||!confirm(`Apagar a sala "${s.nome}"? Quem trabalha nela vai para outra sala.`))return;
+      CFG.salas=CFG.salas.filter(x=>x.id!==s.id);for(const a in CFG.agentes)if(CFG.agentes[a].sala===s.id)CFG.agentes[a].sala=(CFG.salas[0]||{}).id||"";mudou(true);desenhaCfg();return}
+    if(el.dataset.apagaAg){const g=CFG.agentes[el.dataset.apagaAg];if(!g||!confirm(`Apagar "${g.nome}" do escritório?`))return;delete CFG.agentes[el.dataset.apagaAg];delete AG[el.dataset.apagaAg];mudou(false);desenhaCfg();return}
+    if(el.id==="cZero"){if(!confirm("Começar do zero? O escritório fica vazio (sem salas e sem personagens) e você monta do jeito que quiser."))return;CFG.salas=[];CFG.agentes={};mudou(true);desenhaCfg();return}
     if(el.dataset.mover){e.preventDefault();const id=el.closest(".campos").dataset.sala;const i=CFG.salas.findIndex(s=>s.id===id);const j=i+(+el.dataset.mover);if(j<0||j>=CFG.salas.length)return;const t=CFG.salas[i];CFG.salas[i]=CFG.salas[j];CFG.salas[j]=t;mudou(true);desenhaCfg();return}
     if(el.id==="cExp"){const b=new Blob([JSON.stringify(CFG,null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="escritorio-config.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
     if(el.id==="cReset"){if(confirm("Voltar tudo ao padrão? As personalizações deste navegador serão apagadas.")){localStorage.removeItem(CHAVE);CFG=carregar();mudou(true);desenhaCfg()}}});
