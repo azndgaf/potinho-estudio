@@ -4,60 +4,227 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T05:53:16+00:00",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:10+00:00",
+   "nivel": "folga"
+  },
+  "minerva": {
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:10+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:08+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/zfXHRv9pQZM vai ao ar 06/12 06:09 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:08+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 06/12 às 06:09. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:10:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (64.2s) ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:10:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:08:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:05:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 60.6s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "compondo uma trilha nova pra biblioteca",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "criando efeito novo: wind canyon rope creak",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (60.6s)",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "a narração guardada não bate com os tempos; gravo de novo pra não sair dessincronizado",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e o pote do tema na abertura. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T07:03:11+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "erro: Argos barrou: duração 67.1s fora do limite de Shorts",
@@ -537,35 +704,91 @@
    "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
    "quando": "2026-12-06T01:59:52+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "herodoto",
-   "acao": "pauta escolhida: Guerra Anglo-Zanzibari, o conflito mais curto da história",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T01:59:52+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "herodoto",
-   "acao": "8 temas novos na lista",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T01:59:52+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "herodoto",
-   "acao": "pesquisando temas novos",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T01:59:45+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T05:53:16+00:00",
+ "atualizado": "2026-12-06T07:11:08+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “Um dia na vida de um chasqui, o mensageiro do Império Inca” pra 06/12 às 06:09. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:09+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:08+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 06/12 às 06:09. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:03+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:11:03+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 64.2s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:10:39+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 60.6s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:44+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (61s), 3 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:43+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e o pote do tema na abertura. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com o pote na abertura. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:13+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Um dia na vida de um chasqui, o mensageiro do Império Inca”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T07:03:11+00:00"
+  },
   {
    "de": "argos",
    "para": "equipe",
