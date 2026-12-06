@@ -1,5 +1,5 @@
 """Hermes · publicação. Sobe o Short no YouTube, marca como conteúdo feito com IA e deixa o comentário."""
-import base64, hashlib, json, os
+import base64, hashlib, json, os, re
 from datetime import datetime, timezone, timedelta
 from cryptography.fernet import Fernet
 from google.oauth2.credentials import Credentials
@@ -21,13 +21,43 @@ def youtube(c):
     return build("youtube", "v3", credentials=cred, cache_discovery=False)
 
 
+EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+
+
+def _tem_emoji(t):
+    return bool(EMOJI.search(t or ""))
+
+
 def descricao(c, r, imagens_info):
-    partes = [r.get("descricao", "").strip(), "", " ".join(r.get("hashtags", [])[:5]), "", c.get("descricao_padrao", "").strip()]
+    """Descrição de canal profissional: gancho, resumo, chamada para ação, fontes e hashtags."""
+    titulo = (r.get("titulo_youtube") or "").replace("#shorts", "").strip()
+    resumo = (r.get("descricao") or "").strip()
+    pergunta = (r.get("comentario") or "").strip()
+    partes = [f"🏺 {titulo}" if titulo else "", "", resumo]
+    if pergunta:
+        partes += ["", f"💬 {pergunta} Conta pra gente nos comentários!"]
+    partes += ["", c.get("descricao_padrao", "").strip()]
     if r.get("fontes"):
-        partes += ["", "Fontes:"] + [f"• {u}" for u in r["fontes"][:4]]
+        partes += ["", "📚 Fontes consultadas:"] + [f"▸ {u}" for u in r["fontes"][:5]]
     if imagens_info and imagens_info.get("creditos"):
-        partes += ["", "Imagens de acervo (domínio público):"] + [f"• {x}" for x in imagens_info["creditos"][:8]]
-    return "\n".join(partes)[:4900]
+        partes += ["", "🖼️ Imagens de acervo (domínio público):"] + [f"▸ {x}" for x in imagens_info["creditos"][:8]]
+    tags = r.get("hashtags", [])[:5]
+    if tags:
+        partes += ["", " ".join(tags + (["#shorts"] if "#shorts" not in tags else []))]
+    return "\n".join(x for x in partes if x is not None).strip()[:4900]
+
+
+def comentario_profissional(c, r):
+    """Primeiro comentário do canal: pergunta que puxa conversa + chamada para curtir, inscrever e ativar o sininho."""
+    base = (r.get("comentario") or "").strip()
+    if not base:
+        return ""
+    if _tem_emoji(base) and len(base) > 120:
+        return base   # já veio pronto do roteiro
+    return (f"🏺 {base} 🤔\n\n"
+            "👇 Responde aqui embaixo, a gente lê todos os comentários!\n"
+            "👍 Se curtiu esse potinho, deixa o like.\n"
+            "🔔 Se inscreve e ativa o sininho: tem história nova todo dia.")
 
 
 def publicar(c, vid, arquivo, publicar_em=None):
@@ -55,13 +85,13 @@ def publicar(c, vid, arquivo, publicar_em=None):
     if publicar_em:
         hora = publicar_em.astimezone(BRT).strftime("%d/%m %H:%M")
         comum.painel("hermes", f"agendado: youtu.be/{yid} vai ao ar {hora} (Brasília)", cid, vid)
-        pendente = bool(r.get("comentario")) and not comentar(yt, c, vid, yid, r["comentario"], silencioso=True)
+        pendente = bool(r.get("comentario")) and not comentar(yt, c, vid, yid, comentario_profissional(c, r), silencioso=True)
         comum.mudar_estado(cid, vid, "agendado", youtube_id=yid, publicar_em=publicar_em.isoformat(timespec="seconds"),
                            comentario_pendente=pendente)
         return yid, "agendado"
     comum.painel("hermes", f"no ar: youtu.be/{yid} ({status})", cid, vid)
     if r.get("comentario"):
-        comentar(yt, c, vid, yid, r["comentario"])
+        comentar(yt, c, vid, yid, comentario_profissional(c, r))
     trancado = c.get("privacidade", "public") == "public" and status == "private"
     comum.mudar_estado(cid, vid, "publicado", youtube_id=yid, privacidade=status, publicado_em=comum.agora(),
                        aguardando_auditoria=trancado)
@@ -97,7 +127,7 @@ def conferir_agendados(c):
         yt = yt or youtube(c)
         if e.get("comentario_pendente"):
             r = comum.ler_json(comum.pasta(cid, e["id"]) / "roteiro.json")
-            ok = comentar(yt, c, e["id"], e["youtube_id"], r.get("comentario", ""))
+            ok = comentar(yt, c, e["id"], e["youtube_id"], comentario_profissional(c, r))
             if not ok and e.get("tentativas_comentario", 0) < 3:
                 comum.mudar_estado(cid, e["id"], "agendado", tentativas_comentario=e.get("tentativas_comentario", 0) + 1)
                 continue
@@ -111,7 +141,7 @@ def conferir_agendados(c):
                            comentario_pendente=False)
         comum.painel("hermes", f"foi ao ar: youtu.be/{e['youtube_id']}", cid, e["id"])
         comum.conversa("hermes", "equipe", f"“{(e.get('titulo') or '').replace(' #shorts', '')}” foi ao ar no horário marcado"
-                       + (" e o comentário está fixado." if not e.get("comentario_pendente") else "."), cid, e["id"])
+                       + (" e o comentário do canal já está lá (fixar só dá pelo Studio)." if not e.get("comentario_pendente") else "."), cid, e["id"])
     return futuro
 
 
