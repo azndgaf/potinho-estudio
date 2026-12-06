@@ -40,7 +40,7 @@ def conferir_video(c, vid, arq, duracao_alvo):
     dur = float(s.get("format", {}).get("duration", 0))
     tipos = {x["codec_type"] for x in s.get("streams", [])}
     v = next((x for x in s.get("streams", []) if x["codec_type"] == "video"), {})
-    if not (15 <= dur <= 90):   # Shorts aceitam até 3 min; 90s mantém a retenção alta
+    if not (15 <= dur <= 120):   # ideal ~1 min; pode passar um pouco (Shorts aceitam até 3 min)
         prob.append(f"duração {dur:.1f}s fora do limite de Shorts")
     if abs(dur - duracao_alvo) > 1.5:
         prob.append(f"duração {dur:.1f}s diferente do esperado {duracao_alvo:.1f}s")

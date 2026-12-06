@@ -75,8 +75,8 @@ def narracao(c, vid):
         d = _dur(arq)
         if abs(d - t.get("duracao", 0)) > 0.08:
             prob.append(f"o áudio tem {d:.2f}s e os tempos dizem {t.get('duracao', 0):.2f}s (legenda sairia fora de sincronia)")
-        if not (12 <= d <= 85):
-            prob.append(f"a narração tem {d:.1f}s (o vídeo precisa ficar entre 15 e 90s)")
+        if not (12 <= d <= 115):
+            prob.append(f"a narração tem {d:.1f}s (o vídeo precisa ficar entre 15s e 2 min)")
     lim = t.get("cenas") or []
     if any(b < a for a, b in zip(lim, lim[1:])):
         prob.append("os tempos das cenas estão fora de ordem")
@@ -95,8 +95,8 @@ def video(c, vid, arq, dur):
         prob.append("o arquivo final está faltando ou pequeno demais")
     else:
         d = _dur(p)
-        if not (15 <= d <= 90):
-            prob.append(f"o vídeo tem {d:.1f}s (limite 15 a 90s)")
+        if not (15 <= d <= 120):
+            prob.append(f"o vídeo tem {d:.1f}s (limite 15s a 2 min)")
     if prob:
         _barra("lumiere", prob, cid, vid)
 
