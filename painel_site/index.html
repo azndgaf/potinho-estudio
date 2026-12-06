@@ -37,7 +37,11 @@ a{color:var(--teal)}
 .andares{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
 .andares button{background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:5px 11px;font:700 12px "Manrope",sans-serif;cursor:pointer}
 .andares button:hover{color:var(--ink);border-color:var(--acc)}
-.rolaPredio{overflow:auto;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:#0a0e15;overscroll-behavior:contain}
+.camera{position:absolute;right:12px;top:12px;z-index:5;display:flex;gap:6px}
+.camera button{width:34px;height:34px;border-radius:10px;border:1px solid #2a3650;background:#0b1019d9;color:#e6ecf5;font:700 18px/1 "Manrope",sans-serif;cursor:pointer}
+.camera button:hover{border-color:var(--acc)}
+.rolaPredio.arrastando{cursor:grabbing}
+.rolaPredio{overflow:auto;max-height:88vh;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:#0a0e15;overscroll-behavior:contain}
 .predio{position:relative;width:100%;min-width:760px;margin:0 auto;container-type:inline-size}
 .predio canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .placa2{position:absolute;font:700 clamp(7px,1.02cqw,12px)/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:5px solid var(--c,#2b3442);border-radius:4px;padding:4px 7px 3px;white-space:nowrap;box-shadow:0 2px 0 #000a;pointer-events:none;z-index:1}
@@ -49,7 +53,7 @@ a{color:var(--teal)}
 .letreiro b{font:700 clamp(9px,2.3cqw,22px)/1 "Sora",sans-serif;letter-spacing:.3em;color:#f6dc97;text-shadow:0 0 8px #f6dc9766}
 .nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(7px,1.05cqw,12px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
 .nome.on{color:#9ff0dc}
-.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(30cqw,260px);background:#fffdf8;color:#1a2230;font:600 clamp(9px,1.3cqw,13px)/1.32 "Manrope",system-ui,sans-serif;padding:6px 9px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
+.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(21cqw,230px);background:#fffdf8;color:#1a2230;font:600 clamp(8px,1.05cqw,12px)/1.3 "Manrope",system-ui,sans-serif;padding:5px 8px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
 .balao b{font:700 clamp(8px,1.2cqw,12px) "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
 @media(max-width:640px){.balao{max-width:46cqw}}
 .balao::after{content:"";position:absolute;left:var(--px,50%);bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fffdf8;transform:translateX(-50%)}
@@ -221,19 +225,20 @@ const PADRAO={
   hermes:{nome:"Hermes",cargo:"publicação",cor:"#ffd166",sprite:"hermes",sala:"publicacao"},
   victor:{nome:"Victor",cargo:"chefe",cor:"#ffb547",sprite:"victor",sala:"gerencia",visitante:true}},
  salas:[
-  {id:"recepcao",nome:"RECEPÇÃO · COMUNIDADE",cor:"#f15bb5",cenario:"sala_recepcao",tipo:"recepcao",spot:[.5,.8]},
-  {id:"gerencia",nome:"GERÊNCIA",cor:"#7aa2c8",cenario:"sala_gerencia",tipo:"gerencia",spot:[.5,.8]},
-  {id:"reuniao",nome:"SALA DE REUNIÃO",cor:"#7aa2c8",cenario:"sala_reuniao",tipo:"reuniao",spot:[.5,.82]},
-  {id:"copa",nome:"COPA",cor:"#8a9aa8",cenario:"sala_copa",tipo:"copa",spot:[.52,.74]},
-  {id:"pautas",nome:"PAUTAS",cor:"#e07a5f",cenario:"sala_pautas",tipo:"setor",spot:[.5,.8]},
-  {id:"roteiro",nome:"ROTEIRO",cor:"#9b5de5",cenario:"sala_roteiro",tipo:"setor",spot:[.5,.8]},
-  {id:"checagem",nome:"CHECAGEM DE FATOS",cor:"#2a9d8f",cenario:"sala_checagem",tipo:"setor",spot:[.5,.8]},
-  {id:"imagens",nome:"IMAGENS",cor:"#f4a261",cenario:"sala_imagens",tipo:"setor",spot:[.52,.8]},
-  {id:"voz",nome:"VOZ E SOM",cor:"#3a86ff",cenario:"sala_voz",tipo:"setor",spot:[.5,.8]},
-  {id:"edicao",nome:"EDIÇÃO",cor:"#ef476f",cenario:"sala_edicao",tipo:"setor",spot:[.5,.8]},
-  {id:"qualidade",nome:"QUALIDADE",cor:"#06d6a0",cenario:"sala_qualidade",tipo:"setor",spot:[.5,.8]},
-  {id:"publicacao",nome:"PUBLICAÇÃO",cor:"#ffd166",cenario:"sala_publicacao",tipo:"publicacao",spot:[.5,.8]},
-  {id:"servidores",nome:"SERVIDORES",cor:"#4fd1c5",cenario:"sala_servidores",tipo:"servidores",spot:[.5,.8]}],
+  {id:"recepcao",nome:"RECEPÇÃO · COMUNIDADE",cor:"#f15bb5",cenario:"sala_recepcao",tipo:"recepcao",spot:[.5,.8],pos:[3,1]},
+  {id:"gerencia",nome:"GERÊNCIA",cor:"#7aa2c8",cenario:"sala_gerencia",tipo:"gerencia",spot:[.5,.8],pos:[1,1]},
+  {id:"reuniao",nome:"SALA DE REUNIÃO",cor:"#7aa2c8",cenario:"sala_reuniao",tipo:"reuniao",spot:[.5,.82],pos:[1,2]},
+  {id:"copa",nome:"COPA",cor:"#8a9aa8",cenario:"sala_copa",tipo:"copa",spot:[.52,.74],pos:[2,1]},
+  {id:"pautas",nome:"PAUTAS",cor:"#e07a5f",cenario:"sala_pautas",tipo:"setor",spot:[.5,.8],pos:[0,0]},
+  {id:"roteiro",nome:"ROTEIRO",cor:"#9b5de5",cenario:"sala_roteiro",tipo:"setor",spot:[.5,.8],pos:[0,1]},
+  {id:"checagem",nome:"CHECAGEM DE FATOS",cor:"#2a9d8f",cenario:"sala_checagem",tipo:"setor",spot:[.5,.8],pos:[0,2]},
+  {id:"imagens",nome:"IMAGENS",cor:"#f4a261",cenario:"sala_imagens",tipo:"setor",spot:[.52,.8],pos:[0,3]},
+  {id:"voz",nome:"VOZ E SOM",cor:"#3a86ff",cenario:"sala_voz",tipo:"setor",spot:[.5,.8],pos:[1,3]},
+  {id:"edicao",nome:"EDIÇÃO",cor:"#ef476f",cenario:"sala_edicao",tipo:"setor",spot:[.5,.8],pos:[2,3]},
+  {id:"qualidade",nome:"QUALIDADE",cor:"#06d6a0",cenario:"sala_qualidade",tipo:"setor",spot:[.5,.8],pos:[3,3]},
+  {id:"publicacao",nome:"PUBLICAÇÃO",cor:"#ffd166",cenario:"sala_publicacao",tipo:"publicacao",spot:[.5,.8],pos:[3,2]},
+  {id:"servidores",nome:"SERVIDORES",cor:"#4fd1c5",cenario:"sala_servidores",tipo:"servidores",spot:[.5,.8],pos:[2,0]}],
+ decor:[{id:"lounge",img:"decor_lounge",pos:[1,0]},{id:"cafe",img:"decor_cafe",pos:[2,2]},{id:"jardim",img:"decor_jardim",pos:[3,0]}],
  fx:{},          // efeitos por cenário: {sala_x:[{t:"tela",x,y,w,h},...]} (frações da imagem)
  imagens:{}      // imagens enviadas aqui (dataURL), usadas como "img:<chave>"
 };
@@ -243,7 +248,7 @@ let CFG=carregar();
 function carregar(){
   let c=clone(PADRAO);
   try{const s=JSON.parse(localStorage.getItem(CHAVE)||"null");
-    if(s&&s.versao===1){for(const k of ["titulo","subtitulo","nomes","velocidade","efeitos","luzDoDia","fx","imagens"])if(k in s)c[k]=s[k];
+    if(s&&s.versao===1){for(const k of ["titulo","subtitulo","nomes","velocidade","efeitos","luzDoDia","fx","imagens","decor"])if(k in s)c[k]=s[k];
       if(s.agentes&&typeof s.agentes==="object")c.agentes=s.agentes; // o que foi salvo vale inteiro (inclui quem foi apagado ou criado)
       if(Array.isArray(s.salas)){const base=Object.fromEntries(c.salas.map(x=>[x.id,x]));c.salas=s.salas.map(x=>({...(base[x.id]||{}),...x}))}}
   }catch(e){}
@@ -256,7 +261,7 @@ const salaPorId=id=>CFG.salas.find(s=>s.id===id);
 
 /* ================= imagens ================= */
 const IMG={};
-const VERSAO_IMG="2026120619";
+const VERSAO_IMG="2026120620";
 function src(k){if(!k)return null;if(k.startsWith("img:"))return CFG.imagens[k.slice(4)]||null;return"sprites/"+k+".png?v="+VERSAO_IMG}
 function img(k){const u=src(k);if(!u)return null;let o=IMG[u];
   if(!o){o=IMG[u]={im:new Image(),ok:false,falhou:false,bb:null};o.im.onload=()=>{o.ok=true;try{o.bb=caixa(o.im)}catch(e){o.bb=null}};o.im.onerror=()=>{o.falhou=true};o.im.src=u}
@@ -324,7 +329,7 @@ function victorPresente(){const m=((D&&D.conversa)||[]).find(m=>m.de==="victor")
 /* ================= onde cada um está ================= */
 const AG={}; // estado de animação de cada boneco
 /* ================= o escritório térreo: piso isométrico contínuo, cada sala na sua casa do grid ================= */
-const G={CW:540,CH:270,PAREDE:130,LAJE:18,MARG:30};     // casa do grid (losango 2:1), altura das paredes externas
+const G={CW:620,CH:310,PAREDE:140,LAJE:18,MARG:30};     // casa do grid (losango 2:1), altura das paredes externas
 const OFF_COPA=[[-.26,.03],[0,.03],[.26,.03],[-.13,.11],[.13,.11]];
 let PR={W:1200,H:900,cols:4,rows:4,O:{x:0,y:0},salas:{}};
 let LUG={L:{},S:{modo:"folga"},gc:[],reu:null};
@@ -338,13 +343,21 @@ function vertices(o){
   return o.vt}
 function tam(k){const o=img(k);return o&&o.ok?{w:o.im.naturalWidth,h:o.im.naturalHeight,vt:vertices(o)}:{w:300,h:250,vt:{l:[0,.73],r:[1,.73]}}}
 const no=(i,j)=>({x:PR.O.x+(j-i)*G.CW/2,y:PR.O.y+(j+i)*G.CH/2});   // canto do grid (i = linha, j = coluna)
+function casas(){ // casa (linha, coluna) de cada sala e enfeite: a posição salva, ou a primeira casa livre
+  const usado=new Set(),pos={};const dec=(CFG.decor||[]);
+  const marca=(k,p)=>{pos[k]=p;usado.add(p[0]+","+p[1])};
+  for(const s of CFG.salas)if(Array.isArray(s.pos)&&!usado.has(s.pos[0]+","+s.pos[1]))marca(s.id,s.pos);
+  for(const d of dec)if(Array.isArray(d.pos)&&!usado.has(d.pos[0]+","+d.pos[1]))marca("_"+d.id,d.pos);
+  const lado=Math.max(2,Math.ceil(Math.sqrt(CFG.salas.length+dec.length)));
+  for(const s of CFG.salas)if(!pos[s.id]){for(let k=0;;k++){const p=[Math.floor(k/lado),k%lado];if(!usado.has(p[0]+","+p[1])){marca(s.id,p);break}}}
+  return pos}
 function geometria(){
-  const n=CFG.salas.length;const cols=Math.max(2,Math.min(4,Math.ceil(Math.sqrt(Math.max(1,n)))));const rows=Math.max(1,Math.ceil(n/cols));
+  const P=casas();let rows=1,cols=2;for(const k in P){rows=Math.max(rows,P[k][0]+1);cols=Math.max(cols,P[k][1]+1)}
   const W=(rows+cols)*G.CW/2+2*G.MARG,H=(rows+cols)*G.CH/2+G.PAREDE+170+G.LAJE+G.MARG;
-  PR={W:Math.round(W),H:Math.round(H),cols,rows,O:{x:G.MARG+rows*G.CW/2,y:G.PAREDE+150},salas:{}};
-  CFG.salas.forEach((s,k)=>{const r=Math.floor(k/cols),c=k%cols;const t=tam(s.cenario);
-    const centro=no(r+.5,c+.5);     // centro da casa
-    PR.salas[s.id]={s,r,c,w:t.w,h:t.h,vt:t.vt,x:Math.round(centro.x-t.w/2),y:Math.round(centro.y-t.vt.l[1]*t.h),frente:no(r+1,c+1),prof:r+c}});
+  PR={W:Math.round(W),H:Math.round(H),cols,rows,O:{x:G.MARG+rows*G.CW/2,y:G.PAREDE+150},salas:{},decor:{}};
+  const poe=(k,cen,p)=>{const t=tam(cen);const centro=no(p[0]+.5,p[1]+.5);return{r:p[0],c:p[1],w:t.w,h:t.h,vt:t.vt,x:Math.round(centro.x-t.w/2),y:Math.round(centro.y-t.vt.l[1]*t.h),frente:no(p[0]+1,p[1]+1)}};
+  for(const s of CFG.salas)PR.salas[s.id]={s,...poe(s.id,s.cenario,P[s.id])};
+  for(const d of (CFG.decor||[]))if(P["_"+d.id])PR.decor[d.id]={d,...poe(d.id,d.img,P["_"+d.id])};
   if(CV&&(CV.width!==PR.W||CV.height!==PR.H)){CV.width=PR.W;CV.height=PR.H;$("predioBox").style.aspectRatio=`${PR.W}/${PR.H}`;placas()}
 }
 const caixaSala=id=>PR.salas[id]||null;
@@ -474,7 +487,7 @@ const ocupa={};
 function casaDe(x,y){const u=(y-PR.O.y)/(G.CH/2),v=(x-PR.O.x)/(G.CW/2);return{i:(u-v)/2,j:(u+v)/2}}
 function profundidade(st){
   const{i,j}=casaDe(st.x,st.y);const r=Math.floor(i),c=Math.floor(j),fi=i-r,fj=j-c;
-  const id=Object.keys(PR.salas).find(k=>PR.salas[k].r===r&&PR.salas[k].c===c);
+  const id=Object.keys(PR.salas).find(k=>PR.salas[k].r===r&&PR.salas[k].c===c)||Object.keys(PR.decor||{}).find(k=>PR.decor[k].r===r&&PR.decor[k].c===c);
   if(id&&fi>.04&&fi<.96&&fj>.04&&fj<.96)return r+c+1+.001+(i+j)/1e4;
   return i+j}
 function desenhaPredio(t){
@@ -486,10 +499,12 @@ function desenhaPredio(t){
   // ordem de pintura: do fundo para a frente. Salas pela casa; bonecos pelo pé (quem está dentro de uma sala vem logo depois dela)
   const itens=[];
   for(const id in PR.salas){const b=PR.salas[id];itens.push({z:b.r+b.c+1,tipo:"sala",id})}
+  for(const id in PR.decor){const b=PR.decor[id];itens.push({z:b.r+b.c+1,tipo:"decor",id})}
   for(const a in AG)itens.push({z:profundidade(AG[a]),tipo:"bon",a});
   itens.sort((p,q)=>p.z-q.z||(p.tipo==="sala"?-1:1));
   const porSala={};for(const a in AG){const st=AG[a];if(st.local&&!st.passo)(porSala[st.local]=porSala[st.local]||[]).push(a)}
   for(const it of itens){
+    if(it.tipo==="decor"){const b=PR.decor[it.id];const o=img(b.d.img);if(o&&o.ok)g.drawImage(o.im,b.x,b.y);continue}
     if(it.tipo==="sala"){const b=PR.salas[it.id];const o=img(b.s.cenario);const aqui=porSala[it.id]||[];const trab=aqui.some(a=>AG[a].pose==="trabalha");
       g.save();g.translate(b.x,b.y);if(o&&o.ok)g.drawImage(o.im,0,0);else fundoProvisorio(g,b.w,b.h,b.s.cor||"#888");
       efeitos(g,b.w,b.h,b.s,t,aqui.length>0,trab);g.restore()}
@@ -503,10 +518,26 @@ function desenhaPredio(t){
 function montar(){
   const box=$("escritorio");box.innerHTML="";
   if(!CFG.salas.length){box.innerHTML=`<div class="vazioEsc"><b>Escritório vazio.</b><br>Abra a engrenagem ⚙ e adicione a primeira sala. Depois coloque personagens nela.</div>`;CV=null;return}
-  box.innerHTML=`<div class="rolaPredio" id="rolaPredio"><div class="predio" id="predioBox"><canvas id="cvPredio"></canvas><div id="sobre2"></div><div id="nomes2"></div></div></div>`;
+  box.innerHTML=`<div class="camera"><button data-z="-1" title="Afastar">−</button><button data-z="0" title="Ver tudo">⤢</button><button data-z="1" title="Aproximar">+</button></div><div class="rolaPredio" id="rolaPredio"><div class="predio" id="predioBox"><canvas id="cvPredio"></canvas><div id="sobre2"></div><div id="nomes2"></div></div></div>`;
+  ligarCamera();
   CV=$("cvPredio");CX=CV.getContext("2d");geometria();CV.width=PR.W;CV.height=PR.H;$("predioBox").style.aspectRatio=`${PR.W}/${PR.H}`;PISO=null;
   for(const a in AG)delete AG[a];
   placas()}
+/* câmera: zoom pelos botões (ou Ctrl + roda do mouse) e arrastar para passear */
+let ZOOM=1;
+function aplicarZoom(z,cx,cy){const r=$("rolaPredio"),b=$("predioBox");if(!r||!b)return;
+  const antes=b.offsetWidth;const fx=(r.scrollLeft+(cx??r.clientWidth/2))/Math.max(1,antes),fy=(r.scrollTop+(cy??r.clientHeight/2))/Math.max(1,b.offsetHeight);
+  ZOOM=Math.min(3,Math.max(1,z));b.style.width=(ZOOM*100)+"%";
+  r.scrollLeft=fx*b.offsetWidth-(cx??r.clientWidth/2);r.scrollTop=fy*b.offsetHeight-(cy??r.clientHeight/2)}
+function ligarCamera(){
+  const r=$("rolaPredio");
+  for(const bt of document.querySelectorAll(".camera button"))bt.addEventListener("click",()=>{const z=+bt.dataset.z;aplicarZoom(z===0?1:ZOOM*(z>0?1.4:1/1.4))});
+  r.addEventListener("wheel",e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const k=r.getBoundingClientRect();aplicarZoom(ZOOM*(e.deltaY<0?1.12:1/1.12),e.clientX-k.left,e.clientY-k.top)},{passive:false});
+  let arr=null;
+  r.addEventListener("pointerdown",e=>{if(ZOOM<=1.01||e.pointerType==="touch")return;arr={x:e.clientX,y:e.clientY,l:r.scrollLeft,t:r.scrollTop};r.setPointerCapture(e.pointerId);r.classList.add("arrastando")});
+  r.addEventListener("pointermove",e=>{if(!arr)return;r.scrollLeft=arr.l-(e.clientX-arr.x);r.scrollTop=arr.t-(e.clientY-arr.y)});
+  const solta=()=>{arr=null;r.classList.remove("arrastando")};r.addEventListener("pointerup",solta);r.addEventListener("pointercancel",solta);
+  r.addEventListener("dblclick",e=>{const k=r.getBoundingClientRect();aplicarZoom(ZOOM>1.5?1:2.2,e.clientX-k.left,e.clientY-k.top)})}
 const P2=(x,y)=>`left:${(x/PR.W*100).toFixed(2)}%;top:${(y/PR.H*100).toFixed(2)}%`;
 function placas(){if(!CV)return;let h="";
   for(const id in PR.salas){const b=PR.salas[id],s=b.s;const px=b.x+b.w/2,py=b.y+b.h+6;
@@ -677,6 +708,7 @@ function desenhaCfg(){
       <div class="linha"><label>Cor<input type="color" data-k="cor" value="${esc(s.cor)}"></label><label>Cenário<select data-k="cenario">${opcoesCenarios(s.cenario)}</select></label></div>
       <div class="linha"><label>Lugar do boneco (lado)<input type="range" min="0.15" max="0.85" step="0.01" data-k="sx" value="${s.spot[0]}"></label><label>Lugar do boneco (fundo/frente)<input type="range" min="0.55" max="0.95" step="0.01" data-k="sy" value="${s.spot[1]}"></label></div>
       <label>Enviar outro cenário (imagem isométrica, fundo de uma cor só)<input type="file" accept="image/*" data-envia="cenario"></label>
+      <div class="linha"><label>Linha no escritório (0 = fundo)<input type="number" min="0" max="7" data-k="lin" value="${(s.pos||[0,0])[0]}"></label><label>Coluna<input type="number" min="0" max="7" data-k="col" value="${(s.pos||[0,0])[1]}"></label></div>
       <label>Tipo<select data-k="tipo">${TIPOS.map(([v,n])=>`<option value="${v}"${v===s.tipo?" selected":""}>${n}</option>`).join("")}</select></label>
       <div class="ordem2"><button data-mover="-1">↑ subir</button><button data-mover="1">↓ descer</button><button data-apaga-sala="${s.id}" style="margin-left:auto">Apagar sala</button></div>
     </div></details>`})}
@@ -735,7 +767,11 @@ function ligarCfg(){
       if(k==="nome"||k==="cor"){const sm=camp.parentElement.querySelector("summary");if(k==="cor")camp.parentElement.style.setProperty("--c",el.value)}
       mudou(false)}
     else if(camp.dataset.sala){const s=salaPorId(camp.dataset.sala);const k=el.dataset.k;if(!k)return;
-      if(k==="sx")s.spot=[+el.value,s.spot[1]];else if(k==="sy")s.spot=[s.spot[0],+el.value];else s[k]=el.value;
+      if(k==="sx")s.spot=[+el.value,s.spot[1]];else if(k==="sy")s.spot=[s.spot[0],+el.value];
+      else if(k==="lin"||k==="col"){const p=s.pos||[0,0];s.pos=k==="lin"?[Math.max(0,+el.value||0),p[1]]:[p[0],Math.max(0,+el.value||0)];
+        const outra=CFG.salas.find(x=>x!==s&&x.pos&&x.pos[0]===s.pos[0]&&x.pos[1]===s.pos[1]);if(outra)outra.pos=null;   // quem estava lá vai pra uma casa livre
+        CFG.decor=(CFG.decor||[]).filter(d=>!(d.pos[0]===s.pos[0]&&d.pos[1]===s.pos[1]));for(const a in AG)delete AG[a];placas()}
+      else s[k]=el.value;
       if(k==="nome"||k==="cor"){placas();camp.parentElement.style.setProperty("--c",s.cor)}
       if(k==="sx"||k==="sy"){for(const a in AG)if(AG[a].local===s.id&&!AG[a].passo)AG[a].alvoLivre=null}
       mudou(false)}
@@ -764,7 +800,7 @@ $("formCmd").addEventListener("submit",ev=>{ev.preventDefault();enviarCmd($("cmd
 for(const b of document.querySelectorAll(".atalhos button"))b.addEventListener("click",()=>enviarCmd(b.dataset.c));
 $("titulo").textContent=CFG.titulo;
 montar();ligarCfg();LUG=lugares();buscar();
-for(const k of ["hall_fechado","hall_aberto","sala_portaria","predio_telhado","predio_rua"])img(k);
+for(const k of ["decor_lounge","decor_cafe","decor_jardim"])img(k);
 for(const a in CFG.agentes){img(CFG.agentes[a].sprite);img(CFG.agentes[a].sprite+"_anda");img(CFG.agentes[a].sprite+"_trab")}
 if(matchMedia("(prefers-reduced-motion:reduce)").matches)CFG.velocidade=Math.min(CFG.velocidade,.6);
 window.__esc={AG,profundidade,get PR(){return PR}};   // só para testes

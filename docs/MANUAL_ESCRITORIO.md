@@ -86,6 +86,9 @@ As plaquinhas desenhadas pelo Gemini saem com letras embaralhadas. Por isso, o n
 - As salas ficam num **grid isométrico** de casas (`G.CW`×`G.CH`, losango 2:1), sobre um piso de lajotas contínuo, com paredes externas ao fundo e laje na frente.
   - A ordem das salas (engrenagem → Salas) preenche o grid linha a linha.
   - O número de colunas é calculado sozinho, entre 2 e 4.
+- **Tamanho padrão das salas:** todas com **300 px de largura de piso**. Converta com `altura=L300`, que reduz direto da imagem original do Gemini, sem esticar pixel.
+- **Planta:** cada sala tem `pos:[linha, coluna]`, onde linha 0 é o fundo. As casas vazias recebem enfeites (`decor`), como lounge, café e jardim, convertidos com `L230`. Na engrenagem dá pra mudar a linha e a coluna de cada sala.
+- **Câmera:** botões − ⤢ +, Ctrl + roda do mouse, duplo clique pra aproximar e arrastar pra passear.
 - Cada sala é centralizada na sua casa pelo **centro do piso**, que fica na altura dos cantos laterais. Esses cantos são calculados da própria imagem (`vertices()`).
 - **Corredores:** são as linhas entre as casas. Para ir de uma sala a outra, o boneco sai pela frente da sala, anda pelas linhas do grid (`rota()`) e entra pela frente da outra.
 - **Profundidade:** salas e bonecos são pintados do fundo pra frente. Quem passa atrás de uma sala fica escondido pelas paredes dela.
