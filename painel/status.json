@@ -29,11 +29,11 @@
    "nivel": "folga"
   },
   "argos": {
-   "acao": "descansando",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 10.",
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:10+00:00",
-   "nivel": "folga"
+   "quando": "2026-12-06T08:45:38+00:00",
+   "nivel": "alerta"
   },
   "orfeu": {
    "acao": "descansando",
@@ -65,6 +65,22 @@
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 10.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T08:45:38+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 5.",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T08:44:38+00:00",
+   "nivel": "alerta"
+  },
   {
    "agente": "minerva",
    "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
@@ -688,27 +704,27 @@
    "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
    "quando": "2026-12-06T02:01:29+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "sherazade",
-   "acao": "erro: roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjm",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T01:59:52+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "sherazade",
-   "acao": "escrevendo: Guerra Anglo-Zanzibari, o conflito mais curto da história",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T01:59:52+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T07:11:08+00:00",
+ "atualizado": "2026-12-06T08:45:38+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 10. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T08:45:40+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 5. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-06T08:44:41+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",

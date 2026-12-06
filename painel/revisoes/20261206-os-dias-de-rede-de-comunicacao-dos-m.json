@@ -1,0 +1,34 @@
+{
+ "duracao": 67.13,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.2,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.46,
+ "duracao_das_cenas": [
+  3.3,
+  4.5,
+  4.3,
+  4.4,
+  8.0,
+  4.7,
+  5.2,
+  5.4,
+  6.0,
+  9.1,
+  5.8
+ ],
+ "gancho_segundos": 3.3,
+ "gancho_texto": "Você corre sem parar, com uma mensagem na cabeça.",
+ "titulo": "Um dia na vida de um chasqui, o mensageiro do Império Inca #shorts",
+ "formato": "um_dia_na_vida",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "zfXHRv9pQZM",
+ "revisado": "2026-12-06T08:45:23+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 10"
+ ]
+}
