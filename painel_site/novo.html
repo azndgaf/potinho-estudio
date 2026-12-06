@@ -400,7 +400,9 @@ function boneco(g,a,st,t,w,h){
   const X=st.x*w,Y=st.y*h; // pés
   // sombra
   g.fillStyle="rgba(0,0,0,.28)";g.beginPath();g.ellipse(X,Y,15,4.5,0,0,Math.PI*2);g.fill();
-  g.save();g.translate(Math.round(X),Math.round(Y));if(st.dir>0)g.scale(-1,1);
+  g.save();g.translate(Math.round(X),Math.round(Y));
+  // as folhas de caminhada olham pra direita: espelha só quando anda pra esquerda; parado fica na pose original
+  if(st.andando&&anda&&anda.ok&&st.dir<0)g.scale(-1,1);
   const temTrab=st.pose==="trabalha"&&!st.andando&&trab&&trab.ok;
   if(st.andando&&anda&&anda.ok){const q=((t/(150/CFG.velocidade))|0)%4;g.drawImage(anda.im,q*128,0,128,128,-64,-124,128,128)}
   else if(temTrab){const q=((t/(240/CFG.velocidade))|0)%4;g.drawImage(trab.im,q*128,0,128,128,-64,-124,128,128)}
