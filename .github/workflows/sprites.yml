@@ -12,7 +12,7 @@ on:
         description: "nome:número da imagem (ex.: iris:2,minerva:3)"
         required: true
       altura:
-        description: "altura do boneco em pixels"
+        description: "altura em pixels (ou L300 = largura de 300 px)"
         default: "110"
       testar:
         description: "só testar (não grava)"

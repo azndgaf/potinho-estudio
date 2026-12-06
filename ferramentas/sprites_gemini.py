@@ -4,7 +4,7 @@ recorta o boneco, reduz para o grid de pixel real e grava painel_site/sprites/<n
 uso: python ferramentas/sprites_gemini.py <link> <nomes> [altura] [--testar]
   nomes: "iris:2,minerva:3" = nome do arquivo : número da imagem gerada na conversa
          "davinci_anda:13:4" = folha de animação com 4 quadros lado a lado (vira uma faixa 512x128)
-  altura: altura do boneco em pixels (padrão 110)
+  altura: altura do boneco em pixels (padrão 110); "L300" = largura fixa de 300 px (salas com o mesmo piso)
 """
 import sys
 from pathlib import Path
@@ -111,14 +111,15 @@ def _no_quadro(out, cheio, quadro=True):
     return alinhar(q) if quadro else q
 
 
-def pixelizar(img, altura=110, cores=32):
+def pixelizar(img, altura=110, cores=32, largura=None):
     a = np.asarray(img.convert("RGB"))
     fundo = mascara_fundo(a)
     ys, xs = np.where(~fundo)
-    quadro = altura <= Q - 8          # salas e cenários: quadro do tamanho da imagem
+    quadro = largura is None and altura <= Q - 8          # salas e cenários: quadro do tamanho da imagem
     if not quadro:
         cores = 48
-    esc = altura / (ys.max() - ys.min() + 1)
+    # largura fixa: todas as salas com o mesmo tamanho de piso (o losango do chão ocupa a largura inteira)
+    esc = largura / (xs.max() - xs.min() + 1) if largura else altura / (ys.max() - ys.min() + 1)
     if quadro and (xs.max() - xs.min() + 1) * esc > Q - 4:
         esc = (Q - 4) / (xs.max() - xs.min() + 1)
     out, cheio = _reduzir(a, fundo, esc)
@@ -165,7 +166,9 @@ def quadros(img, n, altura=107, cores=32):
 def main():
     args = [x for x in sys.argv[1:] if not x.startswith("--")]
     link, nomes = args[0], [n.strip() for n in args[1].split(",") if n.strip()]
-    altura = int(args[2]) if len(args) > 2 else 110
+    medida = args[2] if len(args) > 2 else "110"
+    largura = int(medida[1:]) if medida.lower().startswith("l") else None   # "L300" = 300 px de largura
+    altura = 110 if largura else int(medida)
     from ferramentas.lote_gemini import imagens_da_conversa
     geradas = [d for d in imagens_da_conversa(link) if not d["enviada"]]
     print(f"{len(geradas)} imagens geradas na conversa")
@@ -178,7 +181,7 @@ def main():
             spr, tam = quadros(geradas[n - 1]["img"], int(partes[2]), altura)
             print(f"  {nome}: imagem {n} -> {len(tam)} quadros {tam}")
         else:
-            spr, (w, h) = pixelizar(geradas[n - 1]["img"], altura)
+            spr, (w, h) = pixelizar(geradas[n - 1]["img"], altura, largura=largura)
             print(f"  {nome}: imagem {n} -> {w}x{h} px")
         if "--testar" not in sys.argv:
             spr.save(SAIDA / f"{nome}.png", optimize=True)
