@@ -1,0 +1,8 @@
+requests>=2.31
+pyyaml>=6
+numpy>=1.26
+scipy>=1.11
+pillow>=10
+cryptography>=42
+google-api-python-client>=2.120
+google-auth>=2.28

@@ -38,9 +38,14 @@ def trocar(canal, entrada):
     if not tok.get("refresh_token"):
         print("O Google não devolveu o token de longo prazo. Gere o link de novo e autorize outra vez."); sys.exit(1)
     # confere qual canal foi autorizado (sem mostrar segredo nenhum)
-    canal_yt = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
-                            headers={"Authorization": f"Bearer {tok['access_token']}"}, timeout=60).json()
-    nome = (canal_yt.get("items") or [{}])[0].get("snippet", {}).get("title", "?")
+    try:
+        canal_yt = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                                headers={"Authorization": f"Bearer {tok['access_token']}"}, timeout=60).json()
+        nome = (canal_yt.get("items") or [{}])[0].get("snippet", {}).get("title", "?")
+        if "error" in canal_yt:
+            print("Aviso: a YouTube Data API respondeu:", canal_yt["error"].get("message", "")[:200])
+    except Exception as e:
+        nome = "?"; print("Aviso: não consegui ler o nome do canal:", e)
     dados = json.dumps({"refresh_token": tok["refresh_token"], "escopos": tok.get("scope", ""), "canal_youtube": nome}).encode()
     destino = RAIZ / "segredos" / f"youtube_{canal}.enc"
     destino.parent.mkdir(exist_ok=True)
