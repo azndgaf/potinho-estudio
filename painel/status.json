@@ -4,60 +4,180 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T02:56:30+00:00",
+   "video": null,
+   "quando": "2026-12-06T05:53:16+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "erro: Argos barrou: duração 67.1s fora do limite de Shorts",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00",
+   "nivel": "erro"
+  },
+  {
+   "agente": "argos",
+   "acao": "problemas: duração 67.1s fora do limite de Shorts",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:15+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:52:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (67.1s) ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:52:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:51:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:48:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "compondo uma trilha nova pra biblioteca",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "criando efeito novo: conch shell horn",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "criando efeito novo: heavy running breathing",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (63.5s)",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:46:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:46:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:46:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T05:46:43+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "comentário publicado",
@@ -443,5 +563,56 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T02:56:28+00:00"
+ "atualizado": "2026-12-06T05:53:16+00:00",
+ "turno": null,
+ "conversa": [
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Tropecei: Argos barrou: duração 67.1s fora do limite de Shorts. Anotei a lição; tentamos de novo no próximo turno.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Barrei esse: duração 67.1s fora do limite de Shorts. Não vai pro ar assim.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:53:16+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 67.1s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:52:58+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (64s), 2 efeitos e trilha da biblioteca. Lumière, monta aí!",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:47:11+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "orfeu",
+   "texto": "11 imagens prontas, do lote do Gemini, com o pote na abertura. Orfeu, é com você.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:46:44+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Um dia na vida de um chasqui, o mensageiro do Império Inca”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-06T05:46:43+00:00"
+  }
+ ]
 }
