@@ -136,13 +136,21 @@ def publicar(forcar=False):
 
 
 def publicar_site():
-    """Leva a página do painel para azndgaf.github.io/escritorio/ (só quando ela mudou)."""
+    """Leva as páginas do painel e as imagens (bonecos e salas) para azndgaf.github.io/escritorio/
+    (cada arquivo só sobe quando mudou)."""
     if not ativo():
         return
+    base = comum.RAIZ / "painel_site"
     try:
-        pag = (comum.RAIZ / "painel_site" / "index.html").read_bytes()
-        repo = requests.get(f"{API}/repos/{REPO_SITE}", headers=_h(), timeout=20).json()
-        if _put("escritorio/index.html", pag, repo.get("default_branch", "main"), "Painel do escritório"):
-            print("[vitrine] página do painel atualizada no site", flush=True)
+        ramo = requests.get(f"{API}/repos/{REPO_SITE}", headers=_h(), timeout=20).json().get("default_branch", "main")
     except Exception as e:
-        print(f"[vitrine] não consegui publicar a página: {str(e)[:160]}", flush=True)
+        print(f"[vitrine] não consegui abrir o site: {str(e)[:160]}", flush=True); return
+    for arq in sorted(base.rglob("*")):
+        if not arq.is_file() or arq.name.startswith("."):
+            continue
+        rel = arq.relative_to(base).as_posix()
+        try:
+            if _put(f"escritorio/{rel}", arq.read_bytes(), ramo, f"Painel do escritório: {rel}"):
+                print(f"[vitrine] atualizado no site: {rel}", flush=True)
+        except Exception as e:
+            print(f"[vitrine] não consegui publicar {rel}: {str(e)[:160]}", flush=True)
