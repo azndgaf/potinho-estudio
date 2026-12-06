@@ -35,8 +35,7 @@ def claude(c, papel, sistema, mensagens, max_tokens=4000, busca=0, temperatura=N
     corpo = {"model": modelo, "max_tokens": max_tokens, "messages": mensagens,
              # prompt caching: o texto de sistema (longo e repetido) sai bem mais barato nas próximas chamadas
              "system": [{"type": "text", "text": sistema, "cache_control": {"type": "ephemeral"}}]}
-    if temperatura is not None:
-        corpo["temperature"] = temperatura
+    # modelos novos não aceitam mais "temperature": o parâmetro fica só por compatibilidade
     if busca:
         corpo["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": busca}]
     h = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
@@ -63,8 +62,7 @@ def claude_json(c, papel, sistema, mensagens, max_tokens=4000, temperatura=None)
                             "description": "a resposta, exatamente na estrutura JSON pedida (objeto ou lista)"}},
                             "required": ["resposta"]}}],
              "tool_choice": {"type": "tool", "name": "responder"}}
-    if temperatura is not None:
-        corpo["temperature"] = temperatura
+    # modelos novos não aceitam mais "temperature": o parâmetro fica só por compatibilidade
     h = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
     r = _post("https://api.anthropic.com/v1/messages", headers=h, json=corpo)
     if r.status_code == 400 and "tool_choice" in r.text:   # modelo não aceita forçar a ferramenta: pede com "auto"
