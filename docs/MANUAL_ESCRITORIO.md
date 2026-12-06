@@ -113,3 +113,22 @@ O que é **dado real** e não se mexe pela engrenagem: quem está trabalhando (t
 - Pra mandar o prompt: `execCommand("insertText")` no `rich-textarea .ql-editor` e depois o botão “Enviar mensagem”.
 - Imagens de cena (lotes de vídeo) são outra coisa: prompts em português, 9:16, e a regra de **conferir imagem por imagem** antes de registrar em `painel/lotes_conferidos.json`.
 - Nunca confie na ordem da rede. O `lote_gemini.py` casa cada imagem pela aparência, na ordem da conversa (diferença menor que 12).
+
+## Escritório 3D (prévia em /escritorio/3d.html)
+
+- Código: `ferramentas/escritorio3d/palco3d.js` (cenário Three.js) + a lógica do painel (`novo_script.js`, `novo_topo.html`).
+  Monta com `python montar.py` (copia só os modelos usados para `painel_site/3d/`, gera `painel_site/escritorio3d.js` e `3d.html`).
+- Modelos: pacotes KayKit CC0 em `ativos3d/kaykit_*` (móveis, cozinha, masmorra, medieval, cidade, halloween, protótipo, espaço).
+  Nome no código = `pacote/arquivo` (ex.: `masmorra/wall_doorway`). O site só leva os usados.
+- Cada sala: `ARRANJOS[cenario]` com `piso`, `spot` (onde o boneco trabalha, coordenadas da sala: centro 0,0; fundo z=-5,5; porta z=+5,5) e `monta(g)`.
+  Itens a menos de 0,5 da parede e acima de 0,28 de altura somem quando a parede abaixa.
+- Bonecos: folhas 4x6 do Gemini cortadas por `sprites_gemini.py nome:N:folha` -> `<id>_frente/_costas/_parado/_trabalho.png` (6 quadros cada).
+  Convenção: frente, parado e trabalho olhando para a ESQUERDA; costas indo para cima e para a ESQUERDA. Se uma fileira vier virada, espelhe
+  (4º campo: `nome:N:folha:12` espelha as fileiras 1 e 2). Antes de usar, confira as cabeças em zoom (a orelha aparece do lado de trás da cabeça).
+- Testes locais: `teste3d.py <cenario> hora=11 "js:__esc3d.focar('copa',30)"` ou `salas` (mosaico de todas as salas).
+
+## Vinheta do Potinho
+
+- `assets/potinho/intro.mp4` + `intro.wav`: gerados por `ferramentas/intro_pote.py` a partir de `marca.jpg`, `intro_meio.png` e `intro_aberto.png`.
+- Com a vinheta presente, o Orfeu começa a fala com "Episódio de hoje: <episodio>." (campo `episodio` do roteiro; sem ele, o tema até a vírgula)
+  e o Lumière mostra "EPISÓDIO DE HOJE:" + o nome sincronizados com a voz, em cima do potinho do episódio.
