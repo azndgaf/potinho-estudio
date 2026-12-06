@@ -45,35 +45,50 @@ def imagens_da_conversa(link):
                 continue
             vistos.add(base)
             lista.append(a)
-        dados = []
-        for a in lista:
-            b64 = pg.evaluate("""async (u) => {
-                const img = [...document.querySelectorAll('img')].find(i => (i.currentSrc || i.src) === u);
-                if (!img) return null;
-                if (!img.complete) await new Promise(r => { img.onload = r; setTimeout(r, 8000); });
-                try {
-                    const c = document.createElement('canvas');
-                    c.width = img.naturalWidth; c.height = img.naturalHeight;
-                    c.getContext('2d').drawImage(img, 0, 0);
-                    return c.toDataURL('image/png').split(',')[1];
-                } catch (e) { return null; }
-            }""", a["src"])
-            if not b64:
-                print("  não consegui ler", a["src"][:60]); continue
-            raw = base64.b64decode(b64)
-            im = Image.open(BytesIO(raw))
-            dados.append({"enviada": a["enviada"], "img": im.convert("RGB"), "bytes": len(raw)})
-        grandes = []
+        # as imagens da página vêm de endereços públicos lh3.googleusercontent.com (o blob é só uma cópia):
+        # pede a versão em tamanho original desses endereços; se não der, copia a da página
+        lh3, vistos_lh3 = [], set()
         for u, corpo in respostas:
-            try:
-                im = Image.open(BytesIO(corpo))
-                if im.size[0] >= 400 and im.size[1] >= 400:
-                    grandes.append((u, im.size, len(corpo)))
-            except Exception:
-                pass
-        print("respostas de imagem da rede:")
-        for u, sz, n in grandes:
-            print("  ", sz, n // 1024, "KB", u[:90])
+            if "googleusercontent.com" in u:
+                base = u.split("=")[0]
+                try:
+                    tam = Image.open(BytesIO(corpo)).size
+                except Exception:
+                    continue
+                if tam[0] >= 400 and tam[1] >= 400 and base not in vistos_lh3:
+                    vistos_lh3.add(base); lh3.append(base)
+        usar_rede = len(lh3) == len(lista)
+        print(f"{len(lista)} imagens na página, {len(lh3)} endereços originais" + ("" if usar_rede else " (uso a cópia da página)"))
+        dados = []
+        for i, a in enumerate(lista):
+            melhor = None
+            if usar_rede:
+                for suf in ("=s0", "=d", "=s4096", ""):
+                    try:
+                        r = pg.request.get(lh3[i] + suf, timeout=60000)
+                        if r.ok and r.headers.get("content-type", "").startswith("image/"):
+                            b = r.body(); im = Image.open(BytesIO(b))
+                            print(f"  imagem {i + 1} {suf or 'padrão'}: {im.size[0]}x{im.size[1]}")
+                            if not melhor or im.size[0] > melhor[1].size[0]:
+                                melhor = (b, im)
+                    except Exception as e:
+                        print("  falhou", suf, str(e)[:80])
+            if not melhor:
+                b64 = pg.evaluate("""async (u) => {
+                    const img = [...document.querySelectorAll('img')].find(i => (i.currentSrc || i.src) === u);
+                    if (!img) return null;
+                    try {
+                        const c = document.createElement('canvas');
+                        c.width = img.naturalWidth; c.height = img.naturalHeight;
+                        c.getContext('2d').drawImage(img, 0, 0);
+                        return c.toDataURL('image/png').split(',')[1];
+                    } catch (e) { return null; }
+                }""", a["src"])
+                if b64:
+                    raw = base64.b64decode(b64); melhor = (raw, Image.open(BytesIO(raw)))
+            if not melhor:
+                print("  não consegui ler a imagem", i + 1); continue
+            dados.append({"enviada": a["enviada"], "img": melhor[1].convert("RGB"), "bytes": len(melhor[0])})
         nav.close()
         return dados
 
