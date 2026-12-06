@@ -1,0 +1,44 @@
+name: Atualizar painel do site
+
+# Só leva a página do painel (painel_site/index.html) e os dados atuais para azndgaf.github.io/escritorio.
+# Não roda a equipe, não produz vídeo e não usa nenhum crédito (Claude, ElevenLabs ou YouTube).
+on:
+  push:
+    branches: [main]
+    paths: ["painel_site/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: painel-site
+  cancel-in-progress: true
+
+jobs:
+  painel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Publicar página e dados
+        env:
+          PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'EOF'
+          import sys
+          from escritorio import vitrine
+          if not vitrine.ativo():
+              sys.exit("PAINEL_TOKEN não configurado")
+          vitrine.publicar_site()
+          vitrine.publicar(forcar=True)
+          print("painel atualizado")
+          EOF
