@@ -37,6 +37,9 @@ def responder(cid, alvo, texto):
     texto = texto.strip()
     if not (2 <= len(texto) <= 1000):
         sys.exit("resposta vazia ou longa demais")
+    import re
+    if not re.search("[\U0001F300-\U0001FAFF\u2600-\u27BF]", texto):
+        sys.exit("resposta sem emoji: no padrão do canal, toda resposta tem pelo menos um emoji (ex.: 🏺 😄 🙌 💬)")
     p = RAIZ / "fila" / cid / "_respostas.json"
     fila = _ler(p, {"itens": []})
     if any(r["comentario"] == alvo and not r.get("erro") for r in fila["itens"]):
