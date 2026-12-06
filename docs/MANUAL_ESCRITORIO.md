@@ -81,6 +81,22 @@ As plaquinhas desenhadas pelo Gemini saem com letras embaralhadas. Por isso, o n
 
    A poeira dourada e a luz do horário (dia, entardecer, noite) já valem pra todas as salas.
 
+## O prédio (como as salas viram andares)
+
+- A ordem das salas (engrenagem → Salas → ↑ ↓) define o prédio:
+  - a **1ª sala** fica no térreo, à esquerda, e à direita fica a portaria com a porta da rua;
+  - depois vêm **2 salas por andar**: esquerda e direita, subindo.
+- No meio de cada andar fica o **hall com o elevador**. Um **corredor** atravessa o andar, com uma **porta** em cada sala.
+- Constantes de tamanho em `G` (dentro de `index.html`): `BOX` 336 de largura por sala, `HALL` 150, `ALT` 250 de altura da sala, mais corredor e laje.
+  - Cenários de até 336 de largura cabem centralizados.
+  - Os pés ficam na linha `pe(andar)` do corredor.
+- Movimento, em `planejar()`: porta da sala → hall → `elev` (se mudar de andar) → porta da sala nova → lugar na sala.
+- O Victor (visitante) entra pela porta da rua.
+- Elevador, em `elevador()`:
+  - atende uma fila de chamadas e para nos andares do caminho onde alguém espera indo na mesma direção;
+  - leva até 4 pessoas (`LOTACAO`) e deixa cada uma no seu andar.
+- Ao abrir a página, todos já aparecem no lugar. Só quem **muda de lugar** depois faz o trajeto.
+
 ## O criador no painel (engrenagem ⚙)
 
 Tudo fica no navegador de quem usa, em `localStorage["escritorio.config.v1"]`, e dá pra exportar e importar em JSON.
