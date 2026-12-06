@@ -56,6 +56,11 @@ def roteiro_e_imagens(c, vid, imgs):
         prob.append("falta a imagem da abertura")
     elif pote.endswith("marca.jpg"):
         prob.append("a abertura do tema não veio no lote (só a da marca não serve)")
+    from . import repetidos
+    iguais = repetidos.checar(cid, vid)
+    if iguais:
+        comum.mudar_estado(cid, vid, "repetido", motivo="tema já existe: “" + iguais[0]["titulo"] + "”", parecidos=iguais[:5])
+        prob.append("esse tema já existe no canal (“" + str(iguais[0]["titulo"]) + "”); regra: nunca repetir")
     if prob:
         _barra("davinci", prob, cid, vid)
     repetidas = len(cenas) - len({mapa.get(f"c{i:02d}") for i in range(1, len(cenas) + 1)})

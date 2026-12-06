@@ -6,7 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
-from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris, revisao
+from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris, revisao, repetidos
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 
@@ -110,6 +110,15 @@ def publicar(c):
         comum.painel("hermes", f"já tem vídeo agendado para {agendado.astimezone(hermes.BRT).strftime('%d/%m %H:%M')}", cid)
         comum.conversa("hermes", "equipe", f"Tudo certo por aqui: o próximo já está agendado pras {hora}. Podem descansar.", cid)
         return None
+    # regra do canal: nunca repetir tema. Atualiza a lista de vídeos do canal e tira da fila o que já existe.
+    try:
+        repetidos.atualizar_canal(c, hermes.youtube(c))
+    except Exception as ex:
+        comum.painel("minerva", f"não consegui baixar a lista de vídeos do canal ({str(ex)[:90]}); uso a última", cid, None, "alerta")
+    if not (comum.FILA / cid / "_canal.json").exists():
+        comum.painel("minerva", "sem a lista de vídeos do canal não dá pra garantir tema novo; não produzo agora", cid, None, "alerta")
+        return None
+    repetidos.varrer(c)
     vid, tem_lote = escolher_para_publicar(c)
     if not vid:
         comum.painel("hermes", "nada pronto pra publicar neste turno", cid, None, "alerta")
