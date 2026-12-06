@@ -9,7 +9,7 @@ uso: python ferramentas/lote_gemini.py <link> <video_id> <nomes> [--testar]
 import base64, sys, tempfile
 from pathlib import Path
 from io import BytesIO
-from PIL import Image
+from PIL import Image, ImageFilter
 from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -103,7 +103,14 @@ def main():
         print(f"  #{i}: {d['img'].size[0]}x{d['img'].size[1]} ({d['bytes']//1024} KB)")
     if len(geradas) < len(nomes):
         sys.exit(f"esperava {len(nomes)} imagens geradas, achei {len(geradas)}")
-    escolhidas = geradas[-len(nomes):]
+    if any(":" in n for n in nomes):        # "pote:2" = 2ª imagem gerada da conversa
+        pares = [(n.split(":")[0], int(n.split(":")[1])) for n in nomes]
+        if any(i < 1 or i > len(geradas) for _, i in pares):
+            sys.exit("número de imagem fora da conversa")
+        nomes = [n for n, _ in pares]
+        escolhidas = [geradas[i - 1] for _, i in pares]
+    else:
+        escolhidas = geradas[-len(nomes):]
     for n, d in zip(nomes, escolhidas):
         w, h = d["img"].size
         if h <= w:
@@ -114,7 +121,11 @@ def main():
     tmp = Path(tempfile.mkdtemp())
     arqs = []
     for n, d in zip(nomes, escolhidas):
-        im = d["img"]; im.thumbnail((2400, 2400))
+        im = d["img"]
+        if im.size[0] < 1080:   # o link entrega 768px de largura: amplia com cuidado até a largura do vídeo
+            im = im.resize((1080, round(im.size[1] * 1080 / im.size[0])), Image.LANCZOS)
+            im = im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=45, threshold=3))
+        im.thumbnail((2400, 2400))
         dst = tmp / f"{n}.jpg"; im.save(dst, "JPEG", quality=90); arqs.append(str(dst))
     ok = davinci.guardar_no_lote(vid, *arqs)
     print(("gravado em " if ok else "FALHOU ao gravar em ") + davinci.tag(vid), ", ".join(nomes))

@@ -12,7 +12,7 @@ on:
         description: "id do vídeo"
         required: true
       nomes:
-        description: "nomes das últimas imagens, em ordem (ex.: pote  ou  c01,c02,c03)"
+        description: "nomes das últimas imagens em ordem (ex.: c01,c02) ou com número (ex.: pote:2)"
         required: true
       testar:
         description: "só testar (não grava)"
