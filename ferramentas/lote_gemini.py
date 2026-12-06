@@ -6,7 +6,7 @@ uso: python ferramentas/lote_gemini.py <link> <video_id> <nomes> [--testar]
          (ex.: "pote"  ou  "c01,c02,c03")
   --testar: só lista as imagens encontradas, sem gravar nada
 """
-import sys, tempfile
+import base64, sys, tempfile
 from pathlib import Path
 from io import BytesIO
 from PIL import Image
@@ -37,19 +37,17 @@ def imagens_da_conversa(link):
             lista.append(a)
         dados = []
         for a in lista:
-            melhor = None
-            for url in (a["src"].split("=")[0] + "=s0", a["src"].split("=")[0] + "=d", a["src"]):
-                try:
-                    r = pg.request.get(url, timeout=60000)
-                    if r.ok and r.headers.get("content-type", "").startswith("image/"):
-                        b = r.body()
-                        im = Image.open(BytesIO(b))
-                        if not melhor or im.size[0] * im.size[1] > melhor[1].size[0] * melhor[1].size[1]:
-                            melhor = (b, im)
-                except Exception as e:
-                    print("  falhou", url[:60], str(e)[:80])
-            if melhor:
-                dados.append({"enviada": a["enviada"], "img": melhor[1].convert("RGB"), "bytes": len(melhor[0])})
+            b64 = pg.evaluate("""async (u) => {
+                const r = await fetch(u); if (!r.ok) return null;
+                const b = await r.blob();
+                return await new Promise(res => { const f = new FileReader();
+                    f.onload = () => res(String(f.result).split(',')[1]); f.readAsDataURL(b); });
+            }""", a["src"])
+            if not b64:
+                print("  não consegui ler", a["src"][:60]); continue
+            raw = base64.b64decode(b64)
+            im = Image.open(BytesIO(raw))
+            dados.append({"enviada": a["enviada"], "img": im.convert("RGB"), "bytes": len(raw)})
         nav.close()
         return dados
 
