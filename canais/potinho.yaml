@@ -1,0 +1,71 @@
+# Configuração do canal "Um Potinho de História".
+# Para um canal novo: copie este arquivo para canais/<id>.yaml, troque o que for do canal
+# e coloque a marca em assets/<id>/. Os agentes rodam todos os canais com ativo: true.
+
+id: potinho
+nome: Um Potinho de História
+ativo: true
+idioma: pt-BR
+
+# Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").
+youtube_token_arquivo: segredos/youtube_potinho.enc
+
+# Postagem: um vídeo por turno. Horários do workflow ficam em .github/workflows/turno.yml.
+privacidade: public          # enquanto a API não for auditada, o YouTube força "private"
+categoria_youtube: "27"      # Educação
+roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
+roteiros_por_turno: 1        # no máximo 1 roteiro novo por turno, para espalhar o gasto
+
+# Sem lote de imagens pronto, o que fazer:
+#   dominio_publico -> monta com acervo de museus/Wikimedia (grátis); se não achar o suficiente, pula
+#   esperar        -> não posta neste turno
+sem_lote: dominio_publico
+
+# Limites de gasto (os agentes param sozinhos ao chegar neles)
+limite_claude_usd_mes: 15
+reserva_creditos_eleven: 3000      # nunca gastar os últimos créditos do mês
+sons_novos_por_video: 2            # efeitos novos por vídeo; o resto vem da biblioteca
+trilhas_na_biblioteca: 8           # depois disso só reaproveita
+
+modelos:
+  roteiro: claude-sonnet-5-5
+  checagem: claude-sonnet-5-5
+  leve: claude-haiku-5-5
+  voz: [eleven_v3, eleven_multilingual_v2]
+  som: eleven_text_to_sound_v3
+  musica: music_v2_5
+
+# Preço aproximado por milhão de tokens (US$), só para o controle de gasto.
+precos:
+  claude-sonnet-5-5: {entrada: 2.0, saida: 10.0}
+  claude-haiku-5-5: {entrada: 1.0, saida: 5.0}
+  busca_web: 0.01
+
+# Vozes: deixe vazio para os agentes usarem as vozes da sua conta do ElevenLabs (rodízio).
+# Para fixar, use os nomes exatos que aparecem em "My Voices".
+vozes: []
+
+formatos:
+  - id: fato_absurdo
+    descricao: "Um fato histórico absurdo e pouco conhecido, contado como mini-história com reviravolta no final."
+  - id: tres_coisas
+    descricao: "3 coisas surpreendentes sobre um tema (povo, lugar, objeto), da menos à mais chocante."
+  - id: mito_ou_verdade
+    descricao: "Começa com um mito famoso, revela o que realmente aconteceu."
+  - id: um_dia_na_vida
+    descricao: "Como era um dia comum de uma pessoa comum em uma época histórica, em segunda pessoa ('você acorda...')."
+  - id: personagem_esquecido
+    descricao: "Uma pessoa real esquecida pela história que fez algo incrível."
+  - id: misterio
+    descricao: "Um mistério histórico: a pergunta no começo, as pistas no meio, a melhor explicação no fim."
+
+estilos_legenda:
+  - {destaque: "&H00E6FF&", contorno: 7}     # amarelo
+  - {destaque: "&H66D9FF&", contorno: 7}     # dourado claro
+  - {destaque: "&H5AE07A&", contorno: 7}     # verde menta
+
+cta_falado: "Comenta o que você achou, curte, se inscreve e ativa o sininho pra abrir o próximo potinho."
+
+descricao_padrao: |
+  Um Potinho de História: um pedacinho da história por dia. 🏺
+  Roteiro checado com fontes; imagens e narração criadas com IA.

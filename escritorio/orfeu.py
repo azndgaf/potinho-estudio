@@ -1,0 +1,213 @@
+"""Orfeu · voz, sons e trilha. Grava a narração (com o tempo de cada palavra), escolhe efeitos e trilha,
+sempre reaproveitando a biblioteca antes de gastar créditos."""
+import random, re, subprocess, unicodedata
+from . import comum, apis
+
+TAG = re.compile(r"\[[^\]]{1,40}\]")
+
+
+def sem_tags(s):
+    return re.sub(r"\s{2,}", " ", TAG.sub("", s)).strip()
+
+
+def _n(ch):
+    ch = unicodedata.normalize("NFKD", ch.lower())
+    ch = "".join(x for x in ch if not unicodedata.combining(x))
+    return ch if ch.isalnum() else ""
+
+
+# ---------------- vozes ----------------
+def escolher_voz(c):
+    cid = c["id"]
+    cache = comum.FILA / cid / "_vozes.json"
+    dados = comum.ler_json(cache, {"usos": {}})
+    vozes = apis.eleven_vozes()
+    if c.get("vozes"):
+        vozes = [v for v in vozes if v["name"] in c["vozes"]]
+    else:
+        minhas = [v for v in vozes if v.get("category") in ("cloned", "generated", "professional")]
+        vozes = minhas or vozes
+    if not vozes:
+        raise RuntimeError("nenhuma voz disponível no ElevenLabs")
+    vozes.sort(key=lambda v: (dados["usos"].get(v["voice_id"], 0), random.random()))
+    v = vozes[0]
+    dados["usos"][v["voice_id"]] = dados["usos"].get(v["voice_id"], 0) + 1
+    dados["nomes"] = {x["voice_id"]: x["name"] for x in vozes}
+    comum.gravar_json(cache, dados)
+    return v
+
+
+# ---------------- tempos ----------------
+def _tempos_de_alinhamento(al, cenas):
+    """Mapeia cada palavra (sem marcações) no alinhamento por letra do ElevenLabs."""
+    chars = al["characters"]; ini = al["character_start_times_seconds"]; fim = al["character_end_times_seconds"]
+    texto = "".join(chars)
+    # remove marcações [..] do alinhamento
+    vivo = [True] * len(chars)
+    for m in TAG.finditer(texto):
+        for k in range(m.start(), m.end()):
+            vivo[k] = False
+    fluxo = [(_n(ch), k) for k, ch in enumerate(chars) if vivo[k] and _n(ch)]
+    pos = 0
+    palavras, limites = [], []
+    for ci, cena in enumerate(cenas):
+        primeira = None
+        for w in sem_tags(cena["fala"]).split():
+            alvo = "".join(_n(x) for x in w)
+            if not alvo:
+                continue
+            # procura a palavra a partir da posição atual (tolerante a pequenas diferenças)
+            achou = None
+            for p in range(pos, min(pos + 40, len(fluxo))):
+                if "".join(x[0] for x in fluxo[p:p + len(alvo)]) == alvo:
+                    achou = p; break
+            if achou is None:      # número normalizado etc.: avança proporcionalmente
+                achou = min(pos, len(fluxo) - 1)
+                fimp = min(achou + max(1, len(alvo)) - 1, len(fluxo) - 1)
+            else:
+                fimp = achou + len(alvo) - 1
+            a, b = ini[fluxo[achou][1]], fim[fluxo[fimp][1]]
+            palavras.append({"w": w, "ini": a, "fim": max(b, a + 0.05), "cena": ci})
+            if primeira is None:
+                primeira = a
+            pos = fimp + 1
+        limites.append(primeira if primeira is not None else (palavras[-1]["fim"] if palavras else 0.0))
+    return palavras, limites
+
+
+def _duracao(arq):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", arq],
+                                capture_output=True, text=True).stdout.strip() or 0)
+
+
+def _tempos_proporcionais(arq, cenas):
+    """Plano B sem alinhamento: espalha as palavras pelo áudio pelo tamanho de cada uma."""
+    dur = _duracao(arq)
+    ws = [(ci, w) for ci, c in enumerate(cenas) for w in sem_tags(c["fala"]).split()]
+    pesos = [len(w) + 2 for _, w in ws]; tot = sum(pesos); acc = 0
+    palavras, limites, vistos = [], [], set()
+    for (ci, w), p in zip(ws, pesos):
+        a = 0.15 + (dur - 0.4) * acc / tot; acc += p; b = 0.15 + (dur - 0.4) * acc / tot
+        palavras.append({"w": w, "ini": a, "fim": b, "cena": ci})
+        if ci not in vistos:
+            vistos.add(ci); limites.append(a)
+    return palavras, limites
+
+
+def narrar(c, vid):
+    from . import davinci
+    cid = c["id"]
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
+    cenas = r["cenas"]
+    trab = comum.TRAB / cid / vid; trab.mkdir(parents=True, exist_ok=True)
+    arq = trab / "narracao.mp3"
+    antigo = comum.ler_json(comum.pasta(cid, vid) / "tempos.json")
+    if antigo:   # já gravada num turno anterior: reaproveita (não paga de novo)
+        lote = davinci.baixar_lote(cid, vid)
+        if lote and (lote / "narracao.mp3").exists():
+            arq.write_bytes((lote / "narracao.mp3").read_bytes())
+            comum.painel("orfeu", "reaproveitando a narração já gravada", cid, vid)
+            return antigo
+    livres = apis.eleven_creditos_livres()
+    custo = sum(len(x["fala"]) for x in cenas) + 50
+    if livres is not None and livres - custo < c.get("reserva_creditos_eleven", 3000):
+        raise comum.SemVerba(f"créditos ElevenLabs baixos ({livres})")
+    voz = escolher_voz(c)
+    comum.painel("orfeu", f"gravando a narração com a voz {voz['name']}", cid, vid)
+    modelos = c["modelos"]["voz"]
+    texto_v3 = " ".join(x["fala"].strip() for x in cenas)
+    try:
+        audio, al, modelo = apis.eleven_fala(c, voz["voice_id"], texto_v3, [m for m in modelos if "v3" in m or "v4" in m] or modelos,
+                                             {"stability": 0.5, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True})
+    except RuntimeError:
+        # modelos sem marcação de emoção: tira os [colchetes] pra não serem lidos em voz alta
+        audio, al, modelo = apis.eleven_fala(c, voz["voice_id"], " ".join(sem_tags(x["fala"]) for x in cenas),
+                                             [m for m in modelos if "v3" not in m and "v4" not in m] or ["eleven_multilingual_v2"],
+                                             {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
+    arq.write_bytes(audio)
+    davinci.guardar_no_lote(vid, arq)   # guarda fora do repositório, pra um turno seguinte não pagar de novo
+    if al and al.get("characters"):
+        palavras, limites = _tempos_de_alinhamento(al, cenas)
+    else:
+        palavras, limites = _tempos_proporcionais(str(arq), cenas)
+    dur = _duracao(str(arq))
+    t = {"voz": voz["name"], "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites}
+    comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
+    comum.painel("orfeu", f"narração pronta ({dur:.1f}s)", cid, vid)
+    return t
+
+
+# ---------------- efeitos e trilha ----------------
+def _livres_ok(c, custo):
+    livres = apis.eleven_creditos_livres()
+    return livres is None or livres - custo > c.get("reserva_creditos_eleven", 3000)
+
+
+def sons(c, vid):
+    """Devolve {indice_cena: arquivo}. Reaproveita a biblioteca; gera no máximo N efeitos novos por vídeo."""
+    cid = c["id"]
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
+    pasta = comum.BIBLIO / "sons"; pasta.mkdir(parents=True, exist_ok=True)
+    idx = comum.ler_json(pasta / "indice.json", {})
+    novos, out = 0, {}
+    for i, x in enumerate(r["cenas"]):
+        nome = (x.get("som") or "").strip().lower()
+        if not nome:
+            continue
+        k = comum.slug(nome, 40)
+        if k not in idx:
+            # tenta um parecido que já exista (mesma palavra principal)
+            parecido = next((n for n in idx if set(k.split("-")) & set(n.split("-")) - {"of", "the", "a", "and", "in"}), None)
+            if parecido:
+                k = parecido
+            elif novos < c.get("sons_novos_por_video", 2) and _livres_ok(c, 300):
+                try:
+                    comum.painel("orfeu", f"criando efeito novo: {nome}", cid, vid)
+                    (pasta / f"{k}.mp3").write_bytes(apis.eleven_som(c, nome, 4.0))
+                    idx[k] = {"descricao": nome, "usos": 0, "criado": comum.agora()}
+                    novos += 1
+                except Exception as e:
+                    comum.painel("orfeu", f"efeito não saiu ({e}); sigo sem ele", cid, vid, "alerta")
+                    continue
+            else:
+                continue
+        idx[k]["usos"] = idx[k].get("usos", 0) + 1
+        out[i] = str(pasta / f"{k}.mp3")
+    comum.gravar_json(pasta / "indice.json", idx)
+    return out
+
+
+def trilha(c, vid):
+    """Escolhe uma trilha da biblioteca; só compõe nova enquanto a biblioteca é pequena."""
+    cid = c["id"]
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
+    pasta = comum.BIBLIO / "trilhas"; pasta.mkdir(parents=True, exist_ok=True)
+    idx = comum.ler_json(pasta / "indice.json", {})
+    desejo = r.get("trilha", "soft cinematic historical documentary underscore")
+    if len(idx) < c.get("trilhas_na_biblioteca", 8) and _livres_ok(c, 1200):
+        try:
+            comum.painel("orfeu", "compondo uma trilha nova pra biblioteca", cid, vid)
+            k = f"t{len(idx)+1:02d}-{comum.slug(desejo, 30)}"
+            prompt = (desejo + ". Instrumental underscore for narration, soft and steady, no vocals, no drums solo, "
+                      "gentle dynamics, loopable, no sudden loud hits.")
+            (pasta / f"{k}.mp3").write_bytes(apis.eleven_musica(c, prompt, 60))
+            idx[k] = {"descricao": desejo, "usos": 0, "criado": comum.agora()}
+        except Exception as e:
+            comum.painel("orfeu", f"trilha nova não saiu ({e}); uso a biblioteca", cid, vid, "alerta")
+    if not idx:
+        return None   # Lumière usa o pad sintetizado (grátis)
+    palavras = set(comum.slug(desejo).split("-"))
+    escolha = max(idx, key=lambda k: (len(palavras & set(idx[k]["descricao"].lower().split())) - 0.5 * idx[k].get("usos", 0),
+                                      random.random()))
+    idx[escolha]["usos"] = idx[escolha].get("usos", 0) + 1
+    comum.gravar_json(pasta / "indice.json", idx)
+    return str(pasta / f"{escolha}.mp3")
+
+
+def processar(c, vid):
+    t = narrar(c, vid)
+    s = sons(c, vid)
+    m = trilha(c, vid)
+    comum.gravar_json(comum.pasta(c["id"], vid) / "audio.json", {"sons": s, "trilha": m})
+    comum.mudar_estado(c["id"], vid, "voz_ok")
+    return t, s, m

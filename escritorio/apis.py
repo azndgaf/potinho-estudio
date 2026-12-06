@@ -1,0 +1,175 @@
+"""Conversa com as APIs externas: Claude (Anthropic), ElevenLabs e Wikimedia Commons.
+Tudo com novas tentativas curtas e contagem de gasto."""
+import base64, json, os, re, time
+import requests
+from . import comum
+
+UA = {"User-Agent": "PotinhoEstudio/1.0 (canal educativo de historia; github.com/azndgaf)"}
+
+
+def _post(url, tentativas=4, **kw):
+    limite = kw.pop("timeout", 300)
+    for i in range(tentativas):
+        try:
+            r = requests.post(url, timeout=limite, **kw)
+        except requests.RequestException:
+            if i == tentativas - 1:
+                raise
+            time.sleep(4 * (i + 1)); continue
+        if r.status_code in (429, 500, 502, 503, 504, 529) and i < tentativas - 1:
+            time.sleep(min(60, 6 * (i + 1) ** 2)); continue
+        return r
+    return r
+
+
+# ====================== Claude ======================
+def claude(c, papel, sistema, mensagens, max_tokens=4000, busca=0, temperatura=None):
+    """papel: 'roteiro' | 'checagem' | 'leve' (escolhe o modelo do canal).
+    mensagens: lista no formato da API ou uma string.
+    busca: número máximo de buscas na web (0 = sem busca). Devolve (texto, bruto)."""
+    if not comum.pode_gastar_claude(c):
+        raise comum.SemVerba("limite mensal do Claude atingido")
+    modelo = c["modelos"][papel]
+    if isinstance(mensagens, str):
+        mensagens = [{"role": "user", "content": mensagens}]
+    corpo = {"model": modelo, "max_tokens": max_tokens, "messages": mensagens,
+             # prompt caching: o texto de sistema (longo e repetido) sai bem mais barato nas próximas chamadas
+             "system": [{"type": "text", "text": sistema, "cache_control": {"type": "ephemeral"}}]}
+    if temperatura is not None:
+        corpo["temperature"] = temperatura
+    if busca:
+        corpo["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": busca}]
+    h = {"x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
+    r = _post("https://api.anthropic.com/v1/messages", headers=h, json=corpo)
+    if r.status_code != 200:
+        raise RuntimeError(f"Claude {r.status_code}: {r.text[:500]}")
+    d = r.json()
+    u = d.get("usage", {})
+    p = c["precos"].get(modelo, {"entrada": 3.0, "saida": 15.0})
+    ent = u.get("input_tokens", 0) + 1.25 * u.get("cache_creation_input_tokens", 0) + 0.1 * u.get("cache_read_input_tokens", 0)
+    nb = (u.get("server_tool_use") or {}).get("web_search_requests", 0)
+    usd = ent / 1e6 * p["entrada"] + u.get("output_tokens", 0) / 1e6 * p["saida"] + nb * c["precos"].get("busca_web", 0.01)
+    comum.somar_gasto(c["id"], claude_usd=usd, buscas=nb)
+    texto = "".join(b.get("text", "") for b in d["content"] if b["type"] == "text")
+    return texto, d
+
+
+def json_de(texto):
+    """Extrai o primeiro objeto/lista JSON de uma resposta."""
+    m = re.search(r"```(?:json)?\s*(.*?)```", texto, re.S)
+    s = m.group(1) if m else texto
+    i = min([k for k in (s.find("{"), s.find("[")) if k >= 0], default=-1)
+    if i < 0:
+        raise ValueError("sem JSON na resposta: " + texto[:300])
+    s = s[i:]
+    dec = json.JSONDecoder()
+    obj, _ = dec.raw_decode(s)
+    return obj
+
+
+def imagem_bloco(caminho, max_lado=768):
+    """Imagem pequena em base64 pra o Claude olhar (barato)."""
+    from PIL import Image
+    import io
+    im = Image.open(caminho).convert("RGB")
+    im.thumbnail((max_lado, max_lado))
+    b = io.BytesIO(); im.save(b, "JPEG", quality=80)
+    return {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                        "data": base64.b64encode(b.getvalue()).decode()}}
+
+
+# ====================== ElevenLabs ======================
+EL = "https://api.elevenlabs.io/v1"
+
+
+def _elh():
+    return {"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}
+
+
+def eleven_creditos_livres():
+    r = requests.get(f"{EL}/user", headers=_elh(), timeout=60)
+    if r.status_code != 200:
+        return None
+    s = r.json().get("subscription", {})
+    return int(s.get("character_limit", 0)) - int(s.get("character_count", 0))
+
+
+def eleven_vozes():
+    r = requests.get(f"{EL}/voices", headers=_elh(), timeout=60)
+    r.raise_for_status()
+    return r.json().get("voices", [])
+
+
+def eleven_fala(c, voz_id, texto, modelos, configuracao=None, anterior=None):
+    """Narração + tempo de cada letra (pra legenda sincronizada). Tenta os modelos em ordem."""
+    ultimo = None
+    for m in modelos:
+        corpo = {"text": texto, "model_id": m, "apply_text_normalization": "auto"}
+        if configuracao:
+            corpo["voice_settings"] = configuracao
+        if m != "eleven_multilingual_v2":
+            corpo["language_code"] = "pt"
+        r = _post(f"{EL}/text-to-speech/{voz_id}/with-timestamps?output_format=mp3_44100_128",
+                  headers={**_elh(), "content-type": "application/json"}, json=corpo)
+        if r.status_code == 200:
+            d = r.json()
+            custo = int(r.headers.get("character-cost") or r.headers.get("x-character-count") or len(texto))
+            comum.somar_gasto(c["id"], eleven=custo)
+            return base64.b64decode(d["audio_base64"]), d.get("alignment") or d.get("normalized_alignment"), m
+        ultimo = f"{m}: {r.status_code} {r.text[:300]}"
+        if r.status_code in (401, 402):   # sem créditos / chave errada: não adianta tentar outro modelo
+            break
+    raise RuntimeError("ElevenLabs voz falhou -> " + str(ultimo))
+
+
+def eleven_som(c, descricao, segundos):
+    corpo = {"text": descricao, "duration_seconds": max(0.5, min(30, segundos)), "prompt_influence": 0.45,
+             "model_id": c["modelos"]["som"]}
+    r = _post(f"{EL}/sound-generation?output_format=mp3_44100_128", headers={**_elh(), "content-type": "application/json"}, json=corpo)
+    if r.status_code != 200:
+        raise RuntimeError(f"ElevenLabs som {r.status_code}: {r.text[:300]}")
+    comum.somar_gasto(c["id"], eleven=int(r.headers.get("character-cost") or 200))
+    return r.content
+
+
+def eleven_musica(c, descricao, segundos):
+    corpo = {"prompt": descricao, "music_length_ms": int(segundos * 1000), "model_id": c["modelos"]["musica"],
+             "force_instrumental": True}
+    r = _post(f"{EL}/music?output_format=mp3_44100_128", headers={**_elh(), "content-type": "application/json"}, json=corpo, timeout=600)
+    if r.status_code != 200:
+        raise RuntimeError(f"ElevenLabs música {r.status_code}: {r.text[:300]}")
+    comum.somar_gasto(c["id"], eleven=int(r.headers.get("character-cost") or 900 * segundos / 60))
+    return r.content
+
+
+# ====================== Wikimedia Commons (domínio público) ======================
+LIVRE = re.compile(r"^(public domain|pd|cc0|cc-zero|no restrictions)", re.I)
+
+
+def commons_buscar(consulta, n=12):
+    p = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": n,
+         "gsrsearch": f"{consulta} filetype:bitmap", "prop": "imageinfo", "iiprop": "url|size|extmetadata|mime",
+         "iiurlwidth": 1600}
+    r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, headers=UA, timeout=60)
+    if r.status_code != 200:
+        return []
+    out = []
+    for pg in (r.json().get("query", {}).get("pages") or {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        md = ii.get("extmetadata", {})
+        lic = (md.get("LicenseShortName", {}).get("value") or "")
+        if not LIVRE.match(lic.strip()):
+            continue
+        if ii.get("mime") not in ("image/jpeg", "image/png") or min(ii.get("width", 0), ii.get("height", 0)) < 700:
+            continue
+        artista = re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:80]
+        out.append({"titulo": pg["title"], "url": ii.get("thumburl") or ii["url"], "pagina": ii.get("descriptionurl"),
+                    "licenca": lic, "autor": artista, "w": ii.get("width"), "h": ii.get("height")})
+    return out
+
+
+def baixar(url, destino):
+    r = requests.get(url, headers=UA, timeout=120)
+    r.raise_for_status()
+    open(destino, "wb").write(r.content)
+    return destino
