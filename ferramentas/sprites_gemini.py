@@ -42,6 +42,8 @@ def mascara_fundo(a):
         if x < w - 1: pilha.append((y, x + 1))
         if y > 0: pilha.append((y - 1, x))
         if y < h - 1: pilha.append((y + 1, x))
+    # vãos fechados (entre pernas de mesa, caixa d'água...) com a cor praticamente igual à do fundo também saem
+    m |= ((f - bg) ** 2).sum(-1) < 26 ** 2
     return m
 
 
