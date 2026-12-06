@@ -4,74 +4,234 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:14+00:00",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-06T17:29:14+00:00",
+   "quando": "2026-12-06T21:30:20+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (6.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 5.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:18+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/OokqAYNQJG0 vai ao ar 07/12 06:22 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 07/12 às 06:22. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (56.6s) ✔",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:27:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:26:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:25:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 53.0s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:25:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (53.0s)",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:25:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:46+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/t4-CDNN9ghM",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T21:24:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "o comentário do canal já estava no vídeo",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T21:24:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:24:42+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: gancho longo (4.9s); o ideal é até ~3s; cena(s) longa(s) demais: 2.",
@@ -551,171 +711,161 @@
    "video": null,
    "quando": "2026-12-06T09:25:08+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T09:25:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 10.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T08:45:38+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 5.",
-   "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T08:44:38+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/zfXHRv9pQZM vai ao ar 06/12 06:09 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 06/12 às 06:09. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:10:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (64.2s) ✔",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:10:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:08:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:05:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 60.6s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "compondo uma trilha nova pra biblioteca",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "criando efeito novo: wind canyon rope creak",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (60.6s)",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "a narração guardada não bate com os tempos; gravo de novo pra não sair dessincronizado",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e o pote do tema na abertura. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T17:29:12+00:00",
+ "atualizado": "2026-12-06T21:30:18+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "orfeu",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "tome",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Fatos sempre conferidos em fontes antes de virar roteiro.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-06T21:30:21+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “180 mil múmias de gato viraram adubo na Inglaterra” pra 07/12 às 06:22. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:20+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (6.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 5. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:30:19+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:39+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 07/12 às 06:22. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:20+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:20+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 56.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:29:06+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 53.0s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:25:03+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (53s), 2 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:25:03+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:45+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:45+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “180 mil múmias de gato viraram adubo na Inglaterra”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-06T21:24:44+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O resgate de 6 toneladas de ouro que não salvou o rei inca” foi ao ar no horário marcado.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-06T21:24:43+00:00"
+  },
   {
    "de": "sherazade",
    "para": "iris",

@@ -1,0 +1,33 @@
+{
+ "duracao": 56.57,
+ "resolucao": "1080x1920",
+ "volume_lufs": -13.5,
+ "pico_dbfs": -1.3,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.21,
+ "duracao_das_cenas": [
+  6.4,
+  8.2,
+  5.7,
+  3.2,
+  9.3,
+  7.2,
+  3.5,
+  3.4,
+  6.0
+ ],
+ "gancho_segundos": 6.4,
+ "gancho_texto": "Os egípcios mumificaram milhões de animais. E a terceira coisa sobre isso é a mais absurda.",
+ "titulo": "180 mil múmias de gato viraram adubo na Inglaterra #shorts",
+ "formato": "tres_coisas",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube": "OokqAYNQJG0",
+ "revisado": "2026-12-06T21:30:06+00:00",
+ "alertas": [
+  "gancho longo (6.4s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 2, 5"
+ ]
+}

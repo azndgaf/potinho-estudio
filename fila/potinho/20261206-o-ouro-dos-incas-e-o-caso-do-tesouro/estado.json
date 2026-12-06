@@ -30,9 +30,13 @@
   [
    "2026-12-06T17:28:28+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-06T21:24:43+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "O ouro dos Incas e o caso do Tesouro de Atahualpa",
  "formato": "misterio",
  "titulo": "O resgate de 6 toneladas de ouro que não salvou o rei inca #shorts",
@@ -40,5 +44,7 @@
  "estilo_legenda": 0,
  "youtube_id": "t4-CDNN9ghM",
  "publicar_em": "2026-12-06T20:28:52+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-06T20:28:52+00:00",
+ "privacidade": "public"
 }
