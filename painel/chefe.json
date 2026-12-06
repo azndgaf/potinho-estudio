@@ -1,0 +1,65 @@
+{
+ "nome": "Victor",
+ "regras": [
+  {
+   "id": "repetir",
+   "texto": "Nunca repetir um tema que já existe no canal.",
+   "quem": "minerva"
+  },
+  {
+   "id": "janelas",
+   "texto": "Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
+   "quem": "hermes"
+  },
+  {
+   "id": "suave",
+   "texto": "Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "quem": "lumiere"
+  },
+  {
+   "id": "abertura",
+   "texto": "Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "quem": "lumiere"
+  },
+  {
+   "id": "duracao",
+   "texto": "Duração ideal perto de 1 minuto; pode passar um pouco.",
+   "quem": "sherazade"
+  },
+  {
+   "id": "imagens",
+   "texto": "Mais imagens, poucos vídeos do Gemini. Imagens geradas de graça e enviadas direto para o GitHub.",
+   "quem": "davinci"
+  },
+  {
+   "id": "custo",
+   "texto": "Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "quem": "minerva"
+  },
+  {
+   "id": "erros",
+   "texto": "Não errar: conferir tudo antes de cada etapa.",
+   "quem": "argos"
+  },
+  {
+   "id": "cta",
+   "texto": "Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
+   "quem": "sherazade"
+  },
+  {
+   "id": "fatos",
+   "texto": "Fatos sempre conferidos em fontes antes de virar roteiro.",
+   "quem": "tome"
+  },
+  {
+   "id": "voz",
+   "texto": "Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "quem": "orfeu"
+  },
+  {
+   "id": "comunidade",
+   "texto": "Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "quem": "iris"
+  }
+ ]
+}

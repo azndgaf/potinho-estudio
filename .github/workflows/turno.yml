@@ -91,6 +91,25 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "Turno $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      # sem trabalho agora: quem está livre vai pra copa trocar ideia (só de dia; não gasta crédito)
+      - uses: actions/setup-python@v5
+        if: steps.chave.outputs.ok != 'sim'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Copa
+        if: steps.chave.outputs.ok != 'sim'
+        env:
+          PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
+        run: |
+          pip install -q -r requirements.txt
+          python -m escritorio.copa
+          git config user.name "Escritório Potinho"
+          git config user.email "escritorio@users.noreply.github.com"
+          git add painel
+          git diff --cached --quiet && exit 0
+          git commit -qm "Copa $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
       - name: Vídeo do turno (fica 3 dias pra conferência)
         if: always() && steps.chave.outputs.ok == 'sim'
         uses: actions/upload-artifact@v4

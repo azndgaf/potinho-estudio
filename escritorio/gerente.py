@@ -202,6 +202,12 @@ def turno(acao="turno", so_canal=None):
         _turno(acao, so_canal)
     finally:
         comum.turno_status(None)
+        try:   # terminado o trabalho, quem está livre vai pra copa trocar ideia
+            from . import copa
+            for c in comum.canais():
+                copa.conversar(c)
+        except Exception as ex:
+            print("copa:", ex)
 
 
 def _turno(acao="turno", so_canal=None):

@@ -297,7 +297,7 @@ function quarto(a,s,st,C,f){
 }
 function luz(X,Y,w,h,pose,noite,on){
   if(on){x.fillStyle="rgba(255,214,150,.07)";x.fillRect(X,Y,w,h);return}
-  const a=pose==="dorme"?(noite?.5:.24):(noite?.12:0);
+  const a=pose==="dorme"?(noite?.5:.24):pose==="fora"?(noite?.36:.15):(noite?.12:0);
   if(a){x.fillStyle=`rgba(8,12,30,${a})`;x.fillRect(X,Y,w,h)}
 }
 
@@ -377,7 +377,7 @@ const MESA={
  hermes(sx,sy,on,f){R(sx+8,sy-6,15,7,"#2b3442");R(sx+9,sy-5,13,5,on?"#0f2a2a":"#3b4656");if(on)T.envio(sx+9,sy-7,f);R(sx+7,sy+1,17,1,"#9aa1a8");R(sx-23,sy-2,12,4,"#c9a06a");R(sx-22,sy-4,10,2,"#fbfaf7");R(sx-21,sy-6,10,2,"#f4f1ea");caneca(sx-8,sy-2,"#ffd166")}
 };
 
-function copa(C,turno,f){
+function copa(C,turno,f,gente){
   const X=480,Y=0;
   ladrilho(X,Y+30,80,70,"#ded8cc","#d3ccbe",6);
   paredeFundo(X,Y,80,"#8a9aa8");
@@ -392,10 +392,16 @@ function copa(C,turno,f){
   R(X+20,Y+62,36,14,"#f4f1ea");R(X+20,Y+75,36,2,"#c9bfae");R(X+36,Y+77,4,8,"#6b7280");
   R(X+31,Y+64,10,5,"#c9a06a");R(X+32,Y+63,3,3,"#ef476f");R(X+36,Y+63,3,3,"#ffd166");R(X+34,Y+62,3,2,"#7cc47f");caneca(X+24,Y+66,"#3a86ff");caneca(X+48,Y+68,"#ef476f");
   for(const[a,b]of[[14,64],[58,64],[26,80],[46,80]]){R(X+a,Y+b,6,6,"#2b3442");R(X+a+1,Y+b+1,4,4,"#4a5a7a")}
-  planta(X+66,Y+80);lixeira(X+4,Y+88);
+  lixeira(X+70,Y+88);
   R(X,Y,2,104,"#2b3442");R(X+78,Y,2,104,"#2b3442");R(X,Y+100,30,4,"#2b3442");R(X+50,Y+100,30,4,"#2b3442");R(X+30,Y+100,20,4,"#e3ddd1");R(X+28,Y+98,2,6,"#1b2230");R(X+50,Y+98,2,6,"#1b2230");
-  luz(X+2,Y,76,100,turno?"espera":"dorme",C.noite,false);
+  luz(X+2,Y,76,100,turno||gente?"espera":"dorme",C.noite,false);
 }
+const COPA_ORDEM=["minerva","herodoto","sherazade","tome","davinci","orfeu","lumiere","argos","iris","hermes"];
+const COPA_POS=[[486,37],[500,36],[514,37],[528,36],[481,71],[493,72],[505,71],[517,72],[529,71],[541,72]];
+function acordado(t){const h=horaBRT(t);return h>=6&&h<22}
+function naCopa(a,S,t){return (S.modo==="espera"||S.modo==="folga")&&acordado(t)&&!(a==="hermes"&&S.modo==="espera")}
+function genteNaCopa(S,t){return COPA_ORDEM.filter(a=>naCopa(a,S,t))}
+function posCopa(a,lista){const i=lista.indexOf(a);return i<0?null:COPA_POS[i]}
 function servidores(C,turno,f){
   const X=480,Y=240;
   ladrilho(X,Y+30,80,70,"#4b535d","#454c55",8);for(let k=X;k<X+80;k+=8)R(k,Y+30,1,70,"#3a4048");
@@ -523,10 +529,12 @@ function desenha(){
   R(0,0,W,H,"#1b2230");
   if(!D){x.fillStyle="#0d121b";x.fillRect(0,0,W,H);return}
   const S=estadoCena(),C=ceu(t),turno=S.modo==="turno",naReuniao=quemNaReuniao();
-  corredor(C);recepcao(C,F,{pose:poseDe("iris",S,t),aqui:naReuniao!=="iris"});
-  for(const a in SALAS)quarto(a,SALAS[a],{pose:poseDe(a,S,t),aqui:naReuniao!==a},C,F);
-  copa(C,turno,F);servidores(C,turno,F);
-  gerencia({pose:poseDe("minerva",S,t),aqui:naReuniao!=="minerva"},C,F);
+  const gc=genteNaCopa(S,t),fora=a=>gc.includes(a);
+  corredor(C);recepcao(C,F,{pose:fora("iris")?"fora":poseDe("iris",S,t),aqui:naReuniao!=="iris"&&!fora("iris")});
+  for(const a in SALAS)quarto(a,SALAS[a],{pose:fora(a)?"fora":poseDe(a,S,t),aqui:naReuniao!==a&&!fora(a)},C,F);
+  copa(C,turno,F,gc.length);servidores(C,turno,F);
+  for(const a of gc){const[px,py]=posCopa(a,gc);R(px+1,py+22,11,2,"#00000033");pessoa(x,px,py,LOOK[a],"em_pe",F+COPA_ORDEM.indexOf(a))}
+  gerencia({pose:fora("minerva")?"fora":poseDe("minerva",S,t),aqui:naReuniao!=="minerva"&&!fora("minerva")},C,F);
   reuniao(naReuniao,C,turno,F);
   if(naReuniao){pessoa(x,200,127,LOOK[naReuniao],"em_pe",F)}
   R(0,0,W,2,"#0a0e15");R(0,H-2,W,2,"#0a0e15");R(0,0,2,H,"#0a0e15");R(W-2,0,2,162,"#0a0e15");R(W-2,208,2,H-208,"#0a0e15");
@@ -539,17 +547,18 @@ const P=(X,Y)=>`left:${(X/W*100).toFixed(2)}%;top:${(Y/H*100).toFixed(2)}%`;
 function tags(){
   if(!D)return;
   const S=estadoCena(),t=Date.now(),naReuniao=quemNaReuniao();let h="";
+  const gc=genteNaCopa(S,t),fora=a=>gc.includes(a);
   for(const a in SALAS){const s=SALAS[a];
     h+=`<div class="placa" style="--c:${s.cor};${P(s.x+60,s.topo?104:240)}">${esc(s.setor)}</div>`;
     const on=poseDe(a,S,t)==="trabalha";
-    if(naReuniao!==a)h+=`<div class="nome${on?" on":""}" style="${P(s.x+60,s.y+74)}">${esc(nomeDe(a))}</div>`}
+    if(naReuniao!==a&&!fora(a))h+=`<div class="nome${on?" on":""}" style="${P(s.x+60,s.y+74)}">${esc(nomeDe(a))}</div>`}
   h+=`<div class="placa vidro" style="--c:#7aa2c8;${P(72,124)}">GERÊNCIA</div>`;
   h+=`<div class="placa vidro" style="--c:#7aa2c8;${P(240,124)}">SALA DE REUNIÃO</div>`;
   h+=`<div class="placa" style="--c:#8a9aa8;${P(520,104)}">COPA</div>`;
   h+=`<div class="placa" style="--c:#4fd1c5;${P(520,240)}">SERVIDORES</div>`;
   h+=`<div class="placa" style="--c:#f15bb5;${P(450,201)}">RECEPÇÃO · COMUNIDADE</div>`;
-  if(naReuniao!=="iris")h+=`<div class="nome${poseDe("iris",S,t)==="trabalha"?" on":""}" style="${P(450,187)}">${esc(nomeDe("iris"))}</div>`;
-  if(naReuniao!=="minerva")h+=`<div class="nome${poseDe("minerva",S,t)==="trabalha"?" on":""}" style="${P(72,186)}">${esc(nomeDe("minerva"))}</div>`;
+  if(naReuniao!=="iris"&&!fora("iris"))h+=`<div class="nome${poseDe("iris",S,t)==="trabalha"?" on":""}" style="${P(450,187)}">${esc(nomeDe("iris"))}</div>`;
+  if(naReuniao!=="minerva"&&!fora("minerva"))h+=`<div class="nome${poseDe("minerva",S,t)==="trabalha"?" on":""}" style="${P(72,186)}">${esc(nomeDe("minerva"))}</div>`;
   if(naReuniao)h+=`<div class="nome on" style="${P(206,151)}">${esc(nomeDe(naReuniao))}</div>`;
   const c=canal();
   h+=`<div class="logo" style="${P(446,135)}"><b>AGÊNCIA</b><span>VÍDEOS PARA O YOUTUBE</span></div>`;
@@ -558,12 +567,15 @@ function tags(){
   const vm=(D.conversa||[]).find(m=>m.de==="minerva");
   if(vm){const ok=!/^(Parei|Atenção)/.test(vm.texto);h+=`<div class="veredito" style="${P(45,132.5)};color:${ok?"#06a77d":"#d63c3c"}" title="${esc(vm.texto)}">${ok?"✔":"✖"}</div>`}
   let fala=null,quem=null;const r=recado();
+  const papo=(D.conversa||[]).find(m=>m.lugar==="copa");
   if(S.modo==="turno"&&r&&r.idade<10*6e4){quem=r.m.de;fala=r.m.texto}
+  else if(gc.length&&papo&&gc.includes(papo.de)&&t-new Date(papo.quando)<6*36e5){quem=papo.de;fala=papo.texto}
   else if(S.modo==="espera"){quem="hermes";fala=`Próximo vídeo agendado: vai ao ar às ${BRT(S.ag.quando)}.`}
   else if(S.modo==="off"){quem="minerva";fala="Escritório desligado."}
   else{quem="herodoto";fala=(c.fila||[]).length?"Fila pronta. No próximo turno a gente produz o próximo vídeo.":"Fila vazia: precisamos de roteiros e imagens novos."}
   if(!assento(quem))quem="hermes";
-  let[bx,by]=quem===naReuniao?[206,138]:assento(quem);by-=14;
+  const pc=posCopa(quem,gc);
+  let[bx,by]=quem===naReuniao?[206,138]:pc?[pc[0]+6,pc[1]+12]:assento(quem);by-=14;
   if(fala.length>130)fala=fala.slice(0,127)+"…";
   h+=`<div class="balao" style="--c:${COR[quem]||"#7a4a1e"};left:${Math.min(86,Math.max(14,bx/W*100))}%;top:${(by/H*100).toFixed(2)}%"><b>${esc(nomeDe(quem))}</b>${esc(fala)}</div>`;
   $("tags").innerHTML=h;
@@ -571,7 +583,7 @@ function tags(){
     turno:`Turno em andamento (começou às ${D.turno?BRT(D.turno.desde):"—"}). Quem está trabalhando aparece digitando, e o envelope no corredor é a última mensagem real entre os setores.`,
     folga:"Equipe descansando. No próximo turno, se não houver vídeo agendado, eles produzem o próximo da fila.",
     off:"O escritório está desligado (arquivo LIGADO no GitHub)."}[S.modo];
-  $("cena").textContent=txt;
+  $("cena").textContent=gc.length?`Sem trabalho agora, a equipe foi pra copa trocar ideia (conversa de verdade: as regras do Victor, as lições dos números e a revisão dos vídeos).${S.modo==="espera"?" O Hermes ficou na mesa vigiando o próximo vídeo agendado.":""}`:txt;
 }
 function lista(id,itens,vazio,fn){$(id).innerHTML=itens.length?itens.map(fn).join(""):`<li class="vazio" style="display:block">${esc(vazio)}</li>`}
 function avatar(k,a,pose){const L=LOOK[a];if(!L)return;const ctx=k.getContext("2d");ctx.clearRect(0,0,k.width,k.height);pessoa(ctx,1,3,L,pose,0)}

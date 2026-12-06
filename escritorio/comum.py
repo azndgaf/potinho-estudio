@@ -131,11 +131,14 @@ def _vitrine(forcar=False):
         print(f"[vitrine] {str(e)[:120]}", flush=True)
 
 
-def conversa(de, para, texto, cid=None, vid=None):
-    """Um agente fala com outro (ou com a "equipe"). Aparece no chat do painel ao vivo."""
+def conversa(de, para, texto, cid=None, vid=None, lugar=None):
+    """Um agente fala com outro (ou com a "equipe"). Aparece no chat do painel ao vivo. lugar="copa" = papo na copa."""
     print(f"[{de} → {para}] {texto}", flush=True)
     st = ler_json(PAINEL / "status.json", {"agentes": {}, "eventos": []})
-    st["conversa"] = ([{"de": de, "para": para, "texto": texto, "canal": cid, "video": vid, "quando": agora()}]
+    item = {"de": de, "para": para, "texto": texto, "canal": cid, "video": vid, "quando": agora()}
+    if lugar:
+        item["lugar"] = lugar
+    st["conversa"] = ([item]
                       + st.get("conversa", []))[:120]
     gravar_json(PAINEL / "status.json", st)
     _vitrine()
