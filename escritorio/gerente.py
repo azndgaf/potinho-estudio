@@ -6,7 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
-from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine
+from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
 
@@ -124,7 +124,9 @@ def publicar(c):
             return None
         n = len(imgs.get("imagens", {}))
         origem = "do lote do Gemini" if comum.ler_json(comum.pasta(cid, vid) / "imagens.json", {}).get("lote") else "do acervo público"
-        comum.conversa("davinci", "orfeu", f"{n} imagens prontas, {origem}, com o pote na abertura. Orfeu, é com você.", cid, vid)
+        comum.conversa("davinci", "minerva", f"{n} imagens prontas, {origem}, com o pote na abertura. Minerva, confere?", cid, vid)
+        agente = "minerva"
+        minerva.roteiro_e_imagens(c, vid, imgs)
         agente = "orfeu"
         orfeu.processar(c, vid)
         audio = comum.ler_json(comum.pasta(cid, vid) / "audio.json")
@@ -133,9 +135,14 @@ def publicar(c):
         dur_n = tempos.get("duracao") or 0
         comum.conversa("orfeu", "lumiere", f"Narração gravada com a voz {est.get('voz') or tempos.get('voz', '?')}"
                        + (f" ({dur_n:.0f}s)" if dur_n else "") + f", {len(audio.get('sons') or {})} efeitos e "
-                       + ("trilha da biblioteca." if audio.get("trilha") else "trilha leve gerada aqui.") + " Lumière, monta aí!", cid, vid)
+                       + ("trilha da biblioteca." if audio.get("trilha") else "trilha leve gerada aqui.") + " Minerva, confere?", cid, vid)
+        agente = "minerva"
+        minerva.narracao(c, vid)
         agente = "lumiere"
         arq, dur = lumiere.montar(c, vid, imgs["imagens"], audio["sons"], audio["trilha"])
+        agente = "minerva"
+        minerva.video(c, vid, arq, dur)
+        agente = "lumiere"
         est = comum.estado(cid, vid) or {}
         comum.conversa("lumiere", "argos", f"Montado: {dur:.1f}s em 1080x1920, legenda estilo {est.get('estilo_legenda', 0) + 1}, "
                        "fades suaves e poeira dourada. Argos, confere?", cid, vid)
@@ -145,9 +152,14 @@ def publicar(c):
             comum.conversa("argos", "lumiere", "Barrei esse: " + "; ".join(prob) + ". Não vai pro ar assim.", cid, vid)
             raise RuntimeError("Argos barrou: " + "; ".join(prob))
         comum.conversa("argos", "hermes", "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.", cid, vid)
-        agente = "hermes"
         quando = hermes.proximo_horario(c) if c.get("horario_aleatorio", True) else None
+        agente = "minerva"
+        minerva.antes_de_subir(c, vid, quando)
+        agente = "hermes"
         yid, st = hermes.publicar(c, vid, arq, publicar_em=quando)
+        agente = "minerva"
+        minerva.depois_de_subir(c, vid, hermes.youtube(c), yid, quando)
+        agente = "hermes"
         davinci.apagar_lote(vid)          # libera o espaço das imagens/narração
         if quando:
             comum.conversa("hermes", "equipe", f"Subi e agendei “{t}” pra {quando.astimezone(hermes.BRT).strftime('%d/%m às %H:%M')}. "

@@ -32,6 +32,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main        # sempre a versão mais nova (um turno pedido antes de uma correção não roda código velho)
       # liga/desliga: arquivo LIGADO na raiz do repositório com "sim" (qualquer outra coisa = desligado)
       - name: Chave liga/desliga
         id: chave
@@ -83,7 +85,7 @@ jobs:
           for p in fila painel biblioteca segredos; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet && exit 0
           git commit -qm "Turno $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
       - name: Vídeo do turno (fica 3 dias pra conferência)
         if: always() && steps.chave.outputs.ok == 'sim'
         uses: actions/upload-artifact@v4

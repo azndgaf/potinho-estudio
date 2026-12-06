@@ -14,7 +14,8 @@ RAMO = "dados"
 API = "https://api.github.com"
 _estado = {"ultimo": 0.0, "sha": {}, "lotes": (0.0, set()), "ramo_ok": False}
 PAPEIS = {"herodoto": "pautas", "sherazade": "roteiro", "tome": "checagem de fatos", "davinci": "imagens",
-          "orfeu": "voz, sons e trilha", "lumiere": "edição", "argos": "controle de qualidade", "hermes": "publicação"}
+          "orfeu": "voz, sons e trilha", "lumiere": "edição", "argos": "controle de qualidade", "hermes": "publicação",
+          "minerva": "gerência"}
 
 
 def ativo():

@@ -19,6 +19,7 @@ AGENTES = {
     "orfeu": "Orfeu · voz, sons e trilha",
     "lumiere": "Lumière · edição",
     "hermes": "Hermes · publicação",
+    "minerva": "Minerva · gerência",
 }
 
 

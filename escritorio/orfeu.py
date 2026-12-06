@@ -102,13 +102,17 @@ def narrar(c, vid):
     cenas = r["cenas"]
     trab = comum.TRAB / cid / vid; trab.mkdir(parents=True, exist_ok=True)
     arq = trab / "narracao.mp3"
-    antigo = comum.ler_json(comum.pasta(cid, vid) / "tempos.json")
-    if antigo:   # já gravada num turno anterior: reaproveita (não paga de novo)
-        lote = davinci.baixar_lote(cid, vid)
-        if lote and (lote / "narracao.mp3").exists():
+    # já gravada num turno anterior: reaproveita (não paga de novo), mas só se áudio e tempos forem o mesmo par
+    lote = davinci.baixar_lote(cid, vid)
+    if lote and (lote / "narracao.mp3").exists():
+        par = comum.ler_json(lote / "tempos.json") or comum.ler_json(comum.pasta(cid, vid) / "tempos.json")
+        dur_lote = _duracao(str(lote / "narracao.mp3"))
+        if par and abs(dur_lote - par.get("duracao", 0)) < 0.08:
             arq.write_bytes((lote / "narracao.mp3").read_bytes())
-            comum.painel("orfeu", "reaproveitando a narração já gravada", cid, vid)
-            return antigo
+            comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", par)
+            comum.painel("orfeu", "reaproveitando a narração já gravada (áudio e tempos conferidos)", cid, vid)
+            return par
+        comum.painel("orfeu", "a narração guardada não bate com os tempos; gravo de novo pra não sair dessincronizado", cid, vid, "alerta")
     livres = apis.eleven_creditos_livres()
     custo = sum(len(x["fala"]) for x in cenas) + 50
     if livres is not None and livres - custo < c.get("reserva_creditos_eleven", 3000):
@@ -127,7 +131,6 @@ def narrar(c, vid):
                                              [m for m in modelos if "v3" not in m and "v4" not in m] or ["eleven_multilingual_v2"],
                                              {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
     arq.write_bytes(audio)
-    davinci.guardar_no_lote(vid, arq)   # guarda fora do repositório, pra um turno seguinte não pagar de novo
     if al and al.get("characters"):
         palavras, limites = _tempos_de_alinhamento(al, cenas)
     else:
@@ -135,6 +138,8 @@ def narrar(c, vid):
     dur = _duracao(str(arq))
     t = {"voz": voz["name"], "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites}
     comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
+    # guarda áudio + tempos juntos fora do repositório, pra um turno seguinte não pagar de novo
+    davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")
     comum.painel("orfeu", f"narração pronta ({dur:.1f}s)", cid, vid)
     return t
 
