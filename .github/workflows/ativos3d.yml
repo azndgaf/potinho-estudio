@@ -21,15 +21,15 @@ jobs:
           set -u
           mkdir -p ativos3d && cd ativos3d
           pegar_kenney() {   # $1 = nome no site do Kenney
-            url=$(curl -fsSL "https://kenney.nl/assets/$1" | grep -oE 'https://kenney\.nl/media/pages/assets/[^"]+\.zip' | head -1)
-            [ -n "$url" ] || { echo "sem link: $1"; return 0; }
+            pag=$(curl -fsSL -A "Mozilla/5.0" "https://kenney.nl/assets/$1" || true)
+            url=$(echo "$pag" | grep -oiE '(https://[^"'"'"' ]*kenney\.nl)?/[^"'"'"' ]+\.zip' | head -1)
+            [ -n "$url" ] || { echo "sem link: $1 ($(echo "$pag" | wc -c) bytes)"; echo "$pag" | grep -oiE 'href="[^"]+"' | grep -iE 'download|zip|media' | head -8; return 0; }
+            case "$url" in /*) url="https://kenney.nl$url";; esac
             curl -fsSL "$url" -o "$1.zip" && rm -rf "kenney_$1" && unzip -q -o "$1.zip" -d "kenney_$1" && rm "$1.zip" && echo "ok $1"
           }
           for p in furniture-kit food-kit nature-kit holiday-kit survival-kit mini-dungeon modular-dungeon-kit city-kit-commercial; do pegar_kenney "$p"; done
-          # cópia antiga do Furniture Kit no OpenGameArt, caso o site mude o link
-          [ -d kenney_furniture-kit ] || { curl -fsSL "https://opengameart.org/sites/default/files/kenney_furniturePack.zip" -o f.zip && unzip -q -o f.zip -d kenney_furniture-kit && rm f.zip; }
           # deixa só os formatos que usamos (glb/gltf + texturas + licença)
-          find . -type f ! \( -iname '*.glb' -o -iname '*.gltf' -o -iname '*.bin' -o -iname '*.png' -o -iname 'license*' -o -iname '*.txt' \) -delete
+          find . -type f ! \( -iname '*.glb' -o -iname '*.gltf' -o -iname '*.bin' -o -iname '*.png' -o -iname '*.obj' -o -iname '*.mtl' -o -iname 'license*' -o -iname '*.txt' \) -delete
           find . -type d -empty -delete
           du -sh * || true
       - name: Gravar
