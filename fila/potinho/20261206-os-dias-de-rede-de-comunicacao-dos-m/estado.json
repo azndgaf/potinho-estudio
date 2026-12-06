@@ -46,9 +46,13 @@
   [
    "2026-12-06T07:11:08+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-06T09:25:08+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Os dias de rede de comunicação dos mensageiros do Império Inca, os chasquis",
  "formato": "um_dia_na_vida",
  "titulo": "Um dia na vida de um chasqui, o mensageiro do Império Inca #shorts",
@@ -58,5 +62,7 @@
  "ultimo_erro": "Argos barrou: duração 67.1s fora do limite de Shorts",
  "youtube_id": "zfXHRv9pQZM",
  "publicar_em": "2026-12-06T09:09:55+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-06T09:09:55+00:00",
+ "privacidade": "public"
 }

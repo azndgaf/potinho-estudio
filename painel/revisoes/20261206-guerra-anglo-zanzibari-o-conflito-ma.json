@@ -1,0 +1,34 @@
+{
+ "duracao": 74.97,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.0,
+ "pico_dbfs": -1.3,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.48,
+ "duracao_das_cenas": [
+  4.4,
+  6.3,
+  10.1,
+  4.7,
+  8.9,
+  9.1,
+  7.0,
+  4.4,
+  5.5,
+  5.0,
+  5.8
+ ],
+ "gancho_segundos": 4.4,
+ "gancho_texto": "A guerra mais curta da história durou menos que um episódio de série.",
+ "titulo": "A guerra que acabou antes do café esfriar: 38 minutos #shorts",
+ "formato": "tres_coisas",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube": "nuACGEFiOQ8",
+ "revisado": "2026-12-06T09:31:22+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 3, 5, 6"
+ ]
+}

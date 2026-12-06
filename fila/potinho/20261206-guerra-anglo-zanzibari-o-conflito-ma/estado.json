@@ -22,13 +22,34 @@
   [
    "2026-12-06T08:04:22+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-06T09:25:10+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-06T09:25:33+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-06T09:30:24+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-06T09:30:51+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Guerra Anglo-Zanzibari, o conflito mais curto da história",
  "formato": "fato_absurdo",
  "erros": 1,
  "ultimo_erro": "roteiro inválido: Claude 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"tool_choice: type \\\"tool\\\" and \\\"any\\\" are not supported for this model.\"},\"request_id\":\"req_011ChjeQjmASttq3ZGqWNHMf\"}",
  "motivo": "tema já publicado no canal",
- "titulo": "A guerra que acabou antes do café esfriar: 38 minutos #shorts"
+ "titulo": "A guerra que acabou antes do café esfriar: 38 minutos #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube_id": "nuACGEFiOQ8",
+ "publicar_em": "2026-12-06T15:20:36+00:00",
+ "comentario_pendente": true
 }
