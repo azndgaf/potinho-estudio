@@ -38,10 +38,15 @@ def imagens_da_conversa(link):
         dados = []
         for a in lista:
             b64 = pg.evaluate("""async (u) => {
-                const r = await fetch(u); if (!r.ok) return null;
-                const b = await r.blob();
-                return await new Promise(res => { const f = new FileReader();
-                    f.onload = () => res(String(f.result).split(',')[1]); f.readAsDataURL(b); });
+                const img = [...document.querySelectorAll('img')].find(i => (i.currentSrc || i.src) === u);
+                if (!img) return null;
+                if (!img.complete) await new Promise(r => { img.onload = r; setTimeout(r, 8000); });
+                try {
+                    const c = document.createElement('canvas');
+                    c.width = img.naturalWidth; c.height = img.naturalHeight;
+                    c.getContext('2d').drawImage(img, 0, 0);
+                    return c.toDataURL('image/png').split(',')[1];
+                } catch (e) { return null; }
             }""", a["src"])
             if not b64:
                 print("  não consegui ler", a["src"][:60]); continue
