@@ -81,22 +81,18 @@ As plaquinhas desenhadas pelo Gemini saem com letras embaralhadas. Por isso, o n
 
    A poeira dourada e a luz do horário (dia, entardecer, noite) já valem pra todas as salas.
 
-## O prédio (como as salas viram andares)
+## O escritório (térreo, piso isométrico contínuo)
 
-- A ordem das salas (engrenagem → Salas → ↑ ↓) define o prédio:
-  - a **1ª sala** fica no térreo, à esquerda, e à direita fica a portaria com a porta da rua;
-  - depois vêm **2 salas por andar**: esquerda e direita, subindo.
-- No meio de cada andar fica o **hall com o elevador**. Um **corredor** atravessa o andar, com uma **porta** em cada sala.
-- Constantes de tamanho em `G` (dentro de `index.html`): `BOX` 336 de largura por sala, `HALL` 150, `ALT` 250 de altura da sala, mais corredor e laje.
-  - Cenários de até 336 de largura cabem centralizados.
-  - Os pés ficam na linha `pe(andar)` do corredor.
-- Movimento, em `planejar()`: porta da sala → hall → `elev` (se mudar de andar) → porta da sala nova → lugar na sala.
-- O Victor (visitante) entra pela porta da rua.
-- Elevador, em `elevador()`:
-  - atende uma fila de chamadas e para nos andares do caminho onde alguém espera indo na mesma direção;
-  - leva até 4 pessoas (`LOTACAO`) e deixa cada uma no seu andar.
-- Depois de trocar imagens em `sprites/`, aumente `VERSAO_IMG` no `index.html` (senão o navegador mostra a imagem antiga do cache).
-- Ao abrir a página, todos já aparecem no lugar. Só quem **muda de lugar** depois faz o trajeto.
+- As salas ficam num **grid isométrico** de casas (`G.CW`×`G.CH`, losango 2:1), sobre um piso de lajotas contínuo, com paredes externas ao fundo e laje na frente.
+  - A ordem das salas (engrenagem → Salas) preenche o grid linha a linha.
+  - O número de colunas é calculado sozinho, entre 2 e 4.
+- Cada sala é centralizada na sua casa pelo **centro do piso**, que fica na altura dos cantos laterais. Esses cantos são calculados da própria imagem (`vertices()`).
+- **Corredores:** são as linhas entre as casas. Para ir de uma sala a outra, o boneco sai pela frente da sala, anda pelas linhas do grid (`rota()`) e entra pela frente da outra.
+- **Profundidade:** salas e bonecos são pintados do fundo pra frente. Quem passa atrás de uma sala fica escondido pelas paredes dela.
+- **Andar:** `ferramentas/andar_suave.py` gera 24 quadros a partir do boneco parado (sempre o mesmo desenho, então nada pisca). A página toca quantos quadros a faixa tiver.
+- **Sombra:** duas elipses coladas no pé, uma larga e suave e outra pequena e escura.
+- Depois de trocar imagens em `sprites/`, aumente `VERSAO_IMG` no `index.html`.
+- O hall do elevador, a portaria, o telhado e a rua (`hall_*`, `sala_portaria`, `predio_*`) ficaram guardados, para uma futura versão com andares.
 
 ## O criador no painel (engrenagem ⚙)
 
