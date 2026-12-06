@@ -1,14 +1,5 @@
 [
  {
-  "tema": "Os ratos e os gatos no Egito antigo, mumificação de animais",
-  "gancho": "Os egípcios mumificaram milhões de gatos, e isso virou negócio.",
-  "formato": "tres_coisas",
-  "rotulo_pote": "ANIMAIS NO EGITO",
-  "epoca_local": "Egito, período ptolomaico",
-  "acervo_publico": true,
-  "por_que_prende": "Animais e números grandes geram curiosidade imediata e são fáceis de visualizar."
- },
- {
   "tema": "Pão de forma e a primeira fatiadora de pão industrial",
   "gancho": "Pão fatiado demorou décadas para ser aceito. Ninguém queria.",
   "formato": "mito_ou_verdade",
@@ -16,14 +7,5 @@
   "epoca_local": "Missouri, EUA, 1928",
   "acervo_publico": false,
   "por_que_prende": "Um objeto do dia a dia que o público acredita ter sempre existido, o que gera surpresa."
- },
- {
-  "tema": "O gelo importado da Nova Inglaterra para as Índias no século XIX",
-  "gancho": "Gelo foi exportado de um lado do mundo para o outro, em navios.",
-  "formato": "fato_absurdo",
-  "rotulo_pote": "COMÉRCIO DO GELO",
-  "epoca_local": "Boston para Calcutá, 1833",
-  "acervo_publico": true,
-  "por_que_prende": "O absurdo de vender gelo para países quentes gera espanto e curiosidade sobre logística."
  }
 ]

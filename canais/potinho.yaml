@@ -14,7 +14,7 @@ youtube_token_arquivo: segredos/youtube_potinho.enc
 privacidade: public          # enquanto a API não for auditada, o YouTube força "private"
 categoria_youtube: "27"      # Educação
 roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
-roteiros_por_turno: 1        # no máximo 1 roteiro novo por turno, para espalhar o gasto
+roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar API)
 
 # Sem lote de imagens pronto, o que fazer:
 #   dominio_publico -> monta com acervo de museus/Wikimedia (grátis); se não achar o suficiente, pula
