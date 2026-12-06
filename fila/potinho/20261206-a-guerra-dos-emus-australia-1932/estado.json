@@ -14,10 +14,15 @@
   [
    "2026-12-06T08:43:55+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-06T15:05:20+00:00",
+   "descartado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "descartado",
  "tema": "A Guerra dos Emus, Austrália, 1932",
  "formato": "fato_absurdo",
- "titulo": "A guerra que a Austrália perdeu para os emus #shorts"
+ "titulo": "A guerra que a Austrália perdeu para os emus #shorts",
+ "motivo": "tema já publicado no canal (avisado pelo Victor)"
 }
