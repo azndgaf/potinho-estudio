@@ -7,7 +7,7 @@ sem errar e sem gastar crédito. Leia inteiro antes de mexer.
 
 | O quê | Onde |
 |---|---|
-| Página nova (salas isométricas, bonecos animados, engrenagem) | `painel_site/novo.html` (vira `index.html` quando o Victor aprovar) |
+| Painel (salas isométricas, bonecos animados, engrenagem) | `painel_site/index.html` (o anterior ficou em `antigo.html`) |
 | Bonecos e salas (PNG) | `painel_site/sprites/` |
 | Conversor Gemini → pixel art | `ferramentas/sprites_gemini.py` |
 | Workflow que roda o conversor | `.github/workflows/sprites.yml` (“Bonecos do escritório”) |
@@ -63,7 +63,7 @@ As plaquinhas desenhadas pelo Gemini saem com letras embaralhadas. Por isso, o n
    - `nome:N:4` = imagem N é uma folha com 4 quadros e vira uma faixa 512×128, com a mesma escala e a mesma paleta em todos os quadros (assim não pisca).
    - Altura: **107** para bonecos (todos do mesmo tamanho) e **250** para salas.
 6. `git pull` e **confira** montando uma folha de contato ampliada com PIL e olhando: tamanho, recorte, buracos, quadros na ordem. Nunca dê como pronto sem olhar.
-7. Pra ele vir no escritório padrão: acrescente em `PADRAO.agentes` (dentro de `novo.html`) `{nome,cargo,cor,sprite,sala}`. Se for um agente que trabalha de verdade, ele precisa existir também em `escritorio/comum.AGENTES`, com o mesmo id.
+7. Pra ele vir no escritório padrão: acrescente em `PADRAO.agentes` (dentro de `index.html`) `{nome,cargo,cor,sprite,sala}`. Se for um agente que trabalha de verdade, ele precisa existir também em `escritorio/comum.AGENTES`, com o mesmo id.
 
 ## Passo a passo: nova sala
 
