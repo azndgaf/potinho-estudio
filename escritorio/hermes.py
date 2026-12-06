@@ -115,6 +115,18 @@ def conferir_agendados(c):
     return futuro
 
 
+def dentro_da_janela(c, margem_min=6):
+    """True se agora (Brasília) está dentro de uma janela de postagem, com pelo menos margem_min até o fim."""
+    h = datetime.now(timezone.utc).astimezone(BRT)
+    m = h.hour * 60 + h.minute
+    for j in c.get("janelas", ["06:00-07:00", "12:00-13:00", "17:00-18:00"]):
+        a, b = j.split("-")
+        ini, fim = int(a[:2]) * 60 + int(a[3:]), int(b[:2]) * 60 + int(b[3:])
+        if ini <= m <= fim - margem_min:
+            return True
+    return False
+
+
 def proximo_horario(c):
     """Próximo horário de ir ao ar: um minuto aleatório dentro da próxima janela livre (horário de Brasília).
     Janelas padrão: 06h-07h, 12h-13h e 17h-18h. Um vídeo por janela; nunca menos de 40 min a partir de agora."""

@@ -18,6 +18,10 @@ on:
         description: "quantos roteiros novos neste turno (vazio = o do canal)"
         default: ""
         required: false
+      agora:
+        description: "se estiver dentro de uma janela (6-7h, 12-13h, 17-18h), publica na hora em vez de agendar"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -76,6 +80,7 @@ jobs:
           PAINEL_TOKEN: ${{ secrets.PAINEL_TOKEN }}
           POTINHO_TRAB: ${{ runner.temp }}/potinho
           ROTEIROS_POR_TURNO: ${{ inputs.quantos }}
+          PUBLICAR_AGORA: ${{ inputs.agora && 'sim' || 'nao' }}
         run: python -m escritorio.gerente "${{ inputs.acao || 'turno' }}" ${{ inputs.canal }}
       - name: Guardar o progresso
         if: always() && steps.chave.outputs.ok == 'sim'

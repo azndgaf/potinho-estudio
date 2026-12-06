@@ -166,6 +166,8 @@ def publicar(c):
             raise RuntimeError("Argos barrou: " + "; ".join(prob))
         comum.conversa("argos", "hermes", "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.", cid, vid)
         quando = hermes.proximo_horario(c) if c.get("horario_aleatorio", True) else None
+        if os.environ.get("PUBLICAR_AGORA") == "sim" and hermes.dentro_da_janela(c, margem_min=6):
+            quando = None   # pedido do Victor: estamos dentro de uma janela, então vai ao ar já
         agente = "minerva"
         minerva.antes_de_subir(c, vid, quando)
         agente = "hermes"
