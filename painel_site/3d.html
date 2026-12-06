@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agência · escritório ao vivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Sora:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: agência de vídeos séria e caprichada, com um toque de jogo; mostra só dados reais.
+   IDEA: a planta do andar da agência vista de cima, em pixel art, com cada setor na sua sala.
+   PICTURE: andar inteiro: 8 salas com placa na porta, gerência e reunião de vidro, recepção, copa e servidores.
+   COLOUR and TYPE: azul-noite, carvalho claro e paredes off-white; cada setor tem sua cor; Sora nos títulos, Manrope no texto, Pixelify só nas placas.
+   LAYOUT: escritório no topo, faixa de contagem, depois produção, equipe, conversa, aprendizado e diário. */
+:root{color-scheme:dark;--bg:#0d121b;--band:#121925;--card:#172031;--card2:#1c2739;--line:#263349;--ink:#eef2f7;--soft:#9aa7ba;--acc:#ffb547;--teal:#4fd1c5;--rose:#ff6b6b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Manrope",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Sora","Manrope",system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:21px;margin:0 0 14px}
+.band{padding:clamp(20px,3.4vw,44px) max(4vw,14px)}
+.wrap{max-width:1280px;margin:0 auto}
+a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.sobre{color:var(--soft);font-size:14px;margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{font:600 13px "Manrope",system-ui,sans-serif;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.chip b{color:var(--teal)}
+.chip.off b{color:var(--rose)}
+.chip.vivo{border-color:#ff6b6b66}
+.engrenagem{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:21px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:transform .4s}
+.engrenagem:hover{transform:rotate(60deg);border-color:var(--acc)}
+.legenda{margin:14px 2px 0;color:var(--soft);font-size:14px}
+/* o prédio em corte: 2 salas por andar, hall com elevador no meio */
+.escritorio{position:relative}
+.andares{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.andares button{background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:5px 11px;font:700 12px "Manrope",sans-serif;cursor:pointer}
+.andares button:hover{color:var(--ink);border-color:var(--acc)}
+.camera{position:absolute;right:12px;top:12px;z-index:5;display:flex;gap:6px}
+.camera button{width:34px;height:34px;border-radius:10px;border:1px solid #2a3650;background:#0b1019d9;color:#e6ecf5;font:700 18px/1 "Manrope",sans-serif;cursor:pointer}
+.camera button:hover{border-color:var(--acc)}
+.rolaPredio.arrastando{cursor:grabbing}
+.rolaPredio{overflow:auto;max-height:88vh;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:#0a0e15;overscroll-behavior:contain}
+.predio{position:relative;width:100%;min-width:760px;margin:0 auto;container-type:inline-size}
+.predio canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.placa2{position:absolute;font:700 clamp(7px,1.02cqw,12px)/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:5px solid var(--c,#2b3442);border-radius:4px;padding:4px 7px 3px;white-space:nowrap;box-shadow:0 2px 0 #000a;pointer-events:none;z-index:1}
+.info2{position:absolute;font:700 clamp(7px,.95cqw,11px)/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:6px;padding:3px 6px;white-space:nowrap;pointer-events:none;z-index:1}
+.placa2.chao,.info2.chao{transform:translateX(-50%)}
+.mostrador{position:absolute;transform:translate(-50%,-50%);font:700 clamp(6px,1cqw,11px)/1 "Pixelify Sans",monospace;color:#ffb44a;background:#1a1208;border-radius:2px;padding:1px 4px;text-shadow:0 0 4px #ff9d3a;pointer-events:none}
+.numAndar{position:absolute;transform:translateY(-50%);font:700 clamp(7px,1.05cqw,11px)/1 "Pixelify Sans",monospace;color:#3a3020;background:#f6dc97;border-radius:3px;padding:3px 6px;white-space:nowrap;pointer-events:none;letter-spacing:.06em}
+.letreiro{position:absolute;transform:translate(-50%,0);width:28.5%;height:clamp(16px,4.2cqw,40px);display:grid;place-items:center;pointer-events:none}
+.letreiro b{font:700 clamp(9px,2.3cqw,22px)/1 "Sora",sans-serif;letter-spacing:.3em;color:#f6dc97;text-shadow:0 0 8px #f6dc9766}
+.nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(7px,1.05cqw,12px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
+.nome.on{color:#9ff0dc}
+.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(21cqw,230px);background:#fffdf8;color:#1a2230;font:600 clamp(8px,1.05cqw,12px)/1.3 "Manrope",system-ui,sans-serif;padding:5px 8px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
+.balao b{font:700 clamp(8px,1.2cqw,12px) "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
+@media(max-width:640px){.balao{max-width:46cqw}}
+.balao::after{content:"";position:absolute;left:var(--px,50%);bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fffdf8;transform:translateX(-50%)}
+/* painel de configuração */
+.cfg{position:fixed;inset:0 0 0 auto;width:min(440px,100vw);background:#0f1522;border-left:1px solid var(--line);box-shadow:-20px 0 50px #0009;z-index:50;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .25s}
+.cfg.aberto{transform:none}
+.cfg header{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.cfg header h2{margin:0;font-size:19px}
+.cfg .x{background:none;border:0;color:var(--soft);font-size:26px;cursor:pointer;line-height:1}
+.abas{display:flex;gap:6px;padding:10px 18px 0}
+.abas button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:10px 10px 0 0;padding:9px;font:700 13px "Manrope",sans-serif;cursor:pointer}
+.abas button.on{color:var(--ink);background:#1c2739;border-bottom-color:#1c2739}
+.cfg .corpo{flex:1;overflow:auto;padding:14px 18px 24px;display:grid;gap:12px;align-content:start;background:#131a28}
+.cfg details{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,#2b3442);border-radius:12px}
+.cfg summary{cursor:pointer;padding:10px 12px;display:flex;align-items:center;gap:10px;font:700 15px "Sora",sans-serif;list-style:none}
+.cfg summary::-webkit-details-marker{display:none}
+.cfg summary canvas{width:28px;height:38px;image-rendering:pixelated}
+.cfg summary small{color:var(--soft);font:600 12px "Manrope",sans-serif;margin-left:auto}
+.campos{display:grid;gap:9px;padding:4px 12px 14px}
+.cfg label{display:grid;gap:4px;font:600 12px "Manrope",sans-serif;color:var(--soft)}
+.cfg input[type=text],.cfg select{background:#0d121b;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 10px;font:600 14px "Manrope",sans-serif;width:100%}
+.cfg input[type=color]{width:100%;height:34px;border:1px solid var(--line);border-radius:8px;background:#0d121b;padding:2px}
+.cfg input[type=range]{width:100%}
+.cfg .linha{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.cfg .chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:14px}
+.cfg .bt{background:#263349;color:var(--ink);border:0;border-radius:9px;padding:9px 12px;font:700 13px "Manrope",sans-serif;cursor:pointer}
+.cfg .bt.pri{background:var(--acc);color:#1a1205}
+.cfg .bts{display:flex;gap:8px;flex-wrap:wrap}
+.cfg .nota{color:var(--soft);font-size:12.5px;margin:0}
+.cfg .ordem2{display:flex;gap:6px}
+.cfg .ordem2 button{background:#263349;border:0;color:var(--ink);border-radius:7px;padding:4px 9px;cursor:pointer}
+.vazioEsc{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--soft);font-size:15px;border:2px dashed var(--line);border-radius:14px}
+.vazioEsc b{color:var(--ink);font:700 18px "Sora",sans-serif}
+.veu{position:fixed;inset:0;background:#0007;z-index:40;display:none}
+.veu.on{display:block}
+</style>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div><h1 id="titulo">Agência · escritório ao vivo</h1><div class="sobre" id="sobre">Produção de vídeos para o YouTube, feita por uma equipe de agentes</div></div>
+    <div class="chips"><span class="chip" id="chipLigado">● <b>ligado</b></span><span class="chip" id="chipDados">carregando…</span><span class="chip" id="chipTurno">próximo turno —</span>
+      <button class="engrenagem" id="abrirCfg" title="Personalizar o escritório" aria-label="Personalizar o escritório">⚙</button></div>
+  </div>
+  <div class="escritorio" id="escritorio"></div>
+  <p class="legenda" id="cena">—</p>
+</div></section>
+<div class="veu" id="veu"></div>
+<aside class="cfg" id="cfg" aria-label="Personalizar">
+  <header><h2>Personalizar o escritório</h2><button class="x" id="fecharCfg" aria-label="Fechar">×</button></header>
+  <div class="abas"><button data-aba="agentes" class="on">Agentes</button><button data-aba="salas">Salas</button><button data-aba="geral">Geral</button></div>
+  <div class="corpo" id="cfgCorpo"></div>
+</aside>
+
+<style>
+.rolaPredio.palco3d{position:relative;overflow:hidden;height:min(78vh,780px);min-height:420px;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:linear-gradient(180deg,#6fb7e6,#cfe9f7);container-type:inline-size;touch-action:none;user-select:none}
+.palco3d canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+.palco3d canvas:active{cursor:grabbing}
+.palco3d #sobre2,.palco3d #nomes2{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.palco3d .placa2.chao{transform:translate(-50%,-50%)}
+.palco3d .info2.chao{transform:translate(-50%,-50%)}
+.dica3d{position:absolute;left:12px;bottom:10px;font:600 11.5px "Manrope",sans-serif;color:#fff;text-shadow:0 1px 2px #000;opacity:.85;pointer-events:none}
+@media(max-width:640px){.rolaPredio.palco3d{height:66vh;min-height:360px}.dica3d{font-size:10px}}
+</style>
+<style>
+.ordem{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;gap:10px}
+.ordem form{display:flex;gap:8px;flex-wrap:wrap}
+.ordem input{flex:1 1 260px;min-width:0;background:#0d121b;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:11px 12px;font:600 15px "Manrope",sans-serif}
+.ordem button{background:var(--acc);color:#1a1205;border:0;border-radius:10px;padding:11px 16px;font:700 14px "Manrope",sans-serif;cursor:pointer}
+.ordem .atalhos{display:flex;gap:6px;flex-wrap:wrap}
+.ordem .atalhos button{background:#263349;color:var(--ink);padding:7px 11px;font-size:13px}
+.ordem p{margin:0;color:var(--soft);font-size:13px}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="ordem">
+    <h2 style="margin:0">Falar com o escritório</h2>
+    <form id="formCmd"><input id="cmd" placeholder="ex.: cancelar 2 · cancelar gelo · próximo melaço · fila · pausar" autocomplete="off" maxlength="200"><button type="submit">Enviar</button></form>
+    <div class="atalhos"><button data-c="fila">ver a fila</button><button data-c="pausar">pausar</button><button data-c="ligar">ligar</button><button data-c="ajuda">ajuda</button></div>
+    <p>Abre o GitHub com o comando já escrito; é só confirmar em “Create”. A Minerva executa em menos de um minuto e responde lá e na conversa da equipe aqui embaixo.</p>
+  </div>
+</div></section>
+
+<style>
+.agora{background:linear-gradient(100deg,#ffb547,#ffcf7a);color:#1a1205}
+.agora .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 40px;align-items:center}
+.agora .k{font:700 13px "Manrope",system-ui,sans-serif;opacity:.75}
+.relogio{font:700 clamp(38px,7vw,72px)/1 "Sora",sans-serif;letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.agora .tit{font:700 19px/1.35 "Manrope",system-ui,sans-serif;margin-top:6px}
+@media(max-width:720px){.agora .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band agora"><div class="wrap">
+  <div><div class="k" id="agoraRotulo">Próximo vídeo vai ao ar em</div><div class="relogio" id="relogio">—</div></div>
+  <div><div class="k" id="agoraQuando">—</div><div class="tit" id="agoraTitulo">—</div></div>
+</div></section>
+
+<style>
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
+.lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lista li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 13px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.tema{font:700 11px "Manrope",sans-serif;letter-spacing:.06em;background:#263349;color:#cfd8e6;border-radius:6px;padding:3px 7px;white-space:nowrap;text-transform:uppercase}
+.lt{font-weight:700;font-size:15px;line-height:1.3}
+.sub{grid-column:2/4;color:var(--soft);font-size:13px}
+.est{font:700 12px "Manrope",system-ui,sans-serif;padding:3px 9px;border-radius:999px;white-space:nowrap;background:#123a37;color:var(--teal)}
+.est.esp{background:#3d2e12;color:var(--acc)}
+.est.no{background:#1f3a24;color:#7be08f}
+.vazio{color:var(--soft);font-size:14px;background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:14px}
+</style>
+<section class="band" style="background:var(--band)"><div class="wrap grade">
+  <div><h2>Em produção</h2><ul class="lista" id="fila"></ul></div>
+  <div><h2>Agendados e no ar</h2><ul class="lista" id="publicados"></ul></div>
+</div></section>
+
+<style>
+.agentes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.ag{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:3px 12px}
+.ag canvas{width:44px;height:60px;image-rendering:pixelated;grid-row:1/4}
+.ag .n{font:700 17px "Sora",sans-serif}
+.ag .p{color:var(--soft);font-size:13px}
+.ag .u{font-size:14px;line-height:1.35}
+.ag .u small{color:var(--soft)}
+</style>
+<section class="band"><div class="wrap">
+  <h2>A equipe</h2>
+  <div class="agentes" id="agentes"></div>
+</div></section>
+
+<style>
+.chat{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chat li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.45}
+.chat canvas{width:30px;height:42px;image-rendering:pixelated}
+.cq{font-size:13px;color:var(--soft)}.cq b{color:var(--ink);font-family:"Sora",sans-serif;font-size:14px}.cq span{margin-left:6px}
+.lic{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lic li{background:#123a37;border-radius:12px;padding:10px 12px;display:grid;grid-template-columns:4em minmax(0,1fr);gap:10px;font-size:15px}
+.lic li.alerta{background:#3d2e12}.lic .h{color:var(--soft);font-size:13px}
+</style>
+<section class="band" style="background:var(--band)"><div class="wrap grade">
+  <div><h2>Conversa da equipe</h2><ul class="chat" id="chat"></ul></div>
+  <div><h2>O que a equipe aprendeu</h2><ul class="lic" id="licoes"></ul>
+  <p class="legenda">Hermes mede cada vídeo 24h e 72h depois de ir ao ar. A equipe compara formatos, vozes, legendas e horários, passa a usar o que funciona melhor e continua testando o resto. Erros também viram lição.</p></div>
+</div></section>
+
+<style>
+.diario{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.diario li{padding:6px 0 6px 14px;display:grid;grid-template-columns:7.5em 7em minmax(0,1fr);gap:10px;font-size:14px}
+.diario .h{color:var(--soft);white-space:nowrap}
+.diario .q{font-weight:700;white-space:nowrap}
+.diario li.alerta .a{color:var(--acc)}
+.numeros{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;color:var(--soft);font-size:14px}
+.numeros b{color:var(--ink)}
+@media(max-width:600px){.diario li{grid-template-columns:minmax(0,1fr)}.diario .h,.diario .q{font-size:12px}}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Diário do escritório</h2>
+  <ul class="diario" id="diario"></ul>
+  <div class="numeros" id="numeros"></div>
+  <p class="legenda">Tudo aqui vem direto do escritório no GitHub. Durante um turno o painel atualiza a cada 5 segundos.</p>
+</div></section>
+
+<script type="module" src="escritorio3d.js?v=202612061949"></script>
+</body></html>

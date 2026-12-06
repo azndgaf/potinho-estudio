@@ -1,0 +1,84 @@
+<style>
+.top{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.sobre{color:var(--soft);font-size:14px;margin-top:6px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{font:600 13px "Manrope",system-ui,sans-serif;padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
+.chip b{color:var(--teal)}
+.chip.off b{color:var(--rose)}
+.chip.vivo{border-color:#ff6b6b66}
+.engrenagem{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:21px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:transform .4s}
+.engrenagem:hover{transform:rotate(60deg);border-color:var(--acc)}
+.legenda{margin:14px 2px 0;color:var(--soft);font-size:14px}
+/* o prédio em corte: 2 salas por andar, hall com elevador no meio */
+.escritorio{position:relative}
+.andares{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.andares button{background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:5px 11px;font:700 12px "Manrope",sans-serif;cursor:pointer}
+.andares button:hover{color:var(--ink);border-color:var(--acc)}
+.camera{position:absolute;right:12px;top:12px;z-index:5;display:flex;gap:6px}
+.camera button{width:34px;height:34px;border-radius:10px;border:1px solid #2a3650;background:#0b1019d9;color:#e6ecf5;font:700 18px/1 "Manrope",sans-serif;cursor:pointer}
+.camera button:hover{border-color:var(--acc)}
+.rolaPredio.arrastando{cursor:grabbing}
+.rolaPredio{overflow:auto;max-height:88vh;border-radius:18px;border:4px solid #0a0e15;box-shadow:0 12px 0 #0a0e15,0 30px 60px #0008;background:#0a0e15;overscroll-behavior:contain}
+.predio{position:relative;width:100%;min-width:760px;margin:0 auto;container-type:inline-size}
+.predio canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.placa2{position:absolute;font:700 clamp(7px,1.02cqw,12px)/1 "Pixelify Sans",monospace;letter-spacing:.06em;color:#1a2230;background:#f4f1ea;border:2px solid #2b3442;border-left:5px solid var(--c,#2b3442);border-radius:4px;padding:4px 7px 3px;white-space:nowrap;box-shadow:0 2px 0 #000a;pointer-events:none;z-index:1}
+.info2{position:absolute;font:700 clamp(7px,.95cqw,11px)/1.2 "Pixelify Sans",monospace;color:#9ff0dc;background:#0b1019d9;border:1px solid #2a3650;border-radius:6px;padding:3px 6px;white-space:nowrap;pointer-events:none;z-index:1}
+.placa2.chao,.info2.chao{transform:translateX(-50%)}
+.mostrador{position:absolute;transform:translate(-50%,-50%);font:700 clamp(6px,1cqw,11px)/1 "Pixelify Sans",monospace;color:#ffb44a;background:#1a1208;border-radius:2px;padding:1px 4px;text-shadow:0 0 4px #ff9d3a;pointer-events:none}
+.numAndar{position:absolute;transform:translateY(-50%);font:700 clamp(7px,1.05cqw,11px)/1 "Pixelify Sans",monospace;color:#3a3020;background:#f6dc97;border-radius:3px;padding:3px 6px;white-space:nowrap;pointer-events:none;letter-spacing:.06em}
+.letreiro{position:absolute;transform:translate(-50%,0);width:28.5%;height:clamp(16px,4.2cqw,40px);display:grid;place-items:center;pointer-events:none}
+.letreiro b{font:700 clamp(9px,2.3cqw,22px)/1 "Sora",sans-serif;letter-spacing:.3em;color:#f6dc97;text-shadow:0 0 8px #f6dc9766}
+.nome{position:absolute;transform:translate(-50%,-100%);font:700 clamp(7px,1.05cqw,12px)/1 "Pixelify Sans",monospace;color:#fff;text-shadow:0 1px 0 #000,0 0 4px #000;white-space:nowrap;pointer-events:none;z-index:2}
+.nome.on{color:#9ff0dc}
+.balao{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(21cqw,230px);background:#fffdf8;color:#1a2230;font:600 clamp(8px,1.05cqw,12px)/1.3 "Manrope",system-ui,sans-serif;padding:5px 8px;border-radius:9px;box-shadow:0 3px 0 #000b;pointer-events:none;z-index:3}
+.balao b{font:700 clamp(8px,1.2cqw,12px) "Pixelify Sans",monospace;display:block;color:var(--c,#7a4a1e)}
+@media(max-width:640px){.balao{max-width:46cqw}}
+.balao::after{content:"";position:absolute;left:var(--px,50%);bottom:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fffdf8;transform:translateX(-50%)}
+/* painel de configuração */
+.cfg{position:fixed;inset:0 0 0 auto;width:min(440px,100vw);background:#0f1522;border-left:1px solid var(--line);box-shadow:-20px 0 50px #0009;z-index:50;display:flex;flex-direction:column;transform:translateX(102%);transition:transform .25s}
+.cfg.aberto{transform:none}
+.cfg header{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.cfg header h2{margin:0;font-size:19px}
+.cfg .x{background:none;border:0;color:var(--soft);font-size:26px;cursor:pointer;line-height:1}
+.abas{display:flex;gap:6px;padding:10px 18px 0}
+.abas button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--soft);border-radius:10px 10px 0 0;padding:9px;font:700 13px "Manrope",sans-serif;cursor:pointer}
+.abas button.on{color:var(--ink);background:#1c2739;border-bottom-color:#1c2739}
+.cfg .corpo{flex:1;overflow:auto;padding:14px 18px 24px;display:grid;gap:12px;align-content:start;background:#131a28}
+.cfg details{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,#2b3442);border-radius:12px}
+.cfg summary{cursor:pointer;padding:10px 12px;display:flex;align-items:center;gap:10px;font:700 15px "Sora",sans-serif;list-style:none}
+.cfg summary::-webkit-details-marker{display:none}
+.cfg summary canvas{width:28px;height:38px;image-rendering:pixelated}
+.cfg summary small{color:var(--soft);font:600 12px "Manrope",sans-serif;margin-left:auto}
+.campos{display:grid;gap:9px;padding:4px 12px 14px}
+.cfg label{display:grid;gap:4px;font:600 12px "Manrope",sans-serif;color:var(--soft)}
+.cfg input[type=text],.cfg select{background:#0d121b;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 10px;font:600 14px "Manrope",sans-serif;width:100%}
+.cfg input[type=color]{width:100%;height:34px;border:1px solid var(--line);border-radius:8px;background:#0d121b;padding:2px}
+.cfg input[type=range]{width:100%}
+.cfg .linha{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.cfg .chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:14px}
+.cfg .bt{background:#263349;color:var(--ink);border:0;border-radius:9px;padding:9px 12px;font:700 13px "Manrope",sans-serif;cursor:pointer}
+.cfg .bt.pri{background:var(--acc);color:#1a1205}
+.cfg .bts{display:flex;gap:8px;flex-wrap:wrap}
+.cfg .nota{color:var(--soft);font-size:12.5px;margin:0}
+.cfg .ordem2{display:flex;gap:6px}
+.cfg .ordem2 button{background:#263349;border:0;color:var(--ink);border-radius:7px;padding:4px 9px;cursor:pointer}
+.vazioEsc{grid-column:1/-1;padding:40px 20px;text-align:center;color:var(--soft);font-size:15px;border:2px dashed var(--line);border-radius:14px}
+.vazioEsc b{color:var(--ink);font:700 18px "Sora",sans-serif}
+.veu{position:fixed;inset:0;background:#0007;z-index:40;display:none}
+.veu.on{display:block}
+</style>
+<section class="band"><div class="wrap">
+  <div class="top">
+    <div><h1 id="titulo">Agência · escritório ao vivo</h1><div class="sobre" id="sobre">Produção de vídeos para o YouTube, feita por uma equipe de agentes</div></div>
+    <div class="chips"><span class="chip" id="chipLigado">● <b>ligado</b></span><span class="chip" id="chipDados">carregando…</span><span class="chip" id="chipTurno">próximo turno —</span>
+      <button class="engrenagem" id="abrirCfg" title="Personalizar o escritório" aria-label="Personalizar o escritório">⚙</button></div>
+  </div>
+  <div class="escritorio" id="escritorio"></div>
+  <p class="legenda" id="cena">—</p>
+</div></section>
+<div class="veu" id="veu"></div>
+<aside class="cfg" id="cfg" aria-label="Personalizar">
+  <header><h2>Personalizar o escritório</h2><button class="x" id="fecharCfg" aria-label="Fechar">×</button></header>
+  <div class="abas"><button data-aba="agentes" class="on">Agentes</button><button data-aba="salas">Salas</button><button data-aba="geral">Geral</button></div>
+  <div class="corpo" id="cfgCorpo"></div>
+</aside>
