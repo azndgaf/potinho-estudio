@@ -14,10 +14,32 @@
   [
    "2026-12-06T02:07:37+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-06T15:21:56+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-06T15:22:14+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-06T15:27:41+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-06T15:28:20+00:00",
+   "publicado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "publicado",
  "tema": "Chiquinha Gonzaga, a compositora que enfrentou a sociedade do Rio no século XIX",
  "formato": "personagem_esquecido",
- "titulo": "Chiquinha Gonzaga: a mulher que criou o hino do carnaval #shorts"
+ "titulo": "Chiquinha Gonzaga: a mulher que criou o hino do carnaval #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 1,
+ "youtube_id": "Anwj1_LqJJk",
+ "privacidade": "public",
+ "publicado_em": "2026-12-06T15:28:20+00:00",
+ "aguardando_auditoria": false
 }
