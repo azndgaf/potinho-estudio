@@ -3,6 +3,7 @@ recorta o boneco, reduz para o grid de pixel real e grava painel_site/sprites/<n
 
 uso: python ferramentas/sprites_gemini.py <link> <nomes> [altura] [--testar]
   nomes: "iris:2,minerva:3" = nome do arquivo : número da imagem gerada na conversa
+         "davinci_anda:13:4" = folha de animação com 4 quadros lado a lado (vira uma faixa 512x128)
   altura: altura do boneco em pixels (padrão 110)
 """
 import sys
@@ -41,18 +42,11 @@ def mascara_fundo(a):
     return m
 
 
-def pixelizar(img, altura=110, cores=32):
-    if altura > Q - 8:
-        cores = 48
-    a = np.asarray(img.convert("RGB"))
-    fundo = mascara_fundo(a)
+def _reduzir(a, fundo, esc):
+    """Reduz a região do boneco (bbox fora do fundo) pela escala dada; cor mais frequente por bloco."""
     ys, xs = np.where(~fundo)
     y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
-    esc = altura / (y1 - y0 + 1)
-    tw, th = round((x1 - x0 + 1) * esc), altura
-    quadro = Q if altura <= Q - 8 else None   # salas e cenários: quadro do tamanho da imagem
-    if quadro and tw > Q - 4:            # boneco largo demais: reduz pela largura
-        esc = (Q - 4) / (x1 - x0 + 1); tw, th = Q - 4, round((y1 - y0 + 1) * esc)
+    tw, th = max(1, round((x1 - x0 + 1) * esc)), max(1, round((y1 - y0 + 1) * esc))
     out = np.zeros((th, tw, 3), np.uint8); cheio = np.zeros((th, tw), bool)
     for ty in range(th):
         sy0 = int(y0 + ty / esc); sy1 = max(int(y0 + (ty + 1) / esc), sy0 + 1)
@@ -62,29 +56,88 @@ def pixelizar(img, altura=110, cores=32):
             dentro = bloco[~fb]
             if len(dentro) / max(1, len(bloco)) <= 0.5:
                 continue
-            # cor mais frequente (não a média): preserva contorno e cel-shading
             k = ((dentro[:, 0] >> 3).astype(np.int32) << 10) | ((dentro[:, 1] >> 3).astype(np.int32) << 5) | (dentro[:, 2] >> 3)
             v, c = np.unique(k, return_counts=True); m = v[c.argmax()]
             out[ty, tx] = [(m >> 10) * 8 + 4, ((m >> 5) & 31) * 8 + 4, (m & 31) * 8 + 4]; cheio[ty, tx] = True
-    # paleta limitada (k-means)
-    px = out[cheio].astype(np.float32)
+    return out, cheio
+
+
+def _paleta(partes, cores):
+    """Uma paleta só (k-means) para todas as partes: quadros de animação não piscam de cor."""
+    px = np.concatenate([o[c] for o, c in partes]).astype(np.float32)
     cen = px[np.linspace(0, len(px) - 1, cores).astype(int)].copy()
     for _ in range(14):
         lab = ((px[:, None, :] - cen[None]) ** 2).sum(-1).argmin(1)
         for j in range(cores):
             if (lab == j).any():
                 cen[j] = px[lab == j].mean(0)
-    lab = ((px[:, None, :] - cen[None]) ** 2).sum(-1).argmin(1)
-    out[cheio] = cen[lab].round().astype(np.uint8)
-    # tira pixels soltos na borda
-    viz = np.zeros_like(cheio, int)
-    viz[1:] += cheio[:-1]; viz[:-1] += cheio[1:]; viz[:, 1:] += cheio[:, :-1]; viz[:, :-1] += cheio[:, 1:]
-    cheio &= viz > 1
-    QW, QH = (Q, Q) if quadro else (tw, th)
-    q = np.zeros((QH, QW, 4), np.uint8)
-    ox, oy = ((Q - tw) // 2, Q - 4 - th) if quadro else (0, 0)
+    for o, c in partes:
+        q = o[c].astype(np.float32)
+        o[c] = cen[((q[:, None, :] - cen[None]) ** 2).sum(-1).argmin(1)].round().astype(np.uint8)
+        viz = np.zeros_like(c, int)
+        viz[1:] += c[:-1]; viz[:-1] += c[1:]; viz[:, 1:] += c[:, :-1]; viz[:, :-1] += c[:, 1:]
+        c &= viz > 1
+
+
+def _no_quadro(out, cheio, quadro=True):
+    th, tw = cheio.shape
+    if quadro:
+        q = np.zeros((Q, Q, 4), np.uint8); ox, oy = (Q - tw) // 2, Q - 4 - th
+    else:
+        q = np.zeros((th, tw, 4), np.uint8); ox, oy = 0, 0
     q[oy:oy + th, ox:ox + tw, :3] = out; q[oy:oy + th, ox:ox + tw, 3] = cheio * 255
-    return Image.fromarray(q, "RGBA"), (tw, th)
+    return q
+
+
+def pixelizar(img, altura=110, cores=32):
+    a = np.asarray(img.convert("RGB"))
+    fundo = mascara_fundo(a)
+    ys, xs = np.where(~fundo)
+    quadro = altura <= Q - 8          # salas e cenários: quadro do tamanho da imagem
+    if not quadro:
+        cores = 48
+    esc = altura / (ys.max() - ys.min() + 1)
+    if quadro and (xs.max() - xs.min() + 1) * esc > Q - 4:
+        esc = (Q - 4) / (xs.max() - xs.min() + 1)
+    out, cheio = _reduzir(a, fundo, esc)
+    _paleta([(out, cheio)], cores)
+    th, tw = cheio.shape
+    return Image.fromarray(_no_quadro(out, cheio, quadro), "RGBA"), (tw, th)
+
+
+def quadros(img, n, altura=107, cores=32):
+    """Folha de animação: n bonecos lado a lado -> faixa de n quadros de 128x128, mesma escala e mesma paleta."""
+    a = np.asarray(img.convert("RGB"))
+    fundo = mascara_fundo(a)
+    col = (~fundo).sum(0) > 0
+    # trechos de colunas com boneco, separados por colunas vazias
+    trechos, x = [], 0
+    while x < len(col):
+        if col[x]:
+            x0 = x
+            while x < len(col) and col[x]:
+                x += 1
+            trechos.append([x0, x])
+        x += 1
+    trechos = [t for t in trechos if t[1] - t[0] > 6]
+    while len(trechos) > n:            # junta pedaços soltos (pincel, sombra) ao vizinho mais perto
+        k = min(range(len(trechos) - 1), key=lambda i: trechos[i + 1][0] - trechos[i][1])
+        trechos[k] = [trechos[k][0], trechos[k + 1][1]]; del trechos[k + 1]
+    if len(trechos) != n:
+        sys.exit(f"esperava {n} quadros na folha, achei {len(trechos)}")
+    alturas = []
+    for x0, x1 in trechos:
+        ys = np.where((~fundo[:, x0:x1]).any(1))[0]; alturas.append(ys.max() - ys.min() + 1)
+    esc = altura / max(alturas)
+    partes = [_reduzir(a[:, x0:x1], fundo[:, x0:x1], esc) for x0, x1 in trechos]
+    _paleta(partes, cores)
+    faixa = np.zeros((Q, Q * n, 4), np.uint8)
+    for i, (o, c) in enumerate(partes):
+        th, tw = c.shape
+        if tw > Q - 2 or th > Q - 4:
+            sys.exit(f"quadro {i + 1} grande demais ({tw}x{th})")
+        faixa[:, i * Q:(i + 1) * Q] = _no_quadro(o, c)
+    return Image.fromarray(faixa, "RGBA"), [c.shape[::-1] for _, c in partes]
 
 
 def main():
@@ -96,11 +149,15 @@ def main():
     print(f"{len(geradas)} imagens geradas na conversa")
     SAIDA.mkdir(parents=True, exist_ok=True)
     for par in nomes:
-        nome, n = par.split(":"); n = int(n)
+        partes = par.split(":"); nome, n = partes[0], int(partes[1])
         if not 1 <= n <= len(geradas):
             sys.exit(f"{nome}: imagem {n} não existe na conversa")
-        spr, (w, h) = pixelizar(geradas[n - 1]["img"], altura)
-        print(f"  {nome}: imagem {n} -> {w}x{h} px")
+        if len(partes) > 2:            # "davinci_anda:13:4" = folha com 4 quadros
+            spr, tam = quadros(geradas[n - 1]["img"], int(partes[2]), altura)
+            print(f"  {nome}: imagem {n} -> {len(tam)} quadros {tam}")
+        else:
+            spr, (w, h) = pixelizar(geradas[n - 1]["img"], altura)
+            print(f"  {nome}: imagem {n} -> {w}x{h} px")
         if "--testar" not in sys.argv:
             spr.save(SAIDA / f"{nome}.png", optimize=True)
 
