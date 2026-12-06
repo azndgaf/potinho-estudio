@@ -1,11 +1,13 @@
 """Hermes · publicação. Sobe o Short no YouTube, marca como conteúdo feito com IA e deixa o comentário."""
 import base64, hashlib, json, os
+from datetime import datetime, timezone, timedelta
 from cryptography.fernet import Fernet
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 from . import comum
 
+BRT = timezone(timedelta(hours=-3))
 ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
 
 
@@ -28,7 +30,8 @@ def descricao(c, r, imagens_info):
     return "\n".join(partes)[:4900]
 
 
-def publicar(c, vid, arquivo):
+def publicar(c, vid, arquivo, publicar_em=None):
+    """publicar_em (datetime UTC): sobe privado e o YouTube solta sozinho no horário exato."""
     cid = c["id"]
     p = comum.pasta(cid, vid)
     r = comum.ler_json(p / "roteiro.json"); im = comum.ler_json(p / "imagens.json", {})
@@ -39,6 +42,9 @@ def publicar(c, vid, arquivo):
                          "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
              "status": {"privacyStatus": c.get("privacidade", "public"), "selfDeclaredMadeForKids": False,
                         "containsSyntheticMedia": True, "embeddable": True}}
+    if publicar_em:
+        corpo["status"]["privacyStatus"] = "private"
+        corpo["status"]["publishAt"] = publicar_em.strftime("%Y-%m-%dT%H:%M:%S.000Z")
     req = yt.videos().insert(part="snippet,status", body=corpo,
                              media_body=MediaFileUpload(arquivo, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True))
     resp = None
@@ -46,17 +52,83 @@ def publicar(c, vid, arquivo):
         _, resp = req.next_chunk()
     yid = resp["id"]
     status = resp.get("status", {}).get("privacyStatus")
+    if publicar_em:
+        hora = publicar_em.astimezone(BRT).strftime("%d/%m %H:%M")
+        comum.painel("hermes", f"agendado: youtu.be/{yid} vai ao ar {hora} (Brasília)", cid, vid)
+        pendente = bool(r.get("comentario")) and not comentar(yt, c, vid, yid, r["comentario"], silencioso=True)
+        comum.mudar_estado(cid, vid, "agendado", youtube_id=yid, publicar_em=publicar_em.isoformat(timespec="seconds"),
+                           comentario_pendente=pendente)
+        return yid, "agendado"
     comum.painel("hermes", f"no ar: youtu.be/{yid} ({status})", cid, vid)
     if r.get("comentario"):
-        try:
-            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": yid, "topLevelComment": {
-                "snippet": {"textOriginal": r["comentario"]}}}}).execute()
-            comum.painel("hermes", "comentário publicado", cid, vid)
-        except Exception as e:
-            comum.painel("hermes", f"não consegui comentar ({str(e)[:120]})", cid, vid, "alerta")
+        comentar(yt, c, vid, yid, r["comentario"])
     trancado = c.get("privacidade", "public") == "public" and status == "private"
     comum.mudar_estado(cid, vid, "publicado", youtube_id=yid, privacidade=status, publicado_em=comum.agora(),
                        aguardando_auditoria=trancado)
     if trancado:
         comum.painel("hermes", "o YouTube deixou como privado (API ainda sem auditoria): publique no Studio", cid, vid, "alerta")
     return yid, status
+
+
+def comentar(yt, c, vid, yid, texto, silencioso=False):
+    try:
+        yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": yid, "topLevelComment": {
+            "snippet": {"textOriginal": texto}}}}).execute()
+        comum.painel("hermes", "comentário publicado", c["id"], vid)
+        return True
+    except Exception as e:
+        if not silencioso:
+            comum.painel("hermes", f"não consegui comentar ({str(e)[:120]})", c["id"], vid, "alerta")
+        return False
+
+
+def conferir_agendados(c):
+    """Vídeos agendados que já foram ao ar: confirma, deixa o comentário e marca como publicado.
+    Devolve o horário do agendado que ainda vai sair (ou None)."""
+    cid = c["id"]
+    agora = datetime.now(timezone.utc)
+    futuro = None
+    yt = None
+    for e in comum.videos(cid, ["agendado"]):
+        quando = datetime.fromisoformat(e["publicar_em"])
+        if quando > agora:
+            futuro = min(futuro, quando) if futuro else quando
+            continue
+        yt = yt or youtube(c)
+        if e.get("comentario_pendente"):
+            r = comum.ler_json(comum.pasta(cid, e["id"]) / "roteiro.json")
+            ok = comentar(yt, c, e["id"], e["youtube_id"], r.get("comentario", ""))
+            if not ok and e.get("tentativas_comentario", 0) < 3:
+                comum.mudar_estado(cid, e["id"], "agendado", tentativas_comentario=e.get("tentativas_comentario", 0) + 1)
+                continue
+        status = None
+        try:
+            it = yt.videos().list(part="status", id=e["youtube_id"]).execute().get("items", [])
+            status = it[0]["status"]["privacyStatus"] if it else None
+        except Exception:
+            pass
+        comum.mudar_estado(cid, e["id"], "publicado", publicado_em=e["publicar_em"], privacidade=status or "public",
+                           comentario_pendente=False)
+        comum.painel("hermes", f"foi ao ar: youtu.be/{e['youtube_id']}", cid, e["id"])
+    return futuro
+
+
+def proximo_horario(c):
+    """Último horário no ar + 7h40..8h20 (aleatório, ao minuto). Nunca menos de 40 min a partir de agora."""
+    import random
+    agora = datetime.now(timezone.utc)
+    ult = None
+    for e in comum.videos(c["id"], ["publicado", "agendado"]):
+        t = e.get("publicar_em") or e.get("publicado_em")
+        if t:
+            t = datetime.fromisoformat(t)
+            ult = max(ult, t) if ult else t
+    base_min = c.get("intervalo_minutos", 480)
+    folga = c.get("variacao_minutos", 20)
+    desvio = 0
+    while abs(desvio) < 3:                         # nunca exatamente 8h
+        desvio = random.randint(-folga, folga)
+    alvo = (ult or agora) + timedelta(minutes=base_min + desvio, seconds=random.randint(0, 59))
+    if alvo < agora + timedelta(minutes=40):
+        alvo = agora + timedelta(minutes=random.randint(40, 95), seconds=random.randint(0, 59))
+    return alvo.replace(microsecond=0)

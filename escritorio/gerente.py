@@ -79,6 +79,10 @@ def publicar(c):
     if not token.exists():
         comum.painel("hermes", "YouTube ainda não autorizado pra este canal; não publico", cid, None, "alerta")
         return None
+    agendado = hermes.conferir_agendados(c)
+    if agendado:
+        comum.painel("hermes", "já tem vídeo agendado para " + agendado.astimezone(hermes.BRT).strftime("%d/%m %H:%M"), cid)
+        return None
     vid, tem_lote = escolher_para_publicar(c)
     if not vid:
         comum.painel("hermes", "nada pronto pra publicar neste turno", cid, None, "alerta")
@@ -101,7 +105,8 @@ def publicar(c):
         if prob:
             raise RuntimeError("Argos barrou: " + "; ".join(prob))
         agente = "hermes"
-        yid, _ = hermes.publicar(c, vid, arq)
+        quando = hermes.proximo_horario(c) if c.get("horario_aleatorio", True) else None
+        yid, _ = hermes.publicar(c, vid, arq, publicar_em=quando)
         davinci.apagar_lote(vid)          # libera o espaço das imagens/narração
         print(f"::notice::Publicado {cid}/{vid}: https://youtu.be/{yid}")
         return yid

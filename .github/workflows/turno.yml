@@ -2,10 +2,8 @@ name: Turno do escritório
 
 on:
   schedule:
-    # horário de Brasília = UTC-3 -> 09:23, 17:23 e 01:23 (minuto quebrado: o GitHub atrasa menos)
-    - cron: "23 12 * * *"
-    - cron: "23 20 * * *"
-    - cron: "23 4 * * *"
+    # confere a cada 4h; o horário real de ir ao ar é agendado no YouTube (8h ± até 20 min, aleatório)
+    - cron: "37 */4 * * *"
   workflow_dispatch:
     inputs:
       acao:
@@ -38,7 +36,19 @@ jobs:
       - name: Chave liga/desliga
         id: chave
         run: |
-          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(tr -d '[:space:]' < LIGADO 2>/dev/null)" = sim ]; then
+          if [ "${{ github.event_name }}" = workflow_dispatch ]; then
+            echo "ok=sim" >> "$GITHUB_OUTPUT"
+          elif [ "$(tr -d '[:space:]' < LIGADO 2>/dev/null)" != sim ]; then
+            echo "Escritório desligado (arquivo LIGADO != sim)."; echo "ok=nao" >> "$GITHUB_OUTPUT"
+          elif python3 -c "
+          import json,glob,datetime as d,sys
+          agora=d.datetime.now(d.timezone.utc)
+          for f in glob.glob('fila/*/*/estado.json'):
+              e=json.load(open(f))
+              if e.get('estado')=='agendado' and d.datetime.fromisoformat(e['publicar_em'])>agora: sys.exit(0)
+          sys.exit(1)"; then
+            echo "Já tem vídeo agendado no YouTube; nada a fazer agora."; echo "ok=nao" >> "$GITHUB_OUTPUT"
+          elif true; then
             echo "ok=sim" >> "$GITHUB_OUTPUT"
           else
             echo "Escritório desligado (arquivo LIGADO != sim)."; echo "ok=nao" >> "$GITHUB_OUTPUT"
