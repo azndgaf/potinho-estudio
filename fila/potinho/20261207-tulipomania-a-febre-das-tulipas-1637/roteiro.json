@@ -1,0 +1,127 @@
+{
+ "titulo_youtube": "Quando uma tulipa valia mais que uma casa #shorts",
+ "descricao": "No inverno de 1636 para 1637, os holandeses negociaram bulbos de tulipa a preços absurdos. As mais desejadas tinham pétalas rajadas, efeito de um vírus. Em fevereiro de 1637, o mercado quebrou.",
+ "hashtags": [
+  "#historia",
+  "#tulipomania",
+  "#holanda",
+  "#curiosidades",
+  "#bolha",
+  "#historiamundial"
+ ],
+ "comentario": "Você pagaria uma casa por uma flor?",
+ "rotulo_pote": "TULIPAS 1637",
+ "episodio": "A febre das tulipas",
+ "trilha": "Playful baroque harpsichord and strings, light and witty, slowly becoming tense, documentary mood",
+ "voz": "Voz masculina grave e bem-humorada, com espanto nas partes absurdas.",
+ "formato": "fato_absurdo",
+ "tema": "Tulipomania, Holanda 1637",
+ "cenas": [
+  {
+   "fala": "Já existiu uma flor que valia mais que uma casa.",
+   "destaques": [
+    "mais que uma casa"
+   ],
+   "imagem": "Cinematic realistic close-up of a single red and white striped tulip on dark velvet in a 17th-century Dutch interior, candlelight, oil painting mood, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Holanda, anos 1630. As tulipas, vindas do Império Otomano, viram símbolo de luxo.",
+   "destaques": [
+    "luxo"
+   ],
+   "imagem": "Cinematic realistic scene of wealthy 17th-century Dutch merchants in black clothes and white ruff collars admiring tulips in a formal garden, canal houses behind, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "As mais desejadas tinham pétalas rajadas, como chamas. Hoje se sabe: era efeito de um vírus.",
+   "destaques": [
+    "vírus"
+   ],
+   "imagem": "Cinematic realistic macro of a tulip with flame-like red streaks on white petals, soft light, vertical 9:16, no text",
+   "acervo": "Semper Augustus tulip",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "A estrela era a Semper Augustus. Pouco antes do fim, pediam dez mil florins por um único bulbo.",
+   "destaques": [
+    "dez mil florins"
+   ],
+   "imagem": "Cinematic realistic close-up of a single tulip bulb resting on a scale next to a pile of gold coins on a 17th-century wooden counter, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Era o preço de um casarão nos canais de Amsterdã.",
+   "destaques": [
+    "casarão"
+   ],
+   "imagem": "Cinematic realistic view of grand 17th-century brick canal houses in Amsterdam reflected in still water, golden hour, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "No inverno de 1636 para 1637, gente comum comprava e vendia contratos de bulbos em tavernas, sem ver flor nenhuma.",
+   "destaques": [
+    "tavernas"
+   ],
+   "imagem": "Cinematic realistic scene of a crowded 17th-century Dutch tavern with ordinary men shaking hands over papers and beer mugs, warm firelight, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Em fevereiro de 1637, num leilão em Haarlem, os compradores sumiram. E os preços despencaram.",
+   "destaques": [
+    "despencaram"
+   ],
+   "imagem": "Cinematic realistic scene of an empty 17th-century Dutch auction room with unsold tulips on a table, vertical 9:16, no text",
+   "acervo": "A Satire of Tulip Mania Brueghel",
+   "fonte": "acervo",
+   "som": "crowd gasp"
+  },
+  {
+   "fala": "A ironia: historiadores dizem que o estrago foi menor que a lenda. Mas tulipomania virou sinônimo de bolha até hoje.",
+   "destaques": [
+    "bolha"
+   ],
+   "imagem": "Cinematic realistic still life of a wilted striped tulip on an old ledger book, candle smoke, vertical 9:16, no text",
+   "acervo": "tulip mania",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comenta o que você achou, curte, se inscreve e ativa o sininho pra abrir o próximo potinho.",
+   "destaques": [
+    "próximo potinho"
+   ],
+   "cta": true,
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "imagem": "Cinematic realistic still life of an old ceramic pot with its lid slightly open, warm golden light spilling out with a tiny red and white striped tulip inside, dark wooden table, vertical 9:16, no text"
+  }
+ ],
+ "fatos": [
+  "A tulipomania teve seu auge no inverno de 1636-1637, nas Províncias Unidas (Holanda).",
+  "As tulipas chegaram à Europa vindas do Império Otomano.",
+  "As tulipas rajadas ('quebradas') eram efeito de um vírus.",
+  "A Semper Augustus era a mais cara; pouco antes do colapso pedia-se 10.000 florins por um bulbo, preço de um casarão em canal de Amsterdã.",
+  "Contratos de bulbos eram negociados em tavernas.",
+  "Em fevereiro de 1637, num leilão em Haarlem, os bulbos não encontraram compradores e o mercado quebrou.",
+  "Historiadores modernos (como Anne Goldgar) consideram o impacto econômico menor do que a versão de Charles Mackay."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Tulip_mania",
+  "https://penelope.uchicago.edu/encyclopaedia_romana/aconite/semperaugustus.html",
+  "https://www.britannica.com/story/tulip-mania-how-a-plant-virus-fueled-a-speculative-frenzy",
+  "https://www.cityam.com/on-this-day-in-1637-the-tulip-bubble-bursts/"
+ ]
+}

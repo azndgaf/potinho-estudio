@@ -136,5 +136,47 @@
   "tema": "O Grande Fedor de Londres, 1858",
   "formato": "fato_absurdo",
   "quando": "2026-12-06T15:22:39+00:00"
+ },
+ {
+  "id": "20261207-a-revolta-da-vacina-rio-1904",
+  "tema": "A Revolta da Vacina, Rio de Janeiro 1904",
+  "formato": "fato_absurdo",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-tulipomania-a-febre-das-tulipas-1637",
+  "tema": "Tulipomania, Holanda 1637",
+  "formato": "fato_absurdo",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-a-explosao-de-halifax-1917",
+  "tema": "Explosão de Halifax, 1917",
+  "formato": "personagem_esquecido",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-o-homem-que-vendeu-a-torre-eiffel",
+  "tema": "Victor Lustig vendeu a Torre Eiffel, 1925",
+  "formato": "personagem_esquecido",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-krakatoa-o-som-mais-alto-da-historia",
+  "tema": "Erupção do Krakatoa, 1883",
+  "formato": "tres_coisas",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
+  "tema": "Mansa Musa, o rei mais rico da história",
+  "formato": "personagem_esquecido",
+  "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261207-o-roubo-da-mona-lisa-1911",
+  "tema": "O roubo da Mona Lisa, 1911",
+  "formato": "misterio",
+  "quando": "2026-12-07T04:31:25+00:00"
  }
 ]

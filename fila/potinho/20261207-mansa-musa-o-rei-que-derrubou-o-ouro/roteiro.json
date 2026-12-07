@@ -1,0 +1,116 @@
+{
+ "titulo_youtube": "O rei tão rico que derrubou o preço do ouro #shorts",
+ "descricao": "Em 1324, Mansa Musa, governante do Império do Mali, passou pelo Cairo a caminho de Meca e distribuiu tanto ouro que o metal perdeu valor no Egito por anos, segundo o historiador al-Umari.",
+ "hashtags": [
+  "#historia",
+  "#mansamusa",
+  "#africa",
+  "#mali",
+  "#curiosidades",
+  "#historiamundial"
+ ],
+ "comentario": "O que você faria com tanto ouro?",
+ "rotulo_pote": "MALI 1324",
+ "episodio": "O rei que derrubou o preço do ouro",
+ "trilha": "Majestic West African kora and percussion with warm strings, grand and uplifting documentary mood",
+ "voz": "Voz masculina grave e majestosa, com admiração.",
+ "formato": "personagem_esquecido",
+ "tema": "Mansa Musa, o rei mais rico da história",
+ "cenas": [
+  {
+   "fala": "Um rei africano foi tão rico que derrubou o preço do ouro num país inteiro.",
+   "destaques": [
+    "preço do ouro"
+   ],
+   "imagem": "Cinematic realistic portrait of a regal 14th-century West African king in rich golden robes and a golden crown seated on a throne, warm torchlight, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Mansa Musa governava o Império do Mali, no século quatorze, terras cheias de ouro.",
+   "destaques": [
+    "Império do Mali"
+   ],
+   "imagem": "Cinematic realistic scene of 14th-century West African gold miners panning a river under a bright sky, baskets of gold dust, savanna landscape, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Em 1324, ele partiu em peregrinação para Meca, com uma caravana enorme, carregada de ouro.",
+   "destaques": [
+    "1324"
+   ],
+   "imagem": "Cinematic realistic wide shot of an enormous 14th-century royal caravan of camels and richly dressed travelers crossing golden Sahara dunes at sunrise, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "No caminho, passou pelo Cairo. E, segundo o historiador al-Umari, não deixou um só oficial da corte sem um presente em ouro.",
+   "destaques": [
+    "al-Umari"
+   ],
+   "imagem": "Cinematic realistic scene of a 14th-century Cairo palace courtyard where servants hand out gold bars to amazed Mamluk officials, minarets in the background, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Com tanto ouro circulando, o metal perdeu valor no Egito e continuou barato por mais de dez anos.",
+   "destaques": [
+    "perdeu valor"
+   ],
+   "imagem": "Cinematic realistic close-up of a 14th-century Cairo market money changer's table with piles of gold coins and silver coins on a scale, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Na volta, levou um arquiteto e ergueu a grande mesquita de Djinguereber, em Tombuctu.",
+   "destaques": [
+    "Tombuctu"
+   ],
+   "imagem": "Cinematic realistic view of an earthen mud-brick mosque with wooden beams sticking out, Sahel city, golden light, vertical 9:16, no text",
+   "acervo": "Djinguereber Mosque",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "E décadas depois, num mapa europeu de 1375, ele aparece no trono segurando uma pepita de ouro.",
+   "destaques": [
+    "pepita de ouro"
+   ],
+   "imagem": "Cinematic realistic close-up of a medieval illuminated map with a king holding a golden nugget, vertical 9:16, no text",
+   "acervo": "Catalan Atlas Mansa Musa",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comenta o que você achou, curte, se inscreve e ativa o sininho pra abrir o próximo potinho.",
+   "destaques": [
+    "próximo potinho"
+   ],
+   "cta": true,
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "imagem": "Cinematic realistic still life of an old ceramic pot with its lid slightly open, warm golden light spilling out with a tiny golden crown and gold nuggets inside, dark wooden table, vertical 9:16, no text"
+  }
+ ],
+ "fatos": [
+  "Mansa Musa governou o Império do Mali no século XIV, região rica em ouro.",
+  "Em 1324 fez a peregrinação a Meca com grande comitiva e muito ouro, passando pelo Cairo.",
+  "O historiador al-Umari relata que ele não deixou emir ou oficial da corte sem um presente de ouro.",
+  "O ouro perdeu valor no Egito e continuava barato quando al-Umari escreveu, cerca de 12 anos depois.",
+  "Na volta, trouxe o arquiteto al-Sahili, associado à mesquita de Djinguereber, em Tombuctu.",
+  "O Atlas Catalão de 1375 o mostra no trono segurando uma pepita de ouro."
+ ],
+ "fontes": [
+  "https://www.bu.edu/africa/outreach/k_o_mali",
+  "https://www.worldhistory.org/Mansa_Musa_I/",
+  "https://en.wikipedia.org/wiki/Mansa_Musa",
+  "https://www.ancient-origins.net/news-history-archaeology/mansa-musa-400-billion-richest-man-fact-check-00103294"
+ ]
+}

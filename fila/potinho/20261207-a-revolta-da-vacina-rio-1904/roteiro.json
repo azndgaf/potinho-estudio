@@ -1,0 +1,127 @@
+{
+ "titulo_youtube": "Quando o Rio virou campo de batalha por causa de uma vacina #shorts",
+ "descricao": "Em novembro de 1904, a lei da vacinação obrigatória contra a varíola, defendida por Oswaldo Cruz, foi o estopim de uma revolta no Rio de Janeiro, então capital do Brasil. A raiva também vinha das demolições de cortiços na reforma urbana da cidade.",
+ "hashtags": [
+  "#historia",
+  "#historiadobrasil",
+  "#revoltadavacina",
+  "#riodejaneiro",
+  "#oswaldocruz",
+  "#curiosidades"
+ ],
+ "comentario": "Você já tinha ouvido falar da Revolta da Vacina?",
+ "rotulo_pote": "RIO 1904",
+ "episodio": "A Revolta da Vacina",
+ "trilha": "Tense Brazilian early 1900s documentary underscore with snare drum, low strings and a distant brass band, building urgency",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma confusão histórica.",
+ "formato": "fato_absurdo",
+ "tema": "A Revolta da Vacina, Rio de Janeiro 1904",
+ "cenas": [
+  {
+   "fala": "Em 1904, o Rio de Janeiro virou campo de batalha. O motivo? Uma vacina.",
+   "destaques": [
+    "campo de batalha"
+   ],
+   "imagem": "Cinematic realistic scene of a 1904 Rio de Janeiro street in chaos, an overturned electric tram, makeshift barricades and smoke, colonial buildings, dramatic afternoon light, no gore, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "A capital do Brasil sofria com a varíola, uma doença que matava milhares de pessoas.",
+   "destaques": [
+    "varíola"
+   ],
+   "imagem": "Cinematic realistic somber scene of a crowded early 1900s Rio de Janeiro hospital ward with nurses in white, beds in rows, soft window light, no visible disease details, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "O sanitarista Oswaldo Cruz convenceu o governo: era preciso vacinar todo mundo.",
+   "destaques": [
+    "Oswaldo Cruz"
+   ],
+   "imagem": "Cinematic realistic portrait of a Brazilian physician with a dark mustache in a 1900s suit at a laboratory bench with glass flasks, vertical 9:16, no text",
+   "acervo": "Oswaldo Cruz",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Em 31 de outubro, sai a lei da vacinação obrigatória. E o povo já estava furioso com a derrubada de cortiços na reforma da cidade.",
+   "destaques": [
+    "vacinação obrigatória"
+   ],
+   "imagem": "Cinematic realistic scene of workers demolishing old colonial tenement houses in 1904 Rio de Janeiro while poor families watch with their belongings, dust in the air, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Em 10 de novembro, a revolta explode: bondes virados, barricadas e lampiões quebrados.",
+   "destaques": [
+    "bondes virados"
+   ],
+   "imagem": "Cinematic realistic scene of an overturned tram and broken gas street lamps on a cobbled Rio de Janeiro street in 1904, crowd in straw hats, vertical 9:16, no text",
+   "acervo": "Revolta da Vacina",
+   "fonte": "acervo",
+   "som": "angry crowd"
+  },
+  {
+   "fala": "Até os cadetes da Escola Militar se rebelaram contra o presidente Rodrigues Alves.",
+   "destaques": [
+    "cadetes"
+   ],
+   "imagem": "Cinematic realistic scene of young Brazilian military cadets in 1900s uniforms marching at night with rifles on a coastal road, torches, tense atmosphere, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "O governo decretou estado de sítio e suspendeu a obrigatoriedade. Saldo: 30 mortos e 461 deportados para o Acre.",
+   "destaques": [
+    "461 deportados"
+   ],
+   "imagem": "Cinematic realistic scene of prisoners in early 1900s clothes boarding an old steamship at a harbor under armed guard, overcast sky, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "A ironia: foi a vacinação que acabou com a varíola no Brasil. O último caso foi em 1971.",
+   "destaques": [
+    "1971"
+   ],
+   "imagem": "Cinematic realistic close-up of a vintage glass vaccine vial and a bifurcated needle on a white enamel tray, soft light, vertical 9:16, no text",
+   "acervo": "smallpox vaccination",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comenta o que você achou, curte, se inscreve e ativa o sininho pra abrir o próximo potinho.",
+   "destaques": [
+    "próximo potinho"
+   ],
+   "cta": true,
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "imagem": "Cinematic realistic still life of an old ceramic pot with its lid slightly open, warm golden light spilling out with a tiny glass vaccine vial and a miniature tram inside, dark wooden table, vertical 9:16, no text"
+  }
+ ],
+ "fatos": [
+  "A Revolta da Vacina aconteceu no Rio de Janeiro, então capital, de 10 a 16 de novembro de 1904.",
+  "A lei da vacinação obrigatória contra a varíola é de 31 de outubro de 1904, defendida pelo sanitarista Oswaldo Cruz.",
+  "A reforma urbana (demolição de cortiços) também alimentava a revolta.",
+  "Cadetes da Escola Militar da Praia Vermelha se rebelaram contra o governo de Rodrigues Alves.",
+  "Foi decretado estado de sítio e a obrigatoriedade da vacina foi suspensa.",
+  "Saldo oficial: 30 mortos, 110 feridos, 945 presos e 461 deportados para o Acre.",
+  "O último caso de varíola no Brasil foi em 1971; a doença foi erradicada graças à vacinação."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Vaccine_Revolt",
+  "https://www.correiobraziliense.com.br/mundo/2024/10/6977596-revolta-da-vacina-como-lei-de-vacinacao-obrigatoria-provocou-caos-no-rio-de-janeiro.html",
+  "https://www.historiadomundo.com.br/idade-contemporanea/insurreicao-popular-na-revolta-da-vacina.htm",
+  "https://www.gazetadopovo.com.br/vozes/luciano-trigo/a-revolta-da-vacina-e-a-vacina-da-discordia/"
+ ]
+}

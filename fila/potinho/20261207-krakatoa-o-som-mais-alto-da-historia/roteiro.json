@@ -1,0 +1,127 @@
+{
+ "titulo_youtube": "O som mais alto da história foi ouvido a 4.800 km #shorts",
+ "descricao": "Em 27 de agosto de 1883, a explosão do vulcão Krakatoa, na atual Indonésia, foi ouvida na ilha Rodrigues, perto das Maurício. Os tsunamis mataram mais de 36 mil pessoas.",
+ "hashtags": [
+  "#historia",
+  "#krakatoa",
+  "#vulcao",
+  "#curiosidades",
+  "#indonesia",
+  "#historiamundial"
+ ],
+ "comentario": "Você imaginava que um som pudesse dar volta na Terra?",
+ "rotulo_pote": "KRAKATOA 1883",
+ "episodio": "O som mais alto da história",
+ "trilha": "Ominous deep orchestral drones with taiko drums and rumbling bass, epic disaster documentary mood",
+ "voz": "Voz masculina grave e impactada, com pausas antes dos números.",
+ "formato": "tres_coisas",
+ "tema": "Erupção do Krakatoa, 1883",
+ "cenas": [
+  {
+   "fala": "O som mais alto já registrado foi ouvido a quase 5 mil quilômetros de distância.",
+   "destaques": [
+    "5 mil quilômetros"
+   ],
+   "imagem": "Cinematic realistic wide shot of a gigantic volcanic eruption column rising from a tropical island at sea, lightning in the ash cloud, 19th-century sailing ship in the foreground, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Indonésia, 27 de agosto de 1883. O vulcão Krakatoa explode.",
+   "destaques": [
+    "Krakatoa"
+   ],
+   "imagem": "Cinematic realistic scene of a violent volcanic eruption on a small island, vertical 9:16, no text",
+   "acervo": "Krakatoa eruption 1883 lithograph",
+   "fonte": "acervo",
+   "som": "volcano eruption rumble"
+  },
+  {
+   "fala": "Na ilha Rodrigues, perto das Ilhas Maurício, o estrondo foi confundido com tiros de canhão.",
+   "destaques": [
+    "tiros de canhão"
+   ],
+   "imagem": "Cinematic realistic scene of 19th-century colonial islanders on a tropical beach turning toward the horizon in surprise, calm sea, palm trees, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "A onda de pressão deu mais de três voltas na Terra, registrada por barômetros pelo mundo.",
+   "destaques": [
+    "três voltas"
+   ],
+   "imagem": "Cinematic realistic close-up of a 19th-century brass barograph drawing a sharp spike on paper in a scientist's study, oil lamp, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Mais de dois terços da ilha simplesmente sumiram no mar.",
+   "destaques": [
+    "dois terços"
+   ],
+   "imagem": "Cinematic realistic aerial view of a broken volcanic island caldera filled with sea water, vertical 9:16, no text",
+   "acervo": "Krakatoa map 1883",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Os tsunamis destruíram centenas de vilas na costa. Mais de 36 mil pessoas morreram.",
+   "destaques": [
+    "36 mil"
+   ],
+   "imagem": "Cinematic realistic scene of a huge dark wave approaching a 19th-century tropical coastal village with stilt houses, people far away on a hill, no gore, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "ocean waves"
+  },
+  {
+   "fala": "As cinzas tingiram os pores do sol de vermelho pelo mundo, e o planeta esfriou nos anos seguintes.",
+   "destaques": [
+    "esfriou"
+   ],
+   "imagem": "Cinematic realistic blood-red sunset over a 19th-century European city skyline, vertical 9:16, no text",
+   "acervo": "Krakatoa sunset Ascroft",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "E em 1927 nasceu um vulcão novo no mesmo lugar: o Anak Krakatau, o filho do Krakatoa. Ele continua ativo.",
+   "destaques": [
+    "filho do Krakatoa"
+   ],
+   "imagem": "Cinematic realistic view of a young smoking volcano cone rising from the sea inside a caldera, steam plumes, dramatic sky, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Comenta o que você achou, curte, se inscreve e ativa o sininho pra abrir o próximo potinho.",
+   "destaques": [
+    "próximo potinho"
+   ],
+   "cta": true,
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "imagem": "Cinematic realistic still life of an old ceramic pot with its lid slightly open, warm golden light spilling out with a tiny smoking volcano inside, dark wooden table, vertical 9:16, no text"
+  }
+ ],
+ "fatos": [
+  "A grande explosão do Krakatoa ocorreu em 27 de agosto de 1883, no estreito de Sunda (atual Indonésia).",
+  "Foi ouvida na ilha Rodrigues, perto de Maurício, a cerca de 4.800 km, onde foi tomada por tiros de canhão.",
+  "A onda de pressão deu mais de três voltas ao redor da Terra, registrada em barógrafos.",
+  "Mais de 70% da ilha foi destruída.",
+  "Pelo menos 36.417 mortes, a maioria por tsunamis; centenas de vilas destruídas.",
+  "As cinzas causaram pores do sol vermelhos no mundo e queda da temperatura global nos anos seguintes.",
+  "Em 1927 surgiu na caldeira o Anak Krakatau ('filho do Krakatoa'), ainda ativo."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+  "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883",
+  "https://ebsco.com/research-starters/science/krakatau",
+  "https://en.wikipedia.org/wiki/Krakatoa"
+ ]
+}
