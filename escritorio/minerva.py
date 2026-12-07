@@ -68,6 +68,34 @@ def roteiro_e_imagens(c, vid, imgs):
     _ok("orfeu", f"Conferi: roteiro com {len(cenas)} cenas, uma imagem para cada{extra} e a abertura do tema pronta. Pode gravar, Orfeu.", cid, vid)
 
 
+def _ouvir(c, vid, arq, t):
+    """07/12/2026: confere a voz ouvindo de verdade (Whisper, grátis no Actions) antes de subir, também nas vozes
+    do ElevenLabs (as do Gemini já passam por isso no Orfeu). Barra fala que não está no roteiro (ex.: a voz lendo
+    uma instrução) ou trechos que não foram falados. Se o Whisper em si falhar, só avisa: não trava a produção."""
+    from . import orfeu
+    cid = c["id"]
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json", {})
+    cenas = [dict(x) for x in r.get("cenas", [])]
+    if not cenas:
+        return []
+    if t.get("episodio"):
+        cenas[0]["fala"] = f"Episódio de hoje: {t['episodio']}. " + cenas[0]["fala"].strip()
+    try:
+        _, _, taxa = orfeu._tempos_whisper(arq, cenas, c.get("idioma", "pt"))
+    except RuntimeError as e:
+        if "fala fora do roteiro" in str(e):
+            return [f"ouvi a narração e tem {e}"]
+        comum.painel("minerva", f"não consegui ouvir a narração agora ({str(e)[:80]}); sigo com a conferência normal", cid, vid, "alerta")
+        return []
+    except Exception as e:
+        comum.painel("minerva", f"não consegui ouvir a narração agora ({str(e)[:80]}); sigo com a conferência normal", cid, vid, "alerta")
+        return []
+    comum.painel("minerva", f"ouvi a narração inteira: {taxa:.0%} das palavras do roteiro batem", cid, vid)
+    if taxa < 0.8:
+        return [f"ouvi a narração e só {taxa:.0%} das palavras batem com o roteiro (pulou ou trocou trechos)"]
+    return []
+
+
 def narracao(c, vid):
     """Depois da voz: o áudio é o mesmo dos tempos (legenda sincronizada) e a duração cabe num Short."""
     cid = c["id"]
@@ -89,6 +117,8 @@ def narracao(c, vid):
         prob.append("faltam os tempos das palavras (sem isso não há legenda)")
     if t.get("alinhamento") == "proporcional":   # regra do Victor: legenda tem que bater palavra por palavra
         prob.append("a legenda não foi alinhada com a voz (tempos estimados); não vai ao ar assim")
+    if not prob and arq.exists() and t.get("alinhamento") == "elevenlabs":
+        prob += _ouvir(c, vid, arq, t)
     if prob:
         _barra("orfeu", prob, cid, vid)
     _ok("lumiere", f"Conferi a narração: {t['duracao']:.1f}s, legenda alinhada com a voz ({t.get('alinhamento', '?')}). Lumière, segue.", cid, vid)

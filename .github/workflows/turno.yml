@@ -2,8 +2,8 @@ name: Turno do escritório
 
 on:
   schedule:
-    # confere a cada 4h; o horário real de ir ao ar é agendado no YouTube (8h ± até 20 min, aleatório)
-    - cron: "37 */4 * * *"
+    # confere a cada 2h (07/12/2026: repositório público, minutos grátis); o horário real de ir ao ar é agendado no YouTube
+    - cron: "37 */2 * * *"
   workflow_dispatch:
     inputs:
       acao:

@@ -137,7 +137,7 @@ def publicar(c):
     repetidos.varrer(c)
     feitos, tentados, ultimo = 0, set(), None
     inicio = time.time()
-    limite_s = float(os.environ.get("TURNO_MINUTOS_CANAL", "18")) * 60
+    limite_s = float(os.environ.get("TURNO_MINUTOS_CANAL", "28")) * 60
     while len(fut) + feitos < alvo and feitos < por_turno and len(tentados) < por_turno + 4:
         if time.time() - inicio > limite_s:
             comum.painel("hermes", "tempo do turno deste canal acabou; continuo no próximo", cid)

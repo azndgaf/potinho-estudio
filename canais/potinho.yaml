@@ -17,7 +17,7 @@ janelas: ["06:00-07:00", "12:00-13:00", "17:00-18:00"]   # horário de Brasília
 intervalo_horas: 0            # ritmo extra (ex.: 44 = um vídeo a cada 2 dias); 0 = um por janela
 categoria_youtube: "27"      # Educação
 agendar_adiante: 7          # vídeos já subidos e agendados no YouTube (3 por dia: 7 agendados = 2,3 dias de folga); pedido do Victor 07/12
-produzir_por_turno: 2       # no máximo 2 por turno (6 turnos/dia), pra caber no tempo do turno
+produzir_por_turno: 3       # no máximo 3 por turno (turno a cada 2h, repositório público = minutos grátis)
 roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
 roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar API)
 
