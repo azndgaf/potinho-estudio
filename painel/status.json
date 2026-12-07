@@ -4,74 +4,322 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "trecho 1: reaproveitando a voz já gravada",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T14:58:51+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 5 blocos (0.5 min)",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T14:59:00+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
+   "nivel": "folga"
   },
   "hermes": {
-   "acao": "no ar: youtu.be/AVc-8cwE9Ys",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T15:00:12+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "ciencia",
+   "canal": "potinho",
    "video": null,
-   "quando": "2026-12-07T05:23:42+00:00",
+   "quando": "2026-12-07T17:39:44+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (10.8s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 6, 8.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:41+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/t5OJp62RP8E vai ao ar 07/12 17:31 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 07/12 às 17:31. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (72.4s) ✔",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:36:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:33:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:32:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 67.8s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:32:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (67.8s)",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“A guerra que acabou antes do café esfriar: 38 minutos #shorts”)",
+   "canal": "potinho",
+   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
+   "quando": "2026-12-07T17:31:15+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/OokqAYNQJG0",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-07T17:31:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-07T17:31:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:31:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:31:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "faltaram 7 imagens; vídeo fica para o próximo lote",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T17:31:10+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 10 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T17:30:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“In 1833, America Shipped Ice to India. It Worked. #shorts”)",
+   "canal": "ciencia",
+   "video": "20261208-the-year-without-a-summer",
+   "quando": "2026-12-07T17:30:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“The Chicken That Lived 18 Months Without a Head #shorts”)",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-07T17:30:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“Why Men Wear Wristwatches: Thank This Pilot #shorts”)",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-07T17:30:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“The Con Man Who Sold the Eiffel Tower #shorts”)",
+   "canal": "ciencia",
+   "video": "20261207-when-one-tulip-cost-more-than-a-house",
+   "quando": "2026-12-07T17:30:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/TT-8lk2nr9k",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T17:30:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T17:30:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T17:30:46+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "no ar: youtu.be/AVc-8cwE9Ys",
@@ -463,259 +711,266 @@
    "video": "20261207-juros-compostos-300-reais",
    "quando": "2026-12-07T05:33:36+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "trecho 1: alinhamento aproximado (só 56% das palavras casaram)",
-   "canal": "financas",
-   "video": "20261207-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:33:36+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 1 da narração",
-   "canal": "financas",
-   "video": "20261207-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:31:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.6 min)",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:17:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "trecho 1: alinhamento aproximado (403 Forbidden (agent proxy: no rule or network setting allows this host))",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:17:44+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 1 da narração",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:17:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (6.1s); o ideal é até ~3s.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:40+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/TT-8lk2nr9k vai ao ar 07/12 13:45 (Brasília)",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:48+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 07/12 às 13:45. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (53.4s) ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:20:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 51.6s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (51.6s)",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T05:16:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (5.9s); o ideal é até ~3s; ritmo da fala 2.08 palavras/s; cena(s) longa(s) demais: 6, 11.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:46+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/JQJDFVckD4s (public)",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:51+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T15:00:12+00:00",
+ "atualizado": "2026-12-07T17:39:41+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 12 vídeos na fila. Com 3 por dia, dá uns 4 dia(s) de folga.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Chiquinha Gonzaga: a mulher que criou o hino do carnaval” fez 127 visualizações e 4 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “180 mil múmias de gato viraram adubo na Inglaterra”: gancho longo (6.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 16 vídeos na fila. Com 3 por dia, dá uns 5 dia(s) de folga.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T17:39:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O primeiro gelo do Brasil veio de navio dos EUA” pra 07/12 às 17:31. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:44+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (10.8s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 6, 8. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:39:43+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:54+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 07/12 às 17:31. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:36+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:35+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 72.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:38:16+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 67.8s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:32:00+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (68s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:32:00+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:19+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:19+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa tarde, Da Vinci! O próximo é “O primeiro gelo do Brasil veio de navio dos EUA”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T17:31:16+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “A guerra que acabou antes do café esfriar: 38 minutos #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "potinho",
+   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
+   "quando": "2026-12-07T17:31:15+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“180 mil múmias de gato viraram adubo na Inglaterra” foi ao ar no horário marcado.",
+   "canal": "potinho",
+   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "quando": "2026-12-07T17:31:15+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “The Secret Underground Hideout Hidden Inside a Well 😱#shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T17:31:14+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “Chiquinha Gonzaga: a mulher que criou o hino do carnaval” está com 127 views, 4 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "quando": "2026-12-07T17:31:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “Um dia na vida de um chasqui, o mensageiro do Império Inca” está com 99 views, 5 curtidas e 2 comentários.",
+   "canal": "potinho",
+   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "quando": "2026-12-07T17:31:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “Salto alto nasceu pra homem, e foi na guerra” está com 119 views, 6 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-07T17:31:12+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "hermes",
+   "texto": "Não tenho imagens suficientes pra esse. Pula pro próximo da fila.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T17:31:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa tarde, Da Vinci! O próximo é “The Day a Wave of Molasses Hit Boston”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T17:30:51+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “In 1833, America Shipped Ice to India. It Worked. #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "ciencia",
+   "video": "20261208-the-year-without-a-summer",
+   "quando": "2026-12-07T17:30:50+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “The Chicken That Lived 18 Months Without a Head #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-07T17:30:50+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “Why Men Wear Wristwatches: Thank This Pilot #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-07T17:30:50+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “The Con Man Who Sold the Eiffel Tower #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "ciencia",
+   "video": "20261207-when-one-tulip-cost-more-than-a-house",
+   "quando": "2026-12-07T17:30:50+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” foi ao ar no horário marcado.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T17:30:48+00:00"
+  },
   {
    "de": "lumiere",
    "para": "argos",
@@ -1461,254 +1716,6 @@
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
    "quando": "2026-12-06T15:22:14+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:56+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:56+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “Chiquinha Gonzaga: a mulher que criou o hino do carnaval”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:54+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "equipe",
-   "texto": "Chegaram 1 comentário(s) novo(s). Ficam guardados pra responder um por um na próxima sessão com o Victor (1 esperando resposta).",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:21:53+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "victor",
-   "texto": "Não entendi. Comandos: fila · cancelar <número ou título> · próximo <número ou título> · pausar · ligar · ajuda",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:19:37+00:00"
-  },
-  {
-   "de": "victor",
-   "para": "equipe",
-   "texto": "qual o proximo video? ja ta pronto pra postar?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:19:35+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "victor",
-   "texto": "Fila do escritório:",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:15:57+00:00"
-  },
-  {
-   "de": "victor",
-   "para": "equipe",
-   "texto": "fila",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:15:56+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “A guerra que acabou antes do café esfriar: 38 minutos” pra 06/12 às 12:20. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:31:36+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 3, 5, 6. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:31:35+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:51+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 06/12 às 12:20. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:42+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:42+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 75.0s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:26+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 71.4s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:33+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (71s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:33+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:10+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Bom dia, Da Vinci! O próximo é “A guerra que acabou antes do café esfriar: 38 minutos”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:09+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Um dia na vida de um chasqui, o mensageiro do Império Inca” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T09:25:08+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “The Psychological Horror Hidden Inside The Panopticon 😳🔒 #shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T09:25:08+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 10. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T08:45:40+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 5. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-06T08:44:41+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “Um dia na vida de um chasqui, o mensageiro do Império Inca” pra 06/12 às 06:09. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:09+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:08+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 06/12 às 06:09. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:03+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:11:03+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 64.2s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:10:39+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 60.6s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:44+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (61s), 3 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:43+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e o pote do tema na abertura. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00"
   }
  ]
 }

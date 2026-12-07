@@ -30,14 +30,20 @@
   [
    "2026-12-07T05:22:48+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-07T17:30:48+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Frederic Tudor, the Ice King, ships ice to India (1833)",
  "formato": "forgotten_genius",
  "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
  "estilo_legenda": 0,
  "youtube_id": "TT-8lk2nr9k",
  "publicar_em": "2026-12-07T16:45:15+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-07T16:45:15+00:00",
+ "privacidade": "public"
 }

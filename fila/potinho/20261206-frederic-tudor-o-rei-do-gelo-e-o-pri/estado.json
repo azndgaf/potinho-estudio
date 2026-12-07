@@ -10,10 +10,31 @@
   [
    "2026-12-06T02:51:04+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T17:31:19+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T17:32:00+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T17:38:14+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T17:38:53+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Frederic Tudor, o Rei do Gelo, e o primeiro gelo do Brasil (1834)",
  "formato": "fato_absurdo",
- "titulo": "O primeiro gelo do Brasil veio de navio dos EUA #shorts"
+ "titulo": "O primeiro gelo do Brasil veio de navio dos EUA #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube_id": "t5OJp62RP8E",
+ "publicar_em": "2026-12-07T20:31:34+00:00",
+ "comentario_pendente": true
 }

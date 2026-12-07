@@ -14,10 +14,27 @@
   [
    "2026-12-07T07:46:52+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T17:30:50+00:00",
+   "repetido"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "repetido",
  "tema": "Tulip mania, 1637",
  "formato": "weird_history",
- "titulo": "When One Tulip Cost More Than a House #shorts"
+ "titulo": "When One Tulip Cost More Than a House #shorts",
+ "motivo": "tema já existe: “The Con Man Who Sold the Eiffel Tower #shorts” (for, sold)",
+ "parecidos": [
+  {
+   "titulo": "The Con Man Who Sold the Eiffel Tower #shorts",
+   "id": "20261207-the-con-man-who-sold-the-eiffel-tower",
+   "origem": "escritório",
+   "em_comum": [
+    "for",
+    "sold"
+   ],
+   "forca": 2
+  }
+ ]
 }

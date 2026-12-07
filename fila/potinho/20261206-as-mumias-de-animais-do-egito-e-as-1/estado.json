@@ -26,9 +26,13 @@
   [
    "2026-12-06T21:29:39+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-07T17:31:15+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "As múmias de animais do Egito e as 180 mil múmias de gato que viraram adubo",
  "formato": "tres_coisas",
  "titulo": "180 mil múmias de gato viraram adubo na Inglaterra #shorts",
@@ -36,5 +40,7 @@
  "estilo_legenda": 2,
  "youtube_id": "OokqAYNQJG0",
  "publicar_em": "2026-12-07T09:22:03+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-07T09:22:03+00:00",
+ "privacidade": "public"
 }

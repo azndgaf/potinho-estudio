@@ -30,6 +30,10 @@
   [
    "2026-12-06T15:28:20+00:00",
    "publicado"
+  ],
+  [
+   "2026-12-07T17:31:12+00:00",
+   "publicado"
   ]
  ],
  "estado": "publicado",
@@ -41,5 +45,10 @@
  "youtube_id": "Anwj1_LqJJk",
  "privacidade": "public",
  "publicado_em": "2026-12-06T15:28:20+00:00",
- "aguardando_auditoria": false
+ "aguardando_auditoria": false,
+ "m24": {
+  "views": 127,
+  "likes": 4,
+  "comentarios": 1
+ }
 }
