@@ -4,7 +4,7 @@
 
 id: potinho
 nome: Um Potinho de História
-ativo: true
+ativo: false   # canal de história abandonado em 07/12/2026 (decisão do Victor); o escritório não produz mais para ele
 idioma: pt-BR
 
 # Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").
