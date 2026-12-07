@@ -31,7 +31,17 @@ def videos_da_conversa(link):
         print(f"{len(srcs)} vídeo(s) na página")
         saida = []
         for u in srcs:
-            dados = vistos.get(u)
+            dados = None
+            if "googleusercontent.com" in u:          # pede a maior qualidade (37 = 1080p, 22 = 720p) em vez da prévia
+                base = u.split("=")[0]
+                for q in ("m37", "m22"):
+                    try:
+                        r = pg.request.get(f"{base}={q}", timeout=120000)
+                        if r.ok and r.headers.get("content-type", "").startswith("video/"):
+                            dados = r.body(); print(f"  qualidade {q}: {len(dados) // 1024} KB"); break
+                    except Exception:
+                        pass
+            dados = dados or vistos.get(u)
             if not dados:
                 try:
                     r = pg.request.get(u, timeout=120000)
