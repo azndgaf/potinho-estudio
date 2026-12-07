@@ -173,5 +173,15 @@
   "commit": "c87f21822c1fc7324e0a8b13f241bdcdcbce7d81",
   "por": "chat (Claude; imagem por imagem, folha conferida)",
   "quando": "2026-12-07T15:12:46+00:00"
+ },
+ "20261208-the-pope-who-put-a-corpse-on-trial": {
+  "commit": "35840dfab76b8baec80491e8d66bda2da77cb4de",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T15:14:54+00:00"
+ },
+ "20261208-the-year-without-a-summer": {
+  "commit": "abcbb1cbc5d84cbe5f5b767475bfe630b9990e55",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T15:16:19+00:00"
  }
 }

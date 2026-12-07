@@ -1,0 +1,126 @@
+{
+ "titulo_youtube": "The Year It Snowed in June (1816) #shorts",
+ "descricao": "In 1816, snow fell in New England in June and crops failed across Europe and North America. The cause: Mount Tambora's 1815 eruption in Indonesia. That gloomy summer, Mary Shelley began writing Frankenstein.",
+ "hashtags": [
+  "#science",
+  "#history",
+  "#volcano",
+  "#climate",
+  "#frankenstein",
+  "#didyouknow"
+ ],
+ "comentario": "Did you know a volcano helped create Frankenstein?",
+ "trilha": "Cold, atmospheric orchestral underscore with sparse piano and wind",
+ "formato": "science_shock",
+ "tema": "1816, the Year Without a Summer",
+ "cenas": [
+  {
+   "fala": "In 1816, it snowed in June.",
+   "destaques": [
+    "snowed in June"
+   ],
+   "imagem": "Fazenda da Nova Inglaterra em junho de 1816 com milho verde coberto de neve, fazendeiro incrédulo Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "The cause was on the other side of the planet. In April 1815, Mount Tambora in Indonesia erupted.",
+   "destaques": [
+    "Mount Tambora"
+   ],
+   "imagem": "Mount Tambora caldera, Indonesia",
+   "acervo": "Mount Tambora caldera",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "It was the largest eruption in recorded history, far bigger than Krakatoa.",
+   "destaques": [
+    "largest eruption"
+   ],
+   "imagem": "Erupção vulcânica colossal à noite numa ilha da Indonésia, coluna gigante de cinzas e lava Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Ash and sulfur rose into the stratosphere and spread around the globe, dimming the sun.",
+   "destaques": [
+    "dimming the sun"
+   ],
+   "imagem": "Sol pálido e avermelhado atrás de uma névoa cinzenta sobre uma aldeia europeia do início do século XIX Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "In 1816, frost killed crops in New England and Europe. Harvests failed and food prices soared.",
+   "destaques": [
+    "harvests failed"
+   ],
+   "imagem": "Plantação de trigo congelada e destruída pela geada numa fazenda europeia em 1816, camponeses desolados sob chuva Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "In Switzerland, the endless rain kept a group of writers indoors by Lake Geneva. So they held a contest to write ghost stories.",
+   "destaques": [
+    "ghost stories"
+   ],
+   "imagem": "Mansão à beira do Lago de Genebra numa noite de tempestade em 1816, janelas iluminadas por velas Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "And 18-year-old Mary Shelley started writing Frankenstein.",
+   "destaques": [
+    "Frankenstein"
+   ],
+   "imagem": "frontispiece of the 1831 edition of Frankenstein",
+   "acervo": "Frankenstein 1831 frontispiece",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "So a volcano in Indonesia helped create one of the most famous monsters ever.",
+   "destaques": [
+    "volcano"
+   ],
+   "imagem": "first edition of Frankenstein, 1818",
+   "acervo": "Frankenstein 1818 title page",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one.",
+   "destaques": [
+    "bell"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Mount Tambora (Sumbawa, Indonesia) erupted in April 1815, the largest eruption in recorded history.",
+  "Ash and sulfur aerosols spread through the stratosphere and lowered global temperatures.",
+  "1816 became the Year Without a Summer: June snow in New England, frosts and failed harvests in North America and Europe.",
+  "Cold, rainy weather kept Mary Shelley, Lord Byron and John Polidori indoors near Lake Geneva, where a ghost-story contest led to Frankenstein.",
+  "Mary Shelley (born August 1797) was 18 in June 1816."
+ ],
+ "fontes": [
+  "https://scied.ucar.edu/learning-zone/how-climate-works/mount-tambora-and-year-without-summer",
+  "https://www.aaas.org/year-without-summer",
+  "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+ ]
+}
