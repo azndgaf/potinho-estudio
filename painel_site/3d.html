@@ -158,6 +158,63 @@ a{color:var(--teal)}
 </div></section>
 
 <style>
+.desemp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px}
+.dc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:14px;align-content:start}
+.dc h3{margin:0;font:800 18px "Sora",sans-serif;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.dc h3 small{font:600 12px "Manrope",sans-serif;color:var(--soft)}
+.kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kp div{background:var(--card2);border-radius:10px;padding:9px 10px}
+.kp b{display:block;font:800 21px "Sora",sans-serif;font-variant-numeric:tabular-nums;line-height:1.15}
+.kp span{color:var(--soft);font-size:12px}
+.kp i{font-style:normal;font-size:12px;color:var(--teal);margin-left:4px}
+.meta{display:grid;gap:7px;font-size:13px;color:var(--soft)}
+.meta .bar{height:8px;border-radius:99px;background:#263349;overflow:hidden;margin-top:3px}
+.meta .bar i{display:block;height:100%;background:var(--acc);border-radius:99px;min-width:2px}
+.tops{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tops li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
+.tops .n{font:800 14px "Sora",sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.tops .n.alto{color:#7be08f}.tops .n.baixo{color:var(--rose)}
+.tops a{color:var(--ink);text-decoration:none}.tops a:hover{text-decoration:underline}
+.tops small{display:block;color:var(--soft);font-size:12px}
+.dc .li{margin:0;padding:0 0 0 16px;font-size:13px;color:#cfd8e6;display:grid;gap:4px}
+.dc .vaz{color:var(--soft);font-size:13px}
+.dc .t{font:700 12px "Manrope",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:0 0 6px}
+.spark{width:100%;height:46px;display:block}
+</style>
+<section class="band"><div class="wrap">
+  <h2>Desempenho dos canais</h2>
+  <div class="desemp" id="desemp"><div class="vaz">Carregando os números…</div></div>
+  <p class="legenda">A cada turno o Hermes mede cada vídeo (24h, 72h, 7 e 30 dias) e a Minerva compara. Nota = views nas primeiras 24h ÷ mediana do canal: 1,0x é o normal, 2,0x é o dobro. Lições só aparecem com 2 vídeos ou mais de cada lado.</p>
+</div></section>
+<script>
+(()=>{const URL_D="https://raw.githubusercontent.com/azndgaf/azndgaf.github.io/dados/painel.json";
+const es=h=>String(h??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const nf=n=>n==null?"—":Number(n).toLocaleString("pt-BR",{maximumFractionDigits:1});
+const sinal=n=>n==null?"":`<i>${n>=0?"+":""}${nf(n)}</i>`;
+function spark(h){const v=h.map(x=>x.views).filter(x=>x!=null);if(v.length<2)return"";
+ const d=v.slice(1).map((x,i)=>Math.max(0,x-v[i]));if(d.length<2)return"";const mx=Math.max(...d,1),W=300,H=46;
+ const pts=d.map((y,i)=>`${(i*W/(d.length-1)).toFixed(1)},${(H-3-(y/mx)*(H-8)).toFixed(1)}`).join(" ");
+ return `<div><div class="t">Views por dia</div><svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="var(--teal)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg></div>`}
+function card(c){const k=c.kpis||{};const vs=(c.videos||[]).filter(v=>v.nota!=null).sort((a,b)=>b.nota-a.nota);
+ const pi=Math.min(100,k.progresso_inscritos||0),pv=Math.min(100,k.progresso_views_shorts_90d||0);
+ const tops=vs.slice(0,5).map(v=>`<li><span class="n ${v.nota>=1.5?"alto":v.nota<=.6?"baixo":""}">${nf(v.nota)}x</span><span>${v.youtube?`<a href="https://youtu.be/${es(v.youtube)}" target="_blank" rel="noopener">${es(v.titulo)}</a>`:es(v.titulo)}<small>${nf(v.views)} views${v.leitura?" · "+es(v.leitura):""}</small></span></li>`).join("");
+ const lic=(c.licoes||[]).map(l=>`<li>${es(l.texto)}</li>`).join("");
+ return `<div class="dc"><h3>${es(c.nome)}<small>${c.atualizado?new Date(c.atualizado).toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Sao_Paulo"}):""}</small></h3>
+ <div class="kp"><div><b>${nf(k.inscritos)}${sinal(k.inscritos_7d)}</b><span>inscritos (+ em 7 dias)</span></div>
+ <div><b>${nf(k.views_7d)}</b><span>views em 7 dias</span></div><div><b>${nf(k.mediana_views_24h)}</b><span>mediana em 24h</span></div>
+ <div><b>${nf(k.publicados_7d)}</b><span>publicados em 7 dias${k.meta_por_dia?` (meta ${k.meta_por_dia}/dia)`:""}</span></div>
+ <div><b>${nf(k.curtidas_por_mil)}</b><span>curtidas por mil views</span></div><div><b>${nf(k.views_90d_escritorio)}</b><span>views em 90 dias</span></div></div>
+ <div class="meta"><div>Monetização: inscritos ${nf(k.inscritos)} de 1.000<div class="bar"><i style="width:${pi}%"></i></div></div>
+ <div>Views de Shorts em 90 dias: ${nf(k.views_90d_escritorio)} de 10 milhões<div class="bar"><i style="width:${pv}%"></i></div></div></div>
+ ${spark(c.historico||[])}
+ <div><div class="t">Melhores vídeos (nota)</div>${tops?`<ul class="tops">${tops}</ul>`:`<div class="vaz">Ainda sem vídeos com 24h no ar.</div>`}</div>
+ <div><div class="t">Lições</div>${lic?`<ul class="li">${lic}</ul>`:`<div class="vaz">Poucos vídeos ainda para afirmar algo. A equipe continua variando formatos e horários.</div>`}</div></div>`}
+async function carregar(){try{const r=await fetch(URL_D+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const d=await r.json();
+ const lista=d.desempenho||[];document.getElementById("desemp").innerHTML=lista.length?lista.map(card).join(""):`<div class="vaz">Os indicadores aparecem depois do próximo turno.</div>`}catch(e){}}
+carregar();setInterval(carregar,5*6e4);})();
+</script>
+
+<style>
 .agentes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
 .ag{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:12px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:3px 12px}
 .ag canvas{width:44px;height:60px;image-rendering:pixelated;grid-row:1/4}
