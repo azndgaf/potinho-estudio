@@ -593,7 +593,7 @@ function ligarCfg(){
 
 /* ================= início ================= */
 function enviarCmd(t){t=(t||"").trim();if(!t)return;window.open("https://github.com/azndgaf/potinho-estudio/issues/new?title="+encodeURIComponent(t)+"&body="+encodeURIComponent("Comando para o escritório: confirme em Create."),"_blank","noopener")}
-$("formCmd").addEventListener("submit",ev=>{ev.preventDefault();enviarCmd($("cmd").value);$("cmd").value=""});
+$("formCmd")&&$("formCmd").addEventListener("submit",ev=>{ev.preventDefault();enviarCmd($("cmd").value);$("cmd").value=""});
 for(const b of document.querySelectorAll(".atalhos button"))b.addEventListener("click",()=>enviarCmd(b.dataset.c));
 $("titulo").textContent=CFG.titulo;
 montar();ligarCfg();LUG=lugares();buscar();
