@@ -191,8 +191,10 @@ def _tempos_whisper(arq, cenas, idioma="en"):
     if usados:
         antes = min(usados); depois = len(ouv) - 1 - max(usados)
         sobra = len(ouv) - len(usados)
-        if antes > 3 or depois > 3 or sobra > max(6, 0.12 * len(ped)):
-            raise RuntimeError(f"fala fora do roteiro no áudio ({antes} palavras antes, {depois} depois, {sobra} no total)")
+        faltam = len(ped) - casadas          # pedaços do roteiro que o Whisper ouviu diferente (números, sotaque)
+        extra = sobra - faltam               # o que sobra disso é fala que não existe no roteiro
+        if antes > 3 or depois > 3 or extra > max(12, 0.08 * len(ped)):
+            raise RuntimeError(f"fala fora do roteiro no áudio ({antes} palavras antes, {depois} depois, {extra} a mais no total)")
     return palavras, limites, casadas / max(1, len(ped))
 
 

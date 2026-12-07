@@ -2,7 +2,15 @@
 import sys, subprocess, tempfile, pathlib
 vid, idioma = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else "pt")
 tmp = pathlib.Path(tempfile.mkdtemp())
-achados = sorted(pathlib.Path("videos").rglob(f"*{vid}*/final.mp4")) + sorted(pathlib.Path("videos").rglob(f"*{vid}*.mp4"))
+if ":" in vid:                  # "branch:arquivo" (ex.: voz/<vid>:trecho_x.mp3)
+    br, arq = vid.split(":", 1)
+    subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", f"refs/heads/{br}"], check=True)
+    (tmp / "x.mp3").write_bytes(subprocess.run(["git", "show", f"FETCH_HEAD:{arq}"], check=True, capture_output=True).stdout)
+    vid = arq.replace("/", "_").rsplit(".", 1)[0]
+    achados = [tmp / "x.mp3"]
+else:
+    achados = None
+achados = achados or sorted(pathlib.Path("videos").rglob(f"*{vid}*/final.mp4")) + sorted(pathlib.Path("videos").rglob(f"*{vid}*.mp4"))
 if achados:                     # vídeo de um turno (artefato baixado pelo workflow)
     mp4 = achados[0]
 else:                           # prévia guardada na branch previa/<vid>
