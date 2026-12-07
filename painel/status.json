@@ -4,74 +4,234 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T05:04:12+00:00",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:04:12+00:00",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": null,
-   "quando": "2026-12-07T05:04:12+00:00",
+   "quando": "2026-12-07T05:14:49+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (5.9s); o ideal é até ~3s; ritmo da fala 2.08 palavras/s; cena(s) longa(s) demais: 6, 11.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:46+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/JQJDFVckD4s (public)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (66.7s) ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:31+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:11:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:08:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 64.8s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (64.8s)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "alinhamento falhou (open() got an unexpected keyword argument 'metadata_errors'); uso tempos proporcionais",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:23+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:07:02+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "davinci",
    "acao": "sem lote de imagens; esperando a próxima sessão de lote",
@@ -551,171 +711,99 @@
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
    "quando": "2026-12-06T15:21:55+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "1 comentário(s) novo(s) nos nossos vídeos",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:21:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:21:52+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "comando do Victor: qual o proximo video? ja ta pronto pra postar?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:19:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "comando do Victor: fila",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T15:15:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 3, 5, 6.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:31:33+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/nuACGEFiOQ8 vai ao ar 06/12 12:20 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 06/12 às 12:20. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (75.0s) ✔",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:30:24+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:28:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:26:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 71.4s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (71.4s)",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:10+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T05:04:12+00:00",
+ "atualizado": "2026-12-07T05:14:46+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Day a Wave of Molasses Hit Boston” está no ar! Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:49+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (5.9s); o ideal é até ~3s; ritmo da fala 2.08 palavras/s; cena(s) longa(s) demais: 6, 11. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:14:48+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:58+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:53+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:53+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 66.7s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:13:33+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 64.8s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:26+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (65s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:26+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:04+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Day a Wave of Molasses Hit Boston”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:07:03+00:00"
+  },
   {
    "de": "minerva",
    "para": "herodoto",

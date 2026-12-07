@@ -22,9 +22,25 @@
   [
    "2026-12-07T05:05:39+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T05:07:04+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T05:07:26+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T05:13:31+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T05:13:58+00:00",
+   "publicado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "publicado",
  "tema": "The Great Molasses Flood, Boston 1919",
  "formato": "weird_history",
  "titulo": "The Day a Wave of Molasses Hit Boston #shorts",
@@ -40,5 +56,10 @@
    ],
    "forca": 2
   }
- ]
+ ],
+ "estilo_legenda": 2,
+ "youtube_id": "JQJDFVckD4s",
+ "privacidade": "public",
+ "publicado_em": "2026-12-07T05:13:58+00:00",
+ "aguardando_auditoria": false
 }

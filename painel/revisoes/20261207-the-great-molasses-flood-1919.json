@@ -1,0 +1,36 @@
+{
+ "duracao": 66.7,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.08,
+ "duracao_das_cenas": [
+  5.9,
+  3.6,
+  7.1,
+  4.3,
+  6.4,
+  8.2,
+  4.4,
+  3.4,
+  6.8,
+  6.2,
+  8.3
+ ],
+ "gancho_segundos": 5.9,
+ "gancho_texto": "Slow as molasses? In Boston, it once moved faster than you can run.",
+ "titulo": "The Day a Wave of Molasses Hit Boston #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "JQJDFVckD4s",
+ "revisado": "2026-12-07T05:14:34+00:00",
+ "alertas": [
+  "gancho longo (5.9s); o ideal é até ~3s",
+  "ritmo da fala 2.08 palavras/s",
+  "cena(s) longa(s) demais: 6, 11"
+ ]
+}
