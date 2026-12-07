@@ -158,6 +158,23 @@ def capa(r, arq):
     return motion.quadro(spec, 2.5, arq)
 
 
+def previa(vid, arq):
+    """Cópia leve (480p) do vídeo num branch previa/<vid>, para conferência no chat antes de publicar."""
+    from . import davinci
+    p = Path(tempfile.mkdtemp()) / "previa.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(arq), "-vf", "scale='if(gt(iw,ih),854,480)':-2",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "30", "-c:a", "aac", "-b:a", "96k", str(p)], check=True)
+    tmp = Path(tempfile.mkdtemp()); wt = tmp / "wt"
+    davinci._git("worktree", "add", "--detach", str(wt))
+    davinci._git("checkout", "--orphan", "previa-tmp", cwd=wt); davinci._git("rm", "-rfq", ".", cwd=wt)
+    import shutil; shutil.copy(p, wt / "previa.mp4")
+    t = comum.pasta(CID, vid) / "tempos.json"
+    davinci._git("add", "-A", cwd=wt)
+    davinci._git("-c", "user.name=Lumiere", "-c", "user.email=lumiere@users.noreply.github.com", "commit", "-qm", f"prévia {vid}", cwd=wt)
+    davinci._git("push", "-qf", "origin", f"HEAD:refs/heads/previa/{vid}", cwd=wt)
+    davinci._git("worktree", "remove", "--force", str(wt)); davinci._git("branch", "-D", "previa-tmp")
+
+
 def _folha(vid, arq, dur, n=12):
     """Folha de contato (12 quadros) em painel/revisoes, para conferência no chat."""
     from PIL import Image
@@ -186,6 +203,7 @@ def produzir(vid_longo, vid_short=None, publicar_agora=True):
         arq, dur, caps = montar(c, vid, r, trab, w, h)
         comum.mudar_estado(CID, vid, "renderizado", duracao=round(dur, 1))
         _folha(vid, arq, dur)
+        previa(vid, arq)
         feitos[vid] = (r, arq, dur, caps)
         print(f"::notice::{vid}: {dur:.1f}s em {arq}")
     if APROXIMADOS:
