@@ -1,0 +1,75 @@
+# Canal de ciência e curiosidades EM INGLÊS (público dos EUA, RPM bem maior que no Brasil).
+# Criado em 07/12/2026 no lugar do Segredos de Vice. Nome do canal: a definir pelo Victor (sugestões em docs/CANAL_CIENCIA_KIT.md).
+# Roteiros: escritos no chat; os de ciência saem junto com os do Potinho (escreve uma vez, adapta para o inglês)
+# e as imagens do lote (sem texto) são reaproveitadas.
+#
+# ANTES DE LIGAR: autorizar o YouTube (workflow "Autorizar YouTube", canal "ciencia") e conferir as falas fixas
+# em português do pipeline (prefixo de episódio do Orfeu, "EPISÓDIO DE HOJE" do Lumière): o canal não tem vinheta
+# (assets/ciencia/intro.mp4), então o prefixo não entra, mas revise o primeiro vídeo inteiro antes de publicar.
+
+id: ciencia
+nome: "(a definir)"
+ativo: false
+idioma: en-US
+
+youtube_token_arquivo: segredos/youtube_ciencia.enc
+
+privacidade: public
+horario_aleatorio: true
+# horário de Brasília. 12h BRT = 10h na costa leste dos EUA; 20h BRT = 18h ET (começo da noite, pico nos EUA)
+janelas: ["12:00-13:00", "20:00-21:00"]
+intervalo_horas: 0
+categoria_youtube: "28"      # Ciência e tecnologia
+roteiros_na_fila: 6
+roteiros_por_turno: 0
+
+sem_lote: esperar             # sem lote conferido, não posta
+
+limite_claude_usd_mes: 5
+reserva_creditos_eleven: 3000
+sons_novos_por_video: 0
+trilhas_na_biblioteca: 3
+
+modelos:
+  roteiro: claude-sonnet-5-5
+  checagem: claude-sonnet-5-5
+  leve: claude-haiku-5-5
+  voz: [gemini]
+  som: eleven_text_to_sound_v3
+  musica: music_v2_5
+
+precos:
+  claude-sonnet-5-5: {entrada: 2.0, saida: 10.0}
+  claude-haiku-5-5: {entrada: 1.0, saida: 5.0}
+  busca_web: 0.01
+
+vozes: []
+
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, estilo: "Narrate in warm, curious American English, like telling a friend an amazing fact, brisk pace"}
+
+formatos:
+  - id: how_it_works
+    descricao: "How something everyday or natural works (airplanes, rainbows, microwaves), explained from zero, with a twist at the end."
+  - id: what_if
+    descricao: "What if...? A curious science question (what if the Moon disappeared?) answered step by step, only with confirmed science."
+  - id: weird_science
+    descricao: "A science fact that sounds fake (the body, space, animals), explained simply."
+  - id: weird_history
+    descricao: "An absurd, little-known true story from history, told as a mini-story with a twist at the end."
+  - id: forgotten_genius
+    descricao: "A real person history forgot who did something incredible."
+
+estilos_legenda:
+  - {destaque: "&H00E6FF&", contorno: 7}
+  - {destaque: "&HFFD27F&", contorno: 7}
+  - {destaque: "&H5AE07A&", contorno: 7}
+
+cta_falado: "Comment what surprised you, like, and subscribe so you never miss the next one."
+
+descricao_padrao: |
+  ━━━━━━━━━━━━━━━━━━━━
+  🔬 One amazing piece of science or history a day, in under a minute.
+  🔔 Subscribe and turn on notifications so you never miss the next one!
+  💡 Got a question you want answered? Drop it in the comments.
+  ━━━━━━━━━━━━━━━━━━━━
+  ✅ Fact-checked with sources. Images and narration made with AI.

@@ -4,7 +4,7 @@
 
 id: vice
 nome: Segredos de Vice
-ativo: false   # liga quando tiver autorização do YouTube, identidade visual e o primeiro lote de roteiros
+ativo: false   # APOSENTADO em 07/12/2026: games pagam pouco por view; o lugar dele ficou com o canal de ciência em inglês (canais/ciencia.yaml)
 idioma: pt-BR
 
 # Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").

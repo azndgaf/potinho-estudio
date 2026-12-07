@@ -61,6 +61,13 @@ formatos:
     descricao: "Uma pessoa real esquecida pela história que fez algo incrível."
   - id: misterio
     descricao: "Um mistério histórico: a pergunta no começo, as pistas no meio, a melhor explicação no fim."
+  # Ciência (desde 07/12/2026 o Potinho também abre potinhos de ciência; mesmos roteiros adaptados vão para o canal em inglês)
+  - id: como_funciona
+    descricao: "Como funciona algo do dia a dia ou da natureza (avião, arco-íris, micro-ondas), explicado do zero, com uma surpresa no final."
+  - id: e_se
+    descricao: "E se...? Uma pergunta científica curiosa (e se a Lua sumisse?) respondida passo a passo, só com ciência confirmada."
+  - id: ciencia_absurda
+    descricao: "Um fato científico que parece mentira (o corpo, o espaço, os animais), explicado de um jeito simples."
 
 estilos_legenda:
   - {destaque: "&H00E6FF&", contorno: 7}     # amarelo
@@ -71,7 +78,7 @@ cta_falado: "Comenta o que você achou, curte, se inscreve e ativa o sininho pra
 
 descricao_padrao: |
   ━━━━━━━━━━━━━━━━━━━━
-  🏺 Um Potinho de História: um pedacinho da história por dia, em menos de 2 minutos.
+  🏺 Um Potinho de História: um pedacinho da história (e da ciência) por dia, em menos de 2 minutos.
   🔔 Se inscreva e ative o sininho pra não perder o próximo potinho!
   👍 Curtiu? Deixa o like e compartilha com quem ama história.
   💡 Tem uma história que você quer ver aqui? Sugere nos comentários.
