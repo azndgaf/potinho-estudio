@@ -1,0 +1,39 @@
+name: Transcrever prévia
+
+# Transcreve o áudio de uma prévia (branch previa/<vid>) para conferir a narração e a sincronia. Não gasta crédito.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "id do vídeo"
+        required: true
+      idioma:
+        description: "pt ou en"
+        default: "pt"
+
+permissions:
+  contents: write
+
+jobs:
+  transcrever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q faster-whisper
+      - run: python ferramentas/transcrever.py "${{ inputs.video }}" "${{ inputs.idioma }}"
+      - run: |
+          git config user.name "Escritório Potinho"
+          git config user.email "escritorio@users.noreply.github.com"
+          git add painel
+          git diff --cached --quiet && exit 0
+          git commit -qm "Transcrição da prévia ${{ inputs.video }}"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
