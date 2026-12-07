@@ -42,9 +42,20 @@
   [
    "2026-12-07T09:09:40+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-07T14:59:51+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T15:00:13+00:00",
+   "publicado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "publicado",
  "titulo": "R$ 300 por mês podem virar R$ 618 mil? 🤯 #shorts",
- "duracao": 32.2
+ "duracao": 32.2,
+ "youtube_id": "AVc-8cwE9Ys",
+ "publicado_em": "2026-12-07T15:00:13+00:00",
+ "privacidade": "public"
 }

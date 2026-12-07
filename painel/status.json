@@ -39,22 +39,22 @@
    "acao": "trecho 1: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T09:08:55+00:00",
+   "quando": "2026-12-07T14:58:51+00:00",
    "nivel": "info"
   },
   "lumiere": {
    "acao": "animando 5 blocos (0.5 min)",
    "canal": "financas",
    "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T09:09:01+00:00",
+   "quando": "2026-12-07T14:59:00+00:00",
    "nivel": "info"
   },
   "hermes": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
-   "nivel": "folga"
+   "acao": "no ar: youtu.be/AVc-8cwE9Ys",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:12+00:00",
+   "nivel": "info"
   },
   "minerva": {
    "acao": "descansando",
@@ -72,6 +72,110 @@
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/AVc-8cwE9Ys",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada ainda não liberada pelo YouTube (<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:09+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/FiZ3E90CANs",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T15:00:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.5 min)",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:59:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:58:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 43 blocos (6.3 min)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:47:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 5: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:47:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 4: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:47:24+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 3: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:46:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 2: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:46:24+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T14:45:48+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "lumiere",
    "acao": "animando 5 blocos (0.5 min)",
@@ -607,113 +711,9 @@
    "video": "20261207-the-great-molasses-flood-1919",
    "quando": "2026-12-07T05:13:51+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (66.7s) ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:11:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:08:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 64.8s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (64.8s)",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "alinhamento falhou (open() got an unexpected keyword argument 'metadata_errors'); uso tempos proporcionais",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:23+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T05:07:02+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T09:09:01+00:00",
+ "atualizado": "2026-12-07T15:00:12+00:00",
  "turno": null,
  "conversa": [
   {

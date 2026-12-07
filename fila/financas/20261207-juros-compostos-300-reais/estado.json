@@ -38,9 +38,20 @@
   [
    "2026-12-07T09:07:59+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-07T14:57:35+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T15:00:10+00:00",
+   "publicado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "publicado",
  "titulo": "R$ 300 por mês viram R$ 618 mil? Juros compostos explicados de verdade",
- "duracao": 376.2
+ "duracao": 376.2,
+ "youtube_id": "FiZ3E90CANs",
+ "publicado_em": "2026-12-07T15:00:10+00:00",
+ "privacidade": "public"
 }
