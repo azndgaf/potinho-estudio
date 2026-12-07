@@ -14,10 +14,31 @@
   [
    "2026-12-06T08:04:22+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T18:57:48+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T18:58:08+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T19:05:37+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T19:06:15+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "A Grande Inundação de Melaço de Boston, 1919",
  "formato": "mito_ou_verdade",
- "titulo": "Um tsunami de melaço invadiu uma cidade inteira #shorts"
+ "titulo": "Um tsunami de melaço invadiu uma cidade inteira #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube_id": "ioqGzjf-PWY",
+ "publicar_em": "2026-12-08T09:20:20+00:00",
+ "comentario_pendente": true
 }

@@ -14,10 +14,31 @@
   [
    "2026-12-06T08:04:22+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T19:07:13+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T19:07:36+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T19:15:44+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T19:16:36+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Dom Pedro II e o telefone de Graham Bell, 1876",
  "formato": "fato_absurdo",
- "titulo": "O imperador do Brasil que gritou: 'Meu Deus, isto fala!' #shorts"
+ "titulo": "O imperador do Brasil que gritou: 'Meu Deus, isto fala!' #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube_id": "JMCAhiNBBDU",
+ "publicar_em": "2026-12-08T15:15:29+00:00",
+ "comentario_pendente": true
 }

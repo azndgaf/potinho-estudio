@@ -1,0 +1,32 @@
+{
+ "duracao": 52.63,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.84,
+ "duracao_das_cenas": [
+  4.2,
+  4.7,
+  5.0,
+  2.1,
+  4.0,
+  6.4,
+  3.5,
+  6.2,
+  5.1,
+  4.4,
+  5.1
+ ],
+ "gancho_segundos": 4.2,
+ "gancho_texto": "The best thing since sliced bread? Sliced bread is younger than you think.",
+ "titulo": "The U.S. Once BANNED Sliced Bread #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 0,
+ "youtube": "4PgyMEw9kUA",
+ "revisado": "2026-12-07T18:57:28+00:00",
+ "alertas": []
+}
