@@ -1,0 +1,716 @@
+{
+ "titulo_youtube": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)",
+ "descricao": "Reserva de emergência explicada do zero: quanto guardar (a conta dos 6 meses), onde deixar o dinheiro (liquidez diária, baixo risco e garantia do FGC), por que conta corrente e poupança fazem você perder dinheiro, onde NÃO colocar a reserva e um plano simples para montar a sua.\n\nTaxas usadas no vídeo são exemplos hipotéticos, só para ilustrar. Não é recomendação de investimento. Rentabilidade passada não garante rentabilidade futura.",
+ "hashtags": [
+  "#reservaDeEmergencia",
+  "#educacaoFinanceira",
+  "#financasPessoais",
+  "#dinheiro",
+  "#investimentos"
+ ],
+ "tags": [
+  "reserva de emergência",
+  "onde guardar reserva de emergência",
+  "quanto guardar",
+  "educação financeira",
+  "finanças pessoais",
+  "liquidez diária",
+  "FGC",
+  "poupança ou CDB",
+  "como guardar dinheiro"
+ ],
+ "comentario": "Você já tem reserva de emergência? Quantos meses dela você já montou? 👇",
+ "capitulos": true,
+ "blocos": [
+  {
+   "fala": "Imagina perder o emprego amanhã. Ou o carro quebrar. Ou um problema de saúde aparecer do nada. Você teria dinheiro pra segurar as contas por seis meses?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Reserva de emergência",
+    "texto": "Você aguentaria 6 meses sem renda?",
+    "destaques": [
+     "6",
+     "meses"
+    ]
+   }
+  },
+  {
+   "fala": "Se a resposta for não, você não está sozinho. E é exatamente pra isso que existe a reserva de emergência.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "É pra isso que existe a reserva de emergência.",
+    "destaques": [
+     "reserva"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje você vai aprender quanto guardar, onde deixar esse dinheiro, onde nunca deixar, e um plano simples pra montar a sua, mesmo ganhando pouco.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Neste vídeo",
+    "itens": [
+     "Quanto guardar",
+     "Onde deixar",
+     "Onde NÃO deixar",
+     "Um plano pra montar a sua"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro, o que é uma reserva de emergência.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "O que é (e o que não é)",
+    "destaques": [
+     "é"
+    ]
+   }
+  },
+  {
+   "fala": "É um dinheiro separado só pra imprevistos de verdade: demissão, doença, conserto urgente. Ele não é pra viagem, nem pra promoção, nem pra celular novo.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "É emergência",
+     "valor": "Sim",
+     "linhas": [
+      "demissão",
+      "doença",
+      "conserto urgente"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Não é emergência",
+     "valor": "Não",
+     "linhas": [
+      "viagem",
+      "promoção",
+      "celular novo"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E o objetivo dela não é ficar rico. O objetivo é te dar paz e evitar a pior armadilha de todas: entrar em dívida cara quando a vida aperta.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "O objetivo não é render. É te proteger.",
+    "destaques": [
+     "proteger."
+    ]
+   }
+  },
+  {
+   "fala": "Porque sem reserva, o imprevisto vai pro cartão de crédito ou pro cheque especial. E aí os juros compostos começam a trabalhar contra você.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Sem reserva, o imprevisto vira dívida cara."
+   }
+  },
+  {
+   "fala": "Agora, quanto guardar?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "Quanto guardar",
+    "destaques": [
+     "Quanto"
+    ]
+   }
+  },
+  {
+   "fala": "A conta começa pelo seu custo de vida, não pelo seu salário. Some tudo o que você gasta num mês normal: aluguel, comida, contas, transporte.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Seu custo de vida mensal",
+    "itens": [
+     "Moradia",
+     "Comida",
+     "Contas da casa",
+     "Transporte",
+     "Saúde"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos usar um exemplo: um custo de vida de três mil reais por mês.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3000,
+    "prefixo": "R$ ",
+    "rotulo": "de custo de vida por mês",
+    "antes": "Exemplo"
+   }
+  },
+  {
+   "fala": "Quem tem carteira assinada e renda estável costuma mirar em seis meses de custo de vida. No exemplo, dezoito mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 18000,
+    "prefixo": "R$ ",
+    "rotulo": "6 meses de custo de vida",
+    "antes": "CLT, renda estável"
+   }
+  },
+  {
+   "fala": "Quem é autônomo, freelancer ou tem renda que varia muito, o ideal é uns doze meses. No exemplo, trinta e seis mil.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Renda estável",
+     "valor": "R$ 18 mil",
+     "linhas": [
+      "cerca de 6 meses"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Renda variável",
+     "valor": "R$ 36 mil",
+     "linhas": [
+      "cerca de 12 meses"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "E vale ajustar pra sua realidade. Tem filhos, ou é a única renda da casa? Pende pro lado de mais meses. Tem um emprego muito estável e outra pessoa dividindo as contas? Dá pra ficar mais perto dos seis.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Pende pra mais meses se...",
+    "itens": [
+     "Você tem filhos ou dependentes",
+     "É a única renda da casa",
+     "A sua renda varia"
+    ]
+   }
+  },
+  {
+   "fala": "Esses números parecem grandes. Mas calma: ninguém monta isso de uma vez. Já já eu te mostro como.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Ninguém monta isso de uma vez.",
+    "destaques": [
+     "de",
+     "uma",
+     "vez."
+    ]
+   }
+  },
+  {
+   "fala": "Agora a parte que mais gente erra: onde deixar esse dinheiro.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "Onde deixar a reserva",
+    "destaques": [
+     "Onde"
+    ]
+   }
+  },
+  {
+   "fala": "O lugar da reserva precisa ter três coisas. Primeiro, liquidez diária: você tem que conseguir sacar rápido, em qualquer dia útil.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "As 3 regras da reserva",
+    "itens": [
+     "Liquidez diária",
+     "Baixo risco",
+     "Render pelo menos a inflação"
+    ]
+   }
+  },
+  {
+   "fala": "Segundo, baixo risco: esse dinheiro não pode cair de valor justo no mês em que você precisar dele.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Não pode cair justo quando você precisar.",
+    "destaques": [
+     "precisar."
+    ]
+   }
+  },
+  {
+   "fala": "E terceiro, render pelo menos a inflação. Porque dinheiro parado perde valor todo ano, mesmo que você não veja.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 857,
+    "prefixo": "– R$ ",
+    "rotulo": "de poder de compra em 1 ano",
+    "antes": "R$ 18 mil parados, inflação de 5%",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Por isso, conta corrente não serve. Ali o dinheiro rende zero, e a inflação vai comendo um pedaço dele todo ano.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Conta corrente rende zero. A inflação come o resto."
+   }
+  },
+  {
+   "fala": "E a poupança? Ela tem liquidez e é segura, mas costuma render pouco.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "Poupança ou 100% do CDI?",
+    "destaques": [
+     "CDI?"
+    ]
+   }
+  },
+  {
+   "fala": "Quando a taxa Selic está acima de oito e meio por cento ao ano, a poupança rende meio por cento ao mês mais a TR. Abaixo disso, setenta por cento da Selic mais a TR.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Selic acima de 8,5%",
+     "valor": "0,5% ao mês",
+     "linhas": [
+      "+ TR"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Selic até 8,5%",
+     "valor": "70% da Selic",
+     "linhas": [
+      "+ TR"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Antes, uma palavra que vai aparecer muito: CDI. É uma taxa que os bancos usam entre si e que anda praticamente colada na Selic. Quando alguém diz que uma aplicação paga cem por cento do CDI, quer dizer que ela acompanha essa taxa.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "CDI: a taxa que anda colada na Selic.",
+    "destaques": [
+     "CDI:"
+    ]
+   }
+  },
+  {
+   "fala": "Já aplicações que pagam cem por cento do CDI, como alguns CDBs de liquidez diária e o Tesouro Selic, acompanham de perto a taxa básica de juros.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Exemplos com liquidez diária",
+    "itens": [
+     "CDB de liquidez diária (100% do CDI)",
+     "Tesouro Selic",
+     "Conta remunerada (confira o %)"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos comparar com números de exemplo. Dezoito mil reais por um ano. Na poupança, rendendo oito por cento, seriam mil quatrocentos e quarenta reais. E sem imposto.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 1440,
+    "prefixo": "+ R$ ",
+    "rotulo": "na poupança, em 1 ano",
+    "antes": "exemplo: 8% ao ano, isento de IR",
+    "cor": "ouro"
+   }
+  },
+  {
+   "fala": "Numa aplicação de cem por cento do CDI, com o CDI a doze por cento, e já descontando o imposto de renda, que nesse prazo é de dezessete e meio por cento, seriam mil setecentos e oitenta e dois.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 1782,
+    "prefixo": "+ R$ ",
+    "rotulo": "com 100% do CDI, já sem o IR",
+    "antes": "exemplo: CDI de 12%, IR de 17,5%",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "São trezentos e quarenta e dois reais a mais, no mesmo ano, com o mesmo dinheiro e com liquidez parecida.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "R$ 18 mil por 1 ano (exemplo)",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Conta corrente",
+      "valor": 0,
+      "cor": "vermelho"
+     },
+     {
+      "rotulo": "Poupança",
+      "valor": 1440,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "100% do CDI (líquido)",
+      "valor": 1782,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Os números mudam com o tempo, porque a Selic sobe e desce. Mas a lógica costuma se repetir: com juros altos, a poupança tende a ficar pra trás.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Taxas do exemplo são hipotéticas. A lógica é o que importa."
+   }
+  },
+  {
+   "fala": "E a segurança? Aqui entra uma sigla que todo mundo devia conhecer: FGC, o Fundo Garantidor de Créditos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "FGC: a rede de proteção",
+    "destaques": [
+     "FGC:"
+    ]
+   }
+  },
+  {
+   "fala": "Se um banco quebrar, o FGC devolve até duzentos e cinquenta mil reais por CPF, em cada instituição ou conglomerado financeiro. Isso vale pra poupança, CDB e conta corrente, entre outros.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 250000,
+    "prefixo": "R$ ",
+    "rotulo": "por CPF, por instituição ou conglomerado",
+    "antes": "Garantia do FGC"
+   }
+  },
+  {
+   "fala": "Existe também um teto total de um milhão de reais por pessoa, a cada quatro anos.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Teto total: R$ 1 milhão a cada 4 anos.",
+    "destaques": [
+     "R$",
+     "1",
+     "milhão"
+    ]
+   }
+  },
+  {
+   "fala": "Já o Tesouro Selic não tem FGC porque é um título público: quem garante é o próprio governo federal.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "CDB / poupança",
+     "valor": "FGC",
+     "linhas": [
+      "até R$ 250 mil por instituição"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Tesouro Selic",
+     "valor": "Governo",
+     "linhas": [
+      "título público federal"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Uma dica: na reserva, prefira bancos grandes e sólidos e fique dentro do limite do FGC. Taxa muito acima da média geralmente vem com risco maior.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Taxa alta demais costuma vir com risco maior."
+   }
+  },
+  {
+   "fala": "E onde a reserva nunca deve ficar?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "Onde NÃO deixar a reserva",
+    "destaques": [
+     "NÃO"
+    ]
+   }
+  },
+  {
+   "fala": "Em ações e criptomoedas, porque o preço pode despencar justo quando você precisar sacar. Em previdência privada e em aplicações com prazo de carência, porque o dinheiro pode ficar preso. E emprestado pra alguém, porque emergência não espera.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Fora da reserva",
+    "itens": [
+     "Ações e criptomoedas",
+     "Previdência e aplicações com carência",
+     "Emprestado pra alguém"
+    ]
+   }
+  },
+  {
+   "fala": "Esses investimentos podem fazer sentido pra objetivos de longo prazo. Mas a reserva vem antes. Ela é a fundação da casa.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "A reserva é a fundação da casa.",
+    "destaques": [
+     "fundação"
+    ]
+   }
+  },
+  {
+   "fala": "Antes do plano, os erros mais comuns de quem tenta montar uma reserva. Veja se você não está caindo em algum.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 7",
+    "texto": "5 erros que destroem a reserva",
+    "destaques": [
+     "5",
+     "erros"
+    ]
+   }
+  },
+  {
+   "fala": "Erro um: calcular a reserva pelo salário, e não pelo gasto. Se você ganha cinco mil e gasta três, a sua reserva é de seis meses de três mil, não de cinco.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Pelo salário",
+     "valor": "R$ 30 mil",
+     "linhas": [
+      "6 × R$ 5.000"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Pelo gasto",
+     "valor": "R$ 18 mil",
+     "linhas": [
+      "6 × R$ 3.000"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Erro dois: misturar a reserva com o dinheiro do dia a dia. O que está à vista acaba sendo gasto. Reserva boa é reserva que você nem vê.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Reserva boa é reserva que você nem vê.",
+    "destaques": [
+     "nem",
+     "vê."
+    ]
+   }
+  },
+  {
+   "fala": "Erro três: correr atrás da maior taxa possível e esquecer da liquidez e do risco. Pra reserva, segurança vem antes de rendimento.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Na reserva, segurança vem antes de rendimento.",
+    "destaques": [
+     "segurança"
+    ]
+   }
+  },
+  {
+   "fala": "Erro quatro: tratar desejo como emergência. A promoção imperdível não é emergência. A Black Friday não é emergência.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Promoção não é emergência."
+   }
+  },
+  {
+   "fala": "E erro cinco: nunca atualizar o valor. Se o seu custo de vida subiu, a sua reserva também precisa subir. Vale revisar pelo menos uma vez por ano.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Os 5 erros",
+    "itens": [
+     "Calcular pelo salário",
+     "Misturar com o dia a dia",
+     "Só olhar a taxa",
+     "Desejo virar emergência",
+     "Nunca atualizar o valor"
+    ]
+   }
+  },
+  {
+   "fala": "Agora, o plano pra montar a sua, mesmo começando do zero.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Na prática",
+    "texto": "Como montar a sua",
+    "destaques": [
+     "montar"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos pensar numa pessoa com custo de vida de três mil reais, que hoje não tem nada guardado e consegue separar quinhentos por mês. Parece pouco perto de dezoito mil, né? Mas olha o que acontece.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Guarda por mês",
+     "valor": "R$ 500",
+     "linhas": [
+      "no começo do mês"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Meta da reserva",
+     "valor": "R$ 18 mil",
+     "linhas": [
+      "6 meses de gasto"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Em seis meses, ela já tem um mês inteiro de custo de vida guardado. Em um ano, dois meses. Cada marco desses já é uma proteção real.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Meses de proteção (sem contar rendimento)",
+    "prefixo": "",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "6 meses guardando",
+      "valor": 1,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "1 ano",
+      "valor": 2,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "2 anos",
+      "valor": 4,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "3 anos",
+      "valor": 6,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Guardando quinhentos reais por mês, sem contar rendimento, você chega aos dezoito mil em trinta e seis meses. Com um rendimento de exemplo de zero vírgula oito por cento ao mês, chega em uns trinta e dois.",
+   "visual": {
+    "tipo": "linha",
+    "titulo": "R$ 500 por mês rumo a R$ 18 mil (exemplo)",
+    "valores": [
+     0,
+     500,
+     1004,
+     1512,
+     2024,
+     2540,
+     3061,
+     3585,
+     4114,
+     4647,
+     5184,
+     5725,
+     6271,
+     6821,
+     7376,
+     7935,
+     8498,
+     9066,
+     9639,
+     10216,
+     10798,
+     11384,
+     11975,
+     12571,
+     13172,
+     13777,
+     14387,
+     15002,
+     15622,
+     16247,
+     16877,
+     17512,
+     18152,
+     18798,
+     19448,
+     20104,
+     20764
+    ],
+    "eixo": [
+     "Hoje",
+     "1 ano",
+     "2 anos",
+     "3 anos"
+    ]
+   }
+  },
+  {
+   "fala": "O segredo está em três hábitos. Um: guarde no começo do mês, não o que sobra no fim. Dois: deixe a reserva numa conta separada, longe da conta do dia a dia. Três: automatize, com transferência programada no dia do pagamento.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "3 hábitos",
+    "itens": [
+     "Guarde no começo do mês",
+     "Use uma conta separada",
+     "Automatize no dia do pagamento"
+    ]
+   }
+  },
+  {
+   "fala": "E se você tem dívidas caras, como rotativo do cartão ou cheque especial? Monte primeiro uma mini reserva, de um mês de custo de vida, e depois ataque essas dívidas. Assim um imprevisto não te joga de volta no buraco.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Tem dívida cara?",
+    "itens": [
+     "1. Mini reserva de 1 mês",
+     "2. Quite as dívidas caras",
+     "3. Complete a reserva"
+    ]
+   }
+  },
+  {
+   "fala": "E se usar a reserva, sem culpa: foi pra isso que ela existiu. Só lembre de repor assim que der.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Usou? Sem culpa. Depois, reponha.",
+    "destaques": [
+     "reponha."
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: este canal não recomenda nenhum produto ou banco específico. A ideia é você entender as regras do jogo e decidir com consciência.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Não é recomendação de investimento."
+   }
+  },
+  {
+   "fala": "Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho. E me conta aqui embaixo: quantos meses de reserva você já tem?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://www.fgc.org.br/garantia-fgc/sobre-a-garantia-fgc",
+  "https://www.bcb.gov.br/cidadaniafinanceira",
+  "https://www.tesourodireto.com.br/titulos/tipos-de-tesouro.htm",
+  "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12703.htm"
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "Reserva de emergência",
+  "de": "R$ 3 mil/mês",
+  "para": "R$ 18 MIL",
+  "rodape": "Quanto guardar e onde deixar."
+ },
+ "tema": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)"
+}

@@ -1,0 +1,69 @@
+{
+ "titulo_youtube": "Quanto de reserva de emergência você precisa? Faz essa conta 👇 #shorts",
+ "descricao": "A conta da reserva de emergência em 30 segundos. Onde deixar esse dinheiro, onde NÃO deixar e como montar a sua estão no vídeo completo do canal. Não é recomendação de investimento.",
+ "hashtags": [
+  "#reservaDeEmergencia",
+  "#educacaoFinanceira",
+  "#dinheiro",
+  "#financas"
+ ],
+ "tags": [
+  "reserva de emergência",
+  "educação financeira",
+  "dinheiro",
+  "shorts"
+ ],
+ "comentario": "Quantos meses de reserva você já tem? 👇 O vídeo completo está no canal.",
+ "blocos": [
+  {
+   "fala": "Quanto dinheiro você precisa ter guardado pra emergências? Faz essa conta comigo.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Reserva de emergência",
+    "texto": "Quanto você precisa guardar?",
+    "destaques": [
+     "guardar?"
+    ]
+   }
+  },
+  {
+   "fala": "Passo um: some o seu custo de vida do mês. Não o salário, o gasto. Exemplo: três mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3000,
+    "prefixo": "R$ ",
+    "rotulo": "de custo de vida por mês",
+    "antes": "Passo 1"
+   }
+  },
+  {
+   "fala": "Passo dois: multiplique por seis, se a sua renda é estável. Dá dezoito mil.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 18000,
+    "prefixo": "R$ ",
+    "rotulo": "6 meses de custo de vida",
+    "antes": "Passo 2"
+   }
+  },
+  {
+   "fala": "Se você é autônomo ou a renda varia, multiplique por doze.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 36000,
+    "prefixo": "R$ ",
+    "rotulo": "12 meses, para renda variável",
+    "antes": "Autônomo?",
+    "cor": "ouro"
+   }
+  },
+  {
+   "fala": "E não deixe na conta corrente. Onde guardar, e onde nunca guardar, está no vídeo completo do canal.",
+   "visual": {
+    "tipo": "fim",
+    "texto": "O vídeo completo está no canal"
+   }
+  }
+ ],
+ "tema": "Quanto de reserva de emergência você precisa? Faz essa conta 👇 #shorts"
+}
