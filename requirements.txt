@@ -7,3 +7,4 @@ cryptography>=42
 google-api-python-client>=2.120
 google-auth>=2.28
 faster-whisper>=1.0
+num2words>=0.5

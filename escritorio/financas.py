@@ -5,7 +5,7 @@ voz do Google em português (grátis) -> tempo de cada palavra pelo Whisper -> m
 (assets/financas/motion.html) -> trilha sintetizada por baixo -> YouTube (capítulos na descrição, comentário fixo).
 
 uso: python -m escritorio.financas <vid_longo> [<vid_short>] [--sem-publicar]"""
-import subprocess, sys, tempfile
+import json, subprocess, sys, tempfile
 from pathlib import Path
 from googleapiclient.http import MediaFileUpload
 from . import comum, apis, hermes, motion
@@ -20,7 +20,35 @@ def _canal():
     return next(c for c in comum.canais(so_ativos=False) if c["id"] == CID)
 
 
-def _trechos(blocos, max_palavras=95):
+def _cache_voz(vid):
+    """Trechos de voz já gravados (branch voz/<vid>): se o turno cair no meio (limite diário do Google),
+    o próximo reaproveita o que já foi gravado em vez de pedir de novo."""
+    from . import davinci
+    pasta = comum.TRAB / CID / vid / "cache_voz"; pasta.mkdir(parents=True, exist_ok=True)
+    if davinci._git("fetch", "-q", "--depth", "1", "origin", f"refs/heads/voz/{vid}").returncode == 0:
+        subprocess.run(f"git archive FETCH_HEAD | tar -x -C {pasta}", shell=True, cwd=comum.RAIZ)
+    return pasta
+
+
+def _guardar_voz(vid, arqs):
+    from . import davinci
+    tmp = Path(tempfile.mkdtemp()); wt = tmp / "wt"
+    existe = davinci._git("fetch", "-q", "--depth", "1", "origin", f"refs/heads/voz/{vid}").returncode == 0
+    if existe:
+        davinci._git("worktree", "add", "--detach", str(wt), "FETCH_HEAD")
+    else:
+        davinci._git("worktree", "add", "--detach", str(wt))
+        davinci._git("checkout", "--orphan", "voz-tmp", cwd=wt); davinci._git("rm", "-rfq", ".", cwd=wt)
+    import shutil
+    for a in arqs:
+        shutil.copy(a, wt / Path(a).name)
+    davinci._git("add", "-A", cwd=wt)
+    davinci._git("-c", "user.name=Orfeu", "-c", "user.email=orfeu@users.noreply.github.com", "commit", "-qm", f"voz {vid}", cwd=wt)
+    davinci._git("push", "-q", "origin", f"HEAD:refs/heads/voz/{vid}", cwd=wt)
+    davinci._git("worktree", "remove", "--force", str(wt)); davinci._git("branch", "-D", "voz-tmp")
+
+
+def _trechos(blocos, max_palavras=300):
     """Junta blocos em trechos de narração (uma chamada de voz por trecho, para soar contínuo)."""
     out, atual, n = [], [], 0
     for i, b in enumerate(blocos):
@@ -36,12 +64,22 @@ def _trechos(blocos, max_palavras=95):
 def narrar(c, vid, blocos, trab):
     """Grava a narração inteira em trechos e devolve (arquivo, palavras, inícios dos blocos, duração)."""
     palavras, inicios, partes, t0 = [], [0.0] * len(blocos), [], 0.0
+    cache = _cache_voz(vid)
     for k, grupo in enumerate(_trechos(blocos)):
         cenas = [{"fala": blocos[i]["fala"]} for i in grupo]
         texto = " ".join(x["fala"] for x in cenas)
-        comum.painel("orfeu", f"gravando o trecho {k + 1} da narração", CID, vid)
-        audio, _ = apis.gemini_fala(c, texto)
-        arq = trab / f"trecho{k:02d}.mp3"; arq.write_bytes(audio)
+        import hashlib
+        chave = hashlib.sha1((texto + json.dumps(c.get("voz_gemini"), sort_keys=True)).encode()).hexdigest()[:12]
+        arq = trab / f"trecho_{chave}.mp3"
+        guardado = cache / arq.name
+        if guardado.exists():
+            arq.write_bytes(guardado.read_bytes())
+            comum.painel("orfeu", f"trecho {k + 1}: reaproveitando a voz já gravada", CID, vid)
+        else:
+            comum.painel("orfeu", f"gravando o trecho {k + 1} da narração", CID, vid)
+            audio, _ = apis.gemini_fala(c, texto)
+            arq.write_bytes(audio)
+            _guardar_voz(vid, [arq])
         try:
             ps, lim, taxa = _tempos_whisper(arq, cenas, "pt")
             if taxa < 0.85:

@@ -1,4 +1,4 @@
-"""Vinheta padrão do Um Potinho de História: o pote da marca se abre e sai uma luz dourada.
+"""Vinheta padrão do Um Potinho de Curiosidades: o pote da marca se abre e sai uma luz dourada.
 
 Gera assets/potinho/intro.mp4 (só imagem, 1080x1920, 30 fps) e assets/potinho/intro.wav (som da vinheta).
 Fica igual em todos os vídeos; o nome do episódio vem depois, na voz do narrador ("Episódio de hoje: ...").

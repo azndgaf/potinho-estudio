@@ -95,12 +95,41 @@ def _tempos_proporcionais(arq, cenas):
     return palavras, limites
 
 
+def _expandir(palavra, idioma):
+    """Palavra -> lista de pedaços normalizados; números viram extenso (o roteiro e o Whisper escrevem diferente:
+    'trezentos' x '300', '%' x 'por cento')."""
+    lang = "pt_BR" if idioma.startswith("pt") else "en"
+    w = palavra.replace("%", " %").replace("R$", "").replace("$", " ").replace("-", " ").replace("–", " ")
+    out = []
+    for tk in w.split():
+        if tk == "%":
+            out += ["por", "cento"] if lang == "pt_BR" else ["percent"]; continue
+        nums = re.sub(r"[^0-9,\.]", "", tk)
+        if nums and re.search(r"\d", nums):
+            try:
+                from num2words import num2words
+                if lang == "pt_BR":
+                    v = float(nums.replace(".", "").replace(",", ".")) if ("," in nums or re.search(r"\.\d{3}", nums)) else float(nums)
+                else:
+                    v = float(nums.replace(",", ""))
+                txt = num2words(int(v) if v == int(v) else v, lang=lang)
+                resto = re.sub(r"[0-9,\.]", " ", tk)
+                out += ["".join(_n(x) for x in p) for p in (txt + " " + resto).replace("-", " ").split()]
+                continue
+            except Exception:
+                pass
+        n = "".join(_n(x) for x in tk)
+        if n:
+            out.append(n)
+    return [x for x in out if x]
+
+
 def _tempos_whisper(arq, cenas, idioma="en"):
     """Tempo de cada palavra para vozes sem alinhamento (Gemini): reconhece a própria narração com o Whisper
     (grátis, roda no Actions) e casa palavra a palavra com o roteiro; o que não casar é interpolado."""
     import difflib
     from faster_whisper import WhisperModel
-    modelo = WhisperModel("base.en" if idioma.startswith("en") else "base", device="cpu", compute_type="int8")
+    modelo = WhisperModel("base.en" if idioma.startswith("en") else "small", device="cpu", compute_type="int8")
     texto = " ".join(sem_tags(c["fala"]) for c in cenas)
     # decodifica com o ffmpeg (não depende do PyAV, que mudou de versão e quebrou o decode do faster-whisper)
     import numpy as np
@@ -112,15 +141,27 @@ def _tempos_whisper(arq, cenas, idioma="en"):
     ouv = []
     for sg in segs:
         for w in (sg.words or []):
-            n = "".join(_n(x) for x in w.word)
-            if n:
-                ouv.append((n, float(w.start), float(w.end)))
-    rot = [(ci, w, "".join(_n(x) for x in w)) for ci, c in enumerate(cenas) for w in sem_tags(c["fala"]).split()]
-    tempos = [None] * len(rot)
-    sm = difflib.SequenceMatcher(a=[x[2] for x in rot], b=[x[0] for x in ouv], autojunk=False)
+            pedacos = _expandir(w.word, idioma)
+            a0, a1 = float(w.start), float(w.end)
+            for i, pd in enumerate(pedacos):     # número por extenso: divide o tempo da palavra entre os pedaços
+                ouv.append((pd, a0 + (a1 - a0) * i / len(pedacos), a0 + (a1 - a0) * (i + 1) / len(pedacos)))
+    rot = [(ci, w) for ci, c in enumerate(cenas) for w in sem_tags(c["fala"]).split()]
+    # cada palavra do roteiro vira 1+ pedaços; o tempo dela vai do 1º ao último pedaço casado
+    ped, dono = [], []
+    for k, (_, w) in enumerate(rot):
+        for pd in (_expandir(w, idioma) or ["_"]):
+            ped.append(pd); dono.append(k)
+    t_ped = [None] * len(ped)
+    sm = difflib.SequenceMatcher(a=ped, b=[x[0] for x in ouv], autojunk=False)
     for bl in sm.get_matching_blocks():
         for k in range(bl.size):
-            tempos[bl.a + k] = (ouv[bl.b + k][1], ouv[bl.b + k][2])
+            t_ped[bl.a + k] = (ouv[bl.b + k][1], ouv[bl.b + k][2])
+    tempos = [None] * len(rot)
+    for i, tp in enumerate(t_ped):
+        if tp:
+            k = dono[i]
+            tempos[k] = tp if tempos[k] is None else (min(tempos[k][0], tp[0]), max(tempos[k][1], tp[1]))
+    rot = [(ci, w, "") for ci, w in rot]
     dur = _duracao(str(arq))
     # interpola os buracos (números falados por extenso, palavras que o Whisper ouviu diferente)
     k = 0
@@ -142,8 +183,8 @@ def _tempos_whisper(arq, cenas, idioma="en"):
         palavras.append({"w": w, "ini": a, "fim": max(b, a + 0.05), "cena": ci})
         if ci not in vistos:
             vistos.add(ci); limites.append(a)
-    casadas = sum(1 for bl in sm.get_matching_blocks() for _ in range(bl.size))
-    return palavras, limites, casadas / max(1, len(rot))
+    casadas = sum(1 for x in t_ped if x)
+    return palavras, limites, casadas / max(1, len(ped))
 
 
 def narrar_gemini(c, vid, cenas, trab, n_pref, ep):
