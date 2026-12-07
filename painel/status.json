@@ -36,11 +36,11 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
-   "nivel": "folga"
+   "acao": "gravando o trecho 11 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:47:53+00:00",
+   "nivel": "info"
   },
   "lumiere": {
    "acao": "descansando",
@@ -72,6 +72,110 @@
   }
  },
  "eventos": [
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 11 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:47:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 10 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:45:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 9 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:44:08+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 8 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:42:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 7 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:40:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:39:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 5: alinhamento aproximado (só 78% das palavras casaram)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:39:17+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:37:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:35:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:34:21+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:33:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: alinhamento aproximado (só 56% das palavras casaram)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:33:36+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:31:57+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "lumiere",
    "acao": "animando 5 blocos (0.6 min)",
@@ -607,137 +711,9 @@
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
    "quando": "2026-12-06T17:29:12+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/t4-CDNN9ghM vai ao ar 06/12 17:28 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 06/12 às 17:28. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:28:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (65.1s) ✔",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:27:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:26:16+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:23:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 61.5s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (61.5s)",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:22:05+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T05:23:40+00:00",
+ "atualizado": "2026-12-07T05:47:53+00:00",
  "turno": null,
  "conversa": [
   {
