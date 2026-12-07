@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 11 da narração",
+   "acao": "gravando o trecho 1 da narração",
    "canal": "financas",
-   "video": "20261207-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:47:53+00:00",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:17:43+00:00",
    "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00",
-   "nivel": "folga"
+   "acao": "animando 5 blocos (0.7 min)",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:18:04+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -72,6 +72,70 @@
   }
  },
  "eventos": [
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.7 min)",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:18:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:17:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 43 blocos (7.0 min)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:08:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:08:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:07:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:06:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:05:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-07T08:04:32+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "orfeu",
    "acao": "gravando o trecho 11 da narração",
@@ -647,73 +711,9 @@
    "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
    "quando": "2026-12-06T21:25:02+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:24:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:24:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:24:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:24:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/t4-CDNN9ghM",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T21:24:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "o comentário do canal já estava no vídeo",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T21:24:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T21:24:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (4.9s); o ideal é até ~3s; cena(s) longa(s) demais: 2.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T17:29:12+00:00",
-   "nivel": "alerta"
   }
  ],
- "atualizado": "2026-12-07T05:47:53+00:00",
+ "atualizado": "2026-12-07T08:18:04+00:00",
  "turno": null,
  "conversa": [
   {
