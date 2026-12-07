@@ -209,9 +209,14 @@ function card(c){const k=c.kpis||{};const vs=(c.videos||[]).filter(v=>v.nota!=nu
  ${spark(c.historico||[])}
  <div><div class="t">Melhores vídeos (nota)</div>${tops?`<ul class="tops">${tops}</ul>`:`<div class="vaz">Ainda sem vídeos com 24h no ar.</div>`}</div>
  <div><div class="t">Lições</div>${lic?`<ul class="li">${lic}</ul>`:`<div class="vaz">Poucos vídeos ainda para afirmar algo. A equipe continua variando formatos e horários.</div>`}</div></div>`}
-async function carregar(){try{const r=await fetch(URL_D+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)return;const d=await r.json();
- const lista=d.desempenho||[];document.getElementById("desemp").innerHTML=lista.length?lista.map(card).join(""):`<div class="vaz">Os indicadores aparecem depois do próximo turno.</div>`}catch(e){}}
-carregar();setInterval(carregar,5*6e4);})();
+// mesma fonte do escritório 3D: a API do GitHub (sempre atual); o raw.githubusercontent pode ficar até 5 min atrasado
+const URL_API="https://api.github.com/repos/azndgaf/azndgaf.github.io/contents/painel.json?ref=dados";
+async function buscar(){try{const r=await fetch(URL_API,{cache:"no-cache",headers:{Accept:"application/vnd.github.raw+json"}});if(r.ok)return await r.json()}catch(e){}
+ try{const r=await fetch(URL_D+"?t="+Date.now(),{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}return null}
+async function carregar(){const d=await buscar();const lista=(d&&d.desempenho)||[];
+ document.getElementById("desemp").innerHTML=lista.length?lista.map(card).join(""):`<div class="vaz">${d?"Os indicadores aparecem depois do próximo turno.":"Carregando os números…"}</div>`;
+ setTimeout(carregar,lista.length?5*6e4:6e4)}
+carregar();})();
 </script>
 
 <style>
