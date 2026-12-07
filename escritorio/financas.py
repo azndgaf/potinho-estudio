@@ -13,6 +13,7 @@ from .orfeu import _tempos_whisper, _tempos_proporcionais, _duracao
 
 CID = "financas"
 PAUSA = 0.45          # respiro entre trechos de narração
+APROXIMADOS = []      # trechos que ficaram sem alinhamento palavra a palavra (não publica se houver)
 
 
 def _canal():
@@ -47,6 +48,7 @@ def narrar(c, vid, blocos, trab):
                 raise RuntimeError(f"só {taxa:.0%} das palavras casaram")
         except Exception as e:
             comum.painel("orfeu", f"trecho {k + 1}: alinhamento aproximado ({e})", CID, vid, "alerta")
+            APROXIMADOS.append((vid, k + 1, str(e)[:120]))
             ps, lim = _tempos_proporcionais(str(arq), cenas)
         for p in ps:
             palavras.append({"w": p["w"], "ini": p["ini"] + t0, "fim": p["fim"] + t0, "bloco": grupo[p["cena"]]})
@@ -156,6 +158,23 @@ def capa(r, arq):
     return motion.quadro(spec, 2.5, arq)
 
 
+def _folha(vid, arq, dur, n=12):
+    """Folha de contato (12 quadros) em painel/revisoes, para conferência no chat."""
+    from PIL import Image
+    pasta = comum.RAIZ / "painel" / "revisoes"; pasta.mkdir(parents=True, exist_ok=True)
+    ims = []
+    for i in range(n):
+        t = dur * (i + 0.5) / n
+        q = Path(tempfile.mktemp(suffix=".jpg"))
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(arq), "-frames:v", "1", "-vf", "scale=480:-2", str(q)], check=True)
+        ims.append(Image.open(q).convert("RGB"))
+    w, h = ims[0].size; cols = 4 if w > h else 6
+    folha = Image.new("RGB", (w * cols, h * ((n + cols - 1) // cols)))
+    for i, im in enumerate(ims):
+        folha.paste(im, ((i % cols) * w, (i // cols) * h))
+    folha.save(pasta / f"{vid}.jpg", quality=80)
+
+
 def produzir(vid_longo, vid_short=None, publicar_agora=True):
     c = _canal()
     feitos = {}
@@ -166,8 +185,12 @@ def produzir(vid_longo, vid_short=None, publicar_agora=True):
         trab = comum.TRAB / CID / vid; trab.mkdir(parents=True, exist_ok=True)
         arq, dur, caps = montar(c, vid, r, trab, w, h)
         comum.mudar_estado(CID, vid, "renderizado", duracao=round(dur, 1))
+        _folha(vid, arq, dur)
         feitos[vid] = (r, arq, dur, caps)
         print(f"::notice::{vid}: {dur:.1f}s em {arq}")
+    if APROXIMADOS:
+        print("::error::legenda sem alinhamento em:", APROXIMADOS)
+        raise SystemExit("não publico com legenda fora de sincronia")
     if not publicar_agora:
         return feitos
     link = None
