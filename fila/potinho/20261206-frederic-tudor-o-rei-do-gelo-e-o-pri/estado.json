@@ -26,9 +26,13 @@
   [
    "2026-12-07T17:38:53+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-07T21:08:38+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Frederic Tudor, o Rei do Gelo, e o primeiro gelo do Brasil (1834)",
  "formato": "fato_absurdo",
  "titulo": "O primeiro gelo do Brasil veio de navio dos EUA #shorts",
@@ -36,5 +40,7 @@
  "estilo_legenda": 2,
  "youtube_id": "t5OJp62RP8E",
  "publicar_em": "2026-12-07T20:31:34+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-07T20:31:34+00:00",
+ "privacidade": "public"
 }

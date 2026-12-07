@@ -4,74 +4,666 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:17:41+00:00",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-07T19:17:41+00:00",
+   "quando": "2026-12-07T21:19:51+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (9.8s); o ideal é até ~3s; ritmo da fala 2.19 palavras/s; cena(s) longa(s) demais: 1, 10.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:49+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/zR5g6rx225g vai ao ar 09/12 06:18 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 09/12 às 06:18. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:18:49+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (81.3s) ✔",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:18:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:17:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:15:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 76.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (76.7s)",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (10.9s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 6, 9, 10.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:14:11+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/8x-eF9hIMXo vai ao ar 08/12 17:44 (Brasília)",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 08/12 às 17:44. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:22+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (78.4s) ✔",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:08+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:11:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:55+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 73.8s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (73.8s)",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:40+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/t5OJp62RP8E",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T21:08:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T21:08:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T21:08:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (4.6s); o ideal é até ~3s.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:32+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/PaRzcJcZ29Y vai ao ar 09/12 13:31 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 09/12 às 13:31. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (61.0s) ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:06:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:05:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 59.2s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (59.2s)",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (100% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (6.9s); o ideal é até ~3s.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:04:23+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/b5VjOpaJyTc vai ao ar 08/12 22:47 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 08/12 às 22:47. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (58.7s) ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:31+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:02:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:01:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 56.8s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (56.8s)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:00:09+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: gancho longo (9.3s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 2, 3.",
@@ -119,603 +711,469 @@
    "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
    "quando": "2026-12-07T19:16:09+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:15:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (77.5s) ✔",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:15:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:13:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:09:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 72.9s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (72.9s)",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-07T19:07:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (8.6s); o ideal é até ~3s; ritmo da fala 2.19 palavras/s; cena(s) longa(s) demais: 1.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:07:09+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:06:16+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/ioqGzjf-PWY vai ao ar 08/12 06:20 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:06:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:06:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 08/12 às 06:20. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:06:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:06:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:05:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (73.2s) ✔",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:05:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:03:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T19:00:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:58:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 68.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:58:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (68.6s)",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:58:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:57:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:57:48+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:57:48+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-07T18:57:48+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T18:57:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: nada fora do padrão nos números.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:57:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/4PgyMEw9kUA vai ao ar 08/12 13:32 (Brasília)",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:47+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 08/12 às 13:32. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:47+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (52.6s) ✔",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:56:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:54:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:52:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:51:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 50.8s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:51:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (50.8s)",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:51:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:51:24+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:50:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:50:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:50:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-07T18:50:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (4.8s); o ideal é até ~3s.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:50:47+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:50:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/6Z-xj0QI2jc vai ao ar 07/12 22:11 (Brasília)",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:50:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:49:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 07/12 às 22:11. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:49:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:49:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:49:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (54.1s) ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:49:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:47:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:45:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 52.3s, legenda alinhada com a voz (?). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T18:44:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T18:44:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (10.8s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 6, 8.",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:39:41+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/t5OJp62RP8E vai ao ar 07/12 17:31 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 07/12 às 17:31. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:16+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (72.4s) ✔",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:38:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:36:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:33:32+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T19:17:38+00:00",
+ "atualizado": "2026-12-07T21:19:49+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 9 vídeos na fila. Com 3 por dia, dá uns 3 dia(s) de folga.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O primeiro gelo do Brasil veio de navio dos EUA”: gancho longo (10.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O resgate de 6 toneladas de ouro que não salvou o rei inca” fez 61 visualizações e 3 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "iris",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "lumiere",
+   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "minerva",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 3 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T21:19:52+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “A cidade que não conseguia parar de dançar” pra 09/12 às 06:18. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:51+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (9.8s); o ideal é até ~3s; ritmo da fala 2.19 palavras/s; cena(s) longa(s) demais: 1, 10. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:50+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:14+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 09/12 às 06:18. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:04+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:19:04+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 81.3s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:18:49+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 76.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:36+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (77s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:36+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:15+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “A cidade que não conseguia parar de dançar”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+   "quando": "2026-12-07T21:14:14+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O pão fatiado já foi PROIBIDO nos Estados Unidos” pra 08/12 às 17:44. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:14:14+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (10.9s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 6, 9, 10. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:14:12+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:37+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 08/12 às 17:44. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:23+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:23+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 78.4s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:13:09+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 73.8s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:01+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (74s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:09:01+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:39+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:39+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “O pão fatiado já foi PROIBIDO nos Estados Unidos”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+   "quando": "2026-12-07T21:08:38+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O primeiro gelo do Brasil veio de navio dos EUA” foi ao ar no horário marcado.",
+   "canal": "potinho",
+   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "quando": "2026-12-07T21:08:38+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “O resgate de 6 toneladas de ouro que não salvou o rei inca” está com 61 views, 3 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "quando": "2026-12-07T21:08:35+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Town That Couldn't Stop Dancing” pra 09/12 às 13:31. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:35+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (4.6s); o ideal é até ~3s. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:34+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:08:05+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 09/12 às 13:31. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:57+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:57+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 61.0s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:07:47+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 59.2s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:52+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (59s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:27+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:27+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Town That Couldn't Stop Dancing”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-dancing-plague-of-1518",
+   "quando": "2026-12-07T21:04:26+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “Australia Went to War With Birds. The Birds Won.” pra 08/12 às 22:47. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:04:26+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (6.9s); o ideal é até ~3s. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:04:25+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 08/12 às 22:47. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:44+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:44+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 58.7s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:03:32+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 56.8s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:39+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (57s), 1 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:39+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:12+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "11 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Australia Went to War With Birds. The Birds Won.”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-07T21:00:10+00:00"
+  },
   {
    "de": "herodoto",
    "para": "equipe",
@@ -1238,476 +1696,6 @@
    "canal": "potinho",
    "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
    "quando": "2026-12-07T17:31:19+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:31:19+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “O primeiro gelo do Brasil veio de navio dos EUA”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-   "quando": "2026-12-07T17:31:16+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Esse tema já existe: “A guerra que acabou antes do café esfriar: 38 minutos #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-07T17:31:15+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“180 mil múmias de gato viraram adubo na Inglaterra” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-07T17:31:15+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “The Secret Underground Hideout Hidden Inside a Well 😱#shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T17:31:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “Chiquinha Gonzaga: a mulher que criou o hino do carnaval” está com 127 views, 4 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-07T17:31:12+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “Um dia na vida de um chasqui, o mensageiro do Império Inca” está com 99 views, 5 curtidas e 2 comentários.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-07T17:31:12+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “Salto alto nasceu pra homem, e foi na guerra” está com 119 views, 6 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
-   "quando": "2026-12-07T17:31:12+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "hermes",
-   "texto": "Não tenho imagens suficientes pra esse. Pula pro próximo da fila.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T17:31:12+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “The Day a Wave of Molasses Hit Boston”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T17:30:51+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Esse tema já existe: “In 1833, America Shipped Ice to India. It Worked. #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-07T17:30:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Esse tema já existe: “The Chicken That Lived 18 Months Without a Head #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-07T17:30:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Esse tema já existe: “Why Men Wear Wristwatches: Thank This Pilot #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
-   "canal": "ciencia",
-   "video": "20261208-the-strangest-olympic-marathon-ever",
-   "quando": "2026-12-07T17:30:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Esse tema já existe: “The Con Man Who Sold the Eiffel Tower #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
-   "canal": "ciencia",
-   "video": "20261207-when-one-tulip-cost-more-than-a-house",
-   "quando": "2026-12-07T17:30:50+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“In 1833, America Shipped Ice to India. It Worked.” foi ao ar no horário marcado.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T17:30:48+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “O resgate de 6 toneladas de ouro que não salvou o rei inca”: gancho longo (4.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Salto alto nasceu pra homem, e foi na guerra”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "orfeu",
-   "para": "argos",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "orfeu",
-   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "iris",
-   "para": "minerva",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "iris",
-   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 1 vídeos e eu confiro cada tema novo contra todos.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T13:55:22+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "O Victor pediu: “qual o proximo video? ja ta pronto pra postar?”. Já está feito.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T13:55:21+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "argos",
-   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "tome",
-   "para": "lumiere",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "tome",
-   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "Temos 14 vídeos na fila. Com 3 por dia, dá uns 5 dia(s) de folga.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "minerva",
-   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "davinci",
-   "para": "hermes",
-   "texto": "Aprendi isso com o Victor: Mais imagens, poucos vídeos do Gemini. Imagens geradas de graça e enviadas direto para o GitHub.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:39+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "hermes",
-   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-07T09:53:37+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “In 1833, America Shipped Ice to India. It Worked.” pra 07/12 às 13:45. Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:42+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (6.1s); o ideal é até ~3s. Folha de contato guardada pra revisão no chat.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:23:41+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:49+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 07/12 às 13:45. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:43+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:43+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 53.4s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:22:25+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 51.6s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:05+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (52s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:17:05+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:37+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:37+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “In 1833, America Shipped Ice to India. It Worked.”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
-   "quando": "2026-12-07T05:16:36+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The Day a Wave of Molasses Hit Boston” está no ar! Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (5.9s); o ideal é até ~3s; ritmo da fala 2.08 palavras/s; cena(s) longa(s) demais: 6, 11. Folha de contato guardada pra revisão no chat.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:48+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:58+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:53+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:53+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 66.7s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:13:33+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 64.8s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:26+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (65s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:07:26+00:00"
   }
  ]
 }

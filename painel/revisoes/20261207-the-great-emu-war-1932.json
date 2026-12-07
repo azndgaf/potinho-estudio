@@ -1,0 +1,34 @@
+{
+ "duracao": 58.67,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.0,
+ "pico_dbfs": -0.6,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.69,
+ "duracao_das_cenas": [
+  6.9,
+  4.5,
+  4.1,
+  6.2,
+  5.3,
+  6.2,
+  5.3,
+  3.3,
+  5.8,
+  4.6,
+  4.7
+ ],
+ "gancho_segundos": 6.9,
+ "gancho_texto": "In 1932, Australia's army went to war against birds. And lost.",
+ "titulo": "Australia Went to War With Birds. The Birds Won. #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "b5VjOpaJyTc",
+ "revisado": "2026-12-07T21:04:14+00:00",
+ "alertas": [
+  "gancho longo (6.9s); o ideal é até ~3s"
+ ]
+}

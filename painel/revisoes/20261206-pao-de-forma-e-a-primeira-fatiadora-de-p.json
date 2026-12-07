@@ -1,0 +1,35 @@
+{
+ "duracao": 78.37,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.3,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.3,
+ "duracao_das_cenas": [
+  10.9,
+  5.8,
+  6.1,
+  2.6,
+  4.4,
+  8.2,
+  5.1,
+  8.0,
+  8.7,
+  8.1,
+  5.7
+ ],
+ "gancho_segundos": 10.9,
+ "gancho_texto": "Dizem: é a melhor invenção desde o pão fatiado. Mas o pão fatiado nem é tão antigo assim.",
+ "titulo": "O pão fatiado já foi PROIBIDO nos Estados Unidos #shorts",
+ "formato": "mito_ou_verdade",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "8x-eF9hIMXo",
+ "revisado": "2026-12-07T21:14:02+00:00",
+ "alertas": [
+  "gancho longo (10.9s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 1, 6, 9, 10"
+ ]
+}

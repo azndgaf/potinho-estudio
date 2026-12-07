@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:22:04+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:04:27+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:04:52+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:07:45+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:08:05+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Dancing Plague of 1518, Strasbourg",
  "formato": "weird_history",
- "titulo": "The Town That Couldn't Stop Dancing #shorts"
+ "titulo": "The Town That Couldn't Stop Dancing #shorts",
+ "estilo_legenda": 0,
+ "youtube_id": "PaRzcJcZ29Y",
+ "publicar_em": "2026-12-09T16:31:49+00:00",
+ "comentario_pendente": true
 }

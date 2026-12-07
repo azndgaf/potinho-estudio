@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:22:00+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:00:12+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:00:39+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:03:31+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:03:53+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Great Emu War, Australia 1932",
  "formato": "weird_history",
- "titulo": "Australia Went to War With Birds. The Birds Won. #shorts"
+ "titulo": "Australia Went to War With Birds. The Birds Won. #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "b5VjOpaJyTc",
+ "publicar_em": "2026-12-09T01:47:09+00:00",
+ "comentario_pendente": true
 }
