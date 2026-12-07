@@ -1,5 +1,5 @@
 # Canal de ciência e curiosidades EM INGLÊS (público dos EUA, RPM bem maior que no Brasil).
-# Criado em 07/12/2026 no lugar do Segredos de Vice. Nome do canal: a definir pelo Victor (sugestões em docs/CANAL_CIENCIA_KIT.md).
+# Criado em 07/12/2026 no lugar do Segredos de Vice (que continua existindo, parado).
 # Roteiros: escritos no chat; os de ciência saem junto com os do Potinho (escreve uma vez, adapta para o inglês)
 # e as imagens do lote (sem texto) são reaproveitadas.
 #
@@ -8,7 +8,7 @@
 # (assets/ciencia/intro.mp4), então o prefixo não entra, mas revise o primeiro vídeo inteiro antes de publicar.
 
 id: ciencia
-nome: "(a definir)"
+nome: "Wait, That's Real?"   # @WaitThatsRealScience (criado 07/12/2026, autorizado)
 ativo: false
 idioma: en-US
 

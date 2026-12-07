@@ -3,15 +3,9 @@
 Decidido em 07/12/2026: este canal entra no lugar do Segredos de Vice (games pagam pouco por visualização).
 Educação e ciência é o nicho de maior RPM em vídeo longo, e o público dos EUA paga cerca de 7x mais por view de Short que o do Brasil.
 
-## Nome (sugestões — o Victor escolhe)
+## Nome
 
-| Nome | Por quê |
-|---|---|
-| **Jar of Wonders** (recomendado) | Mantém a ideia do potinho: cada vídeo é um pote que se abre. Curto e fácil de lembrar. |
-| Curious Jar | Mesma ideia, mais simples. |
-| Mind Blown in 60 | Diz o formato (60 segundos) e a promessa. Sem ligação com o Potinho. |
-
-O @ é escolhido na criação. Se o nome estiver tomado, tente com "TV", "Daily" ou "Facts" no final (ex.: @JarOfWondersDaily).
+**Wait, That's Real?** — @WaitThatsRealScience (criado e autorizado em 07/12/2026). Nome com gancho para o público americano; o @ curto já era de outro canal.
 
 ## Passo a passo (igual ao Finanças)
 
