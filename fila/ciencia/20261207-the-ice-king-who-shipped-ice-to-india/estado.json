@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:02:24+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T05:16:37+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T05:17:05+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T05:22:23+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T05:22:48+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Frederic Tudor, the Ice King, ships ice to India (1833)",
  "formato": "forgotten_genius",
- "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts"
+ "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
+ "estilo_legenda": 0,
+ "youtube_id": "TT-8lk2nr9k",
+ "publicar_em": "2026-12-07T16:45:15+00:00",
+ "comentario_pendente": true
 }

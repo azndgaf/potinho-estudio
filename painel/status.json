@@ -4,70 +4,70 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "trecho 1: alinhamento aproximado (403 Forbidden (agent proxy: no rule or network setting allows this host))",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:17:44+00:00",
-   "nivel": "alerta"
+   "acao": "descansando",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 5 blocos (0.6 min)",
-   "canal": "financas",
-   "video": "20261207-short-juros-compostos-300-reais",
-   "quando": "2026-12-07T05:17:45+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
+   "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": null,
-   "quando": "2026-12-07T05:14:49+00:00",
+   "quando": "2026-12-07T05:23:42+00:00",
    "nivel": "folga"
   }
  },
@@ -94,6 +94,158 @@
    "canal": "financas",
    "video": "20261207-short-juros-compostos-300-reais",
    "quando": "2026-12-07T05:17:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (6.1s); o ideal é até ~3s.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:40+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:49+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/TT-8lk2nr9k vai ao ar 07/12 13:45 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 07/12 às 13:45. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:25+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (53.4s) ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:20:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 51.6s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (51.6s)",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:16:35+00:00",
    "nivel": "info"
   },
   {
@@ -583,139 +735,99 @@
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
    "quando": "2026-12-06T17:22:05+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T17:22:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 9.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:29:03+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:28:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:28:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/Anwj1_LqJJk (public)",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:28:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:28:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:28:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:27:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:27:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (63.6s) ✔",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:27:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:25:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:23:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:22:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 60.0s, áudio e legenda batendo. Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:22:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (60.0s)",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:22:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:56+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T05:17:45+00:00",
+ "atualizado": "2026-12-07T05:23:40+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “In 1833, America Shipped Ice to India. It Worked.” pra 07/12 às 13:45. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:42+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (6.1s); o ideal é até ~3s. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:23:41+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:49+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 07/12 às 13:45. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:43+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:43+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 53.4s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:22:25+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 51.6s, áudio e legenda batendo. Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:05+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (52s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:17:05+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:37+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:37+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “In 1833, America Shipped Ice to India. It Worked.”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:16:36+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",

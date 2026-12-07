@@ -1,0 +1,33 @@
+{
+ "duracao": 53.43,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.89,
+ "duracao_das_cenas": [
+  6.1,
+  2.7,
+  6.4,
+  4.4,
+  4.8,
+  7.2,
+  5.0,
+  5.6,
+  4.9,
+  4.5
+ ],
+ "gancho_segundos": 6.1,
+ "gancho_texto": "In 1833, an American shipped ice to India. And it actually arrived.",
+ "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
+ "formato": "forgotten_genius",
+ "voz": null,
+ "estilo_legenda": 0,
+ "youtube": "TT-8lk2nr9k",
+ "revisado": "2026-12-07T05:23:22+00:00",
+ "alertas": [
+  "gancho longo (6.1s); o ideal é até ~3s"
+ ]
+}
