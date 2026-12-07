@@ -1,72 +1,72 @@
-   0.0-   6.0 Na Rio em Português do Brasil, com energia de startup e clareza de professor, animado,
-   6.0-  11.4 confiante e próximo, como um amigo que entende muito de dinheiro e explica sem complicar,
-  11.4-  16.9 R$ 300 por mês. Parece pouco, né? Mas guardando isso todo mês, com o tempo trabalhando
-  16.9-  22.0 a seu favor, dá para chegar a mais de R$ 600 mil, e não é mágica nem promessa
-  22.0-  26.4 de enriquecimento rápido, é matemática. E hoje você vai entender essa matemática
-  26.4-  31.2 de um jeito que nunca mais esquece. No fim, eu também vou te mostrar o lado sombrio dessa
-  31.2-  35.7 mesma força, que faz muita gente afundar indívidas sem perceber. Fica até o final.
-  35.7-  41.1 Primeiro, a diferença entre juros simples e juros compostos. Imagina que você aplica
-  41.1-  47.0 R$ 1.000 a 10% ao ano. No juros simples, você ganha R$ 100 todo ano, sempre em cima dos
-  47.0-  51.8 mesmos mil. Nos juros compostos, os juros de um ano passam a render juros no ano seguinte,
-  51.8-  58.5 é juros sobre juros. No primeiro ano, R$ 100. No segundo, R$ 110. No terceiro, R$ 121.
-  58.5-  63.6 Parece pouca diferença, mas depois de 10 anos, os juros simples te deixam com R$ 2.000.
-  63.6-  71.8 Os compostos, com quase R$ 2.600. Em 30 anos, simples, R$ 4.000. Compostos, mais de R$ 17.000.
-  71.8-  75.8 A mesma aplicação, o mesmo dinheiro. Só muda o efeito do tempo.
-  75.8-  81.2 Isso cria uma curva muito especial. No começo, ela é quase deitada. Parece que nada
-  81.2-  86.6 acontece. E é exatamente aí que a maioria das pessoas desiste. Elas guardam dinheiro por dois,
-  86.6-  92.4 três anos, olham o saldo e pensam, isso não serve para nada. Mas olha o que acontece com R$ 300
-  92.4-  97.9 por mês, rendendo 10% ao ano. Nos primeiros anos, a curva anda devagar. Depois dos 15,
-  97.9- 101.3 ela começa a subir. E nos últimos 10 anos, ela dispara.
- 101.3- 107.6 Narrim, português do Brasil, com energia de startup e clareza de professor. Animado,
- 107.6- 112.5 presente e próximo, como um amigo que entende muito de dinheiro e explica sem complicar.
- 112.5- 120.3 Em 30 anos, você colocou do próprio bolso R$ 108.000. São R$ 300 vezes R$ 360 meses.
- 120.3- 128.7 Mas o saldo final fica perto de R$ 618.000. Ou seja, mais de R$ 500.000 vieram só dos juros.
- 128.7- 134.2 Mais de 80% do dinheiro final não saiu do seu salário, saiu do tempo.
- 134.2- 139.6 E aqui vem a parte mais importante do vídeo. O tempo vale mais do que o valor.
- 139.6- 147.0 Pense em duas pessoas. A Ana começa a guardar R$ 300 por mês aos 25 anos. O Bruno começa aos 35.
- 147.0- 154.8 Os dois param aos 65. O Bruno chega com uns R$ 618.000. A Ana com mais de R$ 1.600.000.
- 154.8- 161.3 10 anos a mais de começo e quase 3 vezes mais dinheiro. E olha que curioso. Se alguém
- 161.3- 167.9 vai R$ 300 por mês, só durante 10 anos e depois parar completamente, deixando o dinheiro quieto por
- 167.9- 174.5 mais 20 anos, termina com uns R$ 403.000. Os primeiros anos parecem os mais chatos,
- 174.5- 178.7 mas são os que mais trabalham por você, porque são os que tem mais tempo para crescer.
- 178.7- 183.6 Então, se você está achando que já começou tarde, a melhor hora para começar era ontem.
- 183.6- 189.9 A segunda melhor é hoje. Agora, um truque que você pode fazer de cabeça. A regra do 72.
- 189.9- 195.3 Divide 72 pela taxa de juros ao ano e você descobre em quantos anos o seu dinheiro dobra.
- 195.3- 203.1 A 10% ao ano, 72 dividido por 10 dá 7,2. Seu dinheiro dobra em pouco mais de 7 anos.
- 203.1- 209.5 A 6% dobra em 12 anos. É uma aproximação, mas funciona muito bem para comparar qualquer
- 209.5- 215.3 coisa rapidinho. Na importuguês do Brasil, com energia de startup e clareza de professor,
- 215.3- 221.3 animado, confiante e próximo, como um amigo que entende muito de dinheiro e explica sem complicar.
- 221.3- 227.9 E se a meta for R$ 1 milhão? Quanto precisa guardar por mês? Depende, de novo, do tempo.
- 227.9- 234.4 Rendendo os mesmos 10% ao ano. Em 20 anos, você precisaria de uns R$ 1.390 por mês.
- 234.4- 243.6 Em 30 anos, só uns R$ 485. Em 40 anos, só uns R$ 180 por mês. R$ 180. É menos que
- 243.6- 248.3 uma assinatura de streaming somada com delivery no fim de semana. O tempo transforma um valor
- 248.3- 252.8 pequeno numa meta gigante. Agora é uma pegadinha que confunde muita gente.
- 252.8- 259.4 Taxa ao mês e taxa ao ano não se convertem multiplicando por 12. 1% ao mês não é 12% ao ano.
- 259.4- 266.3 Como os juros de cada mês também rendem no mês seguinte, 1% ao mês dá 12,68% ao ano.
- 266.3- 271.6 Parece detalhe, mas isso vale para os dois lados. No empréstimo, a taxa ao mês sempre
- 271.6- 278.0 é uma taxa ao ano maior do que parece. Sempre faça a conta. E existem três ladrões silenciosos
- 278.0- 283.9 dos juros compostos. O primeiro, as taxas. Imagine dois investimentos com o mesmo rendimento
- 283.9- 289.0 antes dos custos. Um cobra taxas que comem um ponto e meio por ano. E o outro, quase nada.
- 289.0- 296.2 Com R$ 300 por mês, em 30 anos, essa diferença pode passar de R$ 130 mil. O segundo ladrão
- 296.2- 300.6 é a inflação, que também funciona como juros compostos. Só que contra o seu poder de
- 300.6- 305.9 juros compostos. Com inflação de 5% ao ano, R$ 1.000 parados compram, depois de 10 anos,
- 305.9- 313.7 o mesmo que uns R$ 614 compram hoje. E o terceiro ladrão é a ansiedade. Mexer no dinheiro antes
- 313.7- 318.7 da hora. Interromper a curva bem quando ela ia começar a subir. Sacar no meio do caminho
- 318.7- 323.9 é cortar a parte mais bonita do gráfico. Só que essa força funciona dos dois lados.
- 323.9- 328.6 E aí vem o lado sombrio dos juros compostos. As dívidas. Quando você paga só o
- 328.7- 333.8 mínimo da fatura do cartão, o resto entra no rotativo. E os juros do rotativo, segundo o
- 333.8- 340.6 banco central, passaram de 400% ao ano em 2026. É a mesma curva que a gente viu. Só que agora,
- 340.6- 347.0 jogando contra você, a dívida cresce sobre a dívida. Desde 2024, uma lei limita os juros
- 347.0- 351.8 em cargos do rotativo e do parcelamento da fatura a 100% do valor original da dívida.
- 351.8- 357.0 Ajuda. Mas uma dívida de R$ 1.000 ainda pode virar R$ 2.000. Por isso, a regra
- 357.0- 363.3 é simples. Antes de investir, quitte as dívidas caras. Não adianta ganhar 10% de um lado e pagar
- 363.3- 368.1 centenas por cento do outro. Então, como colocar os juros compostos para trabalhar, seu favor?
- 368.1- 374.6 Três passos. 1. Comece com o valor que cabe no seu bolso, mesmo que seja pouco. 2. Seja
- 374.6- 381.0 constante. Todo mês. De preferência no automático. 3. Não mexa nesse dinheiro. Deixa o tempo
- 381.0- 386.2 fazer o trabalho pesado. Ah, e uma observação importante. Os 10% ao ano deste vídeo são
- 386.2- 390.7 um exemplo para facilitar as contas. Este canal não recomenda nenhum investimento específico.
- 390.7- 394.5 A ideia aqui é você entender como o dinheiro funciona e decidir com segurança.
- 394.5- 401.0 Narra em português do Brasil, com energia de startup e clareza de professor. Animado,
- 401.0- 405.5 confiante e próximo, como um amigo que entende muito de dinheiro e explica sem complicar.
- 405.5- 410.5 Se esse vídeo descomplicou alguma coisa pra você, se inscreve no canal e ativa o sininho.
- 410.5- 414.7 Toda semana tem mais. E me conta nos comentários. Quanto você consegue guardar
+   0.0-   6.9 300 reais por mês. Parece pouco, né? Mas, guardando isso todo mês, com o tempo trabalhando
+   6.9-  12.7 a seu favor, dá pra chegar a mais de 600 mil reais. E não é mágica, nem promessa de
+  12.7-  17.3 enriquecimento rápido, é matemática. E hoje você vai entender essa matemática de
+  17.3-  21.5 um jeito que nunca mais esquece. No fim, eu também vou te mostrar o lado sombrio
+  21.5-  26.0 dessa mesma força, que faz muita gente afundar indívidas sem perceber. Fica até
+  26.0-  30.8 o final. Primeiro, a diferença entre juros simples e juros compostos. Imagina
+  30.8-  36.0 que você aplica mil reais a 10% ao ano. Nos juros simples, você ganha 100 reais
+  36.0-  41.2 todo ano, sempre em cima dos mesmos mil. Nos juros compostos, os juros de um ano
+  41.2-  46.5 passam a render juros no ano seguinte. É juros sobre juros. No primeiro ano, 100 reais.
+  46.5-  53.1 No segundo, 110. No terceiro, 121. Parece pouca diferença, mas depois de 10
+  53.2-  60.2 anos, os juros simples te deixam com 2 mil reais. Os compostos com quase 2.600. E em
+  60.2-  67.3 30 anos. Simples, 4 mil reais. Compostos, mais de 17 mil. A mesma aplicação, o
+  67.3-  72.6 mesmo dinheiro, só muda o efeito do tempo. Isso cria uma curva muito especial. No
+  72.6-  77.5 começo, ela é quase deitada. Parece que nada acontece. E é exatamente aí que a
+  77.5-  82.0 maioria das pessoas desiste. Elas guardam dinheiro por dois, três anos, olham um
+  82.0-  86.7 tempo e pensam, isso não serve para nada. Mas olha o que acontece com 300 reais por
+  86.7-  93.0 mês rendendo 10% ao ano. Nos primeiros anos, a curva anda devagar. Depois dos 15, ela
+  93.0-  98.6 começa a subir. E nos últimos 10 anos, ela dispara. Em 30 anos, você colocou do
+  98.6- 105.2 próprio bolso 108 mil reais. São 300 reais vezes 360 meses. Mas o saldo final fica
+ 105.2- 110.9 perto de 618 mil reais. Ou seja, mais de 500 mil reais vieram só dos juros.
+ 110.9- 117.1 Mais de 80% do dinheiro final não saiu do seu salário, saiu do tempo. E aqui vem a
+ 117.1- 122.2 parte mais importante do vídeo. O tempo vale mais do que o valor. Pense em duas
+ 122.2- 127.3 pessoas. A Ana começa a guardar 300 reais por mês aos 25 anos. O Bruno começa
+ 127.3- 134.3 aos 35. Os dois param aos 65. O Bruno chega com 618 mil. A Ana com mais de
+ 134.3- 139.0 1 milhão e 600 mil. 10 anos a mais de começo e quase três vezes mais
+ 139.3- 144.2 E olha que curioso. Se alguém guardar 300 reais por mês só durante 10 anos e
+ 144.2- 148.3 depois parar completamente, deixando o dinheiro quieto por mais 20 anos, termina
+ 148.3- 153.6 com uns 403 mil reais. Os primeiros anos parecem os mais chatos, mas são os que
+ 153.6- 157.7 mais trabalham por você. Porque são os que tem mais tempo para crescer. Então se
+ 157.7- 161.0 você está achando que já começou tarde, a melhor área para começar a
+ 161.0- 165.4 entem. A segunda melhor é hoje. Agora um truque que você pode fazer de
+ 165.4- 171.6 você. A regra do 72. Divide 72 pela taxa de juros ao ano e você descobre em
+ 171.6- 178.2 quantos anos o seu dinheiro dobra. A 10% ao ano 72 dividido por 10 dá 7,2. Seu
+ 178.2- 183.1 dinheiro dobra em pouco mais de 7 anos. A 6% dobra em 12 anos. É uma
+ 183.1- 186.8 aproximação, mas funciona muito bem para comparar qualquer coisa rapidinho.
+ 186.8- 191.9 E se a meta for 1 milhão de reais? Quanto precisa guardar por mês? Depende.
+ 191.9- 197.8 É o novo do tempo. Rendendo os mesmos 10% ao ano. Em 20 anos você precisaria de
+ 197.8- 206.6 uns 1.390 reais por mês. Em 30 anos uns 485. Em 40 anos só uns 180 reais por mês.
+ 206.6- 212.0 180 reais. É menos que muita assinatura de streaming somada com delivery no
+ 212.0- 217.2 fim de semana. O tempo transforma um valor pequeno numa meta gigante. Agora uma
+ 217.2- 221.6 pegadinha que confunde muita gente. Taxa ao mês e taxa ao ano não se
+ 221.6- 227.8 está em multiplicando por 12. 1% ao mês não é 12% ao ano. Como os juros de cada
+ 227.8- 234.3 mês também rendem no mês seguinte, 1% ao mês dá 12,68% ao ano. Parece detalhe,
+ 234.3- 238.9 mas isso vale para os dois lados. Num empréstimo, a taxa ao mês sempre esconde
+ 238.9- 243.7 uma taxa ao ano maior do que parece. Sempre faça a conta. E existem três
+ 243.7- 248.5 ladrões silenciosos dos juros compostos. O primeiro as taxas. Imagine dois
+ 248.5- 252.8 ladrões com o mesmo rendimento antes dos custos. Um cobra taxas que come em um
+ 252.8- 258.4 ponto e meio por ano. E o outro quase nada. Com 300 reais por mês, em 30 anos essa
+ 258.4- 262.8 diferença pode passar de 130 mil reais. O segundo ladrão é a inflação,
+ 262.8- 266.4 que também funciona como juros compostos, só que contra o seu poder
+ 266.4- 271.5 de compra. Com inflação de 5% ao ano, mil reais parados compram depois de 10
+ 271.5- 276.7 anos o mesmo que uns 614 reais compram hoje. E o terceiro ladrão é a
+ 276.7- 281.9 inflação, mexendo dinheiro antes da hora. Interromper a curva bem quando ela ia
+ 281.9- 286.4 começar a subir. Sacar no meio do caminho é cortar a parte mais bonita do gráfico.
+ 286.4- 291.4 Só que essa força funciona dos dois lados. E aí vem o lado sombrio dos juros
+ 291.4- 296.4 compostos, as dívidas. Quando você paga só o mínimo da fatura do cartão, o resto
+ 296.4- 300.7 entra no rotativo. E os juros do rotativo, segundo o Banco Central, passaram de
+ 300.7- 306.2 400% ao ano em 2026. É a mesma curva que a gente viu, só que agora
+ 306.2- 312.9 contra você. A dívida cresce sobre a dívida. Desde 2024, uma lei limita os juros em
+ 312.9- 317.6 cargos do rotativo e do parcelamento da fatura a 100% do valor original da
+ 317.6- 322.9 dívida. Ajuda, mas uma dívida de mil reais ainda pode virar 2 mil. Por isso, a
+ 322.9- 328.0 regra número 1 é simples. Antes de investir, kit as dívidas caras. Não adianta
+ 328.0- 333.0 ganhar 10% de um lado e pagar centenas por cento do outro. Então, como colocar
+ 333.0- 338.0 os juros compostos para trabalhar a seu favor? Três passos. Um, comece com o valor
+ 338.0- 343.4 que cabe no seu bolso, mesmo que seja pouco. Dois, seja constante todo mês, de
+ 343.4- 348.2 preferência no automático. Três, não mexa nesse dinheiro. Deixa o tempo fazer o
+ 348.2- 353.1 trabalho pesado. Ah, e uma observação importante. Os 10% ao ano deste vídeo
+ 353.1- 356.9 são só um exemplo para facilitar as contas. Este canal não recomenda
+ 356.9- 360.5 nenhum investimento específico. A ideia aqui é você entender como o
+ 360.5- 365.0 dinheiro funciona e decidir com segurança. Se esse vídeo descomplicou alguma
+ 365.0- 370.3 coisa para você, se inscreve no canal e ativa o sininho. Toda semana tem mais. E
+ 370.3- 374.1 me conta nos comentários, quanto você consegue guardar por mês hoje.
