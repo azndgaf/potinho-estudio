@@ -33,14 +33,15 @@ def descricao(c, r, imagens_info):
     titulo = (r.get("titulo_youtube") or "").replace("#shorts", "").strip()
     resumo = (r.get("descricao") or "").strip()
     pergunta = (r.get("comentario") or "").strip()
-    partes = [f"🏺 {titulo}" if titulo else "", "", resumo]
+    en = c.get("idioma", "pt-BR").startswith("en")
+    partes = [f"{c.get('emoji_titulo', '🏺')} {titulo}" if titulo else "", "", resumo]
     if pergunta:
-        partes += ["", f"💬 {pergunta} Conta pra gente nos comentários!"]
+        partes += ["", f"💬 {pergunta} " + ("Tell us in the comments!" if en else "Conta pra gente nos comentários!")]
     partes += ["", c.get("descricao_padrao", "").strip()]
     if r.get("fontes"):
-        partes += ["", "📚 Fontes consultadas:"] + [f"▸ {u}" for u in r["fontes"][:5]]
+        partes += ["", "📚 Sources:" if en else "📚 Fontes consultadas:"] + [f"▸ {u}" for u in r["fontes"][:5]]
     if imagens_info and imagens_info.get("creditos"):
-        partes += ["", "🖼️ Imagens de acervo (domínio público):"] + [f"▸ {x}" for x in imagens_info["creditos"][:8]]
+        partes += ["", "🖼️ Archive images (public domain):" if en else "🖼️ Imagens de acervo (domínio público):"] + [f"▸ {x}" for x in imagens_info["creditos"][:8]]
     tags = r.get("hashtags", [])[:5]
     if tags:
         partes += ["", " ".join(tags + (["#shorts"] if "#shorts" not in tags else []))]
@@ -54,6 +55,11 @@ def comentario_profissional(c, r):
         return ""
     if _tem_emoji(base) and len(base) > 120:
         return base   # já veio pronto do roteiro
+    if c.get("idioma", "pt-BR").startswith("en"):
+        return (f"{c.get('emoji_titulo', '🤯')} {base} 🤔\n\n"
+                "👇 Answer below, we read every comment!\n"
+                "👍 If this blew your mind, hit like.\n"
+                "🔔 Subscribe and hit the bell: a new one every day.")
     return (f"🏺 {base} 🤔\n\n"
             "👇 Responde aqui embaixo, a gente lê todos os comentários!\n"
             "👍 Se curtiu esse potinho, deixa o like.\n"
@@ -67,9 +73,9 @@ def publicar(c, vid, arquivo, publicar_em=None):
     r = comum.ler_json(p / "roteiro.json"); im = comum.ler_json(p / "imagens.json", {})
     yt = youtube(c)
     comum.painel("hermes", "enviando o vídeo pro YouTube", cid, vid)
-    tags = [h.lstrip("#") for h in r.get("hashtags", [])][:12] + ["história", "curiosidades", "shorts"]
+    tags = [h.lstrip("#") for h in r.get("hashtags", [])][:12] + (c.get("tags_fixas") or ["história", "curiosidades", "shorts"])
     corpo = {"snippet": {"title": r["titulo_youtube"][:100], "description": descricao(c, r, im), "tags": tags,
-                         "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
+                         "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": c.get("idioma", "pt-BR"), "defaultAudioLanguage": c.get("idioma", "pt-BR")},
              "status": {"privacyStatus": c.get("privacidade", "public"), "selfDeclaredMadeForKids": False,
                         "containsSyntheticMedia": True, "embeddable": True}}
     if publicar_em:

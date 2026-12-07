@@ -113,7 +113,7 @@ def radar(c, yt):
     for termo in c.get("radar_buscas", ["curiosidades históricas", "história shorts"])[:2]:
         r = yt.search().list(part="snippet", q=termo, type="video", videoDuration="short", order="viewCount",
                              publishedAfter=(agora - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                             regionCode="BR", relevanceLanguage="pt", maxResults=12).execute()
+                             regionCode=c.get("regiao", "BR"), relevanceLanguage=c.get("idioma", "pt-BR")[:2], maxResults=12).execute()
         for it in r.get("items", []):
             v = it["id"].get("videoId")
             if v and v not in ids:

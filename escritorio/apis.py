@@ -219,3 +219,41 @@ def baixar(url, destino):
     r.raise_for_status()
     open(destino, "wb").write(r.content)
     return destino
+
+
+# ====================== Google (Gemini TTS) ======================
+def gemini_fala(c, texto):
+    """Narração com a voz do Google (Gemini TTS). Grátis no limite diário da chave. Devolve (mp3, modelo).
+    O estilo de leitura vai como instrução em linguagem natural antes do texto (canais/<id>.yaml -> voz_gemini)."""
+    import subprocess, tempfile
+    cfg = c.get("voz_gemini") or {}
+    modelo = cfg.get("modelo", "gemini-3.8-flash-tts")
+    voz = cfg.get("voz", "Arlo")
+    estilo = (cfg.get("estilo") or "").strip()
+    pedido = f"{estilo}:\n{texto}" if estilo else texto
+    ultimo = None
+    for nome in ("GEMINI_API_KEY2", "GEMINI_API_KEY"):
+        chave = os.environ.get(nome, "").strip()
+        if not chave:
+            continue
+        corpo = {"contents": [{"parts": [{"text": pedido}]}],
+                 "generationConfig": {"responseModalities": ["AUDIO"],
+                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
+        r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                  headers={"x-goog-api-key": chave, "content-type": "application/json"}, json=corpo, timeout=240)
+        if r.status_code != 200:
+            ultimo = f"{nome}: {r.status_code} {r.text[:300]}"; continue
+        parte = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+        taxa = "24000"
+        if "rate=" in parte.get("mimeType", ""):
+            taxa = parte["mimeType"].split("rate=")[1].split(";")[0]
+        with tempfile.TemporaryDirectory() as d:
+            pcm, mp3 = f"{d}/v.pcm", f"{d}/v.mp3"
+            open(pcm, "wb").write(base64.b64decode(parte["data"]))
+            # tira silêncio do começo e do fim (o Gemini às vezes deixa respiro longo) e grava em mp3
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", taxa, "-ac", "1", "-i", pcm,
+                            "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,adelay=120",
+                            "-ar", "44100", "-b:a", "160k", mp3], check=True)
+            return open(mp3, "rb").read(), modelo
+    raise RuntimeError("Gemini TTS falhou -> " + str(ultimo))

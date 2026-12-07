@@ -95,6 +95,78 @@ def _tempos_proporcionais(arq, cenas):
     return palavras, limites
 
 
+def _tempos_whisper(arq, cenas, idioma="en"):
+    """Tempo de cada palavra para vozes sem alinhamento (Gemini): reconhece a própria narração com o Whisper
+    (grátis, roda no Actions) e casa palavra a palavra com o roteiro; o que não casar é interpolado."""
+    import difflib
+    from faster_whisper import WhisperModel
+    modelo = WhisperModel("base.en" if idioma.startswith("en") else "base", device="cpu", compute_type="int8")
+    texto = " ".join(sem_tags(c["fala"]) for c in cenas)
+    segs, _ = modelo.transcribe(str(arq), language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800],
+                                vad_filter=False, beam_size=5)
+    ouv = []
+    for sg in segs:
+        for w in (sg.words or []):
+            n = "".join(_n(x) for x in w.word)
+            if n:
+                ouv.append((n, float(w.start), float(w.end)))
+    rot = [(ci, w, "".join(_n(x) for x in w)) for ci, c in enumerate(cenas) for w in sem_tags(c["fala"]).split()]
+    tempos = [None] * len(rot)
+    sm = difflib.SequenceMatcher(a=[x[2] for x in rot], b=[x[0] for x in ouv], autojunk=False)
+    for bl in sm.get_matching_blocks():
+        for k in range(bl.size):
+            tempos[bl.a + k] = (ouv[bl.b + k][1], ouv[bl.b + k][2])
+    dur = _duracao(str(arq))
+    # interpola os buracos (números falados por extenso, palavras que o Whisper ouviu diferente)
+    k = 0
+    while k < len(rot):
+        if tempos[k] is not None:
+            k += 1; continue
+        j = k
+        while j < len(rot) and tempos[j] is None:
+            j += 1
+        a = tempos[k - 1][1] if k > 0 else 0.1
+        b = tempos[j][0] if j < len(rot) else dur - 0.1
+        pesos = [len(rot[m][1]) + 2 for m in range(k, j)]; tot = sum(pesos) or 1; acc = 0
+        for m in range(k, j):
+            x0 = a + (b - a) * acc / tot; acc += pesos[m - k]; x1 = a + (b - a) * acc / tot
+            tempos[m] = (x0, max(x1, x0 + 0.05))
+        k = j
+    palavras, limites, vistos = [], [], set()
+    for (ci, w, _), (a, b) in zip(rot, tempos):
+        palavras.append({"w": w, "ini": a, "fim": max(b, a + 0.05), "cena": ci})
+        if ci not in vistos:
+            vistos.add(ci); limites.append(a)
+    casadas = sum(1 for bl in sm.get_matching_blocks() for _ in range(bl.size))
+    return palavras, limites, casadas / max(1, len(rot))
+
+
+def narrar_gemini(c, vid, cenas, trab, n_pref, ep):
+    """Narração com a voz do Google (canal com modelos.voz = [gemini]) + tempos pelo Whisper."""
+    from . import davinci
+    cid = c["id"]
+    arq = trab / "narracao.mp3"
+    comum.painel("orfeu", "gravando a narração com a voz do Google", cid, vid)
+    audio, modelo = apis.gemini_fala(c, " ".join(sem_tags(x["fala"]).strip() for x in cenas))
+    arq.write_bytes(audio)
+    try:
+        palavras, limites, taxa = _tempos_whisper(arq, cenas, c.get("idioma", "en"))
+        comum.painel("orfeu", f"legenda sincronizada pelo Whisper ({taxa:.0%} das palavras casadas)", cid, vid)
+        if taxa < 0.6:
+            raise RuntimeError(f"poucas palavras casadas ({taxa:.0%})")
+    except Exception as e:
+        comum.painel("orfeu", f"alinhamento falhou ({e}); uso tempos proporcionais", cid, vid, "alerta")
+        palavras, limites = _tempos_proporcionais(str(arq), cenas)
+    dur = _duracao(str(arq))
+    voz = (c.get("voz_gemini") or {}).get("voz", "gemini")
+    t = {"voz": voz, "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites,
+         "prefixo": n_pref, "episodio": ep}
+    comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
+    davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")
+    comum.painel("orfeu", f"narração pronta ({dur:.1f}s)", cid, vid)
+    return t
+
+
 def nome_episodio(r):
     """Nome do episódio que o narrador fala logo depois da vinheta ("Episódio de hoje: ...")."""
     ep = (r.get("episodio") or "").strip()
@@ -129,6 +201,8 @@ def narrar(c, vid):
             comum.painel("orfeu", "reaproveitando a narração já gravada (áudio e tempos conferidos)", cid, vid)
             return par
         comum.painel("orfeu", "a narração guardada não bate com os tempos; gravo de novo pra não sair dessincronizado", cid, vid, "alerta")
+    if (c.get("modelos", {}).get("voz") or [""])[0] == "gemini":
+        return narrar_gemini(c, vid, cenas, trab, n_pref, ep)
     livres = apis.eleven_creditos_livres()
     custo = sum(len(x["fala"]) for x in cenas) + 50
     if livres is not None and livres - custo < c.get("reserva_creditos_eleven", 3000):

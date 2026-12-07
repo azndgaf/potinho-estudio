@@ -178,7 +178,8 @@ def montar(c, vid, imagens, sons, trilha_arq):
     cid = c["id"]
     intro = comum.ASSETS / cid / "intro.mp4"
     som_intro = comum.ASSETS / cid / "intro.wav"
-    D = D_VINHETA if intro.exists() else 2.0
+    rapida = c.get("abertura") == "rapida"      # canal sem marca na abertura: a voz começa já no primeiro quadro (gancho)
+    D = D_VINHETA if intro.exists() else (0.25 if rapida else 2.0)
     pasta = comum.pasta(cid, vid)
     r = comum.ler_json(pasta / "roteiro.json"); t = comum.ler_json(pasta / "tempos.json")
     trab = comum.TRAB / cid / vid / "edicao"; trab.mkdir(parents=True, exist_ok=True)
@@ -206,9 +207,11 @@ def montar(c, vid, imagens, sons, trilha_arq):
         fim_pote = max(fim_pote, t["palavras"][npf - 1]["fim"] + D + 0.45)
         if fim_pote > lim[1] - 0.9:
             fim_pote = lim[1]
-    if fim_pote < lim[0] + 1.2:
+    if fim_pote < lim[0] + 1.2 or rapida:
         fim_pote = lim[1]
-    if intro.exists():
+    if rapida:
+        segs = [("s01_pote", lambda d, a: ken_burns(imagens["pote"], d, (1.0, 1.16, 0.5, 0.5, 0.5, 0.44), a), 0.0, fim_pote, None, None)]
+    elif intro.exists():
         segs = [("s00_vinheta", lambda d, a: vinheta(intro, d, a), 0.0, D - 0.35, None, None),
                 ("s01_pote", lambda d, a: mergulho_pote(imagens["pote"], d, a), D - 0.35, fim_pote, "fade", None)]
     else:
@@ -258,9 +261,9 @@ def montar(c, vid, imagens, sons, trilha_arq):
     # legendas + CTA + áudio
     comum.painel("lumiere", "legendas, CTA e mixagem", cid, vid)
     from .orfeu import nome_episodio
-    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, fim_pote, nome_episodio(r)), encoding="utf-8")
+    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, 0.0 if rapida else fim_pote, nome_episodio(r)), encoding="utf-8")
     cta_p = [p for p in t["palavras"] if p["cena"] == n_cenas - 1]
-    alvo = ["coment", "curt", "inscrev", "sininho"]
+    alvo = c.get("cta_alvos") or ["coment", "curt", "inscrev", "sininho"]   # palavras da fala que acendem cada botão
     t_rows = []
     for k, a in enumerate(alvo):
         x = next((p["ini"] + D for p in cta_p if p["w"].lower().startswith(a)), None)
@@ -269,7 +272,7 @@ def montar(c, vid, imagens, sons, trilha_arq):
     ins = ["-i", str(visual), "-i", str(narr)]
     fc = f"[0:v]ass={trab}/legendas.ass:fontsdir={COMUM}[v0];"; cur = "v0"
     for i, (tt, y) in enumerate(zip(t_rows, ys)):
-        ins += ["-loop", "1", "-framerate", str(FPS), "-t", f"{fim:.3f}", "-i", str(COMUM / f"row{i}.png")]
+        ins += ["-loop", "1", "-framerate", str(FPS), "-t", f"{fim:.3f}", "-i", str(comum.ASSETS / cid / f"row{i}.png") if (comum.ASSETS / cid / f"row{i}.png").exists() else str(COMUM / f"row{i}.png")]
         fc += (f"[{2+i}:v]format=rgba,fade=t=in:st={tt:.2f}:d=0.18:alpha=1[r{i}];"
                f"[{cur}][r{i}]overlay=x='(W-w)/2+if(lt(t,{tt:.2f}+0.22),(1-(t-{tt:.2f})/0.22)*-140,0)':y={y}:enable='gte(t,{tt:.2f})'[v{i+1}];")
         cur = f"v{i+1}"

@@ -9,15 +9,21 @@
 
 id: ciencia
 nome: "Wait, That's Real?"   # @WaitThatsRealScience (criado 07/12/2026, autorizado)
-ativo: false
+ativo: true
 idioma: en-US
+regiao: US
+emoji_titulo: "🤯"
+tags_fixas: ["science", "facts", "did you know", "shorts"]
+radar_buscas: ["science facts shorts", "history facts shorts"]
 
 youtube_token_arquivo: segredos/youtube_ciencia.enc
 
 privacidade: public
 horario_aleatorio: true
-# horário de Brasília. 12h BRT = 10h na costa leste dos EUA; 20h BRT = 18h ET (começo da noite, pico nos EUA)
-janelas: ["12:00-13:00", "20:00-21:00"]
+# horário de Brasília. 13h BRT = 11h na costa leste dos EUA (almoço); 22h BRT = 20h ET / 17h PT (noite, pico nos EUA)
+# 02h-04h: só para o primeiro vídeo ir ao ar na madrugada de 07/12 (tirar depois)
+janelas: ["02:00-04:00", "13:00-14:00", "22:00-23:00"]
+abertura: rapida             # sem marca nem vinheta: a narração começa no primeiro quadro, em cima da imagem do gancho
 intervalo_horas: 0
 categoria_youtube: "28"      # Ciência e tecnologia
 roteiros_na_fila: 6
@@ -25,7 +31,7 @@ roteiros_por_turno: 0
 
 sem_lote: esperar             # sem lote conferido, não posta
 
-limite_claude_usd_mes: 5
+limite_claude_usd_mes: 1          # regra do Victor: nada de gastar; só o mínimo das checagens
 reserva_creditos_eleven: 3000
 sons_novos_por_video: 0
 trilhas_na_biblioteca: 3
@@ -64,7 +70,8 @@ estilos_legenda:
   - {destaque: "&HFFD27F&", contorno: 7}
   - {destaque: "&H5AE07A&", contorno: 7}
 
-cta_falado: "Comment what surprised you, like, and subscribe so you never miss the next one."
+cta_falado: "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one."
+cta_alvos: ["comment", "like", "subscrib", "bell"]   # palavras da fala que acendem os botões (assets/ciencia/row*.png)
 
 descricao_padrao: |
   ━━━━━━━━━━━━━━━━━━━━
