@@ -117,6 +117,17 @@ def resumo():
         pub.sort(key=lambda x: x["quando"] or "", reverse=True)
         ag.sort(key=lambda x: x["quando"] or "")
         out["canais"].append({"id": cid, "nome": c.get("nome", cid), "fila": fila, "publicados": pub[:10], "agendados": ag})
+    # indicadores e estudo de cada vídeo (escritorio/desempenho.py); só números públicos do YouTube, nada de dinheiro
+    out["desempenho"] = []
+    for f in sorted((comum.PAINEL / "desempenho").glob("*.json")):
+        d = comum.ler_json(f, {})
+        if not d.get("kpis"):
+            continue
+        vids = [{k: v.get(k) for k in ("titulo", "youtube", "publicado_em", "nota", "formato", "duracao", "faixa", "leitura")}
+                | {"views": ((v.get("atual") or {}).get("views"))} for v in d.get("videos", [])[:30]]
+        out["desempenho"].append({"id": d.get("canal"), "nome": d.get("nome"), "atualizado": d.get("atualizado"),
+                                  "kpis": d["kpis"], "historico": d.get("historico", [])[-30:],
+                                  "licoes": d.get("licoes", []), "videos": vids})
     return out
 
 

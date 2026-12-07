@@ -135,8 +135,8 @@ def estudar(c):
         if g[melhor][0] < g[pior][0] * 1.25:      # diferença pequena demais para virar regra
             continue
         licoes.append({"dimensao": dim, "melhor": melhor, "pior": pior,
-                       "texto": f"Em {nome}, “{_rot(dim, melhor)}” rende {g[melhor][0]:.1f}x a mediana "
-                                f"({g[melhor][1]} vídeos) contra {g[pior][0]:.1f}x de “{_rot(dim, pior)}” ({g[pior][1]} vídeos)."})
+                       "texto": f"Em {nome}, “{_rot(dim, melhor)}” rende {g[melhor][0]:.1f}x a mediana ".replace(".", ",")
+                                + f"({g[melhor][1]} vídeos) contra {g[pior][0]:.1f}x de “{_rot(dim, pior)}” ({g[pior][1]} vídeos).".replace(".", ",", 1)})
     for v in medidos:
         obs = []
         if v["nota"] >= 1.5:
@@ -182,7 +182,7 @@ def kpis(c, yt, vids, med24):
     k = {"inscritos": ult.get("inscritos"), "views_total": ult.get("views"), "videos_no_canal": ult.get("videos"),
          "inscritos_7d": delta(7, "inscritos"), "views_7d": delta(7, "views"), "views_1d": delta(1, "views"),
          "publicados_7d": len(sete), "meta_por_dia": len(c.get("janelas", [])) or None,
-         "mediana_views_24h": med24, "curtidas_por_mil": round(_mediana(curt), 1) if curt else None,
+         "mediana_views_24h": med24 or None, "curtidas_por_mil": round(_mediana(curt), 1) if curt else None,
          "views_90d_escritorio": v90,
          # monetização (YPP): 1.000 inscritos + 10 milhões de views de Shorts em 90 dias (ou 4.000h de vídeo longo)
          "progresso_inscritos": round(100 * (ult.get("inscritos") or 0) / 1000, 1),
