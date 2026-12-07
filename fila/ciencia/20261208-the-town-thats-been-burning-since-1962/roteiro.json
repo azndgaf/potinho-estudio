@@ -1,0 +1,129 @@
+{
+ "titulo_youtube": "This Town Has Been on Fire Since 1962 #shorts",
+ "descricao": "A coal-seam fire has burned under Centralia, Pennsylvania since May 1962. The town was relocated, lost its ZIP code in 2002, and the fire could burn for another 250 years.",
+ "hashtags": [
+  "#science",
+  "#history",
+  "#centralia",
+  "#ghosttown",
+  "#didyouknow",
+  "#pennsylvania"
+ ],
+ "comentario": "Would you visit Centralia?",
+ "trilha": "Eerie ambient underscore with low drones, distant wind and a slow, unsettling piano",
+ "formato": "science_shock",
+ "tema": "Centralia, Pennsylvania, the town on fire since 1962",
+ "cenas": [
+  {
+   "fala": "This town has been on fire since 1962.",
+   "destaques": [
+    "since 1962"
+   ],
+   "imagem": "Rua de cidade pequena abandonada na Pensilvânia com vapor saindo de rachaduras no asfalto, árvores sem folhas, inverno Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Centralia, Pennsylvania. A coal mining town of over a thousand people.",
+   "destaques": [
+    "Centralia"
+   ],
+   "imagem": "historic photo of Centralia, Pennsylvania",
+   "acervo": "Centralia Pennsylvania",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "In May 1962, the town burns trash at its dump, inside an old strip mine pit. The fire slips into the coal mines below.",
+   "destaques": [
+    "coal mines"
+   ],
+   "imagem": "Bombeiros voluntários de 1962 jogando água num lixão em chamas dentro de um antigo buraco de mineração, fumaça escura Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "For years, it smolders underground. Snow melts on the sidewalks, and toxic gas seeps into homes.",
+   "destaques": [
+    "toxic gas"
+   ],
+   "imagem": "Quintal de uma casa de madeira dos anos 1970 com fumaça e vapor saindo de rachaduras no chão, árvores mortas, neve derretendo Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "In 1981, the ground opens under 12-year-old Todd Domboski in his grandmother's backyard. He clings to a tree root until he's pulled out.",
+   "destaques": [
+    "tree root"
+   ],
+   "imagem": "Buraco fumegante aberto no chão de um quintal nos anos 1980, raízes de árvore expostas na borda, casa ao fundo, sem pessoas Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "Congress spends 42 million dollars to move people out. Almost every house is torn down.",
+   "destaques": [
+    "42 million"
+   ],
+   "imagem": "Escavadeira demolindo uma casa geminada de tijolos numa pequena cidade da Pensilvânia nos anos 1980, terrenos vazios ao lado Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "In 2002, the town even loses its ZIP code.",
+   "destaques": [
+    "ZIP code"
+   ],
+   "imagem": "cracked road in Centralia with smoke",
+   "acervo": "Centralia Pennsylvania Route 61",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Today, only a handful of people live there. And the fire could keep burning for another 250 years.",
+   "destaques": [
+    "250 years"
+   ],
+   "imagem": "Vista aérea de um quarteirão vazio tomado por árvores e mato, só ruas antigas e poucas casas, outono, fumaça leve saindo do chão Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 6
+  },
+  {
+   "fala": "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one.",
+   "destaques": [
+    "bell"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "A coal-seam fire has burned beneath Centralia since at least May 27, 1962.",
+  "The leading theory: burning trash at the landfill in an old strip-mine pit ignited the coal.",
+  "On February 14, 1981, 12-year-old Todd Domboski fell into a sinkhole in his grandmother's backyard and was pulled out.",
+  "Congress appropriated $42 million in 1983 to relocate residents; most buildings were demolished.",
+  "The Postal Service discontinued Centralia's ZIP code in 2002; population was 5 in 2020.",
+  "There is enough coal for the fire to burn for up to about 250 years."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+  "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+  "https://www.britannica.com/video/187023/coal-mine-fire-Pennsylvania-Centralia",
+  "https://www.history.com/.amp/news/mine-fire-burning-more-50-years-ghost-town"
+ ]
+}

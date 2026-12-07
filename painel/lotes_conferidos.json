@@ -148,5 +148,20 @@
   "commit": "3a86bb64771a76f32abcb77797755f5045b46fbf",
   "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
   "quando": "2026-12-07T07:46:52+00:00"
+ },
+ "20261208-the-bear-who-joined-the-army": {
+  "commit": "64d67c3bd07f85e1dd869616c8c0630f1b039d4d",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T08:01:15+00:00"
+ },
+ "20261208-the-town-thats-been-burning-since-1962": {
+  "commit": "9b6b37328becd4db2a55f0a13dd39dcdfdd976a7",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T08:03:17+00:00"
+ },
+ "20261208-the-chicken-that-lived-without-a-head": {
+  "commit": "56f7ea769bdad7480a49c34ca9606f9972e1a9b6",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T08:03:17+00:00"
  }
 }
