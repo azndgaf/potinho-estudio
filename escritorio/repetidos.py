@@ -10,11 +10,17 @@ pelos com sem sobre como mais menos muito muita muitos muitas ja foi era eram se
 esse essa este esta isto ele ela eles elas voce voces quem qual quais quando onde porque entre ate apos tambem so ainda
 nao sim mas ou se lhe nem nunca sempre hoje agora depois antes the of and in to on at from with shorts short
 cerca mil milhao milhoes dois duas tres quatro cinco dez cem foram teve ficou durante contra outro outra outros outras cada
-mesmo mesma todo toda todos todas pouco poucos apenas alem quase tao tanto tanta vez vezes""".split())
+mesmo mesma todo toda todos todas pouco poucos apenas alem quase tao tanto tanta vez vezes
+about this that was were his her their its into after before once than then there what when where which who whom how why
+did does has had have are not but all just even also very over under more most one two three four five six ten hundred
+thousand million billion you your our they them can could would should will just only still some any every into onto
+off out up down back here because while during until since within without these those such""".split())
 # palavras que aparecem em muitos temas de história: contam pouco para dizer que dois vídeos são iguais
 AMPLAS = set("""guerr histori mund brasil brasileir imperi imperador rei rainh cidad ano anos dia vida primeir maior menor
 curiosidad antig secul grand pequen homem mulher pesso povo pai terr temp noit verdad mit misteri cas segred famos
-estranh incrivel inacreditavel real verdadeir lend acontec virou ficou dur durou caso fato coisa coisas vez""".split())
+estranh incrivel inacreditavel real verdadeir lend acontec virou ficou dur durou caso fato coisa coisas vez
+histor world america american king queen city war empire first biggest true weird fact secret myth mystery day year
+peopl man woman time""".split())
 
 
 def _sem_acento(t):

@@ -43,5 +43,20 @@
   "commit": "3985c3c417a31c4819622fa8161345f5cb57608f",
   "por": "chat (Claude, imagem por imagem)",
   "quando": "2026-12-06T16:06:14+00:00"
+ },
+ "20261207-the-great-molasses-flood-1919": {
+  "commit": "e4ec43b6cf2b4e5e5c1befca40a9c9589b02850d",
+  "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
+  "quando": "2026-12-07T05:05:39+00:00"
+ },
+ "20261207-the-ice-king-who-shipped-ice-to-india": {
+  "commit": "57681ba4fa5cd01fed7906e00210e8e2c4e2c7f0",
+  "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
+  "quando": "2026-12-07T05:05:39+00:00"
+ },
+ "20261207-when-the-us-banned-sliced-bread": {
+  "commit": "80a1c18df7e65d6bd364e0543e34d8640ccde0e3",
+  "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
+  "quando": "2026-12-07T05:05:39+00:00"
  }
 }
