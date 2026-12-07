@@ -14,10 +14,27 @@
   [
    "2026-12-07T05:02:24+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T05:04:12+00:00",
+   "repetido"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "repetido",
  "tema": "The Great Molasses Flood, Boston 1919",
  "formato": "weird_history",
- "titulo": "The Day a Wave of Molasses Hit Boston #shorts"
+ "titulo": "The Day a Wave of Molasses Hit Boston #shorts",
+ "motivo": "tema já existe: “In 1833, America Shipped Ice to India. It Worked. #shorts” (about, boston)",
+ "parecidos": [
+  {
+   "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
+   "id": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "origem": "escritório",
+   "em_comum": [
+    "about",
+    "boston"
+   ],
+   "forca": 2
+  }
+ ]
 }

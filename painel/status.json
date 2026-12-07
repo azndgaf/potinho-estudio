@@ -4,74 +4,106 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-06T21:30:20+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "potinho",
+   "canal": "ciencia",
    "video": null,
-   "quando": "2026-12-06T21:30:20+00:00",
+   "quando": "2026-12-07T05:04:12+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-07T05:04:12+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "tirei da fila: tema já existe no canal (“In 1833, America Shipped Ice to India. It Worked. #shorts”)",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:04:12+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:04:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:04:10+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: gancho longo (6.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 5.",
@@ -679,43 +711,27 @@
    "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
    "quando": "2026-12-06T09:25:10+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-guerra-anglo-zanzibari-o-conflito-ma",
-   "quando": "2026-12-06T09:25:09+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/zfXHRv9pQZM",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T09:25:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T09:25:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "radar do nicho atualizado (15 vídeos em alta)",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-06T09:25:08+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-06T21:30:18+00:00",
+ "atualizado": "2026-12-07T05:04:12+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Esse tema já existe: “In 1833, America Shipped Ice to India. It Worked. #shorts”. Regra do canal: nunca repetir. Tirei da fila.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-molasses-flood-1919",
+   "quando": "2026-12-07T05:04:12+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #sh”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T05:04:12+00:00"
+  },
   {
    "de": "argos",
    "para": "orfeu",
