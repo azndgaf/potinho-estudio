@@ -253,7 +253,8 @@ def gemini_fala(c, texto):
             # tira silêncio do começo e do fim (o Gemini às vezes deixa respiro longo) e grava em mp3
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", taxa, "-ac", "1", "-i", pcm,
                             "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,adelay=120",
+                                   "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                                   f"atempo={float(cfg.get('velocidade', 1.0)):.3f},adelay=120",
                             "-ar", "44100", "-b:a", "160k", mp3], check=True)
             return open(mp3, "rb").read(), modelo
     raise RuntimeError("Gemini TTS falhou -> " + str(ultimo))

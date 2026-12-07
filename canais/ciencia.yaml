@@ -21,8 +21,7 @@ youtube_token_arquivo: segredos/youtube_ciencia.enc
 privacidade: public
 horario_aleatorio: true
 # horário de Brasília. 13h BRT = 11h na costa leste dos EUA (almoço); 22h BRT = 20h ET / 17h PT (noite, pico nos EUA)
-# 02h-04h: só para o primeiro vídeo ir ao ar na madrugada de 07/12 (tirar depois)
-janelas: ["02:00-04:00", "13:00-14:00", "22:00-23:00"]
+janelas: ["13:00-14:00", "22:00-23:00"]
 abertura: rapida             # sem marca nem vinheta: a narração começa no primeiro quadro, em cima da imagem do gancho
 intervalo_horas: 0
 categoria_youtube: "28"      # Ciência e tecnologia
@@ -51,7 +50,7 @@ precos:
 
 vozes: []
 
-voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, estilo: "Narrate in warm, curious American English, like telling a friend an amazing fact, brisk pace"}
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.12, estilo: "Narrate in warm, curious, energetic American English, like telling a friend an amazing fact, brisk pace"}
 
 formatos:
   - id: how_it_works

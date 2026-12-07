@@ -102,7 +102,12 @@ def _tempos_whisper(arq, cenas, idioma="en"):
     from faster_whisper import WhisperModel
     modelo = WhisperModel("base.en" if idioma.startswith("en") else "base", device="cpu", compute_type="int8")
     texto = " ".join(sem_tags(c["fala"]) for c in cenas)
-    segs, _ = modelo.transcribe(str(arq), language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800],
+    # decodifica com o ffmpeg (não depende do PyAV, que mudou de versão e quebrou o decode do faster-whisper)
+    import numpy as np
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(arq), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    onda = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = modelo.transcribe(onda, language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800],
                                 vad_filter=False, beam_size=5)
     ouv = []
     for sg in segs:
