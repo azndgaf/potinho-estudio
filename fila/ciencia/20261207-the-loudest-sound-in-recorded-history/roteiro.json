@@ -1,0 +1,124 @@
+{
+ "titulo_youtube": "The Loudest Sound in Recorded History #shorts",
+ "descricao": "On August 27, 1883, Krakatoa erupted in what is now Indonesia. The blast was heard about 3,000 miles away on Rodrigues Island, and its pressure wave circled the Earth more than three times.",
+ "hashtags": [
+  "#science",
+  "#history",
+  "#krakatoa",
+  "#volcano",
+  "#didyouknow",
+  "#facts"
+ ],
+ "comentario": "Can you imagine hearing a volcano 3,000 miles away?",
+ "trilha": "Epic dark orchestral underscore with deep drums and rumbling bass, awe and dread",
+ "formato": "science_shock",
+ "tema": "Krakatoa 1883, the loudest sound in recorded history",
+ "cenas": [
+  {
+   "fala": "This sound was heard 3,000 miles away.",
+   "destaques": [
+    "3,000 miles"
+   ],
+   "imagem": "Cinematic realistic wide shot of a gigantic volcanic eruption column rising from a tropical island at sea, lightning in the ash cloud, 19th-century sailing ship in the foreground, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Indonesia, August 27, 1883. The volcano Krakatoa explodes.",
+   "destaques": [
+    "Krakatoa"
+   ],
+   "imagem": "Cinematic realistic scene of a violent volcanic eruption on a small island, vertical 9:16, no text",
+   "acervo": "Krakatoa eruption 1883 lithograph",
+   "fonte": "acervo",
+   "som": "volcano eruption rumble"
+  },
+  {
+   "fala": "On Rodrigues Island, near Mauritius, people thought it was distant cannon fire.",
+   "destaques": [
+    "cannon fire"
+   ],
+   "imagem": "Cinematic realistic scene of 19th-century colonial islanders on a tropical beach turning toward the horizon in surprise, calm sea, palm trees, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Its pressure wave circled the Earth more than three times, picked up by barometers all over the world.",
+   "destaques": [
+    "three times"
+   ],
+   "imagem": "Cinematic realistic close-up of a 19th-century brass barograph drawing a sharp spike on paper in a scientist's study, oil lamp, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "More than two thirds of the island simply vanished into the sea.",
+   "destaques": [
+    "vanished"
+   ],
+   "imagem": "Cinematic realistic aerial view of a broken volcanic island caldera filled with sea water, vertical 9:16, no text",
+   "acervo": "Krakatoa map 1883",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Tsunamis wiped out hundreds of coastal villages. More than 36,000 people died.",
+   "destaques": [
+    "36,000"
+   ],
+   "imagem": "Cinematic realistic scene of a huge dark wave approaching a 19th-century tropical coastal village with stilt houses, people far away on a hill, no gore, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "ocean waves"
+  },
+  {
+   "fala": "The ash turned sunsets red around the world, and the planet cooled for years.",
+   "destaques": [
+    "sunsets red"
+   ],
+   "imagem": "Cinematic realistic blood-red sunset over a 19th-century European city skyline, vertical 9:16, no text",
+   "acervo": "Krakatoa sunset Ascroft",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "And in 1927, a new volcano rose in the same spot: Anak Krakatau, the child of Krakatoa. It's still active.",
+   "destaques": [
+    "child of Krakatoa"
+   ],
+   "imagem": "Cinematic realistic view of a young smoking volcano cone rising from the sea inside a caldera, steam plumes, dramatic sky, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one.",
+   "destaques": [
+    "bell"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Krakatoa's main eruption was on August 27, 1883, in the Sunda Strait (Indonesia).",
+  "It was heard on Rodrigues Island near Mauritius, about 4,800 km (3,000 miles) away, mistaken for cannon fire.",
+  "The pressure wave circled the globe more than three times, recorded by barographs.",
+  "More than 70% of the island was destroyed.",
+  "At least 36,417 deaths, mostly from tsunamis.",
+  "Volcanic aerosols produced vivid red sunsets worldwide and lowered global temperatures.",
+  "Anak Krakatau emerged in 1927 and remains active."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa",
+  "https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883",
+  "https://ebsco.com/research-starters/science/krakatau",
+  "https://en.wikipedia.org/wiki/Krakatoa"
+ ]
+}
