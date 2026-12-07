@@ -2,9 +2,14 @@
 import sys, subprocess, tempfile, pathlib
 vid, idioma = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else "pt")
 tmp = pathlib.Path(tempfile.mkdtemp())
-subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", f"refs/heads/previa/{vid}"], check=True)
-subprocess.run(f"git archive FETCH_HEAD | tar -x -C {tmp}", shell=True, check=True)
-mp4 = next(tmp.glob("*.mp4"))
+achados = sorted(pathlib.Path("videos").rglob(f"*{vid}*/final.mp4")) + sorted(pathlib.Path("videos").rglob(f"*{vid}*.mp4"))
+if achados:                     # vídeo de um turno (artefato baixado pelo workflow)
+    mp4 = achados[0]
+else:                           # prévia guardada na branch previa/<vid>
+    subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", f"refs/heads/previa/{vid}"], check=True)
+    subprocess.run(f"git archive FETCH_HEAD | tar -x -C {tmp}", shell=True, check=True)
+    mp4 = next(tmp.glob("*.mp4"))
+print("arquivo:", mp4)
 import numpy as np
 pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout
 audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0   # PyAV quebrado no runner: decodifica com ffmpeg
