@@ -1,4 +1,7 @@
-"""Da Vinci · imagens. Usa o lote gerado com o dono (Gemini) e completa o que faltar com acervo de domínio público."""
+"""Da Vinci · imagens. Usa o lote gerado com o dono (Gemini) e completa o que faltar com acervo de domínio público.
+
+Mistura combinada (07/12/2026): ~5 cenas por vídeo vêm do Gemini e ~3 do acervo (cenas marcadas com "fonte": "acervo"
+no roteiro), para caber no limite diário de imagens do Gemini sem gastar nada."""
 import json, os, shutil, subprocess
 from pathlib import Path
 from PIL import Image
@@ -160,5 +163,7 @@ def prompts_do_lote(cid, vid):
     r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
     out = [("pote", f"potinho com o rótulo {r.get('rotulo_pote', '')}")]
     for i, x in enumerate([x for x in r["cenas"] if not x.get("cta")], 1):
+        if x.get("fonte") == "acervo":      # essa cena vem do acervo de domínio público: não gasta imagem do Gemini
+            continue
         out.append((f"c{i:02d}", x.get("imagem", "")))
     return out

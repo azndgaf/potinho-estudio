@@ -27,6 +27,8 @@ REGRAS
   sem pessoas famosas reais com rosto reconhecível se não forem históricas. Seja específico.
 - "acervo": busca curta EM INGLÊS para achar pintura/gravura/foto antiga dessa cena no Wikimedia Commons
   (ex: "Bombardment of Zanzibar 1896"). Vazio se não fizer sentido.
+- "fonte": "acervo" em ATÉ 3 cenas cuja imagem certamente existe como pintura, gravura ou foto antiga famosa no Wikimedia Commons
+  (essas não gastam imagem do Gemini); nas outras cenas, "gemini".
 - "som": efeito sonoro curto da cena, EM INGLÊS, 2 a 5 palavras. Prefira um desta biblioteca se servir: {sons}.
   Vazio na maioria das cenas: no máximo 4 cenas com som.
 - "fatos": liste cada afirmação factual do roteiro (datas, números, nomes, causas) em frases curtas, para checagem.
@@ -40,7 +42,7 @@ Responda pela ferramenta, neste formato:
   "episodio": "nome do episódio que o narrador fala depois da vinheta (Episódio de hoje: ...), 3 a 7 palavras, como título de série, sem emoji e sem ponto final",
   "trilha": "descrição em inglês da trilha instrumental de fundo (clima, instrumentos), sem citar artistas",
   "voz": "como a narração deve soar, 1 frase",
-  "cenas": [{{"fala": "...", "destaques": ["..."], "imagem": "...", "acervo": "...", "som": ""}}],
+  "cenas": [{{"fala": "...", "destaques": ["..."], "imagem": "...", "acervo": "...", "fonte": "gemini", "som": ""}}],
   "fatos": ["..."]}}"""
 
 REVISAO = """O checador de fatos encontrou problemas no seu roteiro. Corrija SÓ o que for preciso, mantendo o estilo,
