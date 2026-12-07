@@ -1,9 +1,9 @@
-# Configuração do canal "Um Potinho de História".
+# Configuração do canal "Um Potinho de Curiosidades" (antes "Um Potinho de História"; nome novo em 07/12/2026).
 # Para um canal novo: copie este arquivo para canais/<id>.yaml, troque o que for do canal
 # e coloque a marca em assets/<id>/. Os agentes rodam todos os canais com ativo: true.
 
 id: potinho
-nome: Um Potinho de História
+nome: Um Potinho de Curiosidades
 ativo: true
 idioma: pt-BR
 
@@ -78,9 +78,9 @@ cta_falado: "Comenta o que você achou, curte, se inscreve e ativa o sininho pra
 
 descricao_padrao: |
   ━━━━━━━━━━━━━━━━━━━━
-  🏺 Um Potinho de História: um pedacinho da história (e da ciência) por dia, em menos de 2 minutos.
+  🏺 Um Potinho de Curiosidades: uma curiosidade de história ou ciência por dia, em menos de 1 minuto.
   🔔 Se inscreva e ative o sininho pra não perder o próximo potinho!
-  👍 Curtiu? Deixa o like e compartilha com quem ama história.
+  👍 Curtiu? Deixa o like e compartilha com quem ama uma boa curiosidade.
   💡 Tem uma história que você quer ver aqui? Sugere nos comentários.
   ━━━━━━━━━━━━━━━━━━━━
   ✅ Roteiro checado com fontes. Imagens e narração criadas com IA.

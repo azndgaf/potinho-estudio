@@ -63,7 +63,7 @@ def comentario_profissional(c, r):
     return (f"🏺 {base} 🤔\n\n"
             "👇 Responde aqui embaixo, a gente lê todos os comentários!\n"
             "👍 Se curtiu esse potinho, deixa o like.\n"
-            "🔔 Se inscreve e ativa o sininho: tem história nova todo dia.")
+            "🔔 Se inscreve e ativa o sininho: tem curiosidade nova todo dia.")
 
 
 def publicar(c, vid, arquivo, publicar_em=None):
