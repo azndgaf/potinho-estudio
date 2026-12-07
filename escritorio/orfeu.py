@@ -184,6 +184,15 @@ def _tempos_whisper(arq, cenas, idioma="en"):
         if ci not in vistos:
             vistos.add(ci); limites.append(a)
     casadas = sum(1 for x in t_ped if x)
+    # fala que NÃO está no roteiro (ex.: o modelo de voz lendo a instrução em voz alta): recusa o áudio
+    usados = set()
+    for bl in sm.get_matching_blocks():
+        usados.update(range(bl.b, bl.b + bl.size))
+    if usados:
+        antes = min(usados); depois = len(ouv) - 1 - max(usados)
+        sobra = len(ouv) - len(usados)
+        if antes > 3 or depois > 3 or sobra > max(6, 0.12 * len(ped)):
+            raise RuntimeError(f"fala fora do roteiro no áudio ({antes} palavras antes, {depois} depois, {sobra} no total)")
     return palavras, limites, casadas / max(1, len(ped))
 
 

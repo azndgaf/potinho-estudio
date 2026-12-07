@@ -229,8 +229,10 @@ def gemini_fala(c, texto):
     cfg = c.get("voz_gemini") or {}
     modelo = cfg.get("modelo", "gemini-3.8-flash-tts")
     voz = cfg.get("voz", "Arlo")
-    estilo = (cfg.get("estilo") or "").strip()
-    pedido = f"{estilo}:\n{texto}" if estilo else texto
+    # 07/12/2026: o modelo LEU EM VOZ ALTA a instrução de estilo no começo de cada trecho ("Narre em português...").
+    # Por isso o pedido agora é só o texto do roteiro. O tom vem da voz escolhida; a sincronia confere o resto
+    # (orfeu._tempos_whisper recusa áudio com fala que não está no roteiro).
+    pedido = texto
     ultimo = None
     for nome in ("GEMINI_API_KEY2", "GEMINI_API_KEY"):
         chave = os.environ.get(nome, "").strip()

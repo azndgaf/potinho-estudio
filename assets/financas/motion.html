@@ -68,15 +68,20 @@ function legenda(t){
   const ps=S.palavras; if(!ps||!ps.length) return;
   // agrupa em frases curtas de até ~6 palavras / 34 letras, quebrando na pontuação
   if(!S._grupos){ const gs=[]; let a=[];
-    ps.forEach((p,i)=>{ a.push(p); const txt=a.map(x=>x.w).join(" ");
-      if(/[.,!?;:]$/.test(p.w)||a.length>=(V?4:6)||txt.length>=(V?22:34)||(ps[i+1]&&ps[i+1].bloco!==p.bloco)){gs.push(a);a=[];} });
+    const LMAX=V?20:34, NMAX=V?4:6;
+    ps.forEach((p,i)=>{ // fecha o grupo ANTES de passar do limite (assim nenhuma frase fica larga demais)
+      if(a.length && (a.map(x=>x.w).join(" ")+" "+p.w).length>LMAX){gs.push(a);a=[];}
+      a.push(p);
+      if(/[.,!?;:]$/.test(p.w)||a.length>=NMAX||(ps[i+1]&&ps[i+1].bloco!==p.bloco)){gs.push(a);a=[];} });
     if(a.length) gs.push(a); S._grupos=gs; }
   const gr=S._grupos.find(x=>t>=x[0].ini-0.05 && t<=x[x.length-1].fim+0.25);
   if(!gr) return;
-  const px=V?62:50; font(px,700);
-  const esp=g.measureText(" ").width;
-  const ws=gr.map(p=>({p,txt:p.w.toUpperCase(),w:g.measureText(p.w.toUpperCase()).width}));
-  const tot=ws.reduce((s,x)=>s+x.w,0)+esp*(ws.length-1);
+  let px=V?62:50; font(px,700);
+  const medir=()=>{ const esp=g.measureText(" ").width, ws=gr.map(p=>({p,txt:p.w.toUpperCase(),w:g.measureText(p.w.toUpperCase()).width}));
+    return {esp,ws,tot:ws.reduce((s,x)=>s+x.w,0)+esp*(ws.length-1)}; };
+  let M=medir();
+  while(M.tot+56*U>W*.9 && px>30){ px-=2; font(px,700); M=medir(); }  // palavra longa: diminui a letra em vez de cortar na borda
+  const esp=M.esp, ws=M.ws, tot=M.tot;
   const y=V?H*.80:H*.88, padX=28*U, padY=16*U, alt=px*U*1.25;
   const k=eo((t-gr[0].ini+0.05)/0.18);
   g.save(); g.globalAlpha=k; g.translate(0,(1-k)*14*U);
