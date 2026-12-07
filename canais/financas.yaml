@@ -1,6 +1,7 @@
 # Canal "Finanças Descomplicadas" (@financasdescomplicadasbr): 1 vídeo longo animado por dia + 1 Short que chama para ele.
 # Produção própria (escritorio/financas.py, workflow "Finanças: produzir"), fora do turno dos Shorts de história:
-# por isso ativo: false aqui (o turno não mexe neste canal).
+# por isso ativo: false
+medir: true      # o turno não produz, mas mede: indicadores e estudo de cada vídeo (painel/desempenho/financas.*) aqui (o turno não mexe neste canal).
 
 id: financas
 nome: Finanças Descomplicadas

@@ -6,6 +6,7 @@
   python -m escritorio.gerente lote [canal]     # lista o que gerar no Gemini (sessão de lote com o dono)
 """
 import os, sys, traceback
+from . import desempenho
 from . import comum, herodoto, sherazade, tome, davinci, orfeu, lumiere, argos, hermes, aprendizado, vitrine, minerva, iris, revisao, repetidos
 
 EM_PRODUCAO = ["pronto_para_imagens", "imagens_ok", "voz_ok", "renderizado"]
@@ -254,6 +255,14 @@ def _turno(acao="turno", so_canal=None):
             publicar(c)
         if acao in ("turno", "roteiros"):
             abastecer(c)
+    # indicadores de cada canal e estudo de cada vídeo (inclusive o Finanças, que tem produção própria)
+    for c in desempenho.canais_medidos():
+        if so_canal and c["id"] != so_canal:
+            continue
+        try:
+            desempenho.rotina(c, hermes.youtube(c))
+        except Exception as ex:
+            comum.painel("minerva", f"indicadores ficaram pra depois ({str(ex)[:100]})", c["id"], None, "alerta")
     for a in comum.AGENTES:
         comum.descansar(a)
 

@@ -46,23 +46,8 @@ jobs:
             echo "ok=sim" >> "$GITHUB_OUTPUT"
           elif [ "$(tr -d '[:space:]' < LIGADO 2>/dev/null)" != sim ]; then
             echo "Escritório desligado (arquivo LIGADO != sim)."; echo "ok=nao" >> "$GITHUB_OUTPUT"
-          elif python3 -c "
-          import json,glob,datetime as d,sys,re
-          # 07/12/2026: antes, UM vídeo agendado em QUALQUER canal pulava o turno inteiro (o canal em inglês ficou
-          # sem vídeo por isso). Agora só pula se TODOS os canais ativos já têm a meta de agendados (agendar_adiante).
-          agora=d.datetime.now(d.timezone.utc)
-          for f in glob.glob('canais/*.yaml'):
-              t=open(f).read()
-              if re.search(r'^ativo:\s*false', t, re.M): continue
-              cid=re.search(r'^id:\s*(\S+)', t, re.M).group(1)
-              m=re.search(r'^agendar_adiante:\s*(\d+)', t, re.M)
-              n=0
-              for g in glob.glob('fila/%s/*/estado.json' % cid):
-                  e=json.load(open(g))
-                  if e.get('estado')=='agendado' and d.datetime.fromisoformat(e['publicar_em'])>agora: n+=1
-              if n < (int(m.group(1)) if m else 1): sys.exit(1)
-          sys.exit(0)"; then
-            echo "Todos os canais já têm a meta de vídeos agendados; nada a fazer agora."; echo "ok=nao" >> "$GITHUB_OUTPUT"
+          # 07/12/2026: sem o "já tem agendado, pula": todo turno mede os vídeos e atualiza os indicadores,
+          # e cada canal decide sozinho se precisa produzir (meta agendar_adiante). Repositório público = minutos grátis.
           elif true; then
             echo "ok=sim" >> "$GITHUB_OUTPUT"
           else
