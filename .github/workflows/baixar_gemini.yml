@@ -10,6 +10,10 @@ on:
       pares:
         description: "número:caminho (ex.: 1:assets/potinho/intro_1.png,2:assets/potinho/intro_2.png)"
         required: true
+      video:
+        description: "baixar vídeos em vez de imagens"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,7 +39,8 @@ jobs:
         env:
           LINK: ${{ inputs.link }}
           PARES: ${{ inputs.pares }}
-        run: python ferramentas/baixar_gemini.py "$LINK" "$PARES"
+          VIDEO: ${{ inputs.video && '--video' || '' }}
+        run: python ferramentas/baixar_gemini.py $VIDEO "$LINK" "$PARES"
       - name: Gravar
         env:
           PARES: ${{ inputs.pares }}
