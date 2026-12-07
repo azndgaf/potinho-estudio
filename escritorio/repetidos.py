@@ -14,7 +14,8 @@ mesmo mesma todo toda todos todas pouco poucos apenas alem quase tao tanto tanta
 about this that was were his her their its into after before once than then there what when where which who whom how why
 did does has had have are not but all just even also very over under more most one two three four five six ten hundred
 thousand million billion you your our they them can could would should will just only still some any every into onto
-off out up down back here because while during until since within without these those such""".split())
+off out up down back here because while during until since within without these those such
+went made make got took take said came come gave give became become used use like""".split())
 # palavras que aparecem em muitos temas de história: contam pouco para dizer que dois vídeos são iguais
 AMPLAS = set("""guerr histori mund brasil brasileir imperi imperador rei rainh cidad ano anos dia vida primeir maior menor
 curiosidad antig secul grand pequen homem mulher pesso povo pai terr temp noit verdad mit misteri cas segred famos
