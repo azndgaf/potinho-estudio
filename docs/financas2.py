@@ -137,6 +137,17 @@ LONGO = dict(
     b={"titulo": "Tesouro Selic", "valor": "Governo", "linhas": ["título público federal"], "cor": "verde"}),
   b("Uma dica: na reserva, prefira bancos grandes e sólidos e fique dentro do limite do FGC. Taxa muito acima da média geralmente vem com risco maior.",
     tipo="aviso", texto="Taxa alta demais costuma vir com risco maior."),
+  # 6b · checklist na hora de escolher
+  b("Então, na hora de escolher onde deixar a sua reserva, faça quatro perguntas. Essa checagem leva poucos minutos e evita muita dor de cabeça.",
+    tipo="titulo", rotulo="Checklist", texto="4 perguntas antes de escolher", destaques=["4", "perguntas"]),
+  b("Primeira: consigo sacar em qualquer dia útil, sem perder rendimento? Procure a expressão liquidez diária. Desconfie de prazos de carência.",
+    tipo="frase", texto="1. Tem liquidez diária, sem carência?", destaques=["liquidez", "diária,"]),
+  b("Segunda: quanto rende? Compare sempre em porcentagem do CDI. Cem por cento do CDI é uma boa referência pra reserva.",
+    tipo="frase", texto="2. Rende pelo menos 100% do CDI?", destaques=["100%", "CDI?"]),
+  b("Terceira: tem garantia? Se for CDB ou conta remunerada, confira se o banco é coberto pelo FGC. Se for Tesouro Selic, a garantia é do governo.",
+    tipo="frase", texto="3. Tem FGC ou é título público?", destaques=["FGC"]),
+  b("E quarta: o banco ou a corretora é sólido? Pesquise o nome, veja se é autorizado pelo Banco Central e não se deixe levar só pela taxa mais alta da propaganda.",
+    tipo="lista", titulo="Checklist da reserva", itens=["Liquidez diária, sem carência", "100% do CDI ou perto disso", "FGC ou título público", "Instituição sólida e autorizada"]),
   # 7 · onde NÃO deixar
   b("E onde a reserva nunca deve ficar?",
     tipo="titulo", rotulo="Capítulo 6", texto="Onde NÃO deixar a reserva", destaques=["NÃO"]),
@@ -176,6 +187,15 @@ LONGO = dict(
     tipo="lista", titulo="Tem dívida cara?", itens=["1. Mini reserva de 1 mês", "2. Quite as dívidas caras", "3. Complete a reserva"]),
   b("E se usar a reserva, sem culpa: foi pra isso que ela existiu. Só lembre de repor assim que der.",
     tipo="frase", texto="Usou? Sem culpa. Depois, reponha.", destaques=["reponha."]),
+  # 8b · dúvidas comuns
+  b("Antes de fechar, três dúvidas que sempre aparecem nos comentários.",
+    tipo="titulo", rotulo="Dúvidas", texto="3 perguntas que todo mundo faz", destaques=["3", "perguntas"]),
+  b("Primeira: posso deixar um pouco na conta corrente? Pode, um valor pequeno pro dia a dia. O problema é deixar a reserva inteira parada lá, rendendo zero.",
+    tipo="frase", texto="Um pouco na conta, sim. A reserva inteira, não.", destaques=["reserva", "inteira,", "não."]),
+  b("Segunda: a reserva rende pouco, vale mesmo a pena? Vale. Ela não existe pra render muito. Ela existe pra você nunca precisar vender um investimento no pior momento, nem pegar empréstimo caro.",
+    tipo="frase", texto="A reserva não é pra render. É pra te proteger.", destaques=["proteger."]),
+  b("E terceira: já tenho investimentos, ainda preciso de reserva? Precisa. Investimento de longo prazo pode estar em baixa justo no dia da emergência. A reserva é o que deixa o resto do seu dinheiro trabalhar em paz.",
+    tipo="aviso", texto="Sem reserva, qualquer imprevisto mexe nos seus investimentos."),
   b("Lembrando: este canal não recomenda nenhum produto ou banco específico. A ideia é você entender as regras do jogo e decidir com consciência.",
     tipo="aviso", texto="Não é recomendação de investimento."),
   # 9 · fim
