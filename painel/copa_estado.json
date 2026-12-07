@@ -1,6 +1,5 @@
 {
  "usados": [
-  "chefe:duracao",
   "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
   "chefe:comunidade",
   "chefe:custo",
@@ -34,6 +33,12 @@
   "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
   "fila:9",
   "fila:13",
-  "fila:6"
+  "fila:6",
+  "chefe:janelas",
+  "chefe:voz",
+  "chefe:repetir",
+  "chefe:repetir",
+  "chefe:cta",
+  "views:m24:20261206-os-dias-de-rede-de-comunicacao-dos-m"
  ]
 }
