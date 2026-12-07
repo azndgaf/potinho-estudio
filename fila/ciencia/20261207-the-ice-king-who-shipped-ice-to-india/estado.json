@@ -45,5 +45,11 @@
  "publicar_em": "2026-12-07T16:45:15+00:00",
  "comentario_pendente": false,
  "publicado_em": "2026-12-07T16:45:15+00:00",
- "privacidade": "public"
+ "privacidade": "public",
+ "atual": {
+  "views": 4,
+  "likes": 1,
+  "comentarios": 1,
+  "quando": "2026-12-07T22:08:28+00:00"
+ }
 }

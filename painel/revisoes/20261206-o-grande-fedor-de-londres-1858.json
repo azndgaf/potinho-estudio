@@ -1,0 +1,35 @@
+{
+ "duracao": 73.57,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.3,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.51,
+ "duracao_das_cenas": [
+  10.0,
+  5.1,
+  5.8,
+  3.0,
+  5.0,
+  7.0,
+  7.5,
+  7.5,
+  6.5,
+  6.3,
+  5.3
+ ],
+ "gancho_segundos": 10.0,
+ "gancho_texto": "Em 1858, Londres fedeu tanto que até o Parlamento teve que agir.",
+ "titulo": "O verão em que Londres fedeu tanto que mudou a história #shorts",
+ "formato": "fato_absurdo",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "tGn3Jxh0QSA",
+ "revisado": "2026-12-07T22:02:34+00:00",
+ "alertas": [
+  "gancho longo (10.0s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 1"
+ ]
+}

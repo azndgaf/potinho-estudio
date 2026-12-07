@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:22:16+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:40:51+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:42:42+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:45:37+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:45:59+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Dom Pedro II and Bell's telephone, Philadelphia 1876",
  "formato": "forgotten_genius",
- "titulo": "\"My God, It Talks!\" The Emperor Who Made the Phone Famous #shorts"
+ "titulo": "\"My God, It Talks!\" The Emperor Who Made the Phone Famous #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "XU86WP-wkdM",
+ "publicar_em": "2026-12-10T16:06:09+00:00",
+ "comentario_pendente": true
 }

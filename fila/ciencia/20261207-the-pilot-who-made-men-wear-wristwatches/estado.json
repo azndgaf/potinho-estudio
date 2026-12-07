@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:22:21+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:46:29+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:46:53+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:49:38+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:49:59+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Santos-Dumont and the men's wristwatch, Paris 1904",
  "formato": "forgotten_genius",
- "titulo": "Why Men Wear Wristwatches: Thank This Pilot #shorts"
+ "titulo": "Why Men Wear Wristwatches: Thank This Pilot #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "ZanO8J9ZVdE",
+ "publicar_em": "2026-12-11T01:55:00+00:00",
+ "comentario_pendente": true
 }

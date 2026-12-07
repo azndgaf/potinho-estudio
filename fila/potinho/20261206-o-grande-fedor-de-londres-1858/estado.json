@@ -14,10 +14,31 @@
   [
    "2026-12-06T15:22:39+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:56:53+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:57:14+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T22:01:43+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T22:02:11+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "O Grande Fedor de Londres, 1858",
  "formato": "fato_absurdo",
- "titulo": "O verão em que Londres fedeu tanto que mudou a história #shorts"
+ "titulo": "O verão em que Londres fedeu tanto que mudou a história #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube_id": "tGn3Jxh0QSA",
+ "publicar_em": "2026-12-09T20:37:02+00:00",
+ "comentario_pendente": true
 }

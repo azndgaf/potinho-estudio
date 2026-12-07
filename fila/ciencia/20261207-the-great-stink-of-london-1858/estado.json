@@ -14,10 +14,30 @@
   [
    "2026-12-07T05:22:10+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:36:14+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:37:09+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:39:57+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:40:18+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Great Stink, London 1858",
  "formato": "weird_history",
- "titulo": "London Smelled So Bad It Changed History #shorts"
+ "titulo": "London Smelled So Bad It Changed History #shorts",
+ "estilo_legenda": 0,
+ "youtube_id": "aU3hIv6vy_U",
+ "publicar_em": "2026-12-10T01:50:00+00:00",
+ "comentario_pendente": true
 }

@@ -14,10 +14,31 @@
   [
    "2026-12-07T04:31:25+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T22:02:53+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T22:03:12+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T22:07:28+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T22:07:54+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Explosão de Halifax, 1917",
  "formato": "personagem_esquecido",
- "titulo": "A maior explosão antes da bomba atômica e o herói do telégrafo #shorts"
+ "titulo": "A maior explosão antes da bomba atômica e o herói do telégrafo #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube_id": "P7H-HFAVCHM",
+ "publicar_em": "2026-12-10T09:19:44+00:00",
+ "comentario_pendente": true
 }

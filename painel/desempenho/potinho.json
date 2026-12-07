@@ -1,0 +1,220 @@
+{
+ "canal": "potinho",
+ "nome": "Um Potinho de Curiosidades",
+ "atualizado": "2026-12-07T22:08:29+00:00",
+ "kpis": {
+  "inscritos": 25,
+  "views_total": 5596,
+  "videos_no_canal": 16,
+  "inscritos_7d": null,
+  "views_7d": null,
+  "views_1d": null,
+  "publicados_7d": 6,
+  "meta_por_dia": 3,
+  "mediana_views_24h": 109.0,
+  "curtidas_por_mil": 49.8,
+  "views_90d_escritorio": 602,
+  "progresso_inscritos": 2.5,
+  "progresso_views_shorts_90d": 0.01
+ },
+ "historico": [
+  {
+   "data": "2026-12-07",
+   "inscritos": 25,
+   "views": 5596,
+   "videos": 16
+  }
+ ],
+ "licoes": [
+  {
+   "dimensao": "duracao_faixa",
+   "melhor": "45-60s",
+   "pior": "60-90s",
+   "texto": "Em duração, “45-60s” rende 1.1x a mediana (2 vídeos) contra 0.7x de “60-90s” (2 vídeos)."
+  }
+ ],
+ "videos": [
+  {
+   "id": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+   "youtube": "t5OJp62RP8E",
+   "titulo": "O primeiro gelo do Brasil veio de navio dos EUA",
+   "publicado_em": "2026-12-07T20:31:34+00:00",
+   "formato": "fato_absurdo",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 2,
+   "faixa": "tarde",
+   "duracao": 68,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 10,
+   "gancho_palavras": 16,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 36,
+    "likes": 2,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 55.6
+  },
+  {
+   "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
+   "youtube": "OokqAYNQJG0",
+   "titulo": "180 mil múmias de gato viraram adubo na Inglaterra",
+   "publicado_em": "2026-12-07T09:22:03+00:00",
+   "formato": "tres_coisas",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 2,
+   "faixa": "manhã",
+   "duracao": 53,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 9,
+   "gancho_palavras": 16,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 155,
+    "likes": 6,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 38.7
+  },
+  {
+   "id": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+   "youtube": "t4-CDNN9ghM",
+   "titulo": "O resgate de 6 toneladas de ouro que não salvou o rei inca",
+   "publicado_em": "2026-12-06T20:28:52+00:00",
+   "formato": "misterio",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 62,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 13,
+   "gancho_palavras": 13,
+   "m24": {
+    "views": 61,
+    "likes": 3,
+    "comentarios": 1
+   },
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 61,
+    "likes": 3,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": 0.56,
+   "curtidas_por_mil": 49.2,
+   "leitura": "bem abaixo do normal do canal; duração: 60-90s (o que menos rende)"
+  },
+  {
+   "id": "20261206-chiquinha-gonzaga-a-compositora-que-",
+   "youtube": "Anwj1_LqJJk",
+   "titulo": "Chiquinha Gonzaga: a mulher que criou o hino do carnaval",
+   "publicado_em": "2026-12-06T15:28:20+00:00",
+   "formato": "personagem_esquecido",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 1,
+   "faixa": "tarde",
+   "duracao": 60,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 10,
+   "gancho_palavras": 9,
+   "m24": {
+    "views": 127,
+    "likes": 4,
+    "comentarios": 1
+   },
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 128,
+    "likes": 4,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": 1.17,
+   "curtidas_por_mil": 31.5,
+   "leitura": "duração: 45-60s (o que mais rende)"
+  },
+  {
+   "id": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
+   "youtube": "zfXHRv9pQZM",
+   "titulo": "Um dia na vida de um chasqui, o mensageiro do Império Inca",
+   "publicado_em": "2026-12-06T09:09:55+00:00",
+   "formato": "um_dia_na_vida",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 0,
+   "faixa": "manhã",
+   "duracao": 61,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 12,
+   "gancho_palavras": 9,
+   "m24": {
+    "views": 99,
+    "likes": 5,
+    "comentarios": 2
+   },
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 101,
+    "likes": 5,
+    "comentarios": 2,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": 0.91,
+   "curtidas_por_mil": 50.5,
+   "leitura": "duração: 60-90s (o que menos rende)"
+  },
+  {
+   "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "youtube": "RnohTKO6R6c",
+   "titulo": "Salto alto nasceu pra homem, e foi na guerra",
+   "publicado_em": "2026-12-06T02:56:28+00:00",
+   "formato": "mito_ou_verdade",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "noite",
+   "duracao": 57,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 9,
+   "gancho_palavras": 10,
+   "m24": {
+    "views": 119,
+    "likes": 6,
+    "comentarios": 1
+   },
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 121,
+    "likes": 6,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:29+00:00"
+   },
+   "nota": 1.09,
+   "curtidas_por_mil": 50.4,
+   "leitura": "duração: 45-60s (o que mais rende)"
+  }
+ ]
+}

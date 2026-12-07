@@ -14,10 +14,31 @@
   [
    "2026-12-06T15:22:38+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-07T21:50:42+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-07T21:51:02+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-07T21:55:52+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-07T21:56:18+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Santos-Dumont e o relógio de pulso, 1904",
  "formato": "personagem_esquecido",
- "titulo": "O brasileiro que ajudou a criar o relógio de pulso masculino #shorts"
+ "titulo": "O brasileiro que ajudou a criar o relógio de pulso masculino #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube_id": "LyDdbRZGXgA",
+ "publicar_em": "2026-12-09T15:04:15+00:00",
+ "comentario_pendente": true
 }

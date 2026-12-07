@@ -1,0 +1,33 @@
+{
+ "duracao": 70.2,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.38,
+ "duracao_das_cenas": [
+  8.8,
+  5.6,
+  6.2,
+  6.8,
+  8.5,
+  7.0,
+  6.9,
+  9.6,
+  6.2
+ ],
+ "gancho_segundos": 8.8,
+ "gancho_texto": "A maior explosão antes da bomba atômica foi num porto do Canadá.",
+ "titulo": "A maior explosão antes da bomba atômica e o herói do telégrafo #shorts",
+ "formato": "personagem_esquecido",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "P7H-HFAVCHM",
+ "revisado": "2026-12-07T22:08:16+00:00",
+ "alertas": [
+  "gancho longo (8.8s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 1, 5, 8"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "duracao": 52.87,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.0,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.2,
+ "duracao_das_cenas": [
+  3.5,
+  4.2,
+  5.1,
+  4.6,
+  5.0,
+  3.3,
+  5.8,
+  4.6,
+  5.8,
+  4.8,
+  4.4
+ ],
+ "gancho_segundos": 3.5,
+ "gancho_texto": "If you wear a wristwatch, you can thank a pilot from Brazil.",
+ "titulo": "Why Men Wear Wristwatches: Thank This Pilot #shorts",
+ "formato": "forgotten_genius",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "ZanO8J9ZVdE",
+ "revisado": "2026-12-07T21:50:26+00:00",
+ "alertas": []
+}

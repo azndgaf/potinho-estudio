@@ -1,0 +1,32 @@
+{
+ "duracao": 57.1,
+ "resolucao": "1080x1920",
+ "volume_lufs": -13.9,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.68,
+ "duracao_das_cenas": [
+  3.8,
+  6.5,
+  7.0,
+  6.2,
+  5.1,
+  6.0,
+  4.5,
+  4.5,
+  3.8,
+  3.2,
+  4.5
+ ],
+ "gancho_segundos": 3.8,
+ "gancho_texto": "An emperor from Brazil helped make the telephone famous.",
+ "titulo": "\"My God, It Talks!\" The Emperor Who Made the Phone Famous #shorts",
+ "formato": "forgotten_genius",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "XU86WP-wkdM",
+ "revisado": "2026-12-07T21:46:17+00:00",
+ "alertas": []
+}

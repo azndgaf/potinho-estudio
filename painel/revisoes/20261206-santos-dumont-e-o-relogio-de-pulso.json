@@ -1,0 +1,35 @@
+{
+ "duracao": 79.67,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.0,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.36,
+ "duracao_das_cenas": [
+  8.8,
+  7.1,
+  6.7,
+  6.4,
+  7.7,
+  4.3,
+  8.1,
+  6.6,
+  7.2,
+  6.0,
+  6.1
+ ],
+ "gancho_segundos": 8.8,
+ "gancho_texto": "Se você usa relógio de pulso, agradeça a um brasileiro.",
+ "titulo": "O brasileiro que ajudou a criar o relógio de pulso masculino #shorts",
+ "formato": "personagem_esquecido",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 0,
+ "youtube": "LyDdbRZGXgA",
+ "revisado": "2026-12-07T21:56:42+00:00",
+ "alertas": [
+  "gancho longo (8.8s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 1, 7"
+ ]
+}

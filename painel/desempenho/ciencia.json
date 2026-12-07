@@ -1,0 +1,58 @@
+{
+ "canal": "ciencia",
+ "nome": "Wait, That's Real?",
+ "atualizado": "2026-12-07T22:08:28+00:00",
+ "kpis": {
+  "inscritos": 0,
+  "views_total": 0,
+  "videos_no_canal": 1,
+  "inscritos_7d": null,
+  "views_7d": null,
+  "views_1d": null,
+  "publicados_7d": 1,
+  "meta_por_dia": 2,
+  "mediana_views_24h": 0,
+  "curtidas_por_mil": 250.0,
+  "views_90d_escritorio": 4,
+  "progresso_inscritos": 0.0,
+  "progresso_views_shorts_90d": 0.0
+ },
+ "historico": [
+  {
+   "data": "2026-12-07",
+   "inscritos": 0,
+   "views": 0,
+   "videos": 1
+  }
+ ],
+ "licoes": [],
+ "videos": [
+  {
+   "id": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "youtube": "TT-8lk2nr9k",
+   "titulo": "In 1833, America Shipped Ice to India. It Worked.",
+   "publicado_em": "2026-12-07T16:45:15+00:00",
+   "formato": "forgotten_genius",
+   "voz": null,
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 52,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 9,
+   "gancho_palavras": 12,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 4,
+    "likes": 1,
+    "comentarios": 1,
+    "quando": "2026-12-07T22:08:28+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 250.0
+  }
+ ]
+}
