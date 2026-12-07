@@ -1,0 +1,117 @@
+{
+ "titulo_youtube": "He Survived an Iron Rod Through His Skull (1848) #shorts",
+ "descricao": "On September 13, 1848, near Cavendish, Vermont, railroad foreman Phineas Gage survived a 13-pound tamping iron blasting through his head. His changed personality helped scientists link the frontal lobes to behavior.",
+ "hashtags": [
+  "#science",
+  "#history",
+  "#brain",
+  "#neuroscience",
+  "#didyouknow",
+  "#phineasgage"
+ ],
+ "comentario": "How did he survive this?",
+ "trilha": "Tense, curious orchestral underscore with a heartbeat-like pulse",
+ "formato": "science_shock",
+ "tema": "Phineas Gage (1848)",
+ "cenas": [
+  {
+   "fala": "He survived an iron rod through his skull.",
+   "destaques": [
+    "iron rod"
+   ],
+   "imagem": "Operários de ferrovia de 1848 explodindo rochas nas colinas de Vermont, poeira e fumaça Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Vermont, September 13, 1848. Railroad foreman Phineas Gage is packing gunpowder into a rock with an iron rod.",
+   "destaques": [
+    "Phineas Gage"
+   ],
+   "imagem": "Capataz de ferrovia dos anos 1840 socando pólvora num buraco de rocha com uma longa barra de ferro Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "A spark sets off the charge. The rod, over three feet long and 13 pounds, shoots through his cheek and out the top of his head.",
+   "destaques": [
+    "13 pounds"
+   ],
+   "imagem": "Explosão de pólvora num canteiro de pedra em 1848, clarão e poeira, operários se protegendo, sem sangue Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "It lands about 80 feet away. And Gage is still conscious. Within minutes, he's talking.",
+   "destaques": [
+    "still conscious"
+   ],
+   "imagem": "Uma longa barra de ferro caída na grama ao longe, operários de 1848 olhando atônitos Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "He rides into town sitting up in a cart, where Dr. John Harlow treats him.",
+   "destaques": [
+    "sitting up"
+   ],
+   "imagem": "Carroça de 1840 numa estrada de terra chegando a uma vila de Vermont, homem sentado ereto com a cabeça enfaixada Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "He recovers, but friends say he's no longer the same man. His personality has changed.",
+   "destaques": [
+    "no longer"
+   ],
+   "imagem": "cabinet card portrait of Phineas Gage holding the tamping iron",
+   "acervo": "Phineas Gage portrait",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "His case helped scientists link the frontal lobes to personality. His skull and the rod are still kept at Harvard.",
+   "destaques": [
+    "Harvard"
+   ],
+   "imagem": "skull of Phineas Gage",
+   "acervo": "Phineas Gage skull Warren Anatomical Museum",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one.",
+   "destaques": [
+    "bell"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "On September 13, 1848, near Cavendish, Vermont, railroad foreman Phineas Gage was tamping blasting powder with an iron rod.",
+  "A spark ignited the charge; the rod (3 ft 7 in, about 13 1/4 lb, 1 1/4 in diameter) entered his left cheek and exited the top of his skull.",
+  "It landed about 80 feet away; Gage spoke within minutes and rode upright in a cart to town, treated by Dr. John Harlow.",
+  "His personality reportedly changed ('no longer Gage'); the case informed understanding of the frontal lobes.",
+  "His skull and tamping iron are at Harvard's Warren Anatomical Museum."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Phineas_Gage",
+  "https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage",
+  "https://uakron.edu/gage/story.dot",
+  "https://news.harvard.edu/gazette/story/2015/10/lessons-of-the-brain-the-phineas-gage-story"
+ ]
+}
