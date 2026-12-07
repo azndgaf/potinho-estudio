@@ -1,0 +1,84 @@
+# Configuração do canal "Segredos de Vice" (Shorts de GTA VI, @SegredosViceBR).
+# Para um canal novo: copie este arquivo para canais/<id>.yaml, troque o que for do canal
+# e coloque a marca em assets/<id>/. Os agentes rodam todos os canais com ativo: true.
+
+id: vice
+nome: Segredos de Vice
+ativo: false   # liga quando tiver autorização do YouTube, identidade visual e o primeiro lote de roteiros
+idioma: pt-BR
+
+# Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").
+youtube_token_arquivo: segredos/youtube_vice.enc
+
+# Postagem: um vídeo por turno. Horários do workflow ficam em .github/workflows/turno.yml.
+privacidade: public          # enquanto a API não for auditada, o YouTube força "private"
+horario_aleatorio: true      # sobe antes e agenda no YouTube num minuto aleatório dentro de cada janela
+janelas: ["12:00-13:00", "19:00-20:00"]   # horário de Brasília; 2 Shorts por dia, quando quem joga está online
+intervalo_horas: 0            # ritmo extra (ex.: 44 = um vídeo a cada 2 dias); 0 = um por janela
+categoria_youtube: "20"      # Jogos
+roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
+roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar API)
+
+# Sem lote de imagens pronto, o que fazer:
+#   dominio_publico -> monta com acervo de museus/Wikimedia (grátis); se não achar o suficiente, pula
+#   esperar        -> não posta neste turno
+sem_lote: esperar        # sem acervo público para GTA: sem lote conferido, não posta
+
+# Limites de gasto (os agentes param sozinhos ao chegar neles)
+limite_claude_usd_mes: 5
+reserva_creditos_eleven: 3000      # nunca gastar os últimos créditos do mês
+sons_novos_por_video: 0            # economia: só efeitos da biblioteca (nada novo)
+trilhas_na_biblioteca: 3          # economia: só trilhas que já temos
+
+modelos:
+  roteiro: claude-sonnet-5-5
+  checagem: claude-sonnet-5-5
+  leve: claude-haiku-5-5
+  voz: [gemini]                 # voz do Google (Gemini TTS); ElevenLabs fica só para o Potinho
+  som: eleven_text_to_sound_v3
+  musica: music_v2_5
+
+# Preço aproximado por milhão de tokens (US$), só para o controle de gasto.
+precos:
+  claude-sonnet-5-5: {entrada: 2.0, saida: 10.0}
+  claude-haiku-5-5: {entrada: 1.0, saida: 5.0}
+  busca_web: 0.01
+
+# Vozes: deixe vazio para os agentes usarem as vozes da sua conta do ElevenLabs (rodízio).
+# Para fixar, use os nomes exatos que aparecem em "My Voices".
+vozes: []
+
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, estilo: "Narre animado e intrigante, como quem conta um segredo de jogo para um amigo, ritmo rápido"}
+
+formatos:
+  - id: segredo
+    descricao: "Um segredo, easter egg ou detalhe escondido de GTA VI que quase ninguém percebeu, com onde achar."
+  - id: tres_coisas
+    descricao: "3 coisas que você provavelmente não sabia sobre um lugar, missão, carro ou mecânica de GTA VI."
+  - id: mito_ou_verdade
+    descricao: "Um boato da comunidade sobre GTA VI testado: é verdade ou mentira?"
+  - id: vida_real
+    descricao: "O lugar ou fato da Flórida real que inspirou algo de GTA VI (Leonida, Vice City)."
+  - id: dica
+    descricao: "Uma dica prática que poupa tempo ou dinheiro no jogo."
+
+# Regras do canal (direitos autorais e política do YouTube):
+# - nada de trechos de trailer/gameplay, logo da Rockstar ou recriação dos personagens oficiais (Jason, Lucia);
+# - imagens: arte original no clima neon de Vice City (pôr do sol, palmeiras, carros esportivos genéricos, praias);
+# - só fatos confirmados (fontes de imprensa de games); vazamento e boato só como "boato", nunca como fato.
+
+estilos_legenda:
+  - {destaque: "&HFF66FF&", contorno: 7}     # rosa neon
+  - {destaque: "&HFFE04D&", contorno: 7}     # azul ciano
+  - {destaque: "&H33CCFF&", contorno: 7}     # laranja pôr do sol
+
+cta_falado: "Comenta se você já sabia, curte e se inscreve pra descobrir o próximo segredo de Vice."
+
+descricao_padrao: |
+  ━━━━━━━━━━━━━━━━━━━━
+  🌴 Segredos de Vice: os detalhes escondidos de GTA VI que ninguém te conta.
+  🔔 Se inscreva e ative o sininho pra não perder o próximo segredo!
+  👍 Curtiu? Deixa o like e manda pro amigo que joga com você.
+  💬 Achou um segredo? Conta nos comentários.
+  ━━━━━━━━━━━━━━━━━━━━
+  ⚠️ Canal de fãs, sem ligação com a Rockstar Games. Imagens ilustrativas e narração criadas com IA.
