@@ -87,9 +87,11 @@ def narracao(c, vid):
         prob.append("os tempos das cenas estão fora de ordem")
     if not t.get("palavras"):
         prob.append("faltam os tempos das palavras (sem isso não há legenda)")
+    if t.get("alinhamento") == "proporcional":   # regra do Victor: legenda tem que bater palavra por palavra
+        prob.append("a legenda não foi alinhada com a voz (tempos estimados); não vai ao ar assim")
     if prob:
         _barra("orfeu", prob, cid, vid)
-    _ok("lumiere", f"Conferi a narração: {t['duracao']:.1f}s, áudio e legenda batendo. Lumière, segue.", cid, vid)
+    _ok("lumiere", f"Conferi a narração: {t['duracao']:.1f}s, legenda alinhada com a voz ({t.get('alinhamento', '?')}). Lumière, segue.", cid, vid)
 
 
 def video(c, vid, arq, dur):

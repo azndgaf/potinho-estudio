@@ -157,17 +157,20 @@ def narrar_gemini(c, vid, cenas, trab, n_pref, ep):
     try:
         palavras, limites, taxa = _tempos_whisper(arq, cenas, c.get("idioma", "en"))
         comum.painel("orfeu", f"legenda sincronizada pelo Whisper ({taxa:.0%} das palavras casadas)", cid, vid)
-        if taxa < 0.6:
+        if taxa < 0.85:
             raise RuntimeError(f"poucas palavras casadas ({taxa:.0%})")
+        origem = f"whisper {taxa:.0%}"
     except Exception as e:
-        comum.painel("orfeu", f"alinhamento falhou ({e}); uso tempos proporcionais", cid, vid, "alerta")
+        comum.painel("orfeu", f"alinhamento falhou ({e}); sem legenda sincronizada o vídeo não vai ao ar", cid, vid, "alerta")
         palavras, limites = _tempos_proporcionais(str(arq), cenas)
+        origem = "proporcional"
     dur = _duracao(str(arq))
     voz = (c.get("voz_gemini") or {}).get("voz", "gemini")
     t = {"voz": voz, "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites,
-         "prefixo": n_pref, "episodio": ep}
+         "prefixo": n_pref, "episodio": ep, "alinhamento": origem}
     comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
-    davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")
+    if origem != "proporcional":
+        davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")
     comum.painel("orfeu", f"narração pronta ({dur:.1f}s)", cid, vid)
     return t
 
@@ -227,12 +230,12 @@ def narrar(c, vid):
                                              {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "use_speaker_boost": True})
     arq.write_bytes(audio)
     if al and al.get("characters"):
-        palavras, limites = _tempos_de_alinhamento(al, cenas)
+        palavras, limites = _tempos_de_alinhamento(al, cenas); origem = "elevenlabs"
     else:
-        palavras, limites = _tempos_proporcionais(str(arq), cenas)
+        palavras, limites = _tempos_proporcionais(str(arq), cenas); origem = "proporcional"
     dur = _duracao(str(arq))
     t = {"voz": voz["name"], "modelo": modelo, "duracao": dur, "palavras": palavras, "cenas": limites,
-         "prefixo": n_pref, "episodio": ep}
+         "prefixo": n_pref, "episodio": ep, "alinhamento": origem}
     comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", t)
     # guarda áudio + tempos juntos fora do repositório, pra um turno seguinte não pagar de novo
     davinci.guardar_no_lote(vid, arq, comum.pasta(cid, vid) / "tempos.json")

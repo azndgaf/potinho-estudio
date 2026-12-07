@@ -44,7 +44,7 @@ def narrar(c, vid, blocos, trab):
         arq = trab / f"trecho{k:02d}.mp3"; arq.write_bytes(audio)
         try:
             ps, lim, taxa = _tempos_whisper(arq, cenas, "pt")
-            if taxa < 0.6:
+            if taxa < 0.85:
                 raise RuntimeError(f"só {taxa:.0%} das palavras casaram")
         except Exception as e:
             comum.painel("orfeu", f"trecho {k + 1}: alinhamento aproximado ({e})", CID, vid, "alerta")
