@@ -1,0 +1,192 @@
+"""Finanças Descomplicadas · produção do vídeo longo (16:9) e do Short (9:16) que chama para ele.
+
+Roteiro (fila/financas/<vid>/roteiro.json) = lista de blocos {fala, visual}. Para cada vídeo:
+voz do Google em português (grátis) -> tempo de cada palavra pelo Whisper -> motor de animação
+(assets/financas/motion.html) -> trilha sintetizada por baixo -> YouTube (capítulos na descrição, comentário fixo).
+
+uso: python -m escritorio.financas <vid_longo> [<vid_short>] [--sem-publicar]"""
+import subprocess, sys, tempfile
+from pathlib import Path
+from googleapiclient.http import MediaFileUpload
+from . import comum, apis, hermes, motion
+from .orfeu import _tempos_whisper, _tempos_proporcionais, _duracao
+
+CID = "financas"
+PAUSA = 0.45          # respiro entre trechos de narração
+
+
+def _canal():
+    return next(c for c in comum.canais(so_ativos=False) if c["id"] == CID)
+
+
+def _trechos(blocos, max_palavras=95):
+    """Junta blocos em trechos de narração (uma chamada de voz por trecho, para soar contínuo)."""
+    out, atual, n = [], [], 0
+    for i, b in enumerate(blocos):
+        k = len(b["fala"].split())
+        if atual and n + k > max_palavras:
+            out.append(atual); atual, n = [], 0
+        atual.append(i); n += k
+    if atual:
+        out.append(atual)
+    return out
+
+
+def narrar(c, vid, blocos, trab):
+    """Grava a narração inteira em trechos e devolve (arquivo, palavras, inícios dos blocos, duração)."""
+    palavras, inicios, partes, t0 = [], [0.0] * len(blocos), [], 0.0
+    for k, grupo in enumerate(_trechos(blocos)):
+        cenas = [{"fala": blocos[i]["fala"]} for i in grupo]
+        texto = " ".join(x["fala"] for x in cenas)
+        comum.painel("orfeu", f"gravando o trecho {k + 1} da narração", CID, vid)
+        audio, _ = apis.gemini_fala(c, texto)
+        arq = trab / f"trecho{k:02d}.mp3"; arq.write_bytes(audio)
+        try:
+            ps, lim, taxa = _tempos_whisper(arq, cenas, "pt")
+            if taxa < 0.6:
+                raise RuntimeError(f"só {taxa:.0%} das palavras casaram")
+        except Exception as e:
+            comum.painel("orfeu", f"trecho {k + 1}: alinhamento aproximado ({e})", CID, vid, "alerta")
+            ps, lim = _tempos_proporcionais(str(arq), cenas)
+        for p in ps:
+            palavras.append({"w": p["w"], "ini": p["ini"] + t0, "fim": p["fim"] + t0, "bloco": grupo[p["cena"]]})
+        for j, i in enumerate(grupo):
+            inicios[i] = lim[j] + t0
+        d = _duracao(str(arq)); partes.append((arq, d)); t0 += d + PAUSA
+    # junta os trechos com o respiro entre eles
+    lista = trab / "lista.txt"
+    sil = trab / "pausa.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"anullsrc=r=44100:cl=mono", "-t", str(PAUSA), str(sil)], check=True)
+    linhas = []
+    for i, (a, _) in enumerate(partes):
+        wav = trab / f"t{i:02d}.wav"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(a), "-ar", "44100", "-ac", "1", str(wav)], check=True)
+        linhas.append(f"file '{wav}'")
+        if i < len(partes) - 1:
+            linhas.append(f"file '{sil}'")
+    lista.write_text("\n".join(linhas))
+    narr = trab / "narracao.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(narr)], check=True)
+    return narr, palavras, inicios, _duracao(str(narr))
+
+
+def montar(c, vid, r, trab, largura, altura):
+    blocos = r["blocos"]
+    narr, palavras, inicios, dur = narrar(c, vid, blocos, trab)
+    D = 0.6                                   # meio segundo de respiro antes da primeira fala
+    fim_total = dur + D + 2.2
+    spec_blocos = []
+    for i, b in enumerate(blocos):
+        ini = max(0.0, inicios[i] + D - (0.25 if i else D))
+        fim = (inicios[i + 1] + D - 0.25) if i + 1 < len(blocos) else fim_total
+        spec_blocos.append({"ini": round(ini, 3), "fim": round(fim, 3), "fala": b["fala"], "visual": b.get("visual") or {"tipo": "frase", "texto": b["fala"]}})
+    spec = {"largura": largura, "altura": altura, "duracao": fim_total, "blocos": spec_blocos, "logo": "marca_dagua.png",
+            "palavras": [dict(p, ini=p["ini"] + D, fim=p["fim"] + D) for p in palavras]}
+    comum.painel("lumiere", f"animando {len(blocos)} blocos ({fim_total / 60:.1f} min)", CID, vid)
+    video = trab / "visual.mp4"
+    motion.renderizar(spec, video)
+    # trilha sintetizada (custa zero), bem baixinha e abaixando sob a voz
+    from .lumiere import pad_gratis
+    pad = trab / "pad.wav"; pad_gratis(fim_total, str(pad), 7)
+    final = trab / "final.mp4"
+    fc = (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(D * 1000)}|{int(D * 1000)},apad,asplit=2[nar][sc];"
+          f"[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.22,afade=t=in:st=0:d=1.5,afade=t=out:st={fim_total - 2:.2f}:d=2[m0];"
+          f"[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=40:release=700[mus];"
+          f"[nar][mus]amix=inputs=2:duration=first:normalize=0,atrim=0:{fim_total:.3f},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-i", str(narr), "-i", str(pad), "-filter_complex", fc,
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-movflags", "+faststart", "-t", f"{fim_total:.3f}", str(final)], check=True)
+    capitulos = [(spec_blocos[i]["ini"], b["visual"].get("texto")) for i, b in enumerate(blocos)
+                 if (b.get("visual") or {}).get("tipo") == "titulo"]
+    return final, fim_total, capitulos
+
+
+def _ts(s):
+    s = int(s); return f"{s // 60}:{s % 60:02d}" if s < 3600 else f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}"
+
+
+def descricao(c, r, capitulos=None, link_longo=None):
+    partes = [r.get("descricao", "").strip()]
+    if link_longo:
+        partes += ["", f"▶️ Vídeo completo: {link_longo}"]
+    if capitulos and len(capitulos) >= 3:
+        cap = [(0.0, "Introdução")] + [(t, txt) for t, txt in capitulos if t > 10]
+        partes += ["", "📌 Capítulos"] + [f"{_ts(t)} {txt}" for t, txt in cap]
+    partes += ["", c.get("descricao_padrao", "").strip()]
+    if r.get("fontes"):
+        partes += ["", "📚 Fontes:"] + [f"▸ {u}" for u in r["fontes"][:6]]
+    if r.get("hashtags"):
+        partes += ["", " ".join(r["hashtags"][:5])]
+    return "\n".join(partes).strip()[:4900]
+
+
+def publicar(c, vid, arq, titulo, desc, tags, comentario=None, capa=None):
+    yt = hermes.youtube(c)
+    comum.painel("hermes", "enviando o vídeo pro YouTube", CID, vid)
+    corpo = {"snippet": {"title": titulo[:100], "description": desc, "tags": tags[:20],
+                         "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
+             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
+    req = yt.videos().insert(part="snippet,status", body=corpo,
+                             media_body=MediaFileUpload(str(arq), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    yid = resp["id"]
+    comum.painel("hermes", f"no ar: youtu.be/{yid}", CID, vid)
+    if capa:
+        try:
+            yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(capa), mimetype="image/jpeg")).execute()
+            comum.painel("hermes", "capa personalizada aplicada", CID, vid)
+        except Exception as e:
+            comum.painel("hermes", f"capa personalizada ainda não liberada pelo YouTube ({str(e)[:80]})", CID, vid, "alerta")
+    if comentario:
+        try:
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": yid, "topLevelComment": {
+                "snippet": {"textOriginal": comentario}}}}).execute()
+        except Exception as e:
+            comum.painel("hermes", f"comentário ficou pra depois ({str(e)[:80]})", CID, vid, "alerta")
+    return yid
+
+
+def capa(r, arq):
+    """Capa 1280x720 desenhada pelo motor (título grande + número de impacto)."""
+    v = r.get("capa") or {"tipo": "titulo", "rotulo": "Finanças Descomplicadas", "texto": r["titulo_youtube"], "destaques": []}
+    spec = {"largura": 1280, "altura": 720, "duracao": 5, "logo": "marca_dagua.png", "palavras": [],
+            "blocos": [{"ini": 0, "fim": 5, "fala": "", "visual": v}]}
+    return motion.quadro(spec, 2.5, arq)
+
+
+def produzir(vid_longo, vid_short=None, publicar_agora=True):
+    c = _canal()
+    feitos = {}
+    for vid, (w, h) in [(vid_longo, (1920, 1080)), (vid_short, (1080, 1920))]:
+        if not vid:
+            continue
+        r = comum.ler_json(comum.pasta(CID, vid) / "roteiro.json")
+        trab = comum.TRAB / CID / vid; trab.mkdir(parents=True, exist_ok=True)
+        arq, dur, caps = montar(c, vid, r, trab, w, h)
+        comum.mudar_estado(CID, vid, "renderizado", duracao=round(dur, 1))
+        feitos[vid] = (r, arq, dur, caps)
+        print(f"::notice::{vid}: {dur:.1f}s em {arq}")
+    if not publicar_agora:
+        return feitos
+    link = None
+    if vid_longo in feitos:
+        r, arq, dur, caps = feitos[vid_longo]
+        cp = capa(r, comum.TRAB / CID / vid_longo / "capa.jpg")
+        yid = publicar(c, vid_longo, arq, r["titulo_youtube"], descricao(c, r, caps), r.get("tags", []), r.get("comentario"), cp)
+        comum.mudar_estado(CID, vid_longo, "publicado", youtube_id=yid, publicado_em=comum.agora(), privacidade="public")
+        link = f"https://youtu.be/{yid}"
+        print(f"::notice::Publicado longo: {link}")
+    if vid_short in feitos:
+        r, arq, dur, caps = feitos[vid_short]
+        com = (r.get("comentario") or "") + (f"\n\n▶️ Vídeo completo: {link}" if link else "")
+        yid = publicar(c, vid_short, arq, r["titulo_youtube"], descricao(c, r, link_longo=link), r.get("tags", []), com)
+        comum.mudar_estado(CID, vid_short, "publicado", youtube_id=yid, publicado_em=comum.agora(), privacidade="public")
+        print(f"::notice::Publicado short: https://youtu.be/{yid}")
+    return feitos
+
+
+if __name__ == "__main__":
+    a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    produzir(a[0], a[1] if len(a) > 1 else None, publicar_agora="--sem-publicar" not in sys.argv)

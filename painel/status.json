@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
-   "nivel": "folga"
+   "acao": "trecho 1: alinhamento aproximado (403 Forbidden (agent proxy: no rule or network setting allows this host))",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:17:44+00:00",
+   "nivel": "alerta"
   },
   "lumiere": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-07T05:14:49+00:00",
-   "nivel": "folga"
+   "acao": "animando 5 blocos (0.6 min)",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:17:45+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -72,6 +72,30 @@
   }
  },
  "eventos": [
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.6 min)",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:17:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: alinhamento aproximado (403 Forbidden (agent proxy: no rule or network setting allows this host))",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:17:44+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261207-short-juros-compostos-300-reais",
+   "quando": "2026-12-07T05:17:44+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: gancho longo (5.9s); o ideal é até ~3s; ritmo da fala 2.08 palavras/s; cena(s) longa(s) demais: 6, 11.",
@@ -687,33 +711,9 @@
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
    "quando": "2026-12-06T15:21:56+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-06T15:21:55+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-07T05:14:46+00:00",
+ "atualizado": "2026-12-07T05:17:45+00:00",
  "turno": null,
  "conversa": [
   {

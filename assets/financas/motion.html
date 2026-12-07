@@ -105,7 +105,7 @@ function texto_destacado(linhas,x,y,px,alt,destaques,t0,t,centro){
   linhas.forEach((ln,i)=>{ const k=eo((t-t0-i*0.12)/0.5); g.save(); g.globalAlpha=k; g.translate(0,(1-k)*30*U);
     let cx=centro?W/2-g.measureText(ln).width/2:x; const esp=g.measureText(" ").width;
     ln.split(" ").forEach(w=>{ const limpo=w.replace(/[.,!?:;]/g,"").toLowerCase();
-      const dest=(destaques||[]).some(d=>d.toLowerCase().split(" ").includes(limpo));
+      const dest=(destaques||[]).some(d=>d.toLowerCase().replace(/[.,!?:;]/g,"").split(" ").includes(limpo));
       g.fillStyle=dest?VERDE:BRANCO; g.fillText(w,cx,y+i*alt);
       if(dest){ const q=eo((t-t0-0.5-i*0.12)/0.4); g.fillStyle=VERDE+"55"; g.fillRect(cx,y+i*alt+px*U*.32,g.measureText(w).width*q,8*U); }
       cx+=g.measureText(w).width+esp; });
@@ -232,6 +232,21 @@ const DESENHOS={
     g.restore(); g.save(); g.globalAlpha=k; g.strokeStyle="rgba(255,255,255,.18)"; g.lineWidth=3*U; rr(A.x,A.y,A.w,A.h,36*U); g.stroke();
     if(v.texto){ font(V?52:54,700); g.fillStyle=BRANCO; g.textBaseline="alphabetic"; quebra(v.texto,A.w-80*U).slice(0,2).forEach((l,i,arr)=>g.fillText(l,A.x+40*U,A.y+A.h-40*U-(arr.length-1-i)*64*U)); }
     g.restore();
+  },
+  capa(t,b,v,A){ // capa do vídeo longo: antes -> depois, enorme
+    // curva subindo no fundo
+    g.save(); g.globalAlpha=.55; const n=40; g.beginPath();
+    for(let i=0;i<=n;i++){ const x=W*.05+W*.9*i/n, y=H*.92-H*.62*Math.pow(i/n,3.2); i?g.lineTo(x,y):g.moveTo(x,y); }
+    g.strokeStyle=VERDE; g.lineWidth=14*U; g.shadowColor=VERDE; g.shadowBlur=50*U; g.stroke(); g.restore();
+    if(v.rotulo) pilula(v.rotulo.toUpperCase(),W*.06,H*.19,OURO,34);
+    font(110,700); g.fillStyle=BRANCO; g.textBaseline="alphabetic"; g.fillText(v.de,W*.06,H*.42);
+    // seta
+    const ax=W*.06+g.measureText(v.de).width+40*U, ay=H*.42-38*U;
+    g.strokeStyle=OURO; g.lineWidth=16*U; g.lineCap="round"; g.beginPath(); g.moveTo(ax,ay); g.lineTo(ax+120*U,ay); g.stroke();
+    g.beginPath(); g.moveTo(ax+90*U,ay-34*U); g.lineTo(ax+128*U,ay); g.lineTo(ax+90*U,ay+34*U); g.stroke();
+    let px=250; font(px,700); while(g.measureText(v.para).width>W*.88&&px>80){px-=10;font(px,700);}
+    g.fillStyle=VERDE; g.shadowColor=VERDE; g.shadowBlur=40*U; g.fillText(v.para,W*.06,H*.42+px*U*.98); g.shadowBlur=0;
+    if(v.rodape){ font(64,700); g.fillStyle=BRANCO; g.fillText(v.rodape,W*.06,H*.92); }
   },
   fim(t,b,v,A){ // chamada final: inscreva-se
     const k=back((t-b.ini)/0.7); g.save(); g.globalAlpha=clamp(k);

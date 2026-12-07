@@ -1,0 +1,26 @@
+# Canal "Finanças Descomplicadas" (@financasdescomplicadasbr): 1 vídeo longo animado por dia + 1 Short que chama para ele.
+# Produção própria (escritorio/financas.py, workflow "Finanças: produzir"), fora do turno dos Shorts de história:
+# por isso ativo: false aqui (o turno não mexe neste canal).
+
+id: financas
+nome: Finanças Descomplicadas
+ativo: false
+idioma: pt-BR
+youtube_token_arquivo: segredos/youtube_financas.enc
+privacidade: public
+categoria_youtube: "27"      # Educação
+limite_claude_usd_mes: 0     # regra do Victor: não gastar; roteiros são escritos no chat
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.06, estilo: "Narre em português do Brasil, com energia de startup e clareza de professor: animado, confiante e próximo, como um amigo que entende muito de dinheiro e explica sem complicar"}
+modelos:
+  voz: [gemini]
+
+# Regras (CVM Resolução 20 e política do YouTube): nunca recomendar ativo, corretora ou produto específico;
+# exemplos com taxas hipotéticas sempre avisados; números conferidos em fonte oficial e contas feitas em código.
+
+descricao_padrao: |
+  ━━━━━━━━━━━━━━━━━━━━
+  💸 Finanças Descomplicadas: dinheiro explicado sem complicação.
+  🔔 Se inscreva e ative o sininho: vídeo novo toda semana e cortes rápidos nos Shorts.
+  ⚠️ Conteúdo educativo. Não é recomendação de investimento: aqui a gente explica como as coisas funcionam pra você decidir com segurança.
+  ━━━━━━━━━━━━━━━━━━━━
+  ✅ Contas conferidas e fontes oficiais. Narração e animações feitas com ajuda de IA.

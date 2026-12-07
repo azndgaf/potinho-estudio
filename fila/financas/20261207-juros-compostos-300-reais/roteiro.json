@@ -1,0 +1,660 @@
+{
+ "titulo_youtube": "R$ 300 por mês viram R$ 618 mil? Juros compostos explicados de verdade",
+ "descricao": "Juros compostos explicados do zero, com contas reais: como R$ 300 por mês podem virar mais de R$ 600 mil, por que o tempo vale mais que o dinheiro, a regra do 72 e o lado sombrio dos juros: o rotativo do cartão.\n\nContas com taxa hipotética de 10% ao ano, só para ilustrar. Rentabilidade passada não garante rentabilidade futura.",
+ "hashtags": [
+  "#jurosCompostos",
+  "#educacaoFinanceira",
+  "#financasPessoais",
+  "#investimentos",
+  "#dinheiro"
+ ],
+ "tags": [
+  "juros compostos",
+  "educação financeira",
+  "finanças pessoais",
+  "como investir",
+  "regra do 72",
+  "rotativo do cartão",
+  "independência financeira",
+  "como guardar dinheiro"
+ ],
+ "comentario": "Quanto você consegue guardar por mês hoje? Conta aqui embaixo 👇",
+ "capitulos": true,
+ "blocos": [
+  {
+   "fala": "Trezentos reais por mês. Parece pouco, né? Mas guardando isso todo mês, com o tempo trabalhando a seu favor, dá pra chegar a mais de seiscentos mil reais.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Juros compostos",
+    "texto": "R$ 300 por mês podem virar mais de R$ 600 mil",
+    "destaques": [
+     "600",
+     "mil"
+    ]
+   }
+  },
+  {
+   "fala": "E não é mágica, nem promessa de enriquecimento rápido. É matemática. E hoje você vai entender essa matemática de um jeito que nunca mais esquece.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Não é mágica. É matemática.",
+    "destaques": [
+     "matemática."
+    ]
+   }
+  },
+  {
+   "fala": "No fim, eu também vou te mostrar o lado sombrio dessa mesma força, que faz muita gente afundar em dívida sem perceber. Fica até o final.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "O mesmo efeito que multiplica seu dinheiro também multiplica dívidas."
+   }
+  },
+  {
+   "fala": "Primeiro, a diferença entre juros simples e juros compostos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "Juros simples × juros compostos",
+    "destaques": [
+     "compostos"
+    ]
+   }
+  },
+  {
+   "fala": "Imagina que você aplica mil reais a dez por cento ao ano. Nos juros simples, você ganha cem reais todo ano, sempre em cima dos mesmos mil.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 100,
+    "prefixo": "+ R$ ",
+    "rotulo": "todo ano, nos juros simples",
+    "antes": "R$ 1.000 a 10% ao ano"
+   }
+  },
+  {
+   "fala": "Nos juros compostos, os juros de um ano passam a render juros no ano seguinte. É juro sobre juro. No primeiro ano, cem reais. No segundo, cento e dez. No terceiro, cento e vinte e um.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Juros compostos: o rendimento cresce sozinho",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Ano 1",
+      "valor": 100,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "Ano 2",
+      "valor": 110,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "Ano 3",
+      "valor": 121,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Parece pouca diferença. Mas depois de dez anos, os juros simples te deixam com dois mil reais. Os compostos, com quase dois mil e seiscentos.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Simples · 10 anos",
+     "valor": "R$ 2.000",
+     "linhas": [
+      "sempre R$ 100 por ano"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Compostos · 10 anos",
+     "valor": "R$ 2.594",
+     "linhas": [
+      "juro sobre juro"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E em trinta anos? Simples: quatro mil reais. Compostos: mais de dezessete mil. A mesma aplicação, o mesmo dinheiro. Só muda o efeito do tempo.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Simples · 30 anos",
+     "valor": "R$ 4.000",
+     "linhas": [
+      "crescimento em linha reta"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Compostos · 30 anos",
+     "valor": "R$ 17.449",
+     "linhas": [
+      "crescimento que acelera"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Isso cria uma curva muito especial. No começo, ela é quase deitada. Parece que nada acontece.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "A curva que engana todo mundo",
+    "destaques": [
+     "engana"
+    ]
+   }
+  },
+  {
+   "fala": "E é exatamente aí que a maioria das pessoas desiste. Elas guardam dinheiro por dois, três anos, olham o saldo e pensam: isso não serve pra nada.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "É no começo que a maioria desiste.",
+    "destaques": [
+     "desiste."
+    ]
+   }
+  },
+  {
+   "fala": "Mas olha o que acontece com trezentos reais por mês, rendendo dez por cento ao ano. Nos primeiros anos, a curva anda devagar. Depois dos quinze, ela começa a subir. E nos últimos dez anos, ela dispara.",
+   "visual": {
+    "tipo": "linha",
+    "titulo": "R$ 300 por mês, rendendo 10% ao ano",
+    "valores": [
+     0,
+     3762,
+     7901,
+     12453,
+     17460,
+     22968,
+     29027,
+     35692,
+     43024,
+     51088,
+     59959,
+     69717,
+     80451,
+     92258,
+     105246,
+     119533,
+     135249,
+     152536,
+     171551,
+     192469,
+     215478,
+     240788,
+     268629,
+     299254,
+     332941,
+     369997,
+     410759,
+     455597,
+     504919,
+     559173,
+     618853
+    ],
+    "eixo": [
+     "Hoje",
+     "10 anos",
+     "20 anos",
+     "30 anos"
+    ]
+   }
+  },
+  {
+   "fala": "Em trinta anos, você colocou do próprio bolso cento e oito mil reais. São trezentos reais vezes trezentos e sessenta meses.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 108000,
+    "prefixo": "R$ ",
+    "rotulo": "foi o que saiu do seu bolso",
+    "antes": "300 × 360 meses",
+    "cor": "ouro"
+   }
+  },
+  {
+   "fala": "Mas o saldo final fica perto de seiscentos e dezoito mil reais. Ou seja: mais de quinhentos mil reais vieram só dos juros.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 618853,
+    "prefixo": "R$ ",
+    "rotulo": "saldo depois de 30 anos",
+    "antes": "com juros compostos"
+   }
+  },
+  {
+   "fala": "Mais de oitenta por cento do dinheiro final não saiu do seu salário. Saiu do tempo.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "De onde veio o dinheiro",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Seu bolso",
+      "valor": 108000,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "Juros",
+      "valor": 510853,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E aqui vem a parte mais importante do vídeo: o tempo vale mais do que o valor.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "O tempo vale mais que o dinheiro",
+    "destaques": [
+     "tempo"
+    ]
+   }
+  },
+  {
+   "fala": "Pensa em duas pessoas. A Ana começa a guardar trezentos reais por mês aos vinte e cinco anos. O Bruno começa aos trinta e cinco. Os dois param aos sessenta e cinco.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Ana · começa aos 25",
+     "valor": "40 anos",
+     "linhas": [
+      "R$ 300 por mês"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Bruno · começa aos 35",
+     "valor": "30 anos",
+     "linhas": [
+      "R$ 300 por mês"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "O Bruno chega com uns seiscentos e dezoito mil. A Ana, com mais de um milhão e seiscentos mil. Dez anos a mais de começo, e quase três vezes mais dinheiro.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Aos 65 anos, rendendo 10% ao ano",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Ana",
+      "valor": 1665104,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "Bruno",
+      "valor": 618853,
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E olha que curioso: se alguém guardar trezentos reais por mês só durante dez anos, e depois parar completamente, deixando o dinheiro quieto por mais vinte anos, termina com uns quatrocentos e três mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 403375,
+    "prefixo": "R$ ",
+    "rotulo": "guardando só nos 10 primeiros anos",
+    "antes": "e deixando render por mais 20"
+   }
+  },
+  {
+   "fala": "Os primeiros anos parecem os mais chatos, mas são os que mais trabalham por você, porque são os que têm mais tempo pra crescer.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Os primeiros anos são os que mais trabalham por você.",
+    "destaques": [
+     "primeiros",
+     "anos"
+    ]
+   }
+  },
+  {
+   "fala": "Então, se você tá achando que já começou tarde, a melhor hora pra começar era ontem. A segunda melhor é hoje.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "A segunda melhor hora pra começar é hoje.",
+    "destaques": [
+     "hoje."
+    ]
+   }
+  },
+  {
+   "fala": "Agora, um truque que você pode fazer de cabeça: a regra do setenta e dois.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "A regra do 72",
+    "destaques": [
+     "72"
+    ]
+   }
+  },
+  {
+   "fala": "Divide setenta e dois pela taxa de juros ao ano, e você descobre em quantos anos o seu dinheiro dobra.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "72 ÷ taxa ao ano = anos para dobrar",
+    "destaques": [
+     "dobrar"
+    ]
+   }
+  },
+  {
+   "fala": "A dez por cento ao ano, setenta e dois dividido por dez dá sete vírgula dois. Seu dinheiro dobra em pouco mais de sete anos.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 7.2,
+    "casas": 1,
+    "sufixo": " anos",
+    "rotulo": "para dobrar, a 10% ao ano",
+    "antes": "72 ÷ 10"
+   }
+  },
+  {
+   "fala": "A seis por cento, dobra em doze anos. É uma aproximação, mas funciona muito bem pra comparar qualquer coisa rapidinho.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Em quantos anos o dinheiro dobra",
+    "sufixo": " anos",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "A 6% ao ano",
+      "valor": 12,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "A 8% ao ano",
+      "valor": 9,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "A 12% ao ano",
+      "valor": 6,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E se a meta for um milhão de reais? Quanto precisa guardar por mês? Depende, de novo, do tempo.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "Quanto guardar para chegar a R$ 1 milhão",
+    "destaques": [
+     "1",
+     "milhão"
+    ]
+   }
+  },
+  {
+   "fala": "Rendendo os mesmos dez por cento ao ano: em vinte anos, você precisaria de uns mil trezentos e noventa reais por mês. Em trinta anos, uns quatrocentos e oitenta e cinco. Em quarenta anos, só uns cento e oitenta reais por mês.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Por mês, para chegar a R$ 1 milhão (10% ao ano)",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Em 20 anos",
+      "valor": 1392,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "Em 30 anos",
+      "valor": 485,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "Em 40 anos",
+      "valor": 180,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Cento e oitenta reais. É menos que muita assinatura de streaming somada com delivery no fim de semana. O tempo transforma um valor pequeno numa meta gigante.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 180,
+    "prefixo": "R$ ",
+    "rotulo": "por mês, durante 40 anos",
+    "antes": "para chegar a R$ 1 milhão"
+   }
+  },
+  {
+   "fala": "Agora, uma pegadinha que confunde muita gente: taxa ao mês e taxa ao ano não se convertem multiplicando por doze.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "A pegadinha do ao mês × ao ano",
+    "destaques": [
+     "pegadinha"
+    ]
+   }
+  },
+  {
+   "fala": "Um por cento ao mês não é doze por cento ao ano. Como os juros de cada mês também rendem no mês seguinte, um por cento ao mês dá doze vírgula sessenta e oito por cento ao ano.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "O que parece",
+     "valor": "12% ao ano",
+     "linhas": [
+      "1% × 12 meses"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "O que é de verdade",
+     "valor": "12,68% ao ano",
+     "linhas": [
+      "juro sobre juro todo mês"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Parece detalhe, mas isso vale pros dois lados: num empréstimo, a taxa ao mês sempre esconde uma taxa ao ano maior do que parece. Sempre faça a conta.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Taxa ao mês sempre esconde uma taxa ao ano maior.",
+    "destaques": [
+     "maior."
+    ]
+   }
+  },
+  {
+   "fala": "E existem três ladrões silenciosos dos juros compostos. O primeiro: as taxas.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 7",
+    "texto": "Os 3 ladrões silenciosos",
+    "destaques": [
+     "ladrões"
+    ]
+   }
+  },
+  {
+   "fala": "Imagine dois investimentos com o mesmo rendimento antes dos custos. Um cobra taxas que comem um ponto e meio por ano, e o outro quase nada. Com trezentos reais por mês em trinta anos, essa diferença pode passar de cento e trinta mil reais.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "R$ 300 por mês, 30 anos",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Rendendo 9,5% ao ano",
+      "valor": 561954,
+      "cor": "verde"
+     },
+     {
+      "rotulo": "Rendendo 8% ao ano",
+      "valor": 422565,
+      "cor": "vermelho"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "O segundo ladrão é a inflação, que também funciona como juros compostos, só que contra o seu poder de compra. Com inflação de cinco por cento ao ano, mil reais parados compram, depois de dez anos, o mesmo que uns seiscentos e catorze reais compram hoje.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 614,
+    "prefixo": "R$ ",
+    "rotulo": "é o que R$ 1.000 parados valem em 10 anos",
+    "antes": "com inflação de 5% ao ano",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "E o terceiro ladrão é a ansiedade: mexer no dinheiro antes da hora, interromper a curva bem quando ela ia começar a subir. Sacar no meio do caminho é cortar a parte mais bonita do gráfico.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Os 3 ladrões",
+    "itens": [
+     "Taxas altas",
+     "Inflação",
+     "Mexer no dinheiro antes da hora"
+    ]
+   }
+  },
+  {
+   "fala": "Só que essa força funciona dos dois lados. E aí vem o lado sombrio dos juros compostos: as dívidas.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 8",
+    "texto": "O lado sombrio: as dívidas",
+    "destaques": [
+     "dívidas"
+    ]
+   }
+  },
+  {
+   "fala": "Quando você paga só o mínimo da fatura do cartão, o resto entra no rotativo. E os juros do rotativo, segundo o Banco Central, passaram de quatrocentos por cento ao ano em dois mil e vinte e seis.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 400,
+    "prefixo": "+ de ",
+    "sufixo": "%",
+    "rotulo": "ao ano no rotativo do cartão",
+    "antes": "Banco Central, 2026",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "É a mesma curva que a gente viu, só que agora jogando contra você. A dívida cresce sobre a dívida.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "A dívida cresce sobre a dívida.",
+    "destaques": [
+     "dívida."
+    ]
+   }
+  },
+  {
+   "fala": "Desde dois mil e vinte e quatro, uma lei limita os juros e encargos do rotativo e do parcelamento da fatura a cem por cento do valor original da dívida. Ajuda, mas uma dívida de mil reais ainda pode virar dois mil.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Dívida original",
+     "valor": "R$ 1.000",
+     "linhas": [
+      "fatura não paga"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Pode chegar a",
+     "valor": "R$ 2.000",
+     "linhas": [
+      "limite da Lei 14.690/2023"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Por isso a regra número um é simples: antes de investir, quite as dívidas caras. Não adianta ganhar dez por cento de um lado e pagar centenas por cento do outro.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Regra nº 1: quite as dívidas caras antes de investir.",
+    "destaques": [
+     "quite",
+     "dívidas",
+     "caras"
+    ]
+   }
+  },
+  {
+   "fala": "Então, como colocar os juros compostos pra trabalhar a seu favor? Três passos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Na prática",
+    "texto": "3 passos para começar",
+    "destaques": [
+     "começar"
+    ]
+   }
+  },
+  {
+   "fala": "Um: comece com o valor que cabe no seu bolso, mesmo que seja pouco. Dois: seja constante, todo mês, de preferência no automático. Três: não mexa nesse dinheiro, deixa o tempo fazer o trabalho pesado.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "3 passos",
+    "itens": [
+     "Comece com o que cabe no bolso",
+     "Seja constante, todo mês",
+     "Não mexa: deixe o tempo trabalhar"
+    ]
+   }
+  },
+  {
+   "fala": "Ah, e uma observação importante: os dez por cento ao ano deste vídeo são só um exemplo pra facilitar as contas. Este canal não recomenda nenhum investimento específico: a ideia aqui é você entender como o dinheiro funciona e decidir com segurança.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "10% ao ano é só um exemplo. Não é recomendação de investimento."
+   }
+  },
+  {
+   "fala": "Se esse vídeo descomplicou alguma coisa pra você, se inscreve no canal e ativa o sininho. Toda semana tem mais. E me conta nos comentários: quanto você consegue guardar por mês hoje?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://www.bcb.gov.br/cidadaniafinanceira",
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+  "https://istoedinheiro.com.br/juro-medio-do-rotativo-do-cartao-de-credito-cai-para-4283-ao-ano-em-marco-mostra-bc"
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "Juros compostos",
+  "de": "R$ 300/mês",
+  "para": "R$ 618 MIL",
+  "rodape": "Como? A conta completa."
+ },
+ "tema": "R$ 300 por mês viram R$ 618 mil? Juros compostos explicados de verdade"
+}

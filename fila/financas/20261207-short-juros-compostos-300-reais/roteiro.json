@@ -1,0 +1,104 @@
+{
+ "titulo_youtube": "R$ 300 por mês podem virar R$ 618 mil? 🤯 #shorts",
+ "descricao": "A conta completa, a regra do 72 e o lado sombrio dos juros estão no vídeo completo do canal. Exemplo com taxa hipotética de 10% ao ano; não é recomendação de investimento.",
+ "hashtags": [
+  "#jurosCompostos",
+  "#educacaoFinanceira",
+  "#dinheiro",
+  "#financas"
+ ],
+ "tags": [
+  "juros compostos",
+  "educação financeira",
+  "dinheiro",
+  "shorts"
+ ],
+ "comentario": "Quanto você consegue guardar por mês? 👇 O vídeo completo está no canal.",
+ "blocos": [
+  {
+   "fala": "Trezentos reais por mês podem virar mais de seiscentos mil? Olha essa conta.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Juros compostos",
+    "texto": "R$ 300 por mês viram R$ 618 mil?",
+    "destaques": [
+     "618",
+     "mil?"
+    ]
+   }
+  },
+  {
+   "fala": "Guardando trezentos reais todo mês, durante trinta anos, você coloca do bolso cento e oito mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 108000,
+    "prefixo": "R$ ",
+    "rotulo": "saiu do seu bolso",
+    "antes": "300 × 360 meses",
+    "cor": "ouro"
+   }
+  },
+  {
+   "fala": "Agora, rendendo dez por cento ao ano, a curva começa devagar e depois dispara.",
+   "visual": {
+    "tipo": "linha",
+    "titulo": "R$ 300 por mês a 10% ao ano",
+    "valores": [
+     0,
+     3762,
+     7901,
+     12453,
+     17460,
+     22968,
+     29027,
+     35692,
+     43024,
+     51088,
+     59959,
+     69717,
+     80451,
+     92258,
+     105246,
+     119533,
+     135249,
+     152536,
+     171551,
+     192469,
+     215478,
+     240788,
+     268629,
+     299254,
+     332941,
+     369997,
+     410759,
+     455597,
+     504919,
+     559173,
+     618853
+    ],
+    "eixo": [
+     "Hoje",
+     "15 anos",
+     "30 anos"
+    ]
+   }
+  },
+  {
+   "fala": "No fim, são uns seiscentos e dezoito mil. Mais de quinhentos mil vieram só dos juros.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 618853,
+    "prefixo": "R$ ",
+    "rotulo": "depois de 30 anos"
+   }
+  },
+  {
+   "fala": "O segredo não é o valor. É o tempo. A conta completa e o lado sombrio dos juros estão no vídeo completo do canal.",
+   "visual": {
+    "tipo": "fim",
+    "texto": "O vídeo completo está no canal"
+   }
+  }
+ ],
+ "tema": "R$ 300 por mês podem virar R$ 618 mil? 🤯 #shorts"
+}
