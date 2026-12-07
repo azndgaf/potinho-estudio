@@ -5,10 +5,12 @@ tmp = pathlib.Path(tempfile.mkdtemp())
 subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", f"refs/heads/previa/{vid}"], check=True)
 subprocess.run(f"git archive FETCH_HEAD | tar -x -C {tmp}", shell=True, check=True)
 mp4 = next(tmp.glob("*.mp4"))
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-ac", "1", "-ar", "16000", str(tmp / "a.wav")], check=True)
+import numpy as np
+pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout
+audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0   # PyAV quebrado no runner: decodifica com ffmpeg
 from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8")
-seg, _ = m.transcribe(str(tmp / "a.wav"), language=idioma)
+seg, _ = m.transcribe(audio, language=idioma)
 out = [f"{s.start:6.1f}-{s.end:6.1f} {s.text.strip()}" for s in seg]
 p = pathlib.Path("painel/revisoes") / f"{vid}.txt"; p.parent.mkdir(parents=True, exist_ok=True)
 p.write_text("\n".join(out)); print("\n".join(out))
