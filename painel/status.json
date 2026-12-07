@@ -717,6 +717,105 @@
  "turno": null,
  "conversa": [
   {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O resgate de 6 toneladas de ouro que não salvou o rei inca”: gancho longo (4.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Salto alto nasceu pra homem, e foi na guerra”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "argos",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "minerva",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "iris",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 1 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T13:55:22+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "O Victor pediu: “qual o proximo video? ja ta pronto pra postar?”. Já está feito.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-07T13:55:21+00:00",
+   "lugar": "copa"
+  },
+  {
    "de": "argos",
    "para": "hermes",
    "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
@@ -1610,70 +1709,6 @@
    "canal": "potinho",
    "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
    "quando": "2026-12-06T07:03:13+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "11 imagens prontas, do lote do Gemini, com o pote na abertura. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Um dia na vida de um chasqui, o mensageiro do Império Inca”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T07:03:11+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Tropecei: Argos barrou: duração 67.1s fora do limite de Shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Barrei esse: duração 67.1s fora do limite de Shorts. Não vai pro ar assim.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:53:16+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 67.1s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:52:58+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (64s), 2 efeitos e trilha da biblioteca. Lumière, monta aí!",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:47:11+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "orfeu",
-   "texto": "11 imagens prontas, do lote do Gemini, com o pote na abertura. Orfeu, é com você.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:46:44+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Um dia na vida de um chasqui, o mensageiro do Império Inca”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-06T05:46:43+00:00"
   }
  ]
 }
