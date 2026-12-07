@@ -50,7 +50,7 @@ precos:
 
 vozes: []
 
-voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.12, estilo: "Narrate in warm, curious, energetic American English, like telling a friend an amazing fact, brisk pace"}
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.12}
 
 formatos:
   - id: how_it_works

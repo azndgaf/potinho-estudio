@@ -10,7 +10,7 @@ youtube_token_arquivo: segredos/youtube_financas.enc
 privacidade: public
 categoria_youtube: "27"      # Educação
 limite_claude_usd_mes: 0     # regra do Victor: não gastar; roteiros são escritos no chat
-voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.06, estilo: "Narre em português do Brasil, com energia de startup e clareza de professor: animado, confiante e próximo, como um amigo que entende muito de dinheiro e explica sem complicar"}
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.06}
 modelos:
   voz: [gemini]
 
