@@ -188,12 +188,15 @@ def proximo_horario(c):
     base = agora + timedelta(minutes=40)
     if ult and ult + timedelta(minutes=90) > base:
         base = ult + timedelta(minutes=90)
+    intervalo = float(c.get("intervalo_horas", 0) or 0)      # ritmo do canal: ex. 44 = um vídeo a cada 2 dias
+    if ult and intervalo and ult + timedelta(hours=intervalo) > base:
+        base = ult + timedelta(hours=intervalo)
     janelas = []
     for j in c.get("janelas", ["06:00-07:00", "12:00-13:00", "17:00-18:00"]):
         a, b = j.split("-")
         janelas.append((int(a[:2]) * 60 + int(a[3:]), int(b[:2]) * 60 + int(b[3:])))
     dia0 = base.astimezone(BRT).replace(hour=0, minute=0, second=0, microsecond=0)
-    for d in range(4):
+    for d in range(6):
         for ini_m, fim_m in sorted(janelas):
             ini_t = dia0 + timedelta(days=d, minutes=ini_m)
             fim_t = dia0 + timedelta(days=d, minutes=fim_m)
