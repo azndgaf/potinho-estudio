@@ -88,5 +88,20 @@
   "commit": "f3000a786ebd5d339907a6a62339c9bc86397804",
   "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
   "quando": "2026-12-07T06:14:29+00:00"
+ },
+ "20261207-the-biggest-blast-before-the-atomic-bomb": {
+  "commit": "f0ad58497c738b137808c83be1a625f441a4e83f",
+  "por": "chat (Claude; mesmas imagens já conferidas no lote do Potinho)",
+  "quando": "2026-12-07T06:21:42+00:00"
+ },
+ "20261207-o-homem-que-vendeu-a-torre-eiffel": {
+  "commit": "50f867582f9af1f1b1883e4cb4d95b7a722ad466",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T06:22:06+00:00"
+ },
+ "20261207-a-explosao-de-halifax-1917": {
+  "commit": "10e156497592623097b2799c127b3cd8a0eb71c2",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-07T06:22:06+00:00"
  }
 }

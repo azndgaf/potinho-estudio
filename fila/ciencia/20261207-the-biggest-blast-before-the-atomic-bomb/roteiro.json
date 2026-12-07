@@ -1,0 +1,125 @@
+{
+ "titulo_youtube": "The Biggest Blast Before the Atomic Bomb #shorts",
+ "descricao": "On December 6, 1917, the French ship Mont-Blanc, loaded with explosives, collided with the Imo in Halifax Harbour and exploded. Train dispatcher Vince Coleman stayed at his post to stop an incoming train.",
+ "hashtags": [
+  "#history",
+  "#halifax",
+  "#canada",
+  "#ww1",
+  "#didyouknow",
+  "#hero"
+ ],
+ "comentario": "Would you have stayed at the telegraph like Vince Coleman?",
+ "trilha": "Somber cinematic orchestral underscore with low strings and piano, tension building to a powerful emotional finale",
+ "formato": "forgotten_hero",
+ "tema": "The Halifax Explosion, 1917",
+ "cenas": [
+  {
+   "fala": "The biggest blast before the atomic bomb.",
+   "destaques": [
+    "atomic bomb"
+   ],
+   "imagem": "Cinematic realistic wide shot of a 1917 Canadian harbor at morning with a gigantic white mushroom-shaped smoke cloud rising over the town, ships in the foreground, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Halifax, Canada. December 6, 1917, in the middle of World War One.",
+   "destaques": [
+    "1917"
+   ],
+   "imagem": "Cinematic realistic view of a busy cold harbor town in 1917 with wooden houses on a hill, steamships and warships in the water, winter morning light, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "The French ship Mont-Blanc, packed with explosives, collides with the Norwegian ship Imo.",
+   "destaques": [
+    "Mont-Blanc"
+   ],
+   "imagem": "Cinematic realistic scene of two old steamships colliding in a narrow harbor channel, sparks at the bow, vertical 9:16, no text",
+   "acervo": "SS Mont-Blanc",
+   "fonte": "acervo",
+   "som": "ship collision metal"
+  },
+  {
+   "fala": "The Mont-Blanc catches fire. The crew abandons ship, and it drifts toward a pier in town.",
+   "destaques": [
+    "drifts"
+   ],
+   "imagem": "Cinematic realistic scene of a burning cargo steamship drifting toward a wooden pier, black smoke, sailors rowing away in lifeboats, crowds watching from shore, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "At the train station, dispatcher Vince Coleman could have run. Instead he stayed at his telegraph and warned: hold the train.",
+   "destaques": [
+    "Vince Coleman"
+   ],
+   "imagem": "Cinematic realistic close-up of a 1917 railway dispatcher with a mustache tapping a telegraph key in a small wooden station office, smoke visible through the window, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "telegraph tapping"
+  },
+  {
+   "fala": "Just after 9 in the morning, the ship explodes. Nearly 2,000 dead and about 9,000 injured.",
+   "destaques": [
+    "2,000"
+   ],
+   "imagem": "Cinematic realistic scene of a massive explosion shockwave over a harbor town, buildings shaking, debris in the air, seen from a distant hill, no gore, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "huge explosion"
+  },
+  {
+   "fala": "A whole neighborhood was flattened. Part of the ship's anchor landed more than 2 miles away.",
+   "destaques": [
+    "2 miles"
+   ],
+   "imagem": "Cinematic realistic scene of a destroyed wooden neighborhood in 1917 after an explosion, snow beginning to fall, vertical 9:16, no text",
+   "acervo": "Halifax Explosion aftermath",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Coleman died, but the train stopped in time. And every year, Nova Scotia still sends Boston a Christmas tree, to say thank you for its help.",
+   "destaques": [
+    "Christmas tree"
+   ],
+   "imagem": "Cinematic realistic scene of a huge decorated Christmas spruce tree lit up in a snowy city park at night, people gathered around, warm lights, vertical 9:16, no text",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  },
+  {
+   "fala": "Comment what surprised you, like, subscribe, and hit the bell so you never miss the next one.",
+   "destaques": [
+    "bell"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "On December 6, 1917, SS Mont-Blanc, carrying explosives, collided with SS Imo in Halifax Harbour.",
+  "Mont-Blanc caught fire, was abandoned and drifted to Pier 6.",
+  "It exploded at about 9:05 am, the largest man-made explosion before atomic weapons.",
+  "About 2,000 killed and 9,000 injured; the Richmond district was destroyed.",
+  "Part of the anchor shaft landed over 3 km (about 2 miles) away.",
+  "Dispatcher Vince Coleman stayed to warn an incoming train, which stopped; he was killed.",
+  "Nova Scotia sends Boston a Christmas tree each year to thank it for its relief help."
+ ],
+ "fontes": [
+  "https://thecanadianencyclopedia.ca/en/article/halifax-explosion",
+  "https://maritimemuseum.novascotia.ca/node/93",
+  "https://novascotia.ca/treeforboston/history.asp",
+  "https://globalnews.ca/news/6262645/nova-scotia-102nd-anniversary-halifax-explosion/amp",
+  "https://engines.egr.uh.edu/episode/3123"
+ ]
+}
