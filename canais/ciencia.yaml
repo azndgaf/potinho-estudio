@@ -25,6 +25,8 @@ janelas: ["13:00-14:00", "22:00-23:00"]
 abertura: rapida             # sem marca nem vinheta: a narração começa no primeiro quadro, em cima da imagem do gancho
 intervalo_horas: 0
 categoria_youtube: "28"      # Ciência e tecnologia
+agendar_adiante: 7          # vídeos já subidos e agendados no YouTube (2 por dia: 7 agendados = 3,5 dias de folga); pedido do Victor 07/12
+produzir_por_turno: 2       # no máximo 2 por turno (6 turnos/dia), pra caber no tempo do turno
 roteiros_na_fila: 6
 roteiros_por_turno: 0
 

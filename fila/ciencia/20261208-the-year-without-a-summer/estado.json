@@ -18,35 +18,17 @@
   [
    "2026-12-07T17:30:50+00:00",
    "repetido"
+  ],
+  [
+   "2026-12-07T18:28:21+00:00",
+   "pronto_para_imagens"
   ]
  ],
- "estado": "repetido",
+ "estado": "pronto_para_imagens",
  "tema": "1816, the Year Without a Summer",
  "formato": "science_shock",
  "titulo": "The Year It Snowed in June (1816) #shorts",
- "motivo": "tema já existe: “In 1833, America Shipped Ice to India. It Worked. #shorts” (americ, england, new); “In 1833, America Shipped Ice to India. It Worked. #shorts” (americ, england, new)",
- "parecidos": [
-  {
-   "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
-   "id": "TT-8lk2nr9k",
-   "origem": "canal",
-   "em_comum": [
-    "americ",
-    "england",
-    "new"
-   ],
-   "forca": 3
-  },
-  {
-   "titulo": "In 1833, America Shipped Ice to India. It Worked. #shorts",
-   "id": "TT-8lk2nr9k",
-   "origem": "escritório",
-   "em_comum": [
-    "americ",
-    "england",
-    "new"
-   ],
-   "forca": 3
-  }
- ]
+ "motivo": null,
+ "parecidos": null,
+ "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
 }

@@ -18,33 +18,17 @@
   [
    "2026-12-07T17:31:15+00:00",
    "repetido"
+  ],
+  [
+   "2026-12-07T18:28:21+00:00",
+   "pronto_para_imagens"
   ]
  ],
- "estado": "repetido",
+ "estado": "pronto_para_imagens",
  "tema": "Erupção do Krakatoa, 1883",
  "formato": "tres_coisas",
  "titulo": "O som mais alto da história foi ouvido a 4.800 km #shorts",
- "motivo": "tema já existe: “A guerra que acabou antes do café esfriar: 38 minutos #shorts” (27, agost); “A guerra que durou só 38 minutos ⏱️ #shorts” (27, agost)",
- "parecidos": [
-  {
-   "titulo": "A guerra que acabou antes do café esfriar: 38 minutos #shorts",
-   "id": "nuACGEFiOQ8",
-   "origem": "canal",
-   "em_comum": [
-    "27",
-    "agost"
-   ],
-   "forca": 2
-  },
-  {
-   "titulo": "A guerra que durou só 38 minutos ⏱️ #shorts",
-   "id": "UKvs4E_q1gw",
-   "origem": "canal",
-   "em_comum": [
-    "27",
-    "agost"
-   ],
-   "forca": 2
-  }
- ]
+ "motivo": null,
+ "parecidos": null,
+ "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
 }

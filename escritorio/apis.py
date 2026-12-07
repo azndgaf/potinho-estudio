@@ -259,4 +259,7 @@ def gemini_fala(c, texto):
                                    f"atempo={float(cfg.get('velocidade', 1.0)):.3f},adelay=120",
                             "-ar", "44100", "-b:a", "160k", mp3], check=True)
             return open(mp3, "rb").read(), modelo
+    if " 429 " in str(ultimo) or "RESOURCE_EXHAUSTED" in str(ultimo):
+        # cota grátis do dia acabou (volta por volta das 05h de Brasília): pausa sem contar como erro do vídeo
+        raise comum.SemVerba("cota grátis de voz do Gemini acabou por hoje")
     raise RuntimeError("Gemini TTS falhou -> " + str(ultimo))

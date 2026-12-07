@@ -15,7 +15,10 @@ about this that was were his her their its into after before once than then ther
 did does has had have are not but all just even also very over under more most one two three four five six ten hundred
 thousand million billion you your our they them can could would should will just only still some any every into onto
 off out up down back here because while during until since within without these those such
-went made make got took take said came come gave give became become used use like""".split())
+went made make got took take said came come gave give became become used use like
+potinh novo inscrev inscreve gent criou dela estar sold for new
+janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro
+january february march april may june july august september october november december""".split())
 # palavras que aparecem em muitos temas de história: contam pouco para dizer que dois vídeos são iguais
 AMPLAS = set("""guerr histori mund brasil brasileir imperi imperador rei rainh cidad ano anos dia vida primeir maior menor
 curiosidad antig secul grand pequen homem mulher pesso povo pai terr temp noit verdad mit misteri cas segred famos
@@ -63,8 +66,12 @@ def parecidos(sig, existentes, ignorar=()):
     for v in existentes:
         if v.get("id") in ignorar:
             continue
-        n, quais = semelhanca(sig, assinatura_existente(v))
-        if n >= 2:
+        outro = assinatura_existente(v)
+        n, quais = semelhanca(sig, outro)
+        # 07/12/2026: com "2 palavras em comum" a regra tirava da fila temas nada a ver (tulipas × Torre Eiffel por
+        # "for, sold"; maratona de 1904 × relógio de pulso por "1904, louis"; Krakatoa × guerra de Zanzibar por
+        # "27 de agosto"). Repetições de verdade no canal têm 4 ou mais (Zanzibar 9, pirâmide branca 4).
+        if n >= 4 or (n >= 3 and n / max(1, min(len(sig), len(outro))) >= 0.3):
             achados.append({"titulo": v.get("titulo"), "id": v.get("id"), "origem": v.get("origem"), "em_comum": quais, "forca": n})
     return sorted(achados, key=lambda x: -x["forca"])
 

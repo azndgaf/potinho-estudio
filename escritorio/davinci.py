@@ -29,11 +29,35 @@ def lotes_no_github():
 CONFERIDOS = comum.RAIZ / "painel" / "lotes_conferidos.json"
 
 
+IMAGENS = (".jpg", ".jpeg", ".png", ".webp")
+_so_extras_cache = {}
+
+
+def _so_extras(br, base, cabeca):
+    """True se o lote só ganhou arquivos que não são imagem (narração, tempos) depois da versão conferida.
+    07/12/2026: o próprio escritório guarda a narração no lote (guardar_no_lote) e isso mudava o commit,
+    invalidando a conferência (o Melaço ficou sem imagens por isso). Imagem nova ou trocada continua invalidando."""
+    k = (br, base, cabeca)
+    if k not in _so_extras_cache:
+        ok = False
+        if _git("fetch", "-q", "--depth", "30", "origin", f"refs/heads/{br}").returncode == 0:
+            if _git("merge-base", "--is-ancestor", base, "FETCH_HEAD").returncode == 0:
+                mud = _git("diff", "--name-only", base, "FETCH_HEAD").stdout.split()
+                ok = not any(m.lower().endswith(IMAGENS) for m in mud)
+        _so_extras_cache[k] = ok
+    return _so_extras_cache[k]
+
+
 def lotes_disponiveis():
-    """Só os lotes conferidos imagem por imagem, e só na versão exata que foi conferida.
-    Se o lote mudar depois da conferência, ele volta a não valer até ser conferido de novo."""
+    """Só os lotes conferidos imagem por imagem, na versão conferida (ou numa posterior que só acrescentou
+    arquivos que não são imagem). Se alguma imagem mudar depois da conferência, o lote volta a não valer."""
     ok = comum.ler_json(CONFERIDOS, {})
-    return {b for b, sha in lotes_no_github().items() if ok.get(b[len("lote/"):], {}).get("commit") == sha}
+    disp = set()
+    for b, sha in lotes_no_github().items():
+        base = ok.get(b[len("lote/"):], {}).get("commit")
+        if base and (base == sha or _so_extras(b, base, sha)):
+            disp.add(b)
+    return disp
 
 
 def baixar_lote(cid, vid):

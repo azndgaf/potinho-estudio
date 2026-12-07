@@ -18,24 +18,17 @@
   [
    "2026-12-07T17:30:50+00:00",
    "repetido"
+  ],
+  [
+   "2026-12-07T18:28:21+00:00",
+   "pronto_para_imagens"
   ]
  ],
- "estado": "repetido",
+ "estado": "pronto_para_imagens",
  "tema": "Phineas Gage (1848)",
  "formato": "science_shock",
  "titulo": "He Survived an Iron Rod Through His Skull (1848) #shorts",
- "motivo": "tema já existe: “The Chicken That Lived 18 Months Without a Head #shorts” (head, september, survived)",
- "parecidos": [
-  {
-   "titulo": "The Chicken That Lived 18 Months Without a Head #shorts",
-   "id": "20261208-the-chicken-that-lived-without-a-head",
-   "origem": "escritório",
-   "em_comum": [
-    "head",
-    "september",
-    "survived"
-   ],
-   "forca": 3
-  }
- ]
+ "motivo": null,
+ "parecidos": null,
+ "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
 }

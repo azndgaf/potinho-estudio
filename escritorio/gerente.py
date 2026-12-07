@@ -65,11 +65,11 @@ def abastecer(c):
             _erro("sherazade", c, vid, ex); return
 
 
-def escolher_para_publicar(c):
+def escolher_para_publicar(c, pular=()):
     """Prioridade: o que já está mais adiantado; depois os que têm lote de imagens; depois o mais antigo."""
     cid = c["id"]
     lotes = davinci.lotes_disponiveis()
-    cands = comum.videos(cid, EM_PRODUCAO)
+    cands = [e for e in comum.videos(cid, EM_PRODUCAO) if e["id"] not in pular]
     if not cands:
         return None, False
     ordem = {s: i for i, s in enumerate(EM_PRODUCAO)}
@@ -89,7 +89,21 @@ def _titulo(cid, vid):
     return (r.get("titulo_youtube") or vid).replace(" #shorts", "")
 
 
+PAUSA = "pausa"
+
+
+def _agendados_futuros(cid):
+    from datetime import datetime, timezone
+    agora = datetime.now(timezone.utc)
+    return sorted(datetime.fromisoformat(e["publicar_em"]) for e in comum.videos(cid, ["agendado"])
+                  if e.get("publicar_em") and datetime.fromisoformat(e["publicar_em"]) > agora)
+
+
 def publicar(c):
+    """Mantém o canal com `agendar_adiante` vídeos já subidos e agendados no YouTube (pedido do Victor em 07/12/2026:
+    "pelo menos uns 7 prontos"), produzindo no máximo `produzir_por_turno` por turno. Se um vídeo não tiver imagens,
+    tenta o próximo da fila em vez de desistir do canal."""
+    import time
     cid = c["id"]
     token = comum.RAIZ / c.get("youtube_token_arquivo", f"segredos/youtube_{cid}.enc")
     if not token.exists():
@@ -104,11 +118,13 @@ def publicar(c):
         iris.turno(c, hermes.youtube(c))
     except Exception as ex:
         comum.painel("iris", f"comunidade ficou pra depois ({str(ex)[:100]})", cid, None, "alerta")
-    agendado = hermes.conferir_agendados(c)
-    if agendado:
-        hora = agendado.astimezone(hermes.BRT).strftime("%H:%M")
-        comum.painel("hermes", f"já tem vídeo agendado para {agendado.astimezone(hermes.BRT).strftime('%d/%m %H:%M')}", cid)
-        comum.conversa("hermes", "equipe", f"Tudo certo por aqui: o próximo já está agendado pras {hora}. Podem descansar.", cid)
+    hermes.conferir_agendados(c)
+    alvo = int(c.get("agendar_adiante", 7))
+    por_turno = int(os.environ.get("PRODUZIR_POR_TURNO") or c.get("produzir_por_turno", 2))
+    fut = _agendados_futuros(cid)
+    if len(fut) >= alvo:
+        comum.painel("hermes", f"{len(fut)} vídeos já agendados (até {fut[-1].astimezone(hermes.BRT).strftime('%d/%m %H:%M')}); meta {alvo}", cid)
+        comum.conversa("hermes", "equipe", f"Temos {len(fut)} vídeos agendados, a meta é {alvo}. Podem descansar.", cid)
         return None
     # regra do canal: nunca repetir tema. Atualiza a lista de vídeos do canal e tira da fila o que já existe.
     try:
@@ -119,14 +135,33 @@ def publicar(c):
         comum.painel("minerva", "sem a lista de vídeos do canal não dá pra garantir tema novo; não produzo agora", cid, None, "alerta")
         return None
     repetidos.varrer(c)
-    vid, tem_lote = escolher_para_publicar(c)
-    if not vid:
-        comum.painel("hermes", "nada pronto pra publicar neste turno", cid, None, "alerta")
-        comum.conversa("herodoto", "equipe", "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.", cid)
-        return None
-    if not tem_lote and c.get("sem_lote", "dominio_publico") == "esperar":
-        comum.painel("davinci", "sem lote de imagens; esperando a próxima sessão de lote", cid, vid, "alerta")
-        return None
+    feitos, tentados, ultimo = 0, set(), None
+    inicio = time.time()
+    limite_s = float(os.environ.get("TURNO_MINUTOS_CANAL", "18")) * 60
+    while len(fut) + feitos < alvo and feitos < por_turno and len(tentados) < por_turno + 4:
+        if time.time() - inicio > limite_s:
+            comum.painel("hermes", "tempo do turno deste canal acabou; continuo no próximo", cid)
+            break
+        vid, tem_lote = escolher_para_publicar(c, pular=tentados)
+        if not vid:
+            comum.painel("hermes", "nada pronto pra publicar neste turno", cid, None, "alerta")
+            comum.conversa("herodoto", "equipe", "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.", cid)
+            break
+        tentados.add(vid)
+        if not tem_lote and c.get("sem_lote", "dominio_publico") == "esperar":
+            comum.painel("davinci", "sem lote de imagens; esperando a próxima sessão de lote", cid, vid, "alerta")
+            continue
+        r = _produzir(c, vid)
+        if r == PAUSA:
+            break
+        if r:
+            feitos += 1; ultimo = r
+    return ultimo
+
+
+def _produzir(c, vid):
+    """Produz, confere, sobe e agenda um vídeo. Devolve o id do YouTube, PAUSA (falta verba/cota) ou None."""
+    cid = c["id"]
     t = _titulo(cid, vid)
     comum.conversa("hermes", "davinci", f"{_saudacao()}, Da Vinci! O próximo é “{t}”. Separa as imagens pra gente?", cid, vid)
     agente = "davinci"
@@ -190,6 +225,7 @@ def publicar(c):
     except comum.SemVerba as s:
         comum.painel(agente, f"pausa: {s}", cid, vid, "alerta")
         comum.conversa(agente, "equipe", f"Vou pausar: {s}", cid, vid)
+        return PAUSA
     except Exception as ex:
         _erro(agente, c, vid, ex)
     return None
