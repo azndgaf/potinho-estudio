@@ -112,7 +112,40 @@
    }
   },
   {
-   "fala": "Agora, quanto guardar?",
+   "fala": "Olha um exemplo. Um conserto de dois mil reais que vai pro rotativo do cartão. Com juros de exemplo de doze por cento ao mês, se você ficar seis meses sem conseguir pagar, essa conta vira quase quatro mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3948,
+    "prefixo": "R$ ",
+    "rotulo": "a dívida depois de 6 meses",
+    "antes": "R$ 2 mil a 12% ao mês (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Com a reserva, o mesmo conserto custa dois mil reais, e ponto. É a mesma emergência, com um final completamente diferente.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Sem reserva",
+     "valor": "R$ 3.948",
+     "linhas": [
+      "rotativo, 6 meses (exemplo)"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Com reserva",
+     "valor": "R$ 2.000",
+     "linhas": [
+      "paga e acabou"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Quanto dinheiro você precisa ter guardado pra emergências?",
    "visual": {
     "tipo": "titulo",
     "rotulo": "Capítulo 2",
@@ -203,6 +236,40 @@
    }
   },
   {
+   "fala": "Mas antes, um detalhe que muda tudo: gasto previsível não é emergência.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Atenção",
+    "texto": "Gasto previsível não é emergência",
+    "destaques": [
+     "previsível"
+    ]
+   }
+  },
+  {
+   "fala": "IPVA, IPTU, material escolar, presentes de fim de ano, a revisão do carro. Tudo isso chega todo ano, quase com data marcada. Não é imprevisto. É gasto previsto.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Chegam todo ano",
+    "itens": [
+     "IPVA e IPTU",
+     "Material escolar",
+     "Presentes de fim de ano",
+     "Revisão do carro"
+    ]
+   }
+  },
+  {
+   "fala": "Pra esses, o ideal é uma caixinha separada. Some quanto eles custam no ano e divida por doze. Se dá dois mil e quatrocentos reais no ano, são duzentos por mês. Assim eles não comem a sua reserva.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 200,
+    "prefixo": "R$ ",
+    "rotulo": "por mês na caixinha dos gastos previstos",
+    "antes": "R$ 2.400 no ano ÷ 12"
+   }
+  },
+  {
    "fala": "Agora a parte que mais gente erra: onde deixar esse dinheiro.",
    "visual": {
     "tipo": "titulo",
@@ -254,7 +321,7 @@
    }
   },
   {
-   "fala": "E a poupança? Ela tem liquidez e é segura, mas costuma render pouco.",
+   "fala": "Poupança é um bom lugar pra reserva de emergência? Ela tem liquidez e é segura, mas costuma render pouco.",
    "visual": {
     "tipo": "titulo",
     "rotulo": "Capítulo 4",
@@ -516,7 +583,14 @@
    }
   },
   {
-   "fala": "Antes do plano, os erros mais comuns de quem tenta montar uma reserva. Veja se você não está caindo em algum.",
+   "fala": "E fica de olho numa palavra: carência. É o prazo em que o dinheiro fica preso, sem poder sacar, ou em que o saque antecipado te faz perder rendimento. Pra reserva, carência nenhuma.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Carência = dinheiro preso. Na reserva, nenhuma."
+   }
+  },
+  {
+   "fala": "Cinco erros que destroem a reserva de emergência. Veja se você não está caindo em algum.",
    "visual": {
     "tipo": "titulo",
     "rotulo": "Capítulo 7",
@@ -742,13 +816,34 @@
    }
   },
   {
-   "fala": "Antes de fechar, três dúvidas que sempre aparecem nos comentários.",
+   "fala": "E quando você bater a meta? Essa é a hora de olhar pra objetivos de médio e longo prazo, como a aposentadoria ou a compra de um imóvel.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Reserva completa",
+    "texto": "E depois que bater a meta?",
+    "destaques": [
+     "meta?"
+    ]
+   }
+  },
+  {
+   "fala": "Aí sim faz sentido estudar outros investimentos, com mais prazo e, às vezes, mais risco. Mas a reserva continua lá, intacta, protegendo todo o resto.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "A reserva fica intacta, protegendo o resto.",
+    "destaques": [
+     "intacta,"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de fechar, quatro dúvidas que sempre aparecem nos comentários.",
    "visual": {
     "tipo": "titulo",
     "rotulo": "Dúvidas",
-    "texto": "3 perguntas que todo mundo faz",
+    "texto": "4 perguntas que todo mundo faz",
     "destaques": [
-     "3",
+     "4",
      "perguntas"
     ]
    }
@@ -776,7 +871,29 @@
    }
   },
   {
-   "fala": "E terceira: já tenho investimentos, ainda preciso de reserva? Precisa. Investimento de longo prazo pode estar em baixa justo no dia da emergência. A reserva é o que deixa o resto do seu dinheiro trabalhar em paz.",
+   "fala": "Terceira: posso dividir a reserva em mais de um lugar? Pode, e às vezes até ajuda. Duas instituições diferentes te deixam com acesso ao dinheiro mesmo se um aplicativo sair do ar num dia de emergência. Só confira se cada parte continua com liquidez diária.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Parte 1",
+     "valor": "Banco A",
+     "linhas": [
+      "liquidez diária"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Parte 2",
+     "valor": "Banco B",
+     "linhas": [
+      "liquidez diária"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E quarta: já tenho investimentos, ainda preciso de reserva? Precisa. Investimento de longo prazo pode estar em baixa justo no dia da emergência. A reserva é o que deixa o resto do seu dinheiro trabalhar em paz.",
    "visual": {
     "tipo": "aviso",
     "texto": "Sem reserva, qualquer imprevisto mexe nos seus investimentos."
@@ -787,6 +904,19 @@
    "visual": {
     "tipo": "aviso",
     "texto": "Não é recomendação de investimento."
+   }
+  },
+  {
+   "fala": "Resumindo tudo: calcule pelo gasto, não pelo salário. Deixe num lugar com liquidez diária, baixo risco e garantia. Mantenha longe de ações, cripto e aplicações com carência. E guarde no começo do mês, de forma automática.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo",
+    "itens": [
+     "Calcule pelo gasto: 6 a 12 meses",
+     "Liquidez diária, baixo risco, FGC",
+     "Longe de ações, cripto e carência",
+     "Guarde no começo do mês, no automático"
+    ]
    }
   },
   {
@@ -802,6 +932,85 @@
   "https://www.bcb.gov.br/cidadaniafinanceira",
   "https://www.tesourodireto.com.br/titulos/tipos-de-tesouro.htm",
   "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12703.htm"
+ ],
+ "cortes": [
+  {
+   "titulo_youtube": "Quanto guardar de reserva de emergência? Faz essa conta 👇 #shorts",
+   "descricao": "A conta da reserva de emergência: custo de vida × 6 (renda estável) ou × 12 (renda variável). Onde deixar esse dinheiro e onde NÃO deixar estão no vídeo completo do canal. Não é recomendação de investimento.",
+   "tags": [
+    "reserva de emergência",
+    "quanto guardar",
+    "educação financeira",
+    "dinheiro",
+    "shorts"
+   ],
+   "hashtags": [
+    "#reservaDeEmergencia",
+    "#educacaoFinanceira",
+    "#dinheiro",
+    "#shorts"
+   ],
+   "comentario": "Quantos meses de reserva você já tem? 👇",
+   "blocos": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "titulo_youtube": "Poupança ou 100% do CDI pra reserva de emergência? 👀 #shorts",
+   "descricao": "R$ 18 mil por 1 ano: poupança × aplicação de 100% do CDI, com taxas de exemplo (hipotéticas). A explicação completa, com FGC e onde não deixar a reserva, está no vídeo do canal. Não é recomendação de investimento.",
+   "tags": [
+    "poupança",
+    "CDI",
+    "reserva de emergência",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#poupanca",
+    "#CDI",
+    "#educacaoFinanceira",
+    "#shorts"
+   ],
+   "comentario": "Sua reserva está na poupança ou em outro lugar? 👇",
+   "blocos": [
+    24,
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "titulo_youtube": "5 erros que destroem a sua reserva de emergência ❌ #shorts",
+   "descricao": "Os 5 erros mais comuns de quem tenta montar uma reserva de emergência. O passo a passo completo está no vídeo do canal. Não é recomendação de investimento.",
+   "tags": [
+    "reserva de emergência",
+    "erros financeiros",
+    "educação financeira",
+    "dinheiro",
+    "shorts"
+   ],
+   "hashtags": [
+    "#reservaDeEmergencia",
+    "#financasPessoais",
+    "#dinheiro",
+    "#shorts"
+   ],
+   "comentario": "Qual desses erros você já cometeu? 👇",
+   "blocos": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ]
+  }
  ],
  "capa": {
   "tipo": "capa",

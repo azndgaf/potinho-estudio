@@ -1,12 +1,22 @@
 name: "Finanças: produzir"
 
-# Produz o vídeo longo (16:9) e o Short (9:16) do Finanças Descomplicadas e publica os dois.
+# Produz o vídeo longo (16:9) do Finanças Descomplicadas e os 3 cortes em Shorts (9:16) tirados dele.
+# Sozinho (agendado): mantém 3 dias com longo + cortes agendados no YouTube (escritorio/financas.py --auto).
+# Na mão: um vídeo específico, com opção de só gerar a prévia (publicar desmarcado) ou agendar para um dia.
 on:
+  schedule:
+    - cron: "47 8 * * *"      # 05:47 de Brasília (logo depois de a cota grátis de voz renovar)
+    - cron: "47 20 * * *"     # 17:47 de Brasília
   workflow_dispatch:
     inputs:
       longo:
-        description: "id do vídeo longo (fila/financas/<id>)"
-        required: true
+        description: "id do vídeo longo (fila/financas/<id>); vazio = modo automático"
+        default: ""
+        required: false
+      dia:
+        description: "agendar para este dia (AAAA-MM-DD); vazio = publica na hora"
+        default: ""
+        required: false
       short:
         description: "id do Short que chama para o longo (vazio = sem Short)"
         default: ""
@@ -45,14 +55,19 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           POTINHO_TRAB: ${{ runner.temp }}/potinho
-        run: python -m escritorio.financas "${{ inputs.longo }}" ${{ inputs.short }} ${{ !inputs.publicar && '--sem-publicar' || '' }}
+        run: |
+          if [ -z "${{ inputs.longo }}" ]; then
+            python -m escritorio.financas --auto
+          else
+            python -m escritorio.financas "${{ inputs.longo }}" "${{ inputs.short }}" ${{ !inputs.publicar && '--sem-publicar' || '' }} ${{ inputs.dia && format('--dia={0}', inputs.dia) || '' }}
+          fi
       - name: Guardar o progresso
         if: always()
         run: |
           git config user.name "Escritório Potinho"
           git config user.email "escritorio@users.noreply.github.com"
           git add fila painel 2>/dev/null || true
-          git commit -qm "Finanças: ${{ inputs.longo }}" || exit 0
+          git commit -qm "Finanças: ${{ inputs.longo || 'automático' }}" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
       - name: Vídeos (ficam 3 dias pra conferência)
         if: always()

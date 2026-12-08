@@ -103,6 +103,10 @@ function pilula(txt,x,y,cor,px=26){ font(px,700); const w=g.measureText(txt).wid
   g.fillStyle=cor+"26"; rr(x,y,w,h,h/2); g.fill(); g.strokeStyle=cor; g.lineWidth=2*U; g.stroke();
   g.fillStyle=cor; g.textBaseline="middle"; g.fillText(txt,x+22*U,y+h/2); return h; }
 
+// 08/12/2026: título de gráfico/lista que não cabia na largura (ex.: corte vertical) era cortado na borda: agora encolhe
+function tituloQueCabe(txt,px,x,y,maxw){ font(px,700); while(g.measureText(txt).width>maxw&&px>26){px-=2;font(px,700);}
+  g.fillStyle=BRANCO; g.textBaseline="alphabetic"; g.fillText(txt,x,y); }
+
 function quebra(txt,maxw){ const ws=txt.split(" "), ls=[]; let l="";
   ws.forEach(w=>{ const tt=l?l+" "+w:w; if(g.measureText(tt).width>maxw&&l){ls.push(l);l=w}else l=tt; }); if(l) ls.push(l); return ls; }
 
@@ -153,7 +157,7 @@ const DESENHOS={
     const max=Math.max(...ser.flatMap(s=>s.valores))*1.08;
     const x0=A.x+(V?20:90)*U, x1=A.x+A.w-(V?20:40)*U, y0=A.y+A.h-(V?60:50)*U, y1=A.y+(V?110:70)*U;
     g.save(); g.globalAlpha=k;
-    if(v.titulo){ font(V?44:40,700); g.fillStyle=BRANCO; g.textBaseline="alphabetic"; g.fillText(v.titulo,A.x,A.y+(V?60:30)*U); }
+    if(v.titulo){ tituloQueCabe(v.titulo,V?44:40,A.x,A.y+(V?60:30)*U,A.w); }
     g.strokeStyle="rgba(255,255,255,.12)"; g.lineWidth=2*U;
     for(let i=0;i<=4;i++){ const y=y0-(y0-y1)*i/4; g.beginPath(); g.moveTo(x0,y); g.lineTo(x1,y); g.stroke(); }
     if(v.eixo){ font(V?28:26,500); g.fillStyle=CINZA; g.textBaseline="top";
@@ -178,7 +182,7 @@ const DESENHOS={
   barras(t,b,v,A){
     const k=entrada(t,b), its=v.itens, max=Math.max(...its.map(i=>i.valor));
     g.save(); g.globalAlpha=k;
-    if(v.titulo){ font(V?44:40,700); g.fillStyle=BRANCO; g.textBaseline="alphabetic"; g.fillText(v.titulo,A.x,A.y+(V?60:30)*U); }
+    if(v.titulo){ tituloQueCabe(v.titulo,V?44:40,A.x,A.y+(V?60:30)*U,A.w); }
     const topo=A.y+(V?120:80)*U, alt=(A.y+A.h-topo)/its.length, rot=V?A.w:A.w*.28;
     its.forEach((it,i)=>{ const q=back((t-b.ini-0.3-i*0.35)/0.8), y=topo+i*alt;
       const cor=it.cor==="ouro"?OURO:it.cor==="vermelho"?VERMELHO:it.cor==="cinza"?CINZA:VERDE;
@@ -195,7 +199,7 @@ const DESENHOS={
   lista(t,b,v,A){
     const its=v.itens, k=entrada(t,b);
     g.save(); g.globalAlpha=k;
-    let topo=A.y; if(v.titulo){ font(V?50:46,700); g.fillStyle=BRANCO; g.textBaseline="alphabetic"; g.fillText(v.titulo,A.x,A.y+40*U); topo+=90*U; }
+    let topo=A.y; if(v.titulo){ tituloQueCabe(v.titulo,V?50:46,A.x,A.y+40*U,A.w); topo+=90*U; }
     const alt=Math.min((A.y+A.h-topo)/its.length,(V?150:120)*U);
     its.forEach((it,i)=>{ const ti=(v.tempos&&v.tempos[i]!=null)?v.tempos[i]:b.ini+0.4+i*0.7; const q=eo((t-ti)/0.4);
       const y=topo+i*alt+alt/2; g.save(); g.globalAlpha=k*q; g.translate((1-q)*-40*U,0);

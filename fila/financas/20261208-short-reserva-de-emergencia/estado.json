@@ -18,8 +18,13 @@
   [
    "2026-12-07T08:30:25+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-08T07:08:04+00:00",
+   "descartado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Quanto de reserva de emergência você precisa? Faz essa conta 👇 #shorts"
+ "estado": "descartado",
+ "titulo": "Quanto de reserva de emergência você precisa? Faz essa conta 👇 #shorts",
+ "motivo": "substituído pelos 3 cortes do vídeo longo (formato novo de 08/12/2026)"
 }

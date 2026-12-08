@@ -219,6 +219,11 @@ def rotina(c, yt):
     """O que o turno roda para cada canal. Devolve os indicadores."""
     cid = c["id"]
     PASTA.mkdir(parents=True, exist_ok=True)
+    if not c.get("ativo", True):
+        # canais com produção própria (Finanças): o agendado cujo horário já passou conta como publicado
+        for e in comum.videos(cid, ["agendado"]):
+            if e.get("publicar_em") and datetime.fromisoformat(e["publicar_em"]) <= _agora():
+                comum.mudar_estado(cid, e["id"], "publicado", publicado_em=e["publicar_em"])
     n = medir(c, yt)
     vids, med24, licoes = estudar(c)
     k, hist = kpis(c, yt, vids, med24)
