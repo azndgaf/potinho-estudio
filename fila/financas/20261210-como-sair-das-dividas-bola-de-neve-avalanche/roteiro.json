@@ -1,0 +1,864 @@
+{
+ "titulo_youtube": "Como sair das dívidas: bola de neve ou avalanche? (com contas)",
+ "descricao": "Um plano para sair das dívidas, com simulação: o raio-x das dívidas, como parar de aumentar o buraco, os métodos bola de neve e avalanche lado a lado, quanto custa pagar só o mínimo, como renegociar e o que mudou no rotativo do cartão com a Lei 14.690/2023.\n\nJuros usados na simulação são exemplos hipotéticos, só para ilustrar. Não é recomendação financeira.",
+ "hashtags": [
+  "#dividas",
+  "#educacaoFinanceira",
+  "#financasPessoais",
+  "#dinheiro",
+  "#sairDasDividas"
+ ],
+ "tags": [
+  "como sair das dívidas",
+  "bola de neve dívidas",
+  "método avalanche",
+  "educação financeira",
+  "rotativo do cartão",
+  "renegociar dívidas",
+  "finanças pessoais",
+  "juros do cartão",
+  "organizar dívidas"
+ ],
+ "comentario": "Você prefere a bola de neve ou a avalanche? Me conta o porquê 👇",
+ "capitulos": true,
+ "blocos": [
+  {
+   "fala": "Você paga, paga, paga, e a dívida parece que não diminui nunca. Se você está nessa, respira. Dá pra sair, e com um plano bem mais simples do que parece.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Dívidas",
+    "texto": "Como sair das dívidas de vez",
+    "destaques": [
+     "sair"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje você vai ver como fazer o raio-x das suas dívidas, os dois métodos mais usados pra quitar, bola de neve e avalanche, com conta de verdade, e como renegociar.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Neste vídeo",
+    "itens": [
+     "O raio-x das dívidas",
+     "Bola de neve × avalanche",
+     "Quanto custa pagar só o mínimo",
+     "Como renegociar"
+    ]
+   }
+  },
+  {
+   "fala": "Antes, uma distinção importante. Nem toda dívida é igual. Um financiamento de imóvel com juros mais baixos, pra algo que dura décadas, é bem diferente do rotativo do cartão, pago com juros altíssimos pra um gasto que já passou.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Mais controlada",
+     "valor": "Juros baixos",
+     "linhas": [
+      "algo que dura, prazo longo"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "A que mais pesa",
+     "valor": "Juros altos",
+     "linhas": [
+      "consumo que já passou"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "O primeiro passo é olhar pra elas de frente.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "O raio-x das dívidas",
+    "destaques": [
+     "raio-x"
+    ]
+   }
+  },
+  {
+   "fala": "Pegue papel ou uma planilha e anote cada dívida, com quatro informações: quanto você ainda deve, os juros ao mês, a parcela mínima e o dia do vencimento.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Pra cada dívida, anote",
+    "itens": [
+     "Quanto ainda deve",
+     "Juros ao mês",
+     "Parcela mínima",
+     "Vencimento"
+    ]
+   }
+  },
+  {
+   "fala": "Os juros você encontra no contrato, na fatura ou no aplicativo do banco, com o nome de taxa de juros ou custo efetivo total. Se não achar, ligue e pergunte. É seu direito saber.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Não sabe os juros? Pergunte. É seu direito.",
+    "destaques": [
+     "direito."
+    ]
+   }
+  },
+  {
+   "fala": "Esse momento costuma assustar. Mas uma dívida com número é um problema com tamanho. E problema com tamanho dá pra resolver.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Dívida com número é problema com tamanho.",
+    "destaques": [
+     "tamanho."
+    ]
+   }
+  },
+  {
+   "fala": "E aqui você entende por que a dívida não diminui. Num cartão de três mil reais a oito por cento ao mês, só de juros são duzentos e quarenta reais no primeiro mês.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 240,
+    "prefixo": "R$ ",
+    "rotulo": "de juros no 1º mês (exemplo)",
+    "antes": "R$ 3.000 a 8% ao mês",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Se a parcela é de duzentos e cinquenta, só dez reais abatem a dívida de verdade. O resto é juros. É por isso que pagar só o mínimo parece não ter fim.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Vai pros juros",
+     "valor": "R$ 240",
+     "linhas": [
+      "da parcela de R$ 250"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Abate a dívida",
+     "valor": "R$ 10",
+     "linhas": [
+      "no 1º mês"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Segundo passo: pare de cavar o buraco.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "Pare de cavar o buraco",
+    "destaques": [
+     "buraco"
+    ]
+   }
+  },
+  {
+   "fala": "Enquanto você paga as dívidas antigas, não pode entrar dívida nova. Isso quer dizer: guardar o cartão por um tempo, não parcelar nada novo e não pegar empréstimo pra pagar o dia a dia.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Enquanto quita",
+    "itens": [
+     "Cartão guardado por um tempo",
+     "Nada de parcelamento novo",
+     "Sem empréstimo pro dia a dia"
+    ]
+   }
+  },
+  {
+   "fala": "E monte uma mini reserva, de uns mil reais ou de um mês de gastos básicos. Assim, se o carro quebrar no meio do caminho, você não volta pro cartão.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Uma mini reserva evita voltar pro cartão.",
+    "destaques": [
+     "mini",
+     "reserva"
+    ]
+   }
+  },
+  {
+   "fala": "E uma ordem de prioridade que pouca gente fala: antes das dívidas, vêm as contas que mantêm a vida funcionando. Moradia, luz, água, comida e transporte pro trabalho.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Primeiro, o essencial",
+    "itens": [
+     "Moradia",
+     "Luz e água",
+     "Comida",
+     "Transporte pro trabalho"
+    ]
+   }
+  },
+  {
+   "fala": "Entre as dívidas, atenção especial às que têm um bem como garantia, como financiamento de carro ou de imóvel. Atrasar essas pode significar perder o bem.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Dívida com garantia: atrasar pode custar o bem."
+   }
+  },
+  {
+   "fala": "Agora vamos a um exemplo com números. Imagina alguém com três dívidas.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "O exemplo",
+    "destaques": [
+     "exemplo"
+    ]
+   }
+  },
+  {
+   "fala": "Um cartão parcelado de três mil reais, a oito por cento ao mês. Um crediário de loja de oitocentos reais, a cinco por cento. E um empréstimo pessoal de cinco mil, a três e meio por cento ao mês.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "As 3 dívidas (juros de exemplo)",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Cartão parcelado · 8% ao mês",
+      "valor": 3000,
+      "cor": "vermelho"
+     },
+     {
+      "rotulo": "Crediário · 5% ao mês",
+      "valor": 800,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "Empréstimo · 3,5% ao mês",
+      "valor": 5000,
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Somando, são oito mil e oitocentos reais. As parcelas mínimas dão seiscentos e cinquenta por mês. E essa pessoa organizou o orçamento e consegue pôr novecentos por mês nas dívidas.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Mínimos somados",
+     "valor": "R$ 650",
+     "linhas": [
+      "por mês"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Cabe no orçamento",
+     "valor": "R$ 900",
+     "linhas": [
+      "por mês"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Ou seja: ela paga todos os mínimos e ainda sobram duzentos e cinquenta reais por mês pra atacar uma dívida. A pergunta é: qual?",
+   "visual": {
+    "tipo": "numero",
+    "valor": 250,
+    "prefixo": "R$ ",
+    "rotulo": "extra por mês pra atacar uma dívida",
+    "antes": "Além dos mínimos"
+   }
+  },
+  {
+   "fala": "O primeiro método é a bola de neve.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "Método bola de neve",
+    "destaques": [
+     "bola",
+     "de",
+     "neve"
+    ]
+   }
+  },
+  {
+   "fala": "Você paga o mínimo de todas e joga o dinheiro extra na dívida de menor valor, não importa os juros. Quando ela acaba, a parcela dela se junta ao extra e vai pra próxima menor. A bola vai crescendo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Bola de neve",
+    "itens": [
+     "Mínimo em todas",
+     "Extra na MENOR dívida",
+     "Quitou? Soma a parcela e vai pra próxima"
+    ]
+   }
+  },
+  {
+   "fala": "No exemplo, o crediário de oitocentos reais acaba já no terceiro mês. Depois cai o cartão, no décimo mês, e o empréstimo, no décimo quarto. Total pago em juros: três mil quatrocentos e cinco reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3405,
+    "prefixo": "R$ ",
+    "rotulo": "em juros · livre em 14 meses",
+    "antes": "Bola de neve (exemplo)",
+    "cor": "ouro"
+   }
+  },
+  {
+   "fala": "Repara no efeito bola de neve: quando o crediário acaba, os cem reais da parcela dele se somam aos duzentos e cinquenta de extra. São trezentos e cinquenta a mais indo pro cartão todo mês.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 350,
+    "prefixo": "R$ ",
+    "rotulo": "a mais no cartão depois do 3º mês",
+    "antes": "R$ 250 + R$ 100 do crediário"
+   }
+  },
+  {
+   "fala": "A força desse método é psicológica. Ver uma dívida sumir logo no começo dá ânimo pra continuar. E desistir no meio é o maior risco de qualquer plano.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Uma vitória rápida dá força pra continuar.",
+    "destaques": [
+     "vitória"
+    ]
+   }
+  },
+  {
+   "fala": "O segundo método é a avalanche.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "Método avalanche",
+    "destaques": [
+     "avalanche"
+    ]
+   }
+  },
+  {
+   "fala": "Aqui o extra vai pra dívida com os maiores juros. No exemplo, o cartão, a oito por cento ao mês. Ele acaba no nono mês, o crediário também, e o empréstimo no décimo quarto.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Avalanche",
+    "itens": [
+     "Mínimo em todas",
+     "Extra na dívida de MAIOR juro",
+     "Quitou? Soma a parcela e vai pra próxima"
+    ]
+   }
+  },
+  {
+   "fala": "Total pago em juros: três mil duzentos e quarenta e quatro reais. Cento e sessenta e um a menos do que na bola de neve.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Juros pagos no exemplo",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Bola de neve",
+      "valor": 3405,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "Avalanche",
+      "valor": 3244,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "O preço é a paciência: na avalanche, a primeira dívida só some no nono mês. Se você precisa ver resultado rápido pra não desistir, isso pesa.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Avalanche: a primeira vitória demora mais.",
+    "destaques": [
+     "demora"
+    ]
+   }
+  },
+  {
+   "fala": "Matematicamente, a avalanche sempre empata ou ganha. Quanto maior a diferença entre os juros das dívidas, maior a vantagem dela.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Na matemática, a avalanche empata ou ganha.",
+    "destaques": [
+     "avalanche"
+    ]
+   }
+  },
+  {
+   "fala": "Então qual escolher?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "Qual escolher?",
+    "destaques": [
+     "escolher?"
+    ]
+   }
+  },
+  {
+   "fala": "Se você precisa de motivação, e já tentou e desistiu antes, a bola de neve. Se você é disciplinado e quer pagar menos juros, a avalanche. Os dois funcionam. O que não funciona é não ter plano.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Bola de neve",
+     "valor": "Motivação",
+     "linhas": [
+      "vitória rápida"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Avalanche",
+     "valor": "Menos juros",
+     "linhas": [
+      "mais disciplina"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Porque olha o que acontece se essa pessoa pagar só os mínimos, sem nenhum extra. Ela levaria vinte e cinco meses pra sair, em vez de catorze.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Só o mínimo",
+     "valor": "25 meses",
+     "linhas": [
+      "R$ 650 por mês"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Com R$ 250 extra",
+     "valor": "14 meses",
+     "linhas": [
+      "R$ 900 por mês"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E pagaria sete mil duzentos e setenta e cinco reais só de juros. Mais de quatro mil reais a mais do que na avalanche. Tudo isso por causa de duzentos e cinquenta reais por mês.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Juros pagos no exemplo",
+    "prefixo": "R$ ",
+    "casas": 0,
+    "itens": [
+     {
+      "rotulo": "Só o mínimo",
+      "valor": 7275,
+      "cor": "vermelho"
+     },
+     {
+      "rotulo": "Bola de neve",
+      "valor": 3405,
+      "cor": "ouro"
+     },
+     {
+      "rotulo": "Avalanche",
+      "valor": 3244,
+      "cor": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Cada real extra que você consegue pôr na dívida economiza juros e encurta o caminho. Por isso vale caçar dinheiro no orçamento, como a gente viu no vídeo da regra cinquenta, trinta, vinte.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Cada real extra encurta o caminho.",
+    "destaques": [
+     "encurta"
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: os juros e os prazos aqui são exemplos hipotéticos. Faça a conta com os números das suas dívidas.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Juros do exemplo são hipotéticos."
+   }
+  },
+  {
+   "fala": "E onde achar esse dinheiro extra? Algumas ideias: vender coisas paradas em casa, uma renda extra por um tempo, e mandar direto pra dívida dinheiros que chegam de vez em quando, como o décimo terceiro ou a restituição do imposto de renda.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Dinheiro extra pras dívidas",
+    "itens": [
+     "Vender o que está parado",
+     "Renda extra temporária",
+     "13º salário",
+     "Restituição do IR"
+    ]
+   }
+  },
+  {
+   "fala": "Esses valores de uma vez só podem adiantar meses do plano. Numa dívida a oito por cento ao mês, cada real pago antes deixa de render juros contra você.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Dinheiro de uma vez pode adiantar meses.",
+    "destaques": [
+     "meses."
+    ]
+   }
+  },
+  {
+   "fala": "Agora, um atalho que pouca gente usa: renegociar.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 7",
+    "texto": "Renegociar",
+    "destaques": [
+     "Renegociar"
+    ]
+   }
+  },
+  {
+   "fala": "Ligue ou entre no aplicativo e peça condições melhores: desconto pra quitar à vista, juros menores ou mais prazo. Banco prefere receber menos do que não receber.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que pedir",
+    "itens": [
+     "Desconto pra quitar à vista",
+     "Juros menores",
+     "Mais prazo, se a parcela não cabe"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ligar, saiba exatamente quanto cabe no seu bolso por mês. Não aceite uma parcela que não cabe só pra se livrar da ligação. E peça a proposta por escrito, com o custo efetivo total.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Antes de renegociar",
+    "itens": [
+     "Saiba quanto cabe por mês",
+     "Não aceite parcela que não cabe",
+     "Proposta por escrito, com o CET"
+    ]
+   }
+  },
+  {
+   "fala": "Outra estratégia é trocar dívida cara por dívida mais barata. Por exemplo, usar um empréstimo com juros menores pra quitar o cartão. Mas só faz sentido se os juros forem bem menores e se você não voltar a usar o cartão.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Troca boa",
+     "valor": "Juros menores",
+     "linhas": [
+      "e o cartão guardado"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Armadilha",
+     "valor": "Duas dívidas",
+     "linhas": [
+      "se voltar a usar o cartão"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E existe também a portabilidade de crédito: levar a sua dívida pra outra instituição que ofereça juros menores. Vale pesquisar e comparar antes de fechar.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Portabilidade: leve a dívida pra juros menores.",
+    "destaques": [
+     "Portabilidade:"
+    ]
+   }
+  },
+  {
+   "fala": "E uma regra que pouca gente conhece sobre o rotativo do cartão.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Seus direitos",
+    "texto": "A dívida do cartão tem teto",
+    "destaques": [
+     "teto"
+    ]
+   }
+  },
+  {
+   "fala": "Desde janeiro de dois mil e vinte e quatro, pela Lei catorze mil seiscentos e noventa, os juros e encargos do rotativo e do parcelamento da fatura, somados, não podem passar de cem por cento do valor original da dívida.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 100,
+    "prefixo": "",
+    "sufixo": "%",
+    "rotulo": "do valor original: o teto dos juros e encargos",
+    "antes": "Rotativo e parcelamento da fatura"
+   }
+  },
+  {
+   "fala": "Na prática, uma dívida de mil reais no rotativo pode chegar, no máximo, a dois mil. Não é pouco, mas acabou aquela dívida que crescia sem limite.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Dívida original",
+     "valor": "R$ 1.000",
+     "linhas": [
+      "no rotativo"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Teto com juros",
+     "valor": "R$ 2.000",
+     "linhas": [
+      "no máximo"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Mesmo assim, o rotativo continua sendo um dos créditos mais caros que existem. A melhor regra continua sendo: pagou o mínimo da fatura, corra pra resolver o resto.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "O rotativo segue entre os créditos mais caros."
+   }
+  },
+  {
+   "fala": "E se você divide a casa com alguém, coloque essa pessoa no plano. Dívida escondida vira briga. Dívida conversada vira meta em comum, e fica bem mais fácil cortar gastos quando todo mundo sabe o porquê.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Dívida conversada vira meta em comum.",
+    "destaques": [
+     "meta"
+    ]
+   }
+  },
+  {
+   "fala": "E cuidado com golpes. Desconfie de quem promete limpar o seu nome cobrando antes, de boletos de acordo que chegam por mensagem, e de links que você não pediu. Renegocie pelos canais oficiais do credor.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Cuidado com golpes",
+    "itens": [
+     "Taxa antecipada pra limpar nome",
+     "Boleto de acordo por mensagem",
+     "Link que você não pediu"
+    ]
+   }
+  },
+  {
+   "fala": "E se o seu nome já está negativado? Pelo Código de Defesa do Consumidor, o registro em cadastro de inadimplentes não pode passar de cinco anos. Mas atenção: o nome sair do cadastro não quer dizer que a dívida sumiu.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Cadastro negativo",
+     "valor": "Até 5 anos",
+     "linhas": [
+      "Código de Defesa do Consumidor"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "A dívida",
+     "valor": "Continua",
+     "linhas": [
+      "pode ser cobrada e negociada"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Outra dúvida comum: tenho uma reserva, uso pra quitar? Se a dívida tem juros altos, muitas vezes vale usar parte dela, mas mantenha pelo menos uma mini reserva. Sem nada guardado, o próximo imprevisto volta pro cartão.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Pode usar a reserva, mas guarde uma mini reserva.",
+    "destaques": [
+     "mini"
+    ]
+   }
+  },
+  {
+   "fala": "E quando a última dívida acabar? Não deixe o dinheiro das parcelas se espalhar no dia a dia. Continue guardando o mesmo valor todo mês, agora pra você: primeiro completando a reserva de emergência, depois pros seus objetivos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Depois",
+    "texto": "Quitou tudo? Pague você mesmo.",
+    "destaques": [
+     "você"
+    ]
+   }
+  },
+  {
+   "fala": "Novecentos reais por mês que antes iam pro banco agora trabalham a seu favor. É aí que a sua vida financeira vira de verdade.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 900,
+    "prefixo": "R$ ",
+    "rotulo": "por mês agora trabalhando pra você",
+    "antes": "Depois das dívidas",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Antes de fechar, três erros que mantêm muita gente presa nas dívidas.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Cuidado",
+    "texto": "3 erros que prendem nas dívidas",
+    "destaques": [
+     "3",
+     "erros"
+    ]
+   }
+  },
+  {
+   "fala": "Erro um: pagar um pouquinho de cada dívida sem estratégia. Espalhar o extra em todas faz nenhuma acabar logo.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Extra espalhado não quita nenhuma.",
+    "destaques": [
+     "nenhuma."
+    ]
+   }
+  },
+  {
+   "fala": "Erro dois: quitar uma dívida e já abrir outra. O espaço que sobrou no orçamento tem que ir pra próxima dívida, não pra compra nova.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Quitou uma? O dinheiro vai pra próxima.",
+    "destaques": [
+     "próxima."
+    ]
+   }
+  },
+  {
+   "fala": "E erro três: esconder o problema. De si mesmo, da família, do banco. Quanto antes você olha pros números e conversa, mais opções você tem.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Esconder a dívida só reduz as suas opções."
+   }
+  },
+  {
+   "fala": "Resumindo: faça o raio-x, pare de cavar, monte uma mini reserva, escolha bola de neve ou avalanche, coloque todo extra possível e renegocie o que der.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo",
+    "itens": [
+     "Raio-x das dívidas",
+     "Pare de cavar",
+     "Mini reserva",
+     "Bola de neve ou avalanche",
+     "Renegocie"
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: este canal não recomenda nenhum produto ou banco específico. A ideia é você entender como funciona e decidir com segurança.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Não é recomendação financeira."
+   }
+  },
+  {
+   "fala": "Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho. E me conta aqui embaixo: você vai de bola de neve ou de avalanche?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14690.htm",
+  "https://www.bcb.gov.br/cidadaniafinanceira",
+  "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-portabilidade-de-credito"
+ ],
+ "cortes": [
+  {
+   "titulo_youtube": "Bola de neve ou avalanche: qual quita a dívida mais rápido? 🧮 #shorts",
+   "descricao": "Três dívidas, R$ 900 por mês: a bola de neve paga primeiro a menor dívida, a avalanche ataca os maiores juros. A simulação completa está no vídeo do canal. Juros de exemplo, hipotéticos.",
+   "tags": [
+    "bola de neve",
+    "método avalanche",
+    "sair das dívidas",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#dividas",
+    "#educacaoFinanceira",
+    "#dinheiro",
+    "#shorts"
+   ],
+   "comentario": "Você iria de bola de neve ou de avalanche? 👇",
+   "blocos": [
+    15,
+    16,
+    19,
+    20,
+    24,
+    25
+   ]
+  },
+  {
+   "titulo_youtube": "Pagar só o mínimo das dívidas custa caro (fiz a conta) 😬 #shorts",
+   "descricao": "Pagando só os mínimos, 25 meses e R$ 7.275 de juros. Com R$ 250 a mais por mês, 14 meses. A conta completa está no vídeo do canal. Juros de exemplo, hipotéticos.",
+   "tags": [
+    "dívidas",
+    "pagar o mínimo",
+    "juros",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#dividas",
+    "#juros",
+    "#financasPessoais",
+    "#shorts"
+   ],
+   "comentario": "Quanto você consegue pôr a mais por mês nas dívidas? 👇",
+   "blocos": [
+    15,
+    16,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "titulo_youtube": "A dívida do cartão não pode mais que dobrar: a lei do rotativo ⚖️ #shorts",
+   "descricao": "Desde 2024, pela Lei 14.690/2023, juros e encargos do rotativo e do parcelamento da fatura não podem passar de 100% do valor original da dívida. O plano pra sair das dívidas está no vídeo do canal.",
+   "tags": [
+    "rotativo do cartão",
+    "lei 14690",
+    "cartão de crédito",
+    "juros",
+    "shorts"
+   ],
+   "hashtags": [
+    "#cartaoDeCredito",
+    "#rotativo",
+    "#dividas",
+    "#shorts"
+   ],
+   "comentario": "Você sabia dessa regra? 👇",
+   "blocos": [
+    41,
+    42,
+    43,
+    44
+   ]
+  }
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "Sair das dívidas",
+  "de": "R$ 8.800 devendo",
+  "para": "LIVRE EM 14 MESES",
+  "rodape": "Bola de neve ou avalanche?"
+ },
+ "tema": "Como sair das dívidas: bola de neve ou avalanche? (com contas)"
+}
