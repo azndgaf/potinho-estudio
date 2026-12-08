@@ -4,74 +4,122 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 7 da narração",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T07:18:14+00:00",
-   "nivel": "info"
+   "quando": "2026-12-08T08:00:28+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 7 blocos (1.0 min) · corte3",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T07:31:17+00:00",
-   "nivel": "info"
+   "quando": "2026-12-08T08:00:28+00:00",
+   "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-08T05:35:53+00:00",
+   "quando": "2026-12-08T08:00:28+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T08:00:26+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T08:00:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 10/12 06:19); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T08:00:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T08:00:24+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 13:40); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T08:00:24+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T08:00:24+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "lumiere",
    "acao": "animando 7 blocos (1.0 min) · corte3",
@@ -663,59 +711,35 @@
    "video": "20261206-o-grande-fedor-de-londres-1858",
    "quando": "2026-12-07T22:02:42+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:02:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/tGn3Jxh0QSA vai ao ar 09/12 17:37 (Brasília)",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:02:09+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:01:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 09/12 às 17:37. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:01:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:01:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:01:44+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T07:31:17+00:00",
+ "atualizado": "2026-12-08T08:00:26+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T08:00:26+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T08:00:26+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T08:00:24+00:00"
+  },
   {
    "de": "herodoto",
    "para": "equipe",
@@ -1674,30 +1698,6 @@
    "canal": "potinho",
    "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
    "quando": "2026-12-07T21:19:14+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 09/12 às 06:18. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-07T21:19:04+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-07T21:19:04+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 81.3s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-07T21:18:49+00:00"
   }
  ]
 }
