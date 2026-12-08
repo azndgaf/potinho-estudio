@@ -133,10 +133,13 @@ def _tempos_whisper(arq, cenas, idioma="en"):
     except RuntimeError as e:
         if "fala fora do roteiro" not in str(e):
             raise
-        return _tempos_whisper_passe(arq, cenas, idioma, False)
+    # 2º passe, sem dica: só pra conferir se existe mesmo fala fora do roteiro (recusa se acusar de novo).
+    # Os tempos continuam vindo do 1º passe, que casa muito mais palavras (com a dica, números saem por extenso).
+    _tempos_whisper_passe(arq, cenas, idioma, False, so_conferir=True)
+    return _tempos_whisper_passe(arq, cenas, idioma, True, conferir=False)
 
 
-def _tempos_whisper_passe(arq, cenas, idioma, com_dica):
+def _tempos_whisper_passe(arq, cenas, idioma, com_dica, conferir=True, so_conferir=False):
     import difflib
     from faster_whisper import WhisperModel
     modelo = WhisperModel("base.en" if idioma.startswith("en") else "small", device="cpu", compute_type="int8")
@@ -198,13 +201,15 @@ def _tempos_whisper_passe(arq, cenas, idioma, com_dica):
     usados = set()
     for bl in sm.get_matching_blocks():
         usados.update(range(bl.b, bl.b + bl.size))
-    if usados:
+    if usados and conferir:
         antes = min(usados); depois = len(ouv) - 1 - max(usados)
         sobra = len(ouv) - len(usados)
         faltam = len(ped) - casadas          # pedaços do roteiro que o Whisper ouviu diferente (números, sotaque)
         extra = sobra - faltam               # o que sobra disso é fala que não existe no roteiro
         if antes > 3 or depois > 3 or extra > max(12, 0.08 * len(ped)):
             raise RuntimeError(f"fala fora do roteiro no áudio ({antes} palavras antes, {depois} depois, {extra} a mais no total)")
+    if so_conferir:
+        return None
     return palavras, limites, casadas / max(1, len(ped))
 
 
