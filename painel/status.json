@@ -4,74 +4,130 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
-   "quando": "2026-12-08T17:40:31+00:00",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T17:40:31+00:00",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
+   "quando": "2026-12-08T19:43:03+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
+   "quando": "2026-12-08T19:43:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:01+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 10/12 17:09); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:42:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 22:37); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:42:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:42:57+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -655,67 +711,179 @@
    "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
    "quando": "2026-12-08T09:54:55+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:21+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/5qEtA3aw9i4 vai ao ar 10/12 12:46 (Brasília)",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 10/12 às 12:46. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:07+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:53:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (72.1s) ✔",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:53:54+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T17:40:29+00:00",
+ "atualizado": "2026-12-08T19:43:02+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "davinci",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 10 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "sherazade",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "orfeu",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "herodoto",
+   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O resgate de 6 toneladas de ouro que não salvou o rei inca” fez 61 visualizações e 3 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 4 vídeos na fila. Com 3 por dia, dá uns 1 dia(s) de folga.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Salto alto nasceu pra homem, e foi na guerra”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "argos",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "herodoto",
+   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "davinci",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "davinci",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Mais imagens, poucos vídeos do Gemini. Imagens geradas de graça e enviadas direto para o GitHub.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:43:04+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T19:43:01+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T19:43:00+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T19:42:58+00:00"
+  },
   {
    "de": "sherazade",
    "para": "iris",
@@ -1585,158 +1753,6 @@
    "canal": "potinho",
    "video": null,
    "quando": "2026-12-08T09:54:59+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T09:54:58+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O som mais alto da história foi ouvido a 4.800 km” pra 10/12 às 12:46. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:57+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (10.7s); o ideal é até ~3s; ritmo da fala 2.13 palavras/s; cena(s) longa(s) demais: 1, 8. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:56+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:21+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 10/12 às 12:46. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:08+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:54:08+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 72.1s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:53:55+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 67.5s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:46+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (68s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:24+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:03+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:03+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Bom dia, Da Vinci! O próximo é “O som mais alto da história foi ouvido a 4.800 km”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:48:50+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "hermes",
-   "texto": "Não tenho imagens suficientes pra esse. Pula pro próximo da fila.",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T09:48:50+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Bom dia, Da Vinci! O próximo é “Quando o Rio virou campo de batalha por causa de uma vacina”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T09:48:38+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Um tsunami de melaço invadiu uma cidade inteira” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-08T09:48:37+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “manhã” rende mais: média de 162 views em 24h (2 vídeos), contra 94 de “tarde”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T09:48:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “180 mil múmias de gato viraram adubo na Inglaterra” está com 224 views, 8 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-as-mumias-de-animais-do-egito-e-as-1",
-   "quando": "2026-12-08T09:48:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T09:48:35+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T08:00:26+00:00"
   }
  ]
 }

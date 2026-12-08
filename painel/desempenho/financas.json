@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T17:40:30+00:00",
+ "atualizado": "2026-12-08T19:43:03+00:00",
  "kpis": {
   "inscritos": 0,
-  "views_total": 0,
-  "videos_no_canal": 4,
+  "views_total": 15,
+  "videos_no_canal": 5,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 0,
-  "publicados_7d": 4,
+  "views_1d": 15,
+  "publicados_7d": 5,
   "meta_por_dia": null,
   "mediana_views_24h": 8.0,
-  "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 26,
+  "curtidas_por_mil": 26.3,
+  "views_90d_escritorio": 37,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -27,12 +27,39 @@
   {
    "data": "2026-12-08",
    "inscritos": 0,
-   "views": 0,
-   "videos": 4
+   "views": 15,
+   "videos": 5
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
+   "youtube": "Ls6dbr1d4uU",
+   "titulo": "Poupança ou 100% do CDI pra reserva de emergência? 👀",
+   "publicado_em": "2026-12-08T19:20:46+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 43,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 10,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-08T19:43:02+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
    "youtube": "tLonROZgxDA",
@@ -52,13 +79,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 9,
-    "likes": 0,
+    "views": 19,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T17:40:30+00:00"
+    "quando": "2026-12-08T19:43:02+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 52.6
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -82,7 +109,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T17:40:30+00:00"
+    "quando": "2026-12-08T19:43:02+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -110,10 +137,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 14,
+    "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T17:40:30+00:00"
+    "quando": "2026-12-08T19:43:02+00:00"
    },
    "nota": 1.75,
    "curtidas_por_mil": 71.4,
@@ -145,7 +172,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T17:40:30+00:00"
+    "quando": "2026-12-08T19:43:02+00:00"
    },
    "nota": 0.25,
    "curtidas_por_mil": 0.0,

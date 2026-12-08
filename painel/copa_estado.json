@@ -1,14 +1,5 @@
 {
  "usados": [
-  "chefe:janelas",
-  "chefe:voz",
-  "chefe:repetir",
-  "chefe:repetir",
-  "chefe:cta",
-  "views:m24:20261206-os-dias-de-rede-de-comunicacao-dos-m",
-  "revisao:20261207-the-great-molasses-flood-1919",
-  "licao:2026-12-08T09:48:35+00:00",
-  "chefe:duracao",
   "views:m24:20261206-as-mumias-de-animais-do-egito-e-as-1",
   "fila:5",
   "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -39,6 +30,15 @@
   "views:m24:20261206-os-sapatos-de-salto-alto-usados-por-",
   "revisao:20261206-os-dias-de-rede-de-comunicacao-dos-m",
   "revisao:20261206-as-mumias-de-animais-do-egito-e-as-1",
-  "chefe:comunidade"
+  "chefe:comunidade",
+  "chefe:imagens",
+  "chefe:abertura",
+  "chefe:erros",
+  "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
+  "fila:4",
+  "views:m24:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "chefe:voz",
+  "chefe:cta",
+  "chefe:repetir"
  ]
 }

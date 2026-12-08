@@ -6,13 +6,24 @@
   [
    "2026-12-08T08:58:34+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-08T19:43:02+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "Ls6dbr1d4uU",
  "privacidade": "public",
  "duracao": 43.3,
  "formato": "corte",
  "publicar_em": "2026-12-08T19:20:46+00:00",
- "comentario_pendente": "Sua reserva está na poupança ou em outro lugar? 👇\n\n▶️ Vídeo completo: https://youtu.be/8pMX7MJ_O-w"
+ "comentario_pendente": null,
+ "publicado_em": "2026-12-08T19:20:46+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-08T19:43:02+00:00"
+ }
 }
