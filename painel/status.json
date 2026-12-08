@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
+   "acao": "trecho 7: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T08:00:28+00:00",
-   "nivel": "folga"
+   "quando": "2026-12-08T08:11:28+00:00",
+   "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
+   "acao": "animando 7 blocos (1.0 min) · corte3",
    "canal": "financas",
    "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T08:00:28+00:00",
-   "nivel": "folga"
+   "quando": "2026-12-08T08:27:11+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -72,6 +72,110 @@
   }
  },
  "eventos": [
+  {
+   "agente": "lumiere",
+   "acao": "animando 7 blocos (1.0 min) · corte3",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:27:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 6 blocos (0.7 min) · corte2",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:26:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 7 blocos (0.8 min) · corte1",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:24:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 69 blocos (10.0 min) · longo",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:11:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 7: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:11:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 6: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:11:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 5: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:10:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 4: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:10:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 3: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:10:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 2: alinhamento aproximado (só 67% das palavras casaram)",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:10:03+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 2: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:09:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: alinhamento aproximado (só 74% das palavras casaram)",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:09:10+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T08:06:59+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -607,113 +711,9 @@
    "video": "20261207-a-explosao-de-halifax-1917",
    "quando": "2026-12-07T22:07:30+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (70.2s) ✔",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:07:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:06:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:04:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:03:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 65.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:03:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 94% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:03:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (65.6s)",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:03:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:02:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:02:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:02:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 2 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:02:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261207-a-explosao-de-halifax-1917",
-   "quando": "2026-12-07T22:02:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (10.0s); o ideal é até ~3s; cena(s) longa(s) demais: 1.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:02:42+00:00",
-   "nivel": "alerta"
   }
  ],
- "atualizado": "2026-12-08T08:00:26+00:00",
+ "atualizado": "2026-12-08T08:27:11+00:00",
  "turno": null,
  "conversa": [
   {
