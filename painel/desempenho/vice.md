@@ -1,5 +1,5 @@
 # Segredos de Vice — desempenho
-Atualizado: 2026-12-08T13:53:43+00:00
+Atualizado: 2026-12-08T15:48:10+00:00
 
 ## Indicadores
 - Inscritos: 10 (7 dias: —) · meta de monetização: 1.0% de 1.000

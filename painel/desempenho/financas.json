@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T13:53:42+00:00",
+ "atualizado": "2026-12-08T15:48:10+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
-  "videos_no_canal": 3,
+  "videos_no_canal": 4,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 0,
-  "publicados_7d": 3,
+  "publicados_7d": 4,
   "meta_por_dia": null,
-  "mediana_views_24h": null,
+  "mediana_views_24h": 8.0,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 16,
+  "views_90d_escritorio": 17,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -28,11 +28,38 @@
    "data": "2026-12-08",
    "inscritos": 0,
    "views": 0,
-   "videos": 3
+   "videos": 4
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
+   "youtube": "tLonROZgxDA",
+   "titulo": "Quanto guardar de reserva de emergência? Faz essa conta 👇",
+   "publicado_em": "2026-12-08T15:43:47+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 48,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 10,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-08T15:48:10+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
    "youtube": "8pMX7MJ_O-w",
@@ -54,8 +81,8 @@
    "atual": {
     "views": 1,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -74,18 +101,23 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 10,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 14,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 13,
+    "views": 14,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 76.9
+   "nota": 1.75,
+   "curtidas_por_mil": 71.4,
+   "leitura": "bem acima do normal do canal"
   },
   {
    "id": "20261207-juros-compostos-300-reais",
@@ -101,7 +133,11 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 13,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 2,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -109,10 +145,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 0.0
+   "nota": 0.25,
+   "curtidas_por_mil": 0.0,
+   "leitura": "bem abaixo do normal do canal"
   }
  ]
 }

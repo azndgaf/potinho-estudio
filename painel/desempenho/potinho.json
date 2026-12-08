@@ -1,20 +1,20 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-08T13:53:43+00:00",
+ "atualizado": "2026-12-08T15:48:10+00:00",
  "kpis": {
-  "inscritos": 26,
+  "inscritos": 27,
   "views_total": 5817,
-  "videos_no_canal": 17,
+  "videos_no_canal": 18,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 221,
-  "publicados_7d": 7,
+  "publicados_7d": 8,
   "meta_por_dia": 3,
   "mediana_views_24h": 119,
   "curtidas_por_mil": 50.4,
-  "views_90d_escritorio": 738,
-  "progresso_inscritos": 2.6,
+  "views_90d_escritorio": 741,
+  "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
  "historico": [
@@ -26,9 +26,9 @@
   },
   {
    "data": "2026-12-08",
-   "inscritos": 26,
+   "inscritos": 27,
    "views": 5817,
-   "videos": 17
+   "videos": 18
   }
  ],
  "licoes": [
@@ -46,6 +46,33 @@
   }
  ],
  "videos": [
+  {
+   "id": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
+   "youtube": "JMCAhiNBBDU",
+   "titulo": "O imperador do Brasil que gritou: 'Meu Deus, isto fala!'",
+   "publicado_em": "2026-12-08T15:15:29+00:00",
+   "formato": "fato_absurdo",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 2,
+   "faixa": "tarde",
+   "duracao": 73,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 10,
+   "gancho_palavras": 12,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-08T15:48:10+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
    "youtube": "ioqGzjf-PWY",
@@ -65,13 +92,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 9,
+    "views": 11,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 222.2
+   "curtidas_por_mil": 181.8
   },
   {
    "id": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
@@ -92,13 +119,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 70,
+    "views": 69,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 71.4
+   "curtidas_por_mil": 72.5
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -123,10 +150,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 226,
+    "views": 227,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": 1.88,
    "curtidas_por_mil": 35.7,
@@ -155,10 +182,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 65,
+    "views": 66,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": 0.51,
    "curtidas_por_mil": 49.2,
@@ -187,10 +214,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 135,
+    "views": 136,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": 1.07,
    "curtidas_por_mil": 31.5,
@@ -219,10 +246,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 109,
+    "views": 108,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": 0.83,
    "curtidas_por_mil": 50.5,
@@ -254,7 +281,7 @@
     "views": 124,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:42+00:00"
+    "quando": "2026-12-08T15:48:10+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 50.4,

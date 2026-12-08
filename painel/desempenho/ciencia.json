@@ -1,7 +1,7 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-08T13:53:42+00:00",
+ "atualizado": "2026-12-08T15:48:09+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
@@ -55,7 +55,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:41+00:00"
+    "quando": "2026-12-08T15:48:09+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 333.3
@@ -82,7 +82,7 @@
     "views": 19,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T13:53:41+00:00"
+    "quando": "2026-12-08T15:48:09+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 210.5
