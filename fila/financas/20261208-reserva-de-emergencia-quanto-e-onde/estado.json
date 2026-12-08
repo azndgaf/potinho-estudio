@@ -26,8 +26,13 @@
   [
    "2026-12-08T07:08:04+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-08T07:28:33+00:00",
+   "renderizado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)"
+ "estado": "renderizado",
+ "titulo": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)",
+ "duracao": 598.5
 }

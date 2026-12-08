@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T05:35:53+00:00",
-   "nivel": "folga"
+   "acao": "gravando o trecho 7 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:18:14+00:00",
+   "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T05:35:53+00:00",
-   "nivel": "folga"
+   "acao": "animando 7 blocos (1.0 min) · corte3",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:31:17+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -72,6 +72,102 @@
   }
  },
  "eventos": [
+  {
+   "agente": "lumiere",
+   "acao": "animando 7 blocos (1.0 min) · corte3",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:31:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 6 blocos (0.7 min) · corte2",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:30:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 7 blocos (0.8 min) · corte1",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:29:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 69 blocos (10.0 min) · longo",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:19:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 7 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:18:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:16:08+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:14:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:11:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:11:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:10:24+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: alinhamento aproximado (fala fora do roteiro no áudio (28 palavras antes, 1 depois, 11 a mais no total))",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:10:24+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-08T07:09:05+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -615,105 +711,9 @@
    "video": "20261206-o-grande-fedor-de-londres-1858",
    "quando": "2026-12-07T22:01:44+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (73.6s) ✔",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:01:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T22:00:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:58:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:57:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 69.0s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:57:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 99% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:57:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (69.0s)",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:57:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:56:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 10 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:56:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:56:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-07T21:56:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (8.8s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 7.",
-   "canal": "potinho",
-   "video": "20261206-santos-dumont-e-o-relogio-de-pulso",
-   "quando": "2026-12-07T21:56:49+00:00",
-   "nivel": "alerta"
   }
  ],
- "atualizado": "2026-12-08T05:35:51+00:00",
+ "atualizado": "2026-12-08T07:31:17+00:00",
  "turno": null,
  "conversa": [
   {
