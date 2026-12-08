@@ -1,6 +1,22 @@
 {
  "itens": [
   {
+   "tipo": "desempenho",
+   "dimensao": "faixa",
+   "melhor": "manhã",
+   "texto": "Em horário, “manhã” rende mais: média de 162 views em 24h (2 vídeos), contra 88 de “tarde”.",
+   "base": 6,
+   "quando": "2026-12-08T21:29:08+00:00"
+  },
+  {
+   "tipo": "desempenho",
+   "dimensao": "estilo_legenda",
+   "melhor": "2",
+   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 150 views em 24h (2 vídeos), contra 80 de “estilo 1”.",
+   "base": 6,
+   "quando": "2026-12-08T21:29:08+00:00"
+  },
+  {
    "tipo": "erro",
    "agente": "argos",
    "texto": "Argos tropeçou: Argos barrou: duração 67.1s fora do limite de Shorts",
@@ -8,5 +24,5 @@
    "quando": "2026-12-06T05:53:16+00:00"
   }
  ],
- "atualizado": "2026-12-08T17:37:15+00:00"
+ "atualizado": "2026-12-08T21:29:08+00:00"
 }

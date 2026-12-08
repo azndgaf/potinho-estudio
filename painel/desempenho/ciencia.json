@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-08T19:43:02+00:00",
+ "atualizado": "2026-12-08T21:34:37+00:00",
  "kpis": {
   "inscritos": 0,
-  "views_total": 0,
+  "views_total": 19,
   "videos_no_canal": 3,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 0,
+  "views_1d": 19,
   "publicados_7d": 3,
   "meta_por_dia": 2,
   "mediana_views_24h": 28,
   "curtidas_por_mil": 142.9,
-  "views_90d_escritorio": 31,
+  "views_90d_escritorio": 39,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -27,7 +27,7 @@
   {
    "data": "2026-12-08",
    "inscritos": 0,
-   "views": 0,
+   "views": 19,
    "videos": 3
   }
  ],
@@ -52,13 +52,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 4,
-    "likes": 0,
+    "views": 8,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:01+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 125.0
   },
   {
    "id": "20261207-the-great-molasses-flood-1919",
@@ -82,7 +82,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:01+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 333.3
@@ -110,10 +110,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 24,
+    "views": 28,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:01+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 142.9,

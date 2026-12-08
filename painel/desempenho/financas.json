@@ -1,7 +1,7 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T19:43:03+00:00",
+ "atualizado": "2026-12-08T21:34:37+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 15,
@@ -12,8 +12,8 @@
   "publicados_7d": 5,
   "meta_por_dia": null,
   "mediana_views_24h": 8.0,
-  "curtidas_por_mil": 26.3,
-  "views_90d_escritorio": 37,
+  "curtidas_por_mil": 0.0,
+  "views_90d_escritorio": 60,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -52,13 +52,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
+    "views": 19,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-08T19:43:02+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 0.0
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
@@ -79,13 +79,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 19,
+    "views": 22,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:02+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 52.6
+   "curtidas_por_mil": 45.5
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -106,10 +106,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:02+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -140,7 +140,7 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:02+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": 1.75,
    "curtidas_por_mil": 71.4,
@@ -172,7 +172,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T19:43:02+00:00"
+    "quando": "2026-12-08T21:34:37+00:00"
    },
    "nota": 0.25,
    "curtidas_por_mil": 0.0,

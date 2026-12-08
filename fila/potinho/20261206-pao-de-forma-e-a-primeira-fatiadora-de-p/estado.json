@@ -30,9 +30,13 @@
   [
    "2026-12-07T21:13:36+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-08T21:29:10+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Pão de forma e a primeira fatiadora de pão industrial",
  "formato": "mito_ou_verdade",
  "titulo": "O pão fatiado já foi PROIBIDO nos Estados Unidos #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 0,
  "youtube_id": "8x-eF9hIMXo",
  "publicar_em": "2026-12-08T20:44:28+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-08T20:44:28+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-08T21:34:37+00:00"
+ }
 }
