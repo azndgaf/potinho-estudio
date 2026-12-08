@@ -1,25 +1,31 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-08T02:03:14+00:00",
+ "atualizado": "2026-12-08T03:39:42+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
   "videos_no_canal": 2,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": null,
+  "views_1d": 0,
   "publicados_7d": 2,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 125.0,
-  "views_90d_escritorio": 10,
+  "curtidas_por_mil": 277.8,
+  "views_90d_escritorio": 12,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
   {
    "data": "2026-12-07",
+   "inscritos": 0,
+   "views": 0,
+   "videos": 2
+  },
+  {
+   "data": "2026-12-08",
    "inscritos": 0,
    "views": 0,
    "videos": 2
@@ -46,13 +52,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 2,
-    "likes": 0,
+    "views": 3,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 333.3
   },
   {
    "id": "20261207-the-ice-king-who-shipped-ice-to-india",
@@ -73,13 +79,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 8,
+    "views": 9,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 250.0
+   "curtidas_por_mil": 222.2
   }
  ]
 }

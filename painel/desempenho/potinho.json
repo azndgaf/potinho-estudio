@@ -1,25 +1,31 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-08T02:03:15+00:00",
+ "atualizado": "2026-12-08T03:39:43+00:00",
  "kpis": {
   "inscritos": 26,
   "views_total": 5596,
   "videos_no_canal": 16,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": null,
+  "views_1d": 0,
   "publicados_7d": 6,
   "meta_por_dia": 3,
   "mediana_views_24h": 109.0,
   "curtidas_por_mil": 49.8,
-  "views_90d_escritorio": 645,
+  "views_90d_escritorio": 698,
   "progresso_inscritos": 2.6,
   "progresso_views_shorts_90d": 0.01
  },
  "historico": [
   {
    "data": "2026-12-07",
+   "inscritos": 26,
+   "views": 5596,
+   "videos": 16
+  },
+  {
+   "data": "2026-12-08",
    "inscritos": 26,
    "views": 5596,
    "videos": 16
@@ -53,13 +59,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 38,
+    "views": 60,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 105.3
+   "curtidas_por_mil": 66.7
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -80,13 +86,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 187,
-    "likes": 7,
+    "views": 210,
+    "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 37.4
+   "curtidas_por_mil": 38.1
   },
   {
    "id": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
@@ -111,10 +117,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 61,
+    "views": 64,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": 0.56,
    "curtidas_por_mil": 49.2,
@@ -143,10 +149,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 133,
+    "views": 134,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": 1.17,
    "curtidas_por_mil": 31.5,
@@ -175,10 +181,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 105,
+    "views": 107,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 50.5,
@@ -207,10 +213,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 121,
+    "views": 123,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": 1.09,
    "curtidas_por_mil": 50.4,

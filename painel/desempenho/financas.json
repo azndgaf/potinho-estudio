@@ -1,25 +1,31 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T02:03:14+00:00",
+ "atualizado": "2026-12-08T03:39:42+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
   "videos_no_canal": 1,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": null,
+  "views_1d": 0,
   "publicados_7d": 2,
   "meta_por_dia": null,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 41.6,
-  "views_90d_escritorio": 14,
+  "curtidas_por_mil": 38.5,
+  "views_90d_escritorio": 15,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
   {
    "data": "2026-12-07",
+   "inscritos": 0,
+   "views": 0,
+   "videos": 1
+  },
+  {
+   "data": "2026-12-08",
    "inscritos": 0,
    "views": 0,
    "videos": 1
@@ -46,13 +52,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 12,
+    "views": 13,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 83.3
+   "curtidas_por_mil": 76.9
   },
   {
    "id": "20261207-juros-compostos-300-reais",
@@ -76,7 +82,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T02:03:14+00:00"
+    "quando": "2026-12-08T03:39:42+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
