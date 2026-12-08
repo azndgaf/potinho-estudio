@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-08T03:39:43+00:00",
+ "atualizado": "2026-12-08T05:35:52+00:00",
  "kpis": {
   "inscritos": 26,
   "views_total": 5596,
@@ -13,7 +13,7 @@
   "meta_por_dia": 3,
   "mediana_views_24h": 109.0,
   "curtidas_por_mil": 49.8,
-  "views_90d_escritorio": 698,
+  "views_90d_escritorio": 717,
   "progresso_inscritos": 2.6,
   "progresso_views_shorts_90d": 0.01
  },
@@ -59,13 +59,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 60,
+    "views": 66,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 66.7
+   "curtidas_por_mil": 60.6
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -86,13 +86,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 210,
+    "views": 220,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 38.1
+   "curtidas_por_mil": 36.4
   },
   {
    "id": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
@@ -117,10 +117,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 64,
+    "views": 65,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": 0.56,
    "curtidas_por_mil": 49.2,
@@ -152,7 +152,7 @@
     "views": 134,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": 1.17,
    "curtidas_por_mil": 31.5,
@@ -181,10 +181,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 107,
+    "views": 108,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 50.5,
@@ -213,10 +213,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 123,
+    "views": 124,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-08T03:39:42+00:00"
+    "quando": "2026-12-08T05:35:52+00:00"
    },
    "nota": 1.09,
    "curtidas_por_mil": 50.4,
