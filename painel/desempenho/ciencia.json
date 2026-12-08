@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-08T15:48:09+00:00",
+ "atualizado": "2026-12-08T17:40:30+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
-  "videos_no_canal": 2,
+  "videos_no_canal": 3,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 0,
-  "publicados_7d": 2,
+  "publicados_7d": 3,
   "meta_por_dia": 2,
-  "mediana_views_24h": null,
-  "curtidas_por_mil": 271.9,
-  "views_90d_escritorio": 22,
+  "mediana_views_24h": 28,
+  "curtidas_por_mil": 142.9,
+  "views_90d_escritorio": 30,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -28,11 +28,38 @@
    "data": "2026-12-08",
    "inscritos": 0,
    "views": 0,
-   "videos": 2
+   "videos": 3
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261207-when-the-us-banned-sliced-bread",
+   "youtube": "4PgyMEw9kUA",
+   "titulo": "The U.S. Once BANNED Sliced Bread",
+   "publicado_em": "2026-12-08T16:32:50+00:00",
+   "formato": "weird_history",
+   "voz": null,
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 51,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 6,
+   "gancho_palavras": 13,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 3,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-08T17:40:29+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261207-the-great-molasses-flood-1919",
    "youtube": "6Z-xj0QI2jc",
@@ -55,7 +82,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T15:48:09+00:00"
+    "quando": "2026-12-08T17:40:29+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 333.3
@@ -74,18 +101,23 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 9,
    "gancho_palavras": 12,
-   "m24": null,
+   "m24": {
+    "views": 28,
+    "likes": 4,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 19,
+    "views": 24,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T15:48:09+00:00"
+    "quando": "2026-12-08T17:40:29+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 210.5
+   "nota": 1.0,
+   "curtidas_por_mil": 142.9,
+   "leitura": ""
   }
  ]
 }

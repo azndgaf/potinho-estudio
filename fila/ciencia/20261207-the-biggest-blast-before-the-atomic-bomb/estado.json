@@ -14,10 +14,30 @@
   [
    "2026-12-07T06:21:42+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-08T17:37:22+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-08T17:37:43+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-08T17:39:44+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-08T17:39:58+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Halifax Explosion, 1917",
  "formato": "forgotten_hero",
- "titulo": "The Biggest Blast Before the Atomic Bomb #shorts"
+ "titulo": "The Biggest Blast Before the Atomic Bomb #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "Or_Qa8NBLUo",
+ "publicar_em": "2026-12-12T01:37:22+00:00",
+ "comentario_pendente": true
 }

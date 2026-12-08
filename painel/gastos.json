@@ -1,6 +1,6 @@
 {
  "mes": "2026-12",
- "claude_usd": 1.0298,
+ "claude_usd": 1.0339,
  "eleven_creditos": 9427,
  "buscas": 13,
  "por_canal": {
@@ -9,7 +9,7 @@
    "eleven_creditos": 9427
   },
   "ciencia": {
-   "claude_usd": 0.0264,
+   "claude_usd": 0.0305,
    "eleven_creditos": 0
   }
  }

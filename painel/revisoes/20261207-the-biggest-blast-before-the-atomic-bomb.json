@@ -1,0 +1,32 @@
+{
+ "duracao": 50.43,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": 0.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.96,
+ "duracao_das_cenas": [
+  2.7,
+  4.7,
+  4.7,
+  5.1,
+  7.4,
+  5.4,
+  5.6,
+  8.4,
+  4.6
+ ],
+ "gancho_segundos": 2.7,
+ "gancho_texto": "The biggest blast before the atomic bomb.",
+ "titulo": "The Biggest Blast Before the Atomic Bomb #shorts",
+ "formato": "forgotten_hero",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "Or_Qa8NBLUo",
+ "revisado": "2026-12-08T17:40:12+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 8"
+ ]
+}

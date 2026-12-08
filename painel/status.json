@@ -4,74 +4,298 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "financas",
+   "canal": "vice",
    "video": null,
-   "quando": "2026-12-08T15:48:10+00:00",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "financas",
-   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
-   "quando": "2026-12-08T15:48:10+00:00",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:31+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T17:40:29+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T17:40:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 10/12 17:09); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "1 comentário(s) novo(s) nos nossos vídeos",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "não consegui ler os comentários de um vídeo (<HttpError 400 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?pa)",
+   "canal": "potinho",
+   "video": "20261206-os-sapatos-de-salto-alto-usados-por-",
+   "quando": "2026-12-08T17:40:24+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:22+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 8.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:20+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/Or_Qa8NBLUo vai ao ar 11/12 22:37 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 11/12 às 22:37. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:46+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (50.4s) ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:38:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 48.6s, legenda alinhada com a voz (whisper 97%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (48.6s)",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (97% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:40+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:22+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 2 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/4PgyMEw9kUA",
+   "canal": "ciencia",
+   "video": "20261207-when-the-us-banned-sliced-bread",
+   "quando": "2026-12-08T17:37:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "ciencia",
+   "video": "20261207-when-the-us-banned-sliced-bread",
+   "quando": "2026-12-08T17:37:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T17:37:14+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
@@ -487,235 +711,238 @@
    "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
    "quando": "2026-12-08T09:53:54+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:52:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:50:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 67.5s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 97% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (67.5s)",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:49:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 3 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:48:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-08T09:48:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "faltaram 3 imagens; vídeo fica para o próximo lote",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T09:48:48+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 3 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T09:48:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T09:48:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/ioqGzjf-PWY",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-08T09:48:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-08T09:48:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T09:48:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 11/12 13:40); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T09:48:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T09:48:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/msGvpUtvOak",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
-   "quando": "2026-12-08T09:28:48+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 20:24)",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
-   "quando": "2026-12-08T09:28:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/h8pySJcyYOw",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
-   "quando": "2026-12-08T09:28:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 16:24)",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
-   "quando": "2026-12-08T09:28:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/-NH0XCsn8wY",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte1",
-   "quando": "2026-12-08T09:28:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 12:24)",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte1",
-   "quando": "2026-12-08T09:28:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "capa personalizada ainda não liberada pelo YouTube (<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/)",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario",
-   "quando": "2026-12-08T09:28:41+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/Hw0upDd343c",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario",
-   "quando": "2026-12-08T09:28:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 10:27)",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario",
-   "quando": "2026-12-08T09:28:36+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T15:48:10+00:00",
+ "atualizado": "2026-12-08T17:40:29+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "sherazade",
+   "para": "iris",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "sherazade",
+   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “180 mil múmias de gato viraram adubo na Inglaterra”: gancho longo (6.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Salto alto nasceu pra homem, e foi na guerra” fez 119 visualizações e 6 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 11 vídeos na fila. Com 3 por dia, dá uns 4 dia(s) de folga.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 28 visualizações e 4 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T17:40:32+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T17:40:29+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:28+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "equipe",
+   "texto": "Chegaram 1 comentário(s) novo(s). Ficam guardados pra responder um por um na próxima sessão com o Victor (2 esperando resposta).",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T17:40:28+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Biggest Blast Before the Atomic Bomb” pra 11/12 às 22:37. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:22+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 8. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:40:21+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:58+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 11/12 às 22:37. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:54+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:54+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 50.4s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:39:46+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 48.6s, legenda alinhada com a voz (whisper 97%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:43+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (49s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:43+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:23+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:23+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa tarde, Da Vinci! O próximo é “The Biggest Blast Before the Atomic Bomb”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261207-the-biggest-blast-before-the-atomic-bomb",
+   "quando": "2026-12-08T17:37:17+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The U.S. Once BANNED Sliced Bread” foi ao ar no horário marcado.",
+   "canal": "ciencia",
+   "video": "20261207-when-the-us-banned-sliced-bread",
+   "quando": "2026-12-08T17:37:16+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “In 1833, America Shipped Ice to India. It Worked.” está com 28 views, 4 curtidas e 1 comentários.",
+   "canal": "ciencia",
+   "video": "20261207-the-ice-king-who-shipped-ice-to-india",
+   "quando": "2026-12-08T17:37:15+00:00"
+  },
   {
    "de": "orfeu",
    "para": "davinci",
@@ -1510,226 +1737,6 @@
    "canal": "vice",
    "video": null,
    "quando": "2026-12-08T08:00:26+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T08:00:26+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T08:00:24+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T05:35:51+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T05:35:51+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T05:35:49+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T03:39:42+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Hidden Secrets Found On GTA 6 Part 8”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T03:39:41+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T03:39:40+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T03:39:38+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T02:03:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “The Con Man Who Sold the Eiffel Tower” pra 11/12 às 13:40. Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:03:13+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:03:12+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:43+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 11/12 às 13:40. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:30+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:30+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 48.2s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:20+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 46.3s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T01:59:45+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (46s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T01:59:45+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T01:58:51+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T01:58:51+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Con Man Who Sold the Eiffel Tower”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T01:58:38+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The Day a Wave of Molasses Hit Boston” foi ao ar no horário marcado.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-08T01:58:38+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #sh”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T01:58:37+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Um dia na vida de um chasqui, o mensageiro do Império Inca” fez 99 visualizações e 5 curtidas em 24h.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T23:34:40+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "sherazade",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T23:34:40+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "lumiere",
-   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T23:34:40+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-07T23:34:40+00:00",
-   "lugar": "copa"
   }
  ]
 }
