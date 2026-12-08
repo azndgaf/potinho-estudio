@@ -125,8 +125,18 @@ def _expandir(palavra, idioma):
 
 
 def _tempos_whisper(arq, cenas, idioma="en"):
-    """Tempo de cada palavra para vozes sem alinhamento (Gemini): reconhece a própria narração com o Whisper
-    (grátis, roda no Actions) e casa palavra a palavra com o roteiro; o que não casar é interpolado."""
+    """Tempo de cada palavra para vozes sem alinhamento (Gemini). Primeiro com o roteiro como dica pro Whisper;
+    08/12/2026: com essa dica o Whisper às vezes "repete" o começo do texto que não foi falado (falso alarme de
+    fala fora do roteiro). Se o 1º passe acusar fala extra, ouve de novo sem dica: só recusa se os dois acusarem."""
+    try:
+        return _tempos_whisper_passe(arq, cenas, idioma, True)
+    except RuntimeError as e:
+        if "fala fora do roteiro" not in str(e):
+            raise
+        return _tempos_whisper_passe(arq, cenas, idioma, False)
+
+
+def _tempos_whisper_passe(arq, cenas, idioma, com_dica):
     import difflib
     from faster_whisper import WhisperModel
     modelo = WhisperModel("base.en" if idioma.startswith("en") else "small", device="cpu", compute_type="int8")
@@ -136,7 +146,7 @@ def _tempos_whisper(arq, cenas, idioma="en"):
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(arq), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
                          capture_output=True, check=True).stdout
     onda = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-    segs, _ = modelo.transcribe(onda, language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800],
+    segs, _ = modelo.transcribe(onda, language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800] if com_dica else None,
                                 vad_filter=False, beam_size=5)
     ouv = []
     for sg in segs:

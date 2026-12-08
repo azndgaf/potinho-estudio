@@ -201,6 +201,8 @@ def cortar(c, vid, r, trab, base, k, corte):
         v = blocos[i].get("visual") or {"tipo": "frase", "texto": blocos[i]["fala"]}
         if v.get("tipo") == "fim":
             v = {"tipo": "frase", "texto": v.get("texto", "")}
+        if v.get("tipo") == "titulo" and str(v.get("rotulo", "")).lower().startswith(("capítulo", "capitulo")):
+            v = dict(v, rotulo="Finanças Descomplicadas")    # "Capítulo 4" não faz sentido num Short
         spec_blocos.append({"ini": round(ini, 3), "fim": round(fim, 3), "fala": blocos[i]["fala"], "visual": v})
     spec_blocos.append({"ini": round(dur + D + 0.3, 3), "fim": round(dur + D + cartao + 0.5, 3), "fala": "",
                         "visual": {"tipo": "fim", "texto": corte.get("cartao", "O vídeo completo está no canal")}})
