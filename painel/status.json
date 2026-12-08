@@ -36,25 +36,25 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "trecho 7: reaproveitando a voz já gravada",
+   "acao": "gravando o trecho 6 da narração",
    "canal": "financas",
-   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T08:33:23+00:00",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:04:58+00:00",
    "nivel": "info"
   },
   "lumiere": {
-   "acao": "animando 7 blocos (1.0 min) · corte3",
+   "acao": "animando 5 blocos (0.6 min) · corte3",
    "canal": "financas",
-   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
-   "quando": "2026-12-08T08:56:25+00:00",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:27:21+00:00",
    "nivel": "info"
   },
   "hermes": {
-   "acao": "comentário ficou pra depois (<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/comment)",
+   "acao": "no ar: youtu.be/msGvpUtvOak",
    "canal": "financas",
-   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
-   "quando": "2026-12-08T08:58:37+00:00",
-   "nivel": "alerta"
+   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
+   "quando": "2026-12-08T09:28:48+00:00",
+   "nivel": "info"
   },
   "minerva": {
    "acao": "descansando",
@@ -72,6 +72,158 @@
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/msGvpUtvOak",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
+   "quando": "2026-12-08T09:28:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 20:24)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
+   "quando": "2026-12-08T09:28:46+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/h8pySJcyYOw",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
+   "quando": "2026-12-08T09:28:46+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 16:24)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
+   "quando": "2026-12-08T09:28:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/-NH0XCsn8wY",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte1",
+   "quando": "2026-12-08T09:28:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 12:24)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte1",
+   "quando": "2026-12-08T09:28:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada ainda não liberada pelo YouTube (<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:28:41+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/Hw0upDd343c",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:28:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 09/12 10:27)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:28:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.6 min) · corte3",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:27:21+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 7 blocos (0.9 min) · corte2",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:25:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 6 blocos (0.6 min) · corte1",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:24:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 64 blocos (9.6 min) · longo",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:05:43+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:04:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:04:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:03:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:02:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:01:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-08T09:00:43+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "comentário ficou pra depois (<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/comment)",
@@ -559,161 +711,9 @@
    "video": null,
    "quando": "2026-12-08T05:35:49+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T03:39:42+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "iris",
-   "acao": "radar do nicho atualizado (15 vídeos em alta)",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T03:39:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T03:39:40+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 10/12 06:19); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T03:39:40+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T03:39:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 11/12 13:40); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T03:39:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T03:39:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 10/12 06:19); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T02:03:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T02:03:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: nada fora do padrão nos números.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:03:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/VOx8ylV3nMQ vai ao ar 11/12 13:40 (Brasília)",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:42+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 11/12 às 13:40. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (48.2s) ✔",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:02:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:01:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261207-the-con-man-who-sold-the-eiffel-tower",
-   "quando": "2026-12-08T02:00:09+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T08:58:37+00:00",
+ "atualizado": "2026-12-08T09:28:48+00:00",
  "turno": null,
  "conversa": [
   {

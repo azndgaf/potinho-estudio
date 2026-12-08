@@ -10,8 +10,21 @@
   [
    "2026-12-08T07:44:47+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-08T09:23:03+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-08T09:28:41+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Regra 50-30-20: como organizar o salário e sobrar dinheiro todo mês"
+ "estado": "agendado",
+ "titulo": "Regra 50-30-20: como organizar o salário e sobrar dinheiro todo mês",
+ "duracao": 575.3,
+ "youtube_id": "Hw0upDd343c",
+ "privacidade": "public",
+ "comentario_pendente": "Você sabe hoje quanto do seu salário vai pra cada parte? Conta aqui 👇",
+ "publicar_em": "2026-12-09T13:27:05+00:00"
 }
