@@ -3,7 +3,7 @@
 # Produção própria (escritorio/financas.py, workflow "Finanças: produzir", roda sozinho 2x por dia),
 # fora do turno dos Shorts: por isso ativo: false (o turno não produz aqui, só mede).
 medir: true      # indicadores e estudo de cada vídeo (painel/desempenho/financas.*)
-automatico: false            # liga depois de conferir o 1º vídeo do formato novo (regra: 1º de cada formato é revisado)
+automatico: true             # ligado em 08/12 depois de conferir o 1º do formato novo (reserva de emergência)
 agendar_adiante_dias: 3      # dias com longo + cortes já agendados no YouTube
 horarios:                    # Brasília; minuto aleatório dentro da faixa. O longo sai antes, pros cortes já levarem ao link
   longo: "10:15-10:45"

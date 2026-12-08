@@ -254,13 +254,15 @@ def publicar(c, vid, arq, titulo, desc, tags, comentario=None, capa=None, public
             comum.painel("hermes", "capa personalizada aplicada", CID, vid)
         except Exception as e:
             comum.painel("hermes", f"capa personalizada ainda não liberada pelo YouTube ({str(e)[:80]})", CID, vid, "alerta")
+    if comentario and publicar_em:
+        return yid, comentario          # vídeo agendado (privado) não aceita comentário: fica pra quando sair
     if comentario:
         try:
             yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": yid, "topLevelComment": {
                 "snippet": {"textOriginal": comentario}}}}).execute()
         except Exception as e:
             comum.painel("hermes", f"comentário ficou pra depois ({str(e)[:80]})", CID, vid, "alerta")
-    return yid
+    return yid, None
 
 
 def capa(r, arq):
@@ -356,8 +358,8 @@ def produzir(vid_longo, vid_short=None, publicar_agora=True, dia=None):
     h = c.get("horarios", {})
     quando = _horario(dia, h.get("longo", "10:15-10:45")) if dia else None
     cp = capa(r, trab / "capa.jpg")
-    yid = publicar(c, vid_longo, arq, r["titulo_youtube"], descricao(c, r, caps), r.get("tags", []), r.get("comentario"), cp, quando)
-    comum.mudar_estado(CID, vid_longo, "agendado" if quando else "publicado", youtube_id=yid, privacidade="public",
+    yid, pend = publicar(c, vid_longo, arq, r["titulo_youtube"], descricao(c, r, caps), r.get("tags", []), r.get("comentario"), cp, quando)
+    comum.mudar_estado(CID, vid_longo, "agendado" if quando else "publicado", youtube_id=yid, privacidade="public", comentario_pendente=pend,
                        **({"publicar_em": quando.isoformat()} if quando else {"publicado_em": comum.agora()}))
     link = f"https://youtu.be/{yid}"
     print(f"::notice::Longo: {link}" + (f" (sai {quando.astimezone(hermes.BRT):%d/%m %H:%M})" if quando else ""))
@@ -366,14 +368,14 @@ def produzir(vid_longo, vid_short=None, publicar_agora=True, dia=None):
         cv, rc = _pasta_corte(vid_longo, k, corte, link)
         q = _horario(dia, faixas[(k - 1) % len(faixas)]) if dia else None
         com = (corte.get("comentario") or "") + f"\n\n▶️ Vídeo completo: {link}"
-        y = publicar(c, cv, a, corte["titulo_youtube"], descricao(c, rc, link_longo=link), corte.get("tags", []), com.strip(), None, q)
-        comum.mudar_estado(CID, cv, "agendado" if q else "publicado", youtube_id=y, privacidade="public", duracao=round(d, 1),
+        y, pend = publicar(c, cv, a, corte["titulo_youtube"], descricao(c, rc, link_longo=link), corte.get("tags", []), com.strip(), None, q)
+        comum.mudar_estado(CID, cv, "agendado" if q else "publicado", youtube_id=y, privacidade="public", duracao=round(d, 1), comentario_pendente=pend,
                            formato="corte", **({"publicar_em": q.isoformat()} if q else {"publicado_em": comum.agora()}))
         print(f"::notice::Corte {k}: https://youtu.be/{y}" + (f" (sai {q.astimezone(hermes.BRT):%d/%m %H:%M})" if q else ""))
     if vid_short in feitos:
         rs, a, d, _ = feitos[vid_short]
         com = (rs.get("comentario") or "") + f"\n\n▶️ Vídeo completo: {link}"
-        y = publicar(c, vid_short, a, rs["titulo_youtube"], descricao(c, rs, link_longo=link), rs.get("tags", []), com)
+        y, _ = publicar(c, vid_short, a, rs["titulo_youtube"], descricao(c, rs, link_longo=link), rs.get("tags", []), com)
         comum.mudar_estado(CID, vid_short, "publicado", youtube_id=y, publicado_em=comum.agora(), privacidade="public")
     return feitos
 

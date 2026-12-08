@@ -224,6 +224,16 @@ def rotina(c, yt):
         for e in comum.videos(cid, ["agendado"]):
             if e.get("publicar_em") and datetime.fromisoformat(e["publicar_em"]) <= _agora():
                 comum.mudar_estado(cid, e["id"], "publicado", publicado_em=e["publicar_em"])
+        # comentário de abertura dos vídeos que saíram agendados (vídeo privado não aceita comentário)
+        for e in comum.videos(cid, ["publicado"]):
+            if e.get("comentario_pendente") and e.get("youtube_id"):
+                try:
+                    yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": e["youtube_id"], "topLevelComment": {
+                        "snippet": {"textOriginal": e["comentario_pendente"]}}}}).execute()
+                    comum.anotar(cid, e["id"], comentario_pendente=None)
+                    comum.painel("iris", "comentário de abertura publicado", cid, e["id"])
+                except Exception as ex:
+                    comum.painel("iris", f"comentário de abertura ainda não entrou ({str(ex)[:80]})", cid, e["id"], "alerta")
     n = medir(c, yt)
     vids, med24, licoes = estudar(c)
     k, hist = kpis(c, yt, vids, med24)
