@@ -4,7 +4,7 @@
 
 id: vice
 nome: Segredos de Vice
-ativo: false   # APOSENTADO em 07/12/2026: games pagam pouco por view; o lugar dele ficou com o canal de ciência em inglês (canais/ciencia.yaml)
+ativo: true    # VOLTOU em 07/12/2026 (23h): Victor pediu o Segredos de Vice de novo na automação, Shorts de GTA 6, 2 por dia (a Susi topou)
 idioma: pt-BR
 
 # Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").
@@ -16,6 +16,9 @@ horario_aleatorio: true      # sobe antes e agenda no YouTube num minuto aleató
 janelas: ["12:00-13:00", "19:00-20:00"]   # horário de Brasília; 2 Shorts por dia, quando quem joga está online
 intervalo_horas: 0            # ritmo extra (ex.: 44 = um vídeo a cada 2 dias); 0 = um por janela
 categoria_youtube: "20"      # Jogos
+agendar_adiante: 7          # vídeos já subidos e agendados no YouTube (2 por dia = 3,5 dias de folga)
+produzir_por_turno: 2
+radar_buscas: ["GTA 6 segredos", "GTA 6 easter egg"]   # Íris: o que está bombando no nicho (1x por dia)
 roteiros_na_fila: 6          # quantos roteiros prontos manter à frente (mais que isso é desperdício)
 roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar API)
 
