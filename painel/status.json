@@ -4,74 +4,138 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "hermes": {
-   "acao": "Finanças: 8 envios nas últimas 24h; o limite é 10. Produzo no próximo horário.",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-08T21:35:34+00:00",
-   "nivel": "alerta"
+   "acao": "descansando",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:56+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
-   "quando": "2026-12-08T21:34:38+00:00",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
+   "quando": "2026-12-08T23:36:56+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
+   "quando": "2026-12-08T23:36:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:55+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 06:52); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 22:37); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:51+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "Finanças: 8 envios nas últimas 24h; o limite é 10. Produzo no próximo horário.",
@@ -647,75 +711,142 @@
    "video": null,
    "quando": "2026-12-08T13:53:37+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T11:36:14+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T11:36:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 10/12 12:46); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T11:36:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T11:36:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 11/12 13:40); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T11:36:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T11:36:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T09:54:58+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T09:54:57+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T21:35:34+00:00",
+ "atualizado": "2026-12-08T23:36:56+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "davinci",
+   "para": "hermes",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“180 mil múmias de gato viraram adubo na Inglaterra” fez 224 visualizações e 8 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Um dia na vida de um chasqui, o mensageiro do Império Inca” fez 99 visualizações e 5 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O primeiro gelo do Brasil veio de navio dos EUA” fez 75 visualizações e 6 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "minerva",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 9 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "iris",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:58+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-08T23:36:55+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-08T23:36:54+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:52+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “बिना सीमेंट के खुले पत्थरों पर ५००० टन की Train धँसती क्यों नहीं? 😱 #shorts #sho”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-08T23:36:52+00:00"
+  },
   {
    "de": "lumiere",
    "para": "tome",
@@ -1612,135 +1743,6 @@
    "canal": "potinho",
    "video": "20261207-a-revolta-da-vacina-rio-1904",
    "quando": "2026-12-08T15:43:30+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (65s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:43:07+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (2 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:42:45+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:42:45+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “Quando o Rio virou campo de batalha por causa de uma vacina”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-a-revolta-da-vacina-rio-1904",
-   "quando": "2026-12-08T15:42:32+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O imperador do Brasil que gritou: 'Meu Deus, isto fala!'” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-   "quando": "2026-12-08T15:42:32+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T15:42:29+00:00"
-  },
-  {
-   "de": "sherazade",
-   "para": "hermes",
-   "texto": "Vou usar isso nos próximos roteiros.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Olha o que os números mostraram: Em horário, “manhã” rende mais: média de 162 views em 24h (2 vídeos), contra 94 de “tarde”.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "davinci",
-   "para": "lumiere",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "davinci",
-   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "davinci",
-   "para": "hermes",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "iris",
-   "para": "argos",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "iris",
-   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "minerva",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T13:53:45+00:00",
-   "lugar": "copa"
   }
  ]
 }

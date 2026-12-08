@@ -6,13 +6,24 @@
   [
    "2026-12-08T08:58:37+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-08T23:36:55+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "Rz8HQaVVMcI",
  "privacidade": "public",
  "duracao": 57.2,
  "formato": "corte",
  "publicar_em": "2026-12-08T23:17:10+00:00",
- "comentario_pendente": "Qual desses erros você já cometeu? 👇\n\n▶️ Vídeo completo: https://youtu.be/8pMX7MJ_O-w"
+ "comentario_pendente": null,
+ "publicado_em": "2026-12-08T23:17:10+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-08T23:36:56+00:00"
+ }
 }

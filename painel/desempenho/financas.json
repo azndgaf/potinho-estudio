@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T21:34:37+00:00",
+ "atualizado": "2026-12-08T23:36:56+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 15,
-  "videos_no_canal": 5,
+  "videos_no_canal": 6,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 15,
-  "publicados_7d": 5,
+  "publicados_7d": 6,
   "meta_por_dia": null,
   "mediana_views_24h": 8.0,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 60,
+  "views_90d_escritorio": 62,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -28,11 +28,38 @@
    "data": "2026-12-08",
    "inscritos": 0,
    "views": 15,
-   "videos": 5
+   "videos": 6
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
+   "youtube": "Rz8HQaVVMcI",
+   "titulo": "5 erros que destroem a sua reserva de emergência ❌",
+   "publicado_em": "2026-12-08T23:17:10+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "noite",
+   "duracao": 57,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 10,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-08T23:36:56+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
    "youtube": "Ls6dbr1d4uU",
@@ -55,7 +82,7 @@
     "views": 19,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T21:34:37+00:00"
+    "quando": "2026-12-08T23:36:56+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -79,13 +106,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 22,
+    "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T21:34:37+00:00"
+    "quando": "2026-12-08T23:36:56+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 45.5
+   "curtidas_por_mil": 41.7
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -109,7 +136,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T21:34:37+00:00"
+    "quando": "2026-12-08T23:36:56+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -140,7 +167,7 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T21:34:37+00:00"
+    "quando": "2026-12-08T23:36:56+00:00"
    },
    "nota": 1.75,
    "curtidas_por_mil": 71.4,
@@ -172,7 +199,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T21:34:37+00:00"
+    "quando": "2026-12-08T23:36:56+00:00"
    },
    "nota": 0.25,
    "curtidas_por_mil": 0.0,

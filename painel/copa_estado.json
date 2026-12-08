@@ -1,12 +1,5 @@
 {
  "usados": [
-  "chefe:abertura",
-  "chefe:imagens",
-  "chefe:janelas",
-  "chefe:custo",
-  "chefe:erros",
-  "chefe:janelas",
-  "chefe:suave",
   "licao:2026-12-08T09:48:35+00:00",
   "chefe:suave",
   "revisao:20261207-the-great-molasses-flood-1919",
@@ -39,6 +32,13 @@
   "revisao:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
   "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
   "fila:3",
-  "chefe:fatos"
+  "chefe:fatos",
+  "chefe:custo",
+  "chefe:repetir",
+  "chefe:abertura",
+  "views:m24:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+  "views:m24:20261206-os-dias-de-rede-de-comunicacao-dos-m",
+  "views:m24:20261206-as-mumias-de-animais-do-egito-e-as-1",
+  "chefe:janelas"
  ]
 }
