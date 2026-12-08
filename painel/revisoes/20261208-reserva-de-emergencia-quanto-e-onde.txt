@@ -1,0 +1,193 @@
+   0.0-   6.4 Imagina perder o emprego amanhã, ou o carro quebrar, ou um problema de saúde aparecer do nada.
+   6.4-   9.6 Você teria dinheiro para segurar as contas por 6 meses?
+   9.6-  12.7 Se a resposta for não, você não está sozinho.
+  12.7-  16.4 E é exatamente para isso que existe a reserva de emergência.
+  16.4-  22.1 Hoje você vai aprender quanto guardar, onde deixar esse dinheiro, onde nunca deixar,
+  22.1-  25.7 e um plano simples para montar a sua, mesmo ganhando pouco.
+  25.7-  28.6 Primeiro, o que é uma reserva de emergência?
+  28.6-  35.0 É um dinheiro separado só para imprevistos de verdade, demissão, doença, conserto urgente.
+  35.0-  39.2 Ele não é para viagem, nem para promoção, nem para celular novo.
+  39.2-  45.8 E o objetivo dela não é ficar rico, o objetivo é te dar paz e evitar a pior armadilha de todas,
+  45.8-  48.5 entrar em dívida cara quando a vida aperta.
+  48.5-  53.2 Porque, sem reserva, o imprevisto vai para o cartão de crédito ou para um cheque especial.
+  53.2-  56.9 E aí, os juros compostos começam a trabalhar contra você.
+  57.4-  58.4 Olha um exemplo.
+  58.4-  62.1 Um conserto de R$ 2.000, que vai para o rotativo do cartão.
+  62.1-  67.7 Com juros de exemplo de 12% ao mês, se você ficar 6 meses sem conseguir pagar, essa conta
+  67.7-  69.7 vira quase R$ 4.000.
+  69.7-  74.2 Com a reserva, o mesmo conserto custa R$ 2.000 e ponto.
+  74.2-  78.2 É a mesma emergência, com um final completamente diferente.
+  78.2-  81.0 Quanto dinheiro você precisa ter guardado para emergências?
+  81.0-  84.8 A conta começa pelo seu custo de vida, não pelo seu salário.
+  84.8-  87.4 Some tudo o que você gasta num mês normal.
+  87.4-  91.0 Aluguel, comida, contas, transporte.
+  91.0-  92.0 Vamos usar um exemplo.
+  92.0-  94.9 Um custo de vida de R$ 3.000 por mês.
+  94.9-  99.8 Quem tem carteira assinada e renda estável costuma mirar em 6 meses de custo de vida.
+  99.8- 102.5 No exemplo, R$ 18.000.
+ 102.5- 108.0 Quem é autônomo, freelancer ou tem renda que varia muito, o ideal é uns 12 meses.
+ 108.0- 110.2 No exemplo, R$ 36.000.
+ 110.2- 112.2 E vale ajustar para a sua realidade.
+ 112.3- 117.1 Tem filhos ou é a única renda da casa, pende para o lado de mais meses.
+ 117.1- 121.2 Tem um emprego muito estável e outra pessoa dividindo as contas, dá para ficar mais perto
+ 121.2- 122.5 dos 6.
+ 122.5- 126.5 Esses números parecem grandes, mas calma, ninguém monta isso de uma vez.
+ 126.5- 128.2 Já já te mostro como.
+ 128.2- 130.1 Mas antes um detalhe que muda tudo.
+ 130.1- 136.2 Gasta previsível não é emergência, IPVA, IPTU, material escolar, presentes de fim
+ 136.2- 141.7 de ano, a revisão do carro, tudo isso chega todo ano, quase com data marcada.
+ 141.7- 144.5 Não é imprevisto, é gasto previsto.
+ 144.5- 147.2 Para esses, o ideal é uma caixinha separada.
+ 147.2- 150.2 Some quanto eles custam no ano e divida por 12.
+ 150.2- 154.0 Se dá R$ 2.400 no ano, são R$ 200 por mês.
+ 154.0- 156.1 Assim eles não comem a sua reserva.
+ 156.1- 160.1 Agora a parte que mais gente erra, onde deixar esse dinheiro?
+ 160.1- 162.7 O lugar da reserva precisa ter 3 coisas.
+ 162.7- 164.4 Primeiro, liquidez diária.
+ 164.4- 167.8 Você tem que conseguir sacar rápido, em qualquer dia útil.
+ 167.8- 169.4 Segundo, baixo risco.
+ 169.4- 173.5 Esse dinheiro não pode cair de valor, justo no mês em que você precisa dele.
+ 173.5- 175.8 E terceiro, render pelo menos a inflação.
+ 175.8- 179.9 Porque dinheiro parado perde valor todo ano, mesmo que você não veja.
+ 179.9- 181.8 Por isso o conta corrente não serve.
+ 181.8- 186.1 Ali o dinheiro rende zero e a inflação vai comendo um pedaço dele todo ano.
+ 186.1- 189.0 Poupança é um bom lugar para a reserva de emergência?
+ 189.0- 193.3 Ela tem liquidez e é segura, mas costuma render pouco.
+ 193.3- 198.7 Quando a taxa selic está acima de 8,5% ao ano, a poupança rende 0,5% ao mês
+ 198.7- 199.9 mais a TR.
+ 199.9- 203.4 Abaixo disso, 70% da selic mais a TR.
+ 203.4- 206.3 Antes, uma palavra que vai aparecer muito, CDI.
+ 206.3- 210.8 É uma taxa que os bancos usam entre si e que anda praticamente colada na selic.
+ 210.8- 215.2 Quando alguém diz que uma aplicação paga 100% do CDI, quer dizer que ela acompanha essa
+ 215.2- 216.2 taxa.
+ 216.2- 220.8 Já aplicações que pagam 100% do CDI, como algum CDBs de liquidez diária e o tesouro
+ 220.8- 224.1 selic, acompanham de perto a taxa básica de juros.
+ 224.1- 226.0 Vamos comparar com números de exemplo.
+ 226.0- 227.9 18 mil reais por um ano.
+ 227.9- 233.2 Na poupança, rendendo 8%, seria 1.440 reais e sem imposto.
+ 233.2- 238.6 Numa aplicação de 100% do CDI, com o CDI a 12%, e já descontando um imposto de renda,
+ 238.6- 243.0 que nesse prazo é de 17,5%, seria 1.782.
+ 243.0- 249.0 São 342 reais a mais, no mesmo ano, com o mesmo dinheiro e com liquidez parecida.
+ 249.0- 253.0 Os números mudam com o tempo, porque a selic sobe e desce, mas a lógica costuma
+ 253.0- 254.0 se repetir.
+ 254.0- 257.1 Com juros altos, a poupança tende a ficar para trás.
+ 257.1- 258.1 E a segurança.
+ 258.1- 263.8 Aqui entra uma sigla que todo mundo devia conhecer, FGC, o Fundo Garantidor de Créditos.
+ 263.8- 269.6 Se um banco quebrar, o FGC devolve até 250 mil reais por CPF em cada instituição ou
+ 269.6- 271.2 conglomerado financeiro.
+ 271.2- 274.9 Isso vale para a poupança, CDB e conta corrente, entre outros.
+ 274.9- 279.9 Existe também um teto total de 1 milhão de reais por pessoa a cada 4 anos.
+ 279.9- 283.7 Já o tesouro selic não tem FGC, porque é um título público, quem garante é
+ 283.7- 285.5 o próprio governo federal.
+ 285.5- 286.5 Uma dica.
+ 286.5- 291.6 Na reserva prefira bancos grandes e sólidos, e fique dentro do limite do FGC.
+ 291.6- 295.0 Taxa muito acima da média, geralmente vem com um risco maior.
+ 295.0- 299.8 Então, na hora de escolher onde deixar sua reserva, faça quatro perguntas.
+ 299.8- 303.6 Essa checagem leva poucos minutos e evita muita dor de cabeça.
+ 303.6- 304.6 Primeira.
+ 304.6- 307.5 Consigo sacar em qualquer dia útil sem perder rendimento?
+ 307.5- 309.9 Procure a expressão liquidez diária.
+ 309.9- 312.1 Desconfie de prazo de carência.
+ 312.1- 313.1 Segunda.
+ 313.1- 314.1 Procure o rende.
+ 314.1- 316.6 Compare sempre em porcentagem do CDI.
+ 316.6- 320.0 100% do CDI é uma boa referência para a reserva.
+ 320.0- 321.0 Terceira.
+ 321.0- 322.0 Tem garantia?
+ 322.0- 326.7 Se for CDB ou conta remunerada, confira se o banco é coberto pelo FGC.
+ 326.7- 329.7 Se for tesouro selic, a garantia é do governo.
+ 329.7- 330.7 E quarta.
+ 330.7- 332.9 O banco ou a corretora é sólido.
+ 332.9- 336.9 Pesquise o nome, veja-se autorizado pelo Banco Central e não se deixe levar só
+ 336.9- 339.3 pela taxa mais alta da propaganda.
+ 339.3- 341.7 E onde a reserva nunca deve ficar?
+ 341.7- 343.7 Em ações e criptomoedas.
+ 343.7- 347.2 Porque o preço pode despencar, justo quando você precisar sacar.
+ 347.2- 350.4 Em previdência privada e em aplicações com prazo de carência.
+ 350.4- 352.0 Porque o dinheiro pode ficar preso.
+ 352.0- 353.4 E emprestado para alguém.
+ 353.4- 355.4 Porque a emergência não espera.
+ 355.4- 358.8 Esses investimentos podem fazer sentido para objetivos de longo prazo.
+ 358.8- 360.4 Mas a reserva vem antes.
+ 360.4- 362.5 Ela é a fundação da casa.
+ 362.5- 364.0 E fica de olho numa palavra.
+ 364.0- 365.0 Carência.
+ 365.0- 367.9 É o prazo em que o dinheiro fica preso, sem poder sacar.
+ 368.0- 370.8 Ou em que o saque antecipado te faz perder rendimento.
+ 370.8- 373.4 Para a reserva, carência nenhuma.
+ 373.4- 376.0 Cinco erros que destroem a reserva de emergência.
+ 376.0- 378.0 Veja se você não está caindo em algum.
+ 378.0- 379.3 Erro 1.
+ 379.3- 381.4 Calcular a reserva pelo salário.
+ 381.4- 382.9 E não pelo gasto.
+ 382.9- 388.2 Se você ganha 5 mil e gasta 3, a sua reserva é de 6 meses de 3 mil.
+ 388.2- 389.5 Não de 5.
+ 389.5- 390.7 Erro 2.
+ 390.7- 393.7 Misturar a reserva com o dinheiro do dia a dia.
+ 393.7- 396.3 O que está à vista acaba sendo gasto.
+ 396.3- 399.2 Reserva boa é reserva que você nem vê.
+ 399.2- 400.4 Erro 3.
+ 400.4- 405.1 Correr atrás da maior taxa possível e esquecer da liquidez e do risco.
+ 405.1- 408.3 Para a reserva, segurança vem antes de rendimento.
+ 408.3- 409.5 Erro 4.
+ 409.5- 412.0 Tratar desejo como emergência.
+ 412.0- 415.0 A promoção imperdível não é emergência.
+ 415.0- 417.4 A Black Friday não é emergência.
+ 417.4- 418.6 E erro 5.
+ 418.6- 420.6 Nunca atualizar o valor.
+ 420.6- 424.5 Se o seu custo de vida subiu, a sua reserva também precisa subir.
+ 424.6- 427.1 Vale revisar pelo menos uma vez por ano.
+ 427.1- 431.1 Agora, o plano para montar a sua, mesmo começando do zero.
+ 431.1- 436.0 Vamos pensar numa pessoa com custo de vida de 3 mil reais, que hoje não tem nada guardado
+ 436.0- 438.5 e consegue separar 500 por mês.
+ 438.5- 441.0 Parece pouco, perto de 18 mil, né?
+ 441.0- 442.7 Mas olha o que acontece.
+ 442.7- 447.0 Em 6 meses, ela já tem 1 mês inteiro de custo de vida guardado.
+ 447.0- 448.8 Em 1 ano, 2 meses.
+ 448.8- 451.7 Cada marco desses já é uma proteção real.
+ 451.7- 458.0 Guardando 500 reais por mês, sem contar rendimento, você chega aos 18 mil em 36 meses.
+ 458.0- 463.3 Com o rendimento de exemplo de 0,8% ao mês, chega em uns 32.
+ 463.3- 465.2 O segredo está em 3 hábitos.
+ 465.2- 466.2 1.
+ 466.2- 469.4 Guarde no começo do mês, não o que sobra no fim.
+ 469.4- 470.4 2.
+ 470.4- 474.2 Deixe a reserva numa conta separada, longe da conta do dia a dia.
+ 474.2- 475.2 3.
+ 475.2- 479.3 Automatize, com transferência programada no dia do pagamento.
+ 479.3- 484.2 E se você tem dívidas caras, como o rotativo do cartão ou cheque especial, monte primeiro
+ 484.2- 488.7 uma mini reserva de 1 mês de custo de vida e depois ataque essas dívidas.
+ 488.7- 491.6 Assim, um imprevisto não te joga de volta no buraco.
+ 491.6- 495.6 E se usar a reserva, sem culpa, foi pra isso que ela existiu.
+ 495.6- 497.7 Só lembre de repor assim que der.
+ 497.7- 499.8 E quando você bater a meta?
+ 499.8- 503.4 Essa é a hora de olhar para objetivos de médio e longo prazo, como aposentadoria
+ 503.4- 505.0 ou a compra de um imóvel.
+ 505.0- 510.4 Aí sim faz sentido estudar outros investimentos, com mais prazo e, às vezes, mais risco.
+ 510.4- 514.3 Mas a reserva continua lá, intacta, protegendo todo o resto.
+ 514.3- 518.0 Antes de fechar, quatro dúvidas que sempre aparecem nos comentários.
+ 518.0- 521.0 Primeira, posso deixar um pouco na conta corrente?
+ 521.0- 523.1 Pode, um valor pequeno pro dia a dia.
+ 523.1- 526.9 O problema é deixar a reserva inteira parada lá, rendendo zero.
+ 526.9- 528.9 Segunda, a reserva rende pouco.
+ 528.9- 530.4 Vale mesmo a pena?
+ 530.4- 531.4 Vale.
+ 531.4- 532.7 Ela não existe pra render muito.
+ 532.7- 536.8 Ela existe pra você nunca precisar vender um investimento no pior momento, nem pegar em
+ 536.8- 537.8 pré-estimo caro.
+ 537.8- 541.4 Terceira, posso dividir a reserva em mais de um lugar?
+ 541.4- 543.4 Pode e, às vezes, até ajuda.
+ 543.4- 547.2 Duas instituições diferentes te deixam com acesso ao dinheiro, mesmo se um aplicativo
+ 547.2- 549.3 sai do ar num dia de emergência.
+ 549.3- 552.3 Só confira se cada parte continua com liquidez diária.
+ 552.3- 556.3 E quarta, já tem investimentos, ainda preciso de reserva?
+ 556.3- 557.3 Precisa.
+ 557.3- 561.0 O investimento de longo prazo pode estar em baixa, justo no dia da emergência.
+ 561.0- 564.6 A reserva é o que deixa o resto do seu dinheiro trabalhar em paz.
+ 564.6- 568.3 Lembrando, este canal não recomenda nenhum produto ou banco específico.
+ 568.3- 573.1 A ideia é você entender as regras do jogo e decidir com consciência.
+ 573.1- 577.3 Resumindo tudo, calcule pelo gasto, não pelo salário.
+ 577.3- 581.6 Deixe num lugar com liquidez diária, baixo risco e garantia.
+ 581.6- 585.9 Mantém a longe de ações, cripto e aplicações com carência.
+ 585.9- 589.4 E guarde no começo do mês, de forma automática.
+ 589.4- 592.9 Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho.
+ 592.9- 595.9 E me conta aqui embaixo quantos meses de reserva você já tem.
