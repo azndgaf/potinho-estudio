@@ -58,9 +58,13 @@
   [
    "2026-12-07T18:50:05+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-08T01:58:38+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "The Great Molasses Flood, Boston 1919",
  "formato": "weird_history",
  "titulo": "The Day a Wave of Molasses Hit Boston #shorts",
@@ -80,10 +84,16 @@
  "estilo_legenda": 1,
  "youtube_id": "6Z-xj0QI2jc",
  "privacidade": "public",
- "publicado_em": "2026-12-07T05:13:58+00:00",
+ "publicado_em": "2026-12-08T01:11:19+00:00",
  "aguardando_auditoria": false,
  "prioridade": true,
  "nota": "refeito do zero: o 1º saiu com legenda fora de sincronia e foi apagado (pedido do Victor)",
  "publicar_em": "2026-12-08T01:11:19+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "atual": {
+  "views": 2,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-08T02:03:14+00:00"
+ }
 }

@@ -14,10 +14,30 @@
   [
    "2026-12-07T06:14:29+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-08T01:58:50+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-08T01:59:45+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-08T02:02:19+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-08T02:02:43+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Victor Lustig sells the Eiffel Tower (1925)",
  "formato": "weird_history",
- "titulo": "The Con Man Who Sold the Eiffel Tower #shorts"
+ "titulo": "The Con Man Who Sold the Eiffel Tower #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "VOx8ylV3nMQ",
+ "publicar_em": "2026-12-11T16:40:08+00:00",
+ "comentario_pendente": true
 }
