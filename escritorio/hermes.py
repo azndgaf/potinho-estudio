@@ -84,8 +84,14 @@ def publicar(c, vid, arquivo, publicar_em=None):
     req = yt.videos().insert(part="snippet,status", body=corpo,
                              media_body=MediaFileUpload(arquivo, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True))
     resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
+    try:
+        while resp is None:
+            _, resp = req.next_chunk()
+    except Exception as e:
+        # 08/12/2026: canal sem verificação por telefone tem limite de envios por dia; não é erro do vídeo
+        if "exceeded the number of videos" in str(e) or "uploadLimitExceeded" in str(e):
+            raise comum.SemVerba("limite diário de envios do YouTube atingido (verificar o canal por telefone aumenta)")
+        raise
     yid = resp["id"]
     status = resp.get("status", {}).get("privacyStatus")
     if publicar_em:

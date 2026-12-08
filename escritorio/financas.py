@@ -244,8 +244,14 @@ def publicar(c, vid, arq, titulo, desc, tags, comentario=None, capa=None, public
     req = yt.videos().insert(part="snippet,status", body=corpo,
                              media_body=MediaFileUpload(str(arq), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True))
     resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
+    try:
+        while resp is None:
+            _, resp = req.next_chunk()
+    except Exception as e:
+        # 08/12/2026: canal sem verificação por telefone tem limite de envios por dia; não é erro do vídeo
+        if "exceeded the number of videos" in str(e) or "uploadLimitExceeded" in str(e):
+            raise comum.SemVerba("limite diário de envios do YouTube atingido (verificar o canal por telefone aumenta)")
+        raise
     yid = resp["id"]
     comum.painel("hermes", f"no ar: youtu.be/{yid}", CID, vid)
     if capa:
@@ -416,6 +422,19 @@ def automatico():
         comum.painel("herodoto", "Finanças: acabaram os roteiros prontos. Preciso de uma sessão de roteiros com o Victor.", CID, None, "alerta")
         print("::warning::sem roteiro pronto (com cortes) na fila do Finanças"); return
     vid = sorted(prontos, key=lambda e: e["id"])[0]["id"]
+    # limite de envios do YouTube nas últimas 24h (canal sem verificação: ~10). Não começa o que não vai conseguir subir.
+    from datetime import datetime as _dt
+    lim = int(c.get("limite_envios_24h", 10))
+    desde = datetime.now(timezone.utc) - timedelta(hours=24)
+    env = 0
+    for e in comum.videos(CID, ["agendado", "publicado"]):
+        t = next((h[0] for h in e.get("historico", []) if h[1] in ("agendado", "publicado")), None)
+        if t and _dt.fromisoformat(t) >= desde:
+            env += 1
+    n = 1 + len(comum.ler_json(comum.pasta(CID, vid) / "roteiro.json", {}).get("cortes", []))
+    if env + n > lim:
+        comum.painel("hermes", f"Finanças: {env} envios nas últimas 24h; o limite é {lim}. Produzo no próximo horário.", CID, vid, "alerta")
+        print(f"::notice::{env} envios em 24h (limite {lim}); fica pra próxima rodada"); return
     try:
         produzir(vid, None, True, dia)
     except comum.SemVerba as s:
