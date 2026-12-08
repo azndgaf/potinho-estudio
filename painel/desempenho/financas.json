@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-08T11:36:15+00:00",
+ "atualizado": "2026-12-08T13:53:42+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 0,
-  "videos_no_canal": 1,
+  "videos_no_canal": 3,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 0,
-  "publicados_7d": 2,
+  "publicados_7d": 3,
   "meta_por_dia": null,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 38.5,
-  "views_90d_escritorio": 15,
+  "curtidas_por_mil": 0.0,
+  "views_90d_escritorio": 16,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -28,11 +28,38 @@
    "data": "2026-12-08",
    "inscritos": 0,
    "views": 0,
-   "videos": 1
+   "videos": 3
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "youtube": "8pMX7MJ_O-w",
+   "titulo": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)",
+   "publicado_em": "2026-12-08T13:39:00+00:00",
+   "formato": null,
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "manhã",
+   "duracao": 598,
+   "duracao_faixa": "mais de 90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 11,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 1,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-08T13:53:42+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261207-short-juros-compostos-300-reais",
    "youtube": "AVc-8cwE9Ys",
@@ -55,7 +82,7 @@
     "views": 13,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T11:36:14+00:00"
+    "quando": "2026-12-08T13:53:42+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 76.9
@@ -82,7 +109,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-08T11:36:14+00:00"
+    "quando": "2026-12-08T13:53:42+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0

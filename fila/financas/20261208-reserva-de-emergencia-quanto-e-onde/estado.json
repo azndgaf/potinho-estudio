@@ -42,13 +42,24 @@
   [
    "2026-12-08T08:58:28+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-08T13:53:42+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "titulo": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)",
  "duracao": 598.5,
  "youtube_id": "8pMX7MJ_O-w",
  "privacidade": "public",
  "publicar_em": "2026-12-08T13:39:00+00:00",
- "comentario_pendente": "Você já tem reserva de emergência? Quantos meses dela você já montou? 👇"
+ "comentario_pendente": null,
+ "publicado_em": "2026-12-08T13:39:00+00:00",
+ "atual": {
+  "views": 1,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-08T13:53:42+00:00"
+ }
 }
