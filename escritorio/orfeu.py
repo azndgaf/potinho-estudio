@@ -120,23 +120,26 @@ def _expandir(palavra, idioma):
                 pass
         n = "".join(_n(x) for x in tk)
         if n:
-            out.append(n)
+            out += SINONIMOS.get(n, [n])
     return [x for x in out if x]
 
 
+# 08/12/2026: o roteiro escreve como se fala ("pra", "pro") e o Whisper escreve a forma padrão ("para", "para o");
+# sem isso, trechos com muito "pra" casavam só 66% das palavras e a legenda era recusada.
+SINONIMOS = {"pra": ["para"], "pro": ["para", "o"], "pros": ["para", "os"], "pras": ["para", "as"],
+             "ta": ["esta"], "to": ["estou"], "ce": ["voce"], "num": ["em", "um"], "numa": ["em", "uma"]}
+
+
 def _tempos_whisper(arq, cenas, idioma="en"):
-    """Tempo de cada palavra para vozes sem alinhamento (Gemini). Primeiro com o roteiro como dica pro Whisper;
-    08/12/2026: com essa dica o Whisper às vezes "repete" o começo do texto que não foi falado (falso alarme de
-    fala fora do roteiro). Se o 1º passe acusar fala extra, ouve de novo sem dica: só recusa se os dois acusarem."""
-    try:
-        return _tempos_whisper_passe(arq, cenas, idioma, True)
-    except RuntimeError as e:
-        if "fala fora do roteiro" not in str(e):
-            raise
-    # 2º passe, sem dica: só pra conferir se existe mesmo fala fora do roteiro (recusa se acusar de novo).
-    # Os tempos continuam vindo do 1º passe, que casa muito mais palavras (com a dica, números saem por extenso).
-    _tempos_whisper_passe(arq, cenas, idioma, False, so_conferir=True)
-    return _tempos_whisper_passe(arq, cenas, idioma, True, conferir=False)
+    """Tempo de cada palavra para vozes sem alinhamento (Gemini): reconhece a narração com o Whisper (grátis, roda
+    no Actions) e casa palavra a palavra com o roteiro; o que não casar é interpolado."""
+    # 1º passe SEM dica: é o mais confiável pra achar fala fora do roteiro (com dica, o Whisper às vezes "repete"
+    # o texto da dica). Se acusar fala extra, recusa. Se casar pouco (nomes difíceis), tenta com dica só pros tempos.
+    r = _tempos_whisper_passe(arq, cenas, idioma, False)
+    if r[2] >= 0.85:
+        return r
+    r2 = _tempos_whisper_passe(arq, cenas, idioma, True, conferir=False)
+    return r2 if r2[2] > r[2] else r
 
 
 def _tempos_whisper_passe(arq, cenas, idioma, com_dica, conferir=True, so_conferir=False):
@@ -149,8 +152,9 @@ def _tempos_whisper_passe(arq, cenas, idioma, com_dica, conferir=True, so_confer
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(arq), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
                          capture_output=True, check=True).stdout
     onda = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-    segs, _ = modelo.transcribe(onda, language=idioma[:2], word_timestamps=True, initial_prompt=texto[:800] if com_dica else None,
-                                vad_filter=False, beam_size=5)
+    # temperatura 0 e sem condicionar no texto anterior: resultado igual a cada execução e menos "eco" da dica
+    segs, _ = modelo.transcribe(onda, language=idioma[:2], word_timestamps=True, initial_prompt=texto[:400] if com_dica else None,
+                                vad_filter=False, beam_size=5, temperature=0.0, condition_on_previous_text=False)
     ouv = []
     for sg in segs:
         for w in (sg.words or []):
