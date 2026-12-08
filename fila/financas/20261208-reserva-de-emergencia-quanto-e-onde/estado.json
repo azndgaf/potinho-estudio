@@ -34,9 +34,20 @@
   [
    "2026-12-08T08:23:54+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-08T08:51:58+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-08T08:58:28+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "titulo": "Reserva de emergência: quanto guardar e onde deixar (sem perder dinheiro)",
- "duracao": 598.5
+ "duracao": 598.5,
+ "youtube_id": "8pMX7MJ_O-w",
+ "privacidade": "public",
+ "publicar_em": "2026-12-08T13:39:00+00:00"
 }
