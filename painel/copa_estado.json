@@ -1,8 +1,5 @@
 {
  "usados": [
-  "fila:14",
-  "chefe:abertura",
-  "chefe:janelas",
   "pedido:2026-12-06T15:19:35+00:00",
   "chefe:repetir",
   "chefe:erros",
@@ -39,6 +36,9 @@
   "fila:5",
   "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
   "chefe:fatos",
-  "chefe:custo"
+  "chefe:custo",
+  "chefe:imagens",
+  "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
+  "chefe:abertura"
  ]
 }

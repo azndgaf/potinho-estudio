@@ -1,9 +1,9 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-08T09:54:59+00:00",
+ "atualizado": "2026-12-08T11:36:15+00:00",
  "kpis": {
-  "inscritos": 26,
+  "inscritos": 27,
   "views_total": 5817,
   "videos_no_canal": 17,
   "inscritos_7d": null,
@@ -12,9 +12,9 @@
   "publicados_7d": 7,
   "meta_por_dia": 3,
   "mediana_views_24h": 119,
-  "curtidas_por_mil": 49.8,
-  "views_90d_escritorio": 722,
-  "progresso_inscritos": 2.6,
+  "curtidas_por_mil": 50.4,
+  "views_90d_escritorio": 723,
+  "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
  "historico": [
@@ -26,7 +26,7 @@
   },
   {
    "data": "2026-12-08",
-   "inscritos": 26,
+   "inscritos": 27,
    "views": 5817,
    "videos": 17
   }
@@ -65,13 +65,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
-    "likes": 0,
+    "views": 1,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 1000.0
   },
   {
    "id": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
@@ -95,7 +95,7 @@
     "views": 66,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 75.8
@@ -126,7 +126,7 @@
     "views": 224,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": 1.88,
    "curtidas_por_mil": 35.7,
@@ -158,7 +158,7 @@
     "views": 65,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": 0.51,
    "curtidas_por_mil": 49.2,
@@ -190,7 +190,7 @@
     "views": 135,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": 1.07,
    "curtidas_por_mil": 31.5,
@@ -222,7 +222,7 @@
     "views": 108,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": 0.83,
    "curtidas_por_mil": 50.5,
@@ -254,7 +254,7 @@
     "views": 124,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-08T09:54:59+00:00"
+    "quando": "2026-12-08T11:36:15+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 50.4,
