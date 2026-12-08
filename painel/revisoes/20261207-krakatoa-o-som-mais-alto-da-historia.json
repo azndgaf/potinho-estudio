@@ -1,0 +1,34 @@
+{
+ "duracao": 72.13,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.13,
+ "duracao_das_cenas": [
+  10.7,
+  7.9,
+  6.5,
+  6.0,
+  4.7,
+  6.9,
+  7.6,
+  10.6,
+  6.5
+ ],
+ "gancho_segundos": 10.7,
+ "gancho_texto": "O som mais alto já registrado foi ouvido a quase 5 mil quilômetros de distância.",
+ "titulo": "O som mais alto da história foi ouvido a 4.800 km #shorts",
+ "formato": "tres_coisas",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 1,
+ "youtube": "5qEtA3aw9i4",
+ "revisado": "2026-12-08T09:54:46+00:00",
+ "alertas": [
+  "gancho longo (10.7s); o ideal é até ~3s",
+  "ritmo da fala 2.13 palavras/s",
+  "cena(s) longa(s) demais: 1, 8"
+ ]
+}

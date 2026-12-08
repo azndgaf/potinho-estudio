@@ -22,13 +22,34 @@
   [
    "2026-12-07T18:28:21+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-08T09:49:01+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-08T09:49:24+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-08T09:53:54+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-08T09:54:21+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Erupção do Krakatoa, 1883",
  "formato": "tres_coisas",
  "titulo": "O som mais alto da história foi ouvido a 4.800 km #shorts",
  "motivo": null,
  "parecidos": null,
- "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
+ "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 1,
+ "youtube_id": "5qEtA3aw9i4",
+ "publicar_em": "2026-12-10T15:46:46+00:00",
+ "comentario_pendente": true
 }

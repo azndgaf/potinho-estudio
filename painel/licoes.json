@@ -1,6 +1,14 @@
 {
  "itens": [
   {
+   "tipo": "desempenho",
+   "dimensao": "faixa",
+   "melhor": "manhã",
+   "texto": "Em horário, “manhã” rende mais: média de 162 views em 24h (2 vídeos), contra 94 de “tarde”.",
+   "base": 5,
+   "quando": "2026-12-08T09:48:35+00:00"
+  },
+  {
    "tipo": "erro",
    "agente": "argos",
    "texto": "Argos tropeçou: Argos barrou: duração 67.1s fora do limite de Shorts",
@@ -8,5 +16,5 @@
    "quando": "2026-12-06T05:53:16+00:00"
   }
  ],
- "atualizado": "2026-12-07T21:08:35+00:00"
+ "atualizado": "2026-12-08T09:48:35+00:00"
 }
