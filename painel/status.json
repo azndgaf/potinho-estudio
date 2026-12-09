@@ -50,11 +50,11 @@
    "nivel": "folga"
   },
   "hermes": {
-   "acao": "descansando",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-08T23:36:56+00:00",
-   "nivel": "folga"
+   "acao": "Finanças: 8 envios nas últimas 24h; o limite é 10. Produzo no próximo horário.",
+   "canal": "financas",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
+   "quando": "2026-12-09T00:16:19+00:00",
+   "nivel": "alerta"
   },
   "minerva": {
    "acao": "descansando",
@@ -72,6 +72,38 @@
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "Finanças: 8 envios nas últimas 24h; o limite é 10. Produzo no próximo horário.",
+   "canal": "financas",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
+   "quando": "2026-12-09T00:16:19+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada aplicada (vídeo que tinha subido sem)",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario",
+   "quando": "2026-12-09T00:16:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada aplicada (vídeo que tinha subido sem)",
+   "canal": "financas",
+   "video": "20261208-reserva-de-emergencia-quanto-e-onde",
+   "quando": "2026-12-09T00:16:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada aplicada (vídeo que tinha subido sem)",
+   "canal": "financas",
+   "video": "20261207-juros-compostos-300-reais",
+   "quando": "2026-12-09T00:16:12+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "iris",
    "acao": "comentário de abertura publicado",
@@ -679,41 +711,9 @@
    "video": null,
    "quando": "2026-12-08T13:53:40+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "radar do nicho atualizado (15 vídeos em alta)",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T13:53:40+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-08T13:53:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 11/12 13:40); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T13:53:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-08T13:53:37+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-08T23:36:56+00:00",
+ "atualizado": "2026-12-09T00:16:19+00:00",
  "turno": null,
  "conversa": [
   {
