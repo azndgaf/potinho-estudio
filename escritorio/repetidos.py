@@ -126,7 +126,89 @@ def checar(cid, vid):
         outros.append({"id": e.get("youtube_id") or e["id"], "titulo": r.get("titulo_youtube") or e.get("tema", ""),
                        "descricao": r.get("descricao", ""), "origem": "escritório"})
     ach += parecidos(sig, outros, ignorar={est.get("youtube_id")})
+    ach += cruzados(cid, vid)
     return ach
+
+
+# ---------------- entre canais (09/12/2026) ----------------
+# Regra do dono: um canal NUNCA repete tema de outro canal do escritório (o canal em inglês vinha traduzindo
+# temas do Potinho). Título em português e em inglês quase não têm palavras em comum, então cada roteiro
+# guarda "chave_tema": poucas palavras EM INGLÊS que identificam o fato (nome, lugar, ano). As chaves são
+# comparadas entre todos os canais; vídeos antigos que só existem no YouTube ficam em fila/_temas_extras.json.
+# Sem chave, compara nomes próprios e anos do título e da descrição (que quase sempre são iguais nas duas línguas).
+INATIVOS = ("descartado", "repetido")
+EXTRAS = comum.FILA / "_temas_extras.json"
+
+
+def chave(cid, vid):
+    p = comum.pasta(cid, vid)
+    return (comum.ler_json(p / "roteiro.json", {}).get("chave_tema") or comum.ler_json(p / "pauta.json", {}).get("chave_tema") or "")
+
+
+def nomes(texto):
+    """Nomes próprios (palavra com maiúscula fora do começo da frase) e anos de 4 dígitos, sem acento e em minúscula."""
+    t = _sem_acento(str(texto or ""))
+    out = set(re.findall(r"\b1[0-9]{3}\b|\b20[0-9]{2}\b", t))
+    for frase in re.split(r"[.!?:;\n\"“”()|#-]+", t):
+        pal = re.findall(r"[A-Za-z][A-Za-z'’]+", frase)
+        for p in pal[1:]:
+            if p[0].isupper() and len(p) >= 4 and not p.isupper() and p.lower() not in PARE:
+                out.add(_raiz(p.lower().replace("’", "'").split("'")[0]))
+    return out - AMPLAS
+
+
+def _assinatura_cruzada(ch, titulo="", descricao=""):
+    return (palavras(ch) - AMPLAS, "chave") if ch else (nomes(titulo + ". " + (descricao or "")[:300]), "nomes")
+
+
+def temas_outros_canais(cid, criado_ate=None):
+    """Temas dos outros canais que contam: publicados, agendados ou na fila desde antes deste vídeo."""
+    out = []
+    pt = lambda cc: str(cc.get("idioma", "pt-BR")).lower().startswith("pt")
+    eu = next((cc for cc in comum.canais(False) if cc["id"] == cid), {})
+    for c in comum.canais(False):
+        if c["id"] == cid:
+            continue
+        for e in comum.videos(c["id"]):
+            if e.get("estado") in INATIVOS:
+                continue
+            if pt(eu) and not pt(c) and e.get("estado") != "publicado":
+                continue   # tema em disputa entre um canal em português e um em outra língua: o português fica com ele
+            if criado_ate and e.get("estado") not in ("publicado", "agendado") and (e.get("criado") or "") > criado_ate:
+                continue   # o outro canal pegou o tema depois: quem perde é ele
+            r = comum.ler_json(comum.pasta(c["id"], e["id"]) / "roteiro.json", {})
+            out.append({"canal": c["id"], "id": e.get("youtube_id") or e["id"], "titulo": r.get("titulo_youtube") or e.get("tema", ""),
+                        "descricao": r.get("descricao", ""), "chave_tema": chave(c["id"], e["id"])})
+    for x in comum.ler_json(EXTRAS, []):
+        if x.get("canal") != cid:
+            out.append({"canal": x["canal"], "id": x.get("youtube_id"), "titulo": x.get("titulo", ""), "descricao": "",
+                        "chave_tema": x.get("chave_tema", "")})
+    return out
+
+
+def comparar_cruzado(ch, titulo, descricao, lista):
+    meu, tipo = _assinatura_cruzada(ch, titulo, descricao)
+    achados = []
+    for v in lista:
+        dele, tipo2 = _assinatura_cruzada(v.get("chave_tema"), v.get("titulo", ""), v.get("descricao", ""))
+        if tipo != tipo2:           # uma chave contra nomes de um texto: compara os nomes dos dois textos
+            meu_n, dele_n = nomes(titulo + ". " + (descricao or "")[:300]) | (palavras(ch) if ch else set()), \
+                nomes(v.get("titulo", "") + ". " + (v.get("descricao") or "")[:300]) | palavras(v.get("chave_tema") or "")
+            quais = sorted((meu_n & dele_n) - AMPLAS)
+        else:
+            quais = sorted((meu & dele) - AMPLAS)
+        if len(quais) >= 2:
+            achados.append({"titulo": f"{v['titulo']} [canal {v['canal']}]", "id": v.get("id"), "origem": f"canal {v['canal']}",
+                            "em_comum": quais, "forca": len(quais) + 10})
+    return sorted(achados, key=lambda x: -x["forca"])
+
+
+def cruzados(cid, vid):
+    est = comum.estado(cid, vid) or {}
+    r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json", {})
+    criado = None if est.get("estado") in ("publicado", "agendado") else est.get("criado")
+    return comparar_cruzado(chave(cid, vid), r.get("titulo_youtube") or est.get("tema", ""), r.get("descricao", ""),
+                            temas_outros_canais(cid, criado))
 
 
 def varrer(c):

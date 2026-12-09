@@ -14,10 +14,30 @@
   [
    "2026-12-07T07:46:42+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T03:52:39+00:00",
+   "repetido"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "repetido",
  "tema": "Mansa Musa crashes the price of gold in Cairo (1324)",
  "formato": "weird_history",
- "titulo": "The King Who Crashed the Price of Gold #shorts"
+ "titulo": "The King Who Crashed the Price of Gold #shorts",
+ "motivo": "tema já existe: “O rei tão rico que derrubou o preço do ouro #shorts [canal potinho]” (gold, mali, mans, musa, pilgrimag)",
+ "parecidos": [
+  {
+   "titulo": "O rei tão rico que derrubou o preço do ouro #shorts [canal potinho]",
+   "id": "iHruMacI3qw",
+   "origem": "canal potinho",
+   "em_comum": [
+    "gold",
+    "mali",
+    "mans",
+    "musa",
+    "pilgrimag"
+   ],
+   "forca": 15
+  }
+ ]
 }

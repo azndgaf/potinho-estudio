@@ -14,10 +14,31 @@
   [
    "2026-12-07T07:46:47+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T03:52:39+00:00",
+   "repetido"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "repetido",
  "tema": "The 1911 theft of the Mona Lisa",
  "formato": "weird_history",
- "titulo": "The Theft That Made the Mona Lisa Famous #shorts"
+ "titulo": "The Theft That Made the Mona Lisa Famous #shorts",
+ "motivo": "tema já existe: “O roubo que deixou a Mona Lisa famosa #shorts [canal potinho]” (1911, lisa, louvr, mona, peruggi, theft)",
+ "parecidos": [
+  {
+   "titulo": "O roubo que deixou a Mona Lisa famosa #shorts [canal potinho]",
+   "id": "20261207-o-roubo-da-mona-lisa-1911",
+   "origem": "canal potinho",
+   "em_comum": [
+    "1911",
+    "lisa",
+    "louvr",
+    "mona",
+    "peruggi",
+    "theft"
+   ],
+   "forca": 16
+  }
+ ]
 }

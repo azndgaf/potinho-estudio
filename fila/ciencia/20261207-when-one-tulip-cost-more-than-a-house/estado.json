@@ -22,13 +22,31 @@
   [
    "2026-12-07T18:28:21+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T03:52:39+00:00",
+   "repetido"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "repetido",
  "tema": "Tulip mania, 1637",
  "formato": "weird_history",
  "titulo": "When One Tulip Cost More Than a House #shorts",
- "motivo": null,
- "parecidos": null,
+ "motivo": "tema já existe: “Quando uma tulipa valia mais que uma casa #shorts [canal potinho]” (1637, mani, netherland, tulip, tulipomani)",
+ "parecidos": [
+  {
+   "titulo": "Quando uma tulipa valia mais que uma casa #shorts [canal potinho]",
+   "id": "20261207-tulipomania-a-febre-das-tulipas-1637",
+   "origem": "canal potinho",
+   "em_comum": [
+    "1637",
+    "mani",
+    "netherland",
+    "tulip",
+    "tulipomani"
+   ],
+   "forca": 15
+  }
+ ],
  "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
 }

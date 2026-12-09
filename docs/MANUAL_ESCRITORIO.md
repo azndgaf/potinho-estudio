@@ -132,3 +132,11 @@ O que é **dado real** e não se mexe pela engrenagem: quem está trabalhando (t
 - `assets/potinho/intro.mp4` + `intro.wav`: gerados por `ferramentas/intro_pote.py` a partir de `marca.jpg`, `intro_meio.png` e `intro_aberto.png`.
 - Com a vinheta presente, o Orfeu começa a fala com "Episódio de hoje: <episodio>." (campo `episodio` do roteiro; sem ele, o tema até a vírgula)
   e o Lumière mostra "EPISÓDIO DE HOJE:" + o nome sincronizados com a voz, em cima do potinho do episódio.
+
+## Temas entre canais (09/12/2026)
+Nenhum canal repete tema de outro canal do escritório, em nenhuma língua. Todo roteiro leva `chave_tema`: poucas
+palavras EM INGLÊS com nome, lugar e ano do fato (ex.: "halifax explosion 1917 mont-blanc munitions ship"). O
+`repetidos.cruzados` compara as chaves entre todos os canais (vídeos antigos só do YouTube ficam em
+`fila/_temas_extras.json`); sem chave, compara nomes próprios e anos. Ganha quem pegou o tema primeiro, e entre um
+canal em português e um em outra língua o português fica com o tema enquanto o outro não estiver publicado.
+Antes de escrever: `python3 ferramentas/checar_tema.py "tema" "título" "" <canal> "chave em inglês"`.
