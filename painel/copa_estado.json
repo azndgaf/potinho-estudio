@@ -1,13 +1,5 @@
 {
  "usados": [
-  "licao:2026-12-08T09:48:35+00:00",
-  "chefe:suave",
-  "revisao:20261207-the-great-molasses-flood-1919",
-  "licao:2026-12-08T09:48:35+00:00",
-  "revisao:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-  "views:m24:20261206-chiquinha-gonzaga-a-compositora-que-",
-  "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-  "licao:2026-12-08T09:48:35+00:00",
   "chefe:custo",
   "chefe:imagens",
   "views:m24:20261207-the-ice-king-who-shipped-ice-to-india",
@@ -39,6 +31,14 @@
   "views:m24:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
   "views:m24:20261206-os-dias-de-rede-de-comunicacao-dos-m",
   "views:m24:20261206-as-mumias-de-animais-do-egito-e-as-1",
-  "chefe:janelas"
+  "chefe:janelas",
+  "fila:1",
+  "views:m24:20261207-the-great-molasses-flood-1919",
+  "licao:2026-12-09T12:14:14+00:00",
+  "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
+  "views:m72:20261206-os-dias-de-rede-de-comunicacao-dos-m",
+  "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+  "fila:2",
+  "chefe:suave"
  ]
 }

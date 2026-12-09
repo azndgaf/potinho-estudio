@@ -14,10 +14,32 @@
   [
    "2026-12-07T04:31:25+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T12:14:33+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T12:15:01+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T12:18:54+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T12:19:19+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Victor Lustig vendeu a Torre Eiffel, 1925",
  "formato": "personagem_esquecido",
- "titulo": "O golpista que vendeu a Torre Eiffel como sucata #shorts"
+ "titulo": "O golpista que vendeu a Torre Eiffel como sucata #shorts",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "vinheta": "02-anime-mergulho.mp4",
+ "estilo_legenda": 1,
+ "youtube_id": "8IxCHryPUkk",
+ "publicar_em": "2026-12-11T15:05:23+00:00",
+ "comentario_pendente": true
 }
