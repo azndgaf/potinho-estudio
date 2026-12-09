@@ -30,14 +30,19 @@
   [
    "2026-12-08T17:39:58+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T03:55:30+00:00",
+   "repetido"
   ]
  ],
- "estado": "agendado",
+ "estado": "repetido",
  "tema": "The Halifax Explosion, 1917",
  "formato": "forgotten_hero",
  "titulo": "The Biggest Blast Before the Atomic Bomb #shorts",
  "estilo_legenda": 1,
  "youtube_id": "Or_Qa8NBLUo",
  "publicar_em": "2026-12-12T01:37:22+00:00",
- "comentario_pendente": true
+ "comentario_pendente": true,
+ "motivo": "tema já existe no Potinho: “A maior explosão antes da bomba atômica e o herói do telégrafo #shorts [canal potinho]”; agendamento cancelado em 09/12 (fica privado)"
 }
