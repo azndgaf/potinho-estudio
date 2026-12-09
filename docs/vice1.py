@@ -9,7 +9,7 @@ sys.path.insert(0, "/home/claude/potinho-estudio")
 from escritorio import comum, davinci
 
 CTA = "Comenta se você já sabia, curte e se inscreve pra descobrir o próximo segredo de Vice."
-SUF = (" Imagem vertical 9:16, cinematográfica e realista, cores de Miami à noite (neon rosa, roxo e azul-ciano, ou pôr do sol"
+SUF = (". Imagem vertical 9:16, cinematográfica e realista, cores de Miami à noite (neon rosa, roxo e azul-ciano, ou pôr do sol"
        " laranja). Sem nenhum texto, sem logotipos e sem personagens de videogame conhecidos.")
 
 
