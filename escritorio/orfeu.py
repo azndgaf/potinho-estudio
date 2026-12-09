@@ -246,6 +246,13 @@ def narrar_gemini(c, vid, cenas, trab, n_pref, ep):
     return t
 
 
+def prefixo_fala(c, ep):
+    """O que o narrador fala antes do roteiro: a marca (se o canal tiver marca_falada) e o nome do episódio."""
+    from .lumiere import vinhetas_novas
+    m = str(c.get("marca_falada") or "").strip() if vinhetas_novas(c["id"]) else ""
+    return ((m + " ") if m else "") + f"Episódio de hoje: {ep}."
+
+
 def nome_episodio(r):
     """Nome do episódio que o narrador fala logo depois da vinheta ("Episódio de hoje: ...")."""
     ep = (r.get("episodio") or "").strip()
@@ -265,7 +272,7 @@ def narrar(c, vid):
     cenas = [dict(x) for x in r["cenas"]]
     n_pref = 0
     if ep:
-        pref = f"Episódio de hoje: {ep}."
+        pref = prefixo_fala(c, ep)
         cenas[0]["fala"] = pref + " " + cenas[0]["fala"].strip()
         n_pref = len(pref.split())
     trab = comum.TRAB / cid / vid; trab.mkdir(parents=True, exist_ok=True)
@@ -275,7 +282,7 @@ def narrar(c, vid):
     if lote and (lote / "narracao.mp3").exists():
         par = comum.ler_json(lote / "tempos.json") or comum.ler_json(comum.pasta(cid, vid) / "tempos.json")
         dur_lote = _duracao(str(lote / "narracao.mp3"))
-        if par and abs(dur_lote - par.get("duracao", 0)) < 0.08:
+        if par and abs(dur_lote - par.get("duracao", 0)) < 0.08 and (par.get("prefixo") or 0) == n_pref:
             arq.write_bytes((lote / "narracao.mp3").read_bytes())
             comum.gravar_json(comum.pasta(cid, vid) / "tempos.json", par)
             comum.painel("orfeu", "reaproveitando a narração já gravada (áudio e tempos conferidos)", cid, vid)

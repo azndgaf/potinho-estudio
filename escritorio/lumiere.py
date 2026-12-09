@@ -59,6 +59,35 @@ def vinheta(intro, dur, arq):
          "-t", f"{dur:.3f}", *enc(arq)])
 
 
+def _atempo(v):
+    """atempo só aceita 0,5 a 2: encadeia quando passa disso."""
+    f = []
+    while v > 2.0:
+        f.append("atempo=2.0"); v /= 2.0
+    while v < 0.5:
+        f.append("atempo=0.5"); v /= 0.5
+    return ",".join(f + [f"atempo={v:.4f}"])
+
+
+def vinheta_mergulho(intro, t_nuvem, dur, arq, wav):
+    """Vinheta do Gemini (o pote abre, a câmera mergulha e tudo vira nuvem) no ritmo da voz:
+    a parte do pote cabe até o narrador dizer "Episódio de hoje" (t_nuvem) e a nuvem preenche o resto,
+    onde a legenda escreve o nome do episódio. Marcas do clipe em <intro>.json: ini e nuvem (segundos)."""
+    m = comum.ler_json(intro.with_suffix(".json"), {})
+    ini, nuv = float(m.get("ini", 0.3)), float(m.get("nuvem", 3.8))
+    src = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(intro)],
+                               capture_output=True, text=True).stdout.strip())
+    ta = min(max(0.9, t_nuvem), dur - 0.4)
+    sa, sb = (nuv - ini) / ta, (src - nuv) / max(0.4, dur - ta)
+    fc = (f"[0:v]trim={ini}:{nuv},setpts=(PTS-STARTPTS)/{sa:.4f}[a];[0:v]trim={nuv}:{src},setpts=(PTS-STARTPTS)/{sb:.4f}[b];"
+          f"[a][b]concat=n=2:v=1:a=0,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
+          f"setsar=1,format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-filter_complex", fc, "-map", "[v]", "-t", f"{dur:.3f}", *enc(arq)])
+    af = (f"[0:a]atrim={ini}:{nuv},asetpts=PTS-STARTPTS,{_atempo(sa)}[x];[0:a]atrim={nuv}:{src},asetpts=PTS-STARTPTS,{_atempo(sb)}[y];"
+          f"[x][y]concat=n=2:v=0:a=1,atrim=0:{dur:.3f},afade=t=out:st={max(0, dur - 0.9):.3f}:d=0.9[s]")
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-filter_complex", af, "-map", "[s]", "-ar", "48000", str(wav)])
+
+
 def mergulho_pote(pote, dur, arq):
     """Empurra devagar e mergulha no potinho, com um brilho quente suave no fim (sem flash)."""
     n = int(round(dur * FPS)); k = int(n * 0.40)
@@ -116,11 +145,13 @@ def ass_legendas(t, roteiro, estilo, fim_total, cta_ini, primeira_imagem, ep="")
     nome = (t.get("episodio") or ep or "").upper().replace("{", "(").replace("}", ")")
     if npf and len(pal) > npf:
         # o narrador fala "Episódio de hoje: <nome>": o texto grande acompanha a voz, sem legenda comum por cima
-        a0, a1 = pal[0]["ini"] + D, pal[min(3, npf - 1)]["ini"] + D
-        sai = pal[npf]["ini"] + D
-        ass += f"Dialogue: 1,{ts(a0)},{ts(sai)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
+        nm = estilo.get("marca_palavras", 0) or 0
+        a0, a1 = pal[nm]["ini"] + D, pal[min(nm + 3, npf - 1)]["ini"] + D
+        sai = pal[npf]["ini"] + D - (0.12 if estilo.get("mergulho") else 0)
+        p_ep, p_nome = (r"{\an5\pos(540,800)}", r"{\an8\pos(540,900)}") if estilo.get("mergulho") else ("", "")
+        ass += f"Dialogue: 1,{ts(a0)},{ts(sai)},Ep,,0,0,0,,{p_ep}{entra}EPISÓDIO DE HOJE:\n"
         if nome:
-            ass += f"Dialogue: 1,{ts(a1)},{ts(sai)},Nome,,0,0,0,,{entra}{nome}\n"
+            ass += f"Dialogue: 1,{ts(a1)},{ts(sai)},Nome,,0,0,0,,{p_nome}{entra}{nome}\n"
         pal = pal[npf:]
     elif "vinheta" in estilo:
         ass += f"Dialogue: 1,{ts(D + 0.05)},{ts(D + 1.9)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
@@ -178,7 +209,7 @@ def escolher_vinheta(cid, vid):
     Cada vídeo leva a menos usada; nunca a mesma do vídeo anterior; o mesmo vídeo refeito leva a mesma.
     Sem a pasta, usa a vinheta única assets/<canal>/intro.mp4 + intro.wav."""
     pasta = comum.ASSETS / cid / "intros"
-    opcoes = sorted(pasta.glob("*.mp4")) if pasta.exists() else []
+    opcoes = sorted(pasta.glob("*.mp4")) if pasta.exists() and vinhetas_novas(cid) else []
     if not opcoes:
         return comum.ASSETS / cid / "intro.mp4", comum.ASSETS / cid / "intro.wav"
     reg_arq = comum.FILA / cid / "_vinhetas.json"
@@ -199,6 +230,13 @@ def escolher_vinheta(cid, vid):
     return mp4, (wav if wav.exists() else (mp4 if tem_audio else None))
 
 
+def vinhetas_novas(cid):
+    """As vinhetas em rodízio só entram depois do OK do Victor (vinhetas: ligadas no canal) ou numa prévia."""
+    import os
+    c = next((x for x in comum.canais(False) if x["id"] == cid), {})
+    return c.get("vinhetas") == "ligadas" or os.environ.get("PREVIA_VINHETAS") == "1"
+
+
 def tem_vinheta(cid):
     pasta = comum.ASSETS / cid / "intros"
     return (comum.ASSETS / cid / "intro.mp4").exists() or (pasta.exists() and any(pasta.glob("*.mp4")))
@@ -212,7 +250,8 @@ def montar(c, vid, imagens, sons, trilha_arq):
     som_intro = som_intro or comum.ASSETS / cid / "__sem_som__"
     comum.anotar(cid, vid, vinheta=intro.name)
     rapida = c.get("abertura") == "rapida"      # canal sem marca na abertura: a voz começa já no primeiro quadro (gancho)
-    D = D_VINHETA if intro.exists() else (0.25 if rapida else 2.0)
+    mergulho = intro.exists() and intro.with_suffix(".json").exists()   # vinheta nova: a voz já começa em cima dela
+    D = 0.35 if mergulho else (D_VINHETA if intro.exists() else (0.25 if rapida else 2.0))
     pasta = comum.pasta(cid, vid)
     r = comum.ler_json(pasta / "roteiro.json"); t = comum.ler_json(pasta / "tempos.json")
     trab = comum.TRAB / cid / vid / "edicao"; trab.mkdir(parents=True, exist_ok=True)
@@ -223,6 +262,10 @@ def montar(c, vid, imagens, sons, trilha_arq):
     estilo = dict(c["estilos_legenda"][i_estilo])
     if intro.exists():
         estilo["vinheta"] = True
+    from .orfeu import prefixo_fala
+    n_marca = (len(prefixo_fala(c, "x").split()) - 4) if mergulho else 0     # palavras da marca antes de "Episódio de hoje: x."
+    estilo["marca_palavras"] = n_marca
+    estilo["mergulho"] = mergulho
     comum.anotar(cid, vid, estilo_legenda=i_estilo)
     fim = t["duracao"] + D + 1.6
     lim = [x + D for x in t["cenas"]]          # início de cada cena (tempo do vídeo)
@@ -242,7 +285,17 @@ def montar(c, vid, imagens, sons, trilha_arq):
             fim_pote = lim[1]
     if fim_pote < lim[0] + 1.2 or rapida:
         fim_pote = lim[1]
-    if rapida:
+    ini_musica = (D - 1.2) if intro.exists() else 0
+    if mergulho:
+        pal0 = t["palavras"]
+        t_ep = (pal0[n_marca]["ini"] + D - 0.08) if npf > n_marca else D + 1.9
+        sai = (pal0[npf]["ini"] + D - 0.12) if npf and len(pal0) > npf else D + 4.0
+        fim_pote = lim[1] if lim[1] - sai < 3.6 else sai + 2.6
+        ini_musica = sai - 0.6
+        som_intro = trab / "vinheta.wav"
+        segs = [("s00_vinheta", lambda d, a: vinheta_mergulho(intro, t_ep, d, a, som_intro), 0.0, sai, None, None),
+                ("s01_pote", lambda d, a: ken_burns(imagens["pote"], d, (1.0, 1.14, 0.5, 0.5, 0.5, 0.45), a), sai, fim_pote, "fade", None)]
+    elif rapida:
         segs = [("s01_pote", lambda d, a: ken_burns(imagens["pote"], d, (1.0, 1.16, 0.5, 0.5, 0.5, 0.44), a), 0.0, fim_pote, None, None)]
     elif intro.exists():
         segs = [("s00_vinheta", lambda d, a: vinheta(intro, d, a), 0.0, D - 0.35, None, None),
@@ -317,12 +370,12 @@ def montar(c, vid, imagens, sons, trilha_arq):
     mix = [f"[nar]"]
     fc += (f"[1:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(D*1000)}|{int(D*1000)},apad,asplit=2[nar][sc];"
            f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{fim:.3f},volume=0.30,"
-           f"afade=t=in:st={(D - 1.2) if intro.exists() else 0:.2f}:d=1.2,afade=t=out:st={fim-1.6:.2f}:d=1.6[mus0];"
+           f"afade=t=in:st={max(0, ini_musica):.2f}:d=1.2,afade=t=out:st={fim-1.6:.2f}:d=1.6[mus0];"
            f"[mus0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[mus];")
     mix.append("[mus]")
     if intro.exists() and som_intro.exists():       # som da vinheta (trava, tampa e brilho)
         ins += ["-i", str(som_intro)]
-        fc += f"[{nxt}:a]aresample=48000,aformat=channel_layouts=stereo,volume=0.8,apad[vin];"
+        fc += f"[{nxt}:a]aresample=48000,aformat=channel_layouts=stereo,volume={0.6 if mergulho else 0.8},apad[vin];"
         mix.append("[vin]"); nxt += 1
     for ci, arq in (sons or {}).items():
         ci = int(ci)

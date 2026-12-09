@@ -1,0 +1,49 @@
+name: Prévia de vídeo
+
+# Produz um vídeo como o turno, mas não publica: o mp4 vai para o branch "previas". Para conferir formato novo.
+on:
+  workflow_dispatch:
+    inputs:
+      canal:
+        required: true
+      video:
+        required: true
+      vinhetas:
+        description: "usar as vinhetas novas em rodízio (assets/<canal>/intros)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escritorio
+  cancel-in-progress: false
+
+jobs:
+  previa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Ferramentas
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+      - name: Produzir sem publicar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
+          GH_TOKEN: ${{ github.token }}
+          POTINHO_TRAB: ${{ runner.temp }}/potinho
+          PREVIA_VINHETAS: ${{ inputs.vinhetas && '1' || '0' }}
+        run: python ferramentas/previa.py "${{ inputs.canal }}" "${{ inputs.video }}"

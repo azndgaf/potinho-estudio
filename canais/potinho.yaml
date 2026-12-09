@@ -86,3 +86,5 @@ descricao_padrao: |
   💡 Tem uma história que você quer ver aqui? Sugere nos comentários.
   ━━━━━━━━━━━━━━━━━━━━
   ✅ Roteiro checado com fontes. Imagens e narração criadas com IA.
+marca_falada: "Um Potinho de Curiosidades."   # o narrador fala na vinheta nova, antes de "Episódio de hoje"
+vinhetas: previa                # vinhetas em rodízio (assets/potinho/intros): "ligadas" só depois do OK do Victor

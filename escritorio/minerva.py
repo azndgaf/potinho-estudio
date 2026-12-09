@@ -79,7 +79,7 @@ def _ouvir(c, vid, arq, t):
     if not cenas:
         return []
     if t.get("episodio"):
-        cenas[0]["fala"] = f"Episódio de hoje: {t['episodio']}. " + cenas[0]["fala"].strip()
+        cenas[0]["fala"] = orfeu.prefixo_fala(c, t["episodio"]) + " " + cenas[0]["fala"].strip()
     try:
         _, _, taxa = orfeu._tempos_whisper(arq, cenas, c.get("idioma", "pt"))
     except RuntimeError as e:
