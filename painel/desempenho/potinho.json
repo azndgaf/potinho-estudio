@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T12:19:57+00:00",
+ "atualizado": "2026-12-09T14:28:16+00:00",
  "kpis": {
   "inscritos": 27,
   "views_total": 6047,
@@ -12,8 +12,8 @@
   "publicados_7d": 10,
   "meta_por_dia": 3,
   "mediana_views_24h": 99,
-  "curtidas_por_mil": 48.4,
-  "views_90d_escritorio": 925,
+  "curtidas_por_mil": 52.4,
+  "views_90d_escritorio": 927,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -83,13 +83,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 32,
-    "likes": 1,
+    "views": 36,
+    "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 31.2
+   "curtidas_por_mil": 55.6
   },
   {
    "id": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
@@ -113,7 +113,7 @@
     "views": 51,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 137.3
@@ -137,13 +137,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 52,
+    "views": 50,
     "likes": 3,
     "comentarios": 2,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 57.7
+   "curtidas_por_mil": 60.0
   },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -171,7 +171,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 0.24,
    "curtidas_por_mil": 125.0,
@@ -203,7 +203,7 @@
     "views": 83,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 0.76,
    "curtidas_por_mil": 80.0,
@@ -235,7 +235,7 @@
     "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 2.26,
    "curtidas_por_mil": 35.7,
@@ -267,7 +267,7 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 0.62,
    "curtidas_por_mil": 49.2,
@@ -299,7 +299,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 1.28,
    "curtidas_por_mil": 31.5,
@@ -335,7 +335,7 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 45.9,
@@ -371,7 +371,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": 1.2,
    "curtidas_por_mil": 47.6,

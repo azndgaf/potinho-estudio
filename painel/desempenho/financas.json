@@ -1,20 +1,20 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-09T12:19:56+00:00",
+ "atualizado": "2026-12-09T14:28:16+00:00",
  "kpis": {
-  "inscritos": 0,
+  "inscritos": 1,
   "views_total": 71,
-  "videos_no_canal": 6,
+  "videos_no_canal": 7,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 56,
-  "publicados_7d": 6,
+  "publicados_7d": 7,
   "meta_por_dia": null,
-  "mediana_views_24h": 8.0,
-  "curtidas_por_mil": 0.0,
+  "mediana_views_24h": 2,
+  "curtidas_por_mil": 16.6,
   "views_90d_escritorio": 103,
-  "progresso_inscritos": 0.0,
+  "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
@@ -32,13 +32,40 @@
   },
   {
    "data": "2026-12-09",
-   "inscritos": 0,
+   "inscritos": 1,
    "views": 71,
-   "videos": 6
+   "videos": 7
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261209-regra-50-30-20-organizar-salario",
+   "youtube": "Hw0upDd343c",
+   "titulo": "Regra 50-30-20: como organizar o salário e sobrar dinheiro todo mês",
+   "publicado_em": "2026-12-09T13:27:05+00:00",
+   "formato": null,
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "manhã",
+   "duracao": 575,
+   "duracao_faixa": "mais de 90s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 11,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-09T14:28:16+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
    "youtube": "Rz8HQaVVMcI",
@@ -59,12 +86,12 @@
    "m30d": null,
    "atual": {
     "views": 17,
-    "likes": 0,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 58.8
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
@@ -88,7 +115,7 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -115,7 +142,7 @@
     "views": 30,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 33.3
@@ -134,7 +161,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 11,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 2,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -142,10 +173,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 0.0
+   "nota": 1.0,
+   "curtidas_por_mil": 0.0,
+   "leitura": ""
   },
   {
    "id": "20261207-short-juros-compostos-300-reais",
@@ -173,9 +205,9 @@
     "views": 16,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
-   "nota": 1.75,
+   "nota": 7.0,
    "curtidas_por_mil": 71.4,
    "leitura": "bem acima do normal do canal"
   },
@@ -205,11 +237,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T12:19:56+00:00"
+    "quando": "2026-12-09T14:28:16+00:00"
    },
-   "nota": 0.25,
+   "nota": 1.0,
    "curtidas_por_mil": 0.0,
-   "leitura": "bem abaixo do normal do canal"
+   "leitura": ""
   }
  ]
 }
