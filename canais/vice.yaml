@@ -6,6 +6,7 @@ id: vice
 nome: Segredos de Vice
 ativo: true    # VOLTOU em 07/12/2026 (23h): Victor pediu o Segredos de Vice de novo na automação, Shorts de GTA 6, 2 por dia (a Susi topou)
 idioma: pt-BR
+abertura: rapida             # sem marca nem vinheta: a narração começa no primeiro quadro, em cima da imagem do gancho
 
 # Segredo do GitHub com o acesso ao YouTube deste canal (gerado pelo workflow "Autorizar YouTube").
 youtube_token_arquivo: segredos/youtube_vice.enc
@@ -51,7 +52,7 @@ precos:
 # Para fixar, use os nomes exatos que aparecem em "My Voices".
 vozes: []
 
-voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, estilo: "Narre animado e intrigante, como quem conta um segredo de jogo para um amigo, ritmo rápido"}
+voz_gemini: {modelo: gemini-3.8-flash-tts, voz: Arlo, velocidade: 1.12}
 
 formatos:
   - id: segredo
