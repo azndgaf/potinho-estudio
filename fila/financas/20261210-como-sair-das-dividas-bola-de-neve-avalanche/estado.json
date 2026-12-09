@@ -10,8 +10,22 @@
   [
    "2026-12-08T08:07:53+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-09T10:49:13+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T10:56:02+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Como sair das dívidas: bola de neve ou avalanche? (com contas)"
+ "estado": "agendado",
+ "titulo": "Como sair das dívidas: bola de neve ou avalanche? (com contas)",
+ "duracao": 514.7,
+ "capa_ok": true,
+ "youtube_id": "_KDD2-pI3bs",
+ "privacidade": "public",
+ "comentario_pendente": "Você prefere a bola de neve ou a avalanche? Me conta o porquê 👇",
+ "publicar_em": "2026-12-10T13:38:00+00:00"
 }
