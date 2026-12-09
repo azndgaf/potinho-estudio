@@ -258,6 +258,7 @@ def publicar(c, vid, arq, titulo, desc, tags, comentario=None, capa=None, public
         try:
             yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(capa), mimetype="image/jpeg")).execute()
             comum.painel("hermes", "capa personalizada aplicada", CID, vid)
+            comum.anotar(CID, vid, capa_ok=True)
         except Exception as e:
             comum.painel("hermes", f"capa personalizada ainda não liberada pelo YouTube ({str(e)[:80]})", CID, vid, "alerta")
     if comentario and publicar_em:
@@ -394,6 +395,28 @@ def _ja_saiu():
             comum.mudar_estado(CID, e["id"], "publicado", publicado_em=e["publicar_em"])
 
 
+def aplicar_capas(c):
+    """Capa personalizada nos vídeos longos que subiram antes de o canal ser verificado (o YouTube recusava)."""
+    yt = None
+    for e in comum.videos(CID, ["agendado", "publicado"]):
+        if e.get("capa_ok") or not e.get("youtube_id") or "-corte" in e["id"] or "short" in e["id"]:
+            continue
+        r = comum.ler_json(comum.pasta(CID, e["id"]) / "roteiro.json", {})
+        if not r.get("blocos"):
+            continue
+        arq = Path(tempfile.mkdtemp()) / "capa.jpg"
+        capa(r, arq)
+        yt = yt or hermes.youtube(c)
+        try:
+            yt.thumbnails().set(videoId=e["youtube_id"], media_body=MediaFileUpload(str(arq), mimetype="image/jpeg")).execute()
+            comum.anotar(CID, e["id"], capa_ok=True)
+            comum.painel("hermes", "capa personalizada aplicada (vídeo que tinha subido sem)", CID, e["id"])
+            print(f"::notice::capa aplicada: {e['id']}")
+        except Exception as ex:
+            comum.painel("hermes", f"capa ainda não aceita pelo YouTube ({str(ex)[:80]})", CID, e["id"], "alerta")
+            return
+
+
 def automatico():
     """O que o agendamento diário roda: mantém `agendar_adiante_dias` dias com longo + cortes já agendados.
     Um vídeo por execução (cabe no tempo e na cota grátis de voz). Sem cota de voz: para e tenta na próxima."""
@@ -401,6 +424,7 @@ def automatico():
     _ja_saiu()
     if (comum.RAIZ / "LIGADO").read_text().strip() != "sim" if (comum.RAIZ / "LIGADO").exists() else True:
         print("::notice::escritório desligado (LIGADO)"); return
+    aplicar_capas(c)
     if not c.get("automatico"):
         print("::notice::Finanças ainda no modo manual (automatico: false no canais/financas.yaml)"); return
     hoje = datetime.now(hermes.BRT).date()
