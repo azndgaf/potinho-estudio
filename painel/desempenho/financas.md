@@ -1,12 +1,12 @@
 # Finanças Descomplicadas — desempenho
-Atualizado: 2026-12-09T01:09:33+00:00
+Atualizado: 2026-12-09T02:06:21+00:00
 
 ## Indicadores
 - Inscritos: 0 (7 dias: —) · meta de monetização: 0.0% de 1.000
 - Views do canal em 7 dias: — · ontem: 15
-- Views dos vídeos do escritório (90 dias): 42 (0.0% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 90 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 6 (meta —/dia)
-- Mediana em 24h: 8.0 views · curtidas por mil views: 21.8
+- Mediana em 24h: 8.0 views · curtidas por mil views: 0.0
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 1.8x · R$ 300 por mês podem virar R$ 618 mil? 🤯 · None · 32s · tarde

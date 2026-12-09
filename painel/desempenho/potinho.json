@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T01:09:33+00:00",
+ "atualizado": "2026-12-09T02:06:22+00:00",
  "kpis": {
   "inscritos": 27,
   "views_total": 5961,
@@ -13,7 +13,7 @@
   "meta_por_dia": 3,
   "mediana_views_24h": 109.0,
   "curtidas_por_mil": 50.5,
-  "views_90d_escritorio": 823,
+  "views_90d_escritorio": 824,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -80,7 +80,7 @@
     "views": 16,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 312.5
@@ -107,7 +107,7 @@
     "views": 31,
     "likes": 3,
     "comentarios": 2,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 96.8
@@ -134,7 +134,7 @@
     "views": 18,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 166.7
@@ -163,9 +163,9 @@
    "m30d": null,
    "atual": {
     "views": 78,
-    "likes": 6,
+    "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 0.69,
    "curtidas_por_mil": 80.0,
@@ -194,10 +194,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 242,
+    "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 2.06,
    "curtidas_por_mil": 35.7,
@@ -229,7 +229,7 @@
     "views": 66,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 0.56,
    "curtidas_por_mil": 49.2,
@@ -261,7 +261,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 1.17,
    "curtidas_por_mil": 31.5,
@@ -293,7 +293,7 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 50.5,
@@ -325,7 +325,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:33+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": 1.09,
    "curtidas_por_mil": 50.4,

@@ -1,17 +1,17 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-09T01:09:32+00:00",
+ "atualizado": "2026-12-09T02:06:21+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 19,
-  "videos_no_canal": 3,
+  "videos_no_canal": 4,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 19,
-  "publicados_7d": 3,
+  "publicados_7d": 4,
   "meta_por_dia": 2,
-  "mediana_views_24h": 28,
+  "mediana_views_24h": 15.5,
   "curtidas_por_mil": 142.9,
   "views_90d_escritorio": 41,
   "progresso_inscritos": 0.0,
@@ -28,11 +28,38 @@
    "data": "2026-12-08",
    "inscritos": 0,
    "views": 19,
-   "videos": 3
+   "videos": 4
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261207-the-great-emu-war-1932",
+   "youtube": "b5VjOpaJyTc",
+   "titulo": "Australia Went to War With Birds. The Birds Won.",
+   "publicado_em": "2026-12-09T01:47:09+00:00",
+   "formato": "weird_history",
+   "voz": null,
+   "estilo_legenda": 1,
+   "faixa": "noite",
+   "duracao": 57,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 9,
+   "gancho_palavras": 11,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-09T02:06:21+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
    "youtube": "4PgyMEw9kUA",
@@ -55,7 +82,7 @@
     "views": 10,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:32+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 100.0
@@ -74,7 +101,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 8,
    "gancho_palavras": 13,
-   "m24": null,
+   "m24": {
+    "views": 3,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -82,10 +113,11 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:32+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 333.3
+   "nota": 0.19,
+   "curtidas_por_mil": 333.3,
+   "leitura": "bem abaixo do normal do canal"
   },
   {
    "id": "20261207-the-ice-king-who-shipped-ice-to-india",
@@ -113,11 +145,11 @@
     "views": 28,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T01:09:32+00:00"
+    "quando": "2026-12-09T02:06:21+00:00"
    },
-   "nota": 1.0,
+   "nota": 1.81,
    "curtidas_por_mil": 142.9,
-   "leitura": ""
+   "leitura": "bem acima do normal do canal"
   }
  ]
 }

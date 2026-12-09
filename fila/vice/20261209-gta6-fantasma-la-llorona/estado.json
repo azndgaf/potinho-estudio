@@ -14,10 +14,30 @@
   [
    "2026-12-09T01:03:56+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T02:04:12+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T02:04:33+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T02:05:52+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T02:06:04+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "A mulher fantasma de GTA 6 (La Llorona)",
  "formato": "segredo",
- "titulo": "A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻 #shorts"
+ "titulo": "A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻 #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "gxtlaw4O1Ss",
+ "publicar_em": "2026-12-10T22:03:00+00:00",
+ "comentario_pendente": true
 }

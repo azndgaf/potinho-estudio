@@ -1,0 +1,32 @@
+{
+ "duracao": 50.63,
+ "resolucao": "1080x1920",
+ "volume_lufs": -15.0,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.46,
+ "duracao_das_cenas": [
+  4.5,
+  5.9,
+  4.3,
+  5.7,
+  3.9,
+  4.8,
+  5.7,
+  9.1,
+  4.9
+ ],
+ "gancho_segundos": 4.5,
+ "gancho_texto": "This sound was heard 3,000 miles away.",
+ "titulo": "The Loudest Sound in Recorded History #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "slLUW-GYFCQ",
+ "revisado": "2026-12-09T02:02:04+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 8"
+ ]
+}

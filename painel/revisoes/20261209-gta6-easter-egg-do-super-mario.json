@@ -1,0 +1,27 @@
+{
+ "duracao": 28.37,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.5,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.28,
+ "duracao_das_cenas": [
+  2.7,
+  4.9,
+  4.4,
+  2.9,
+  7.1,
+  4.5
+ ],
+ "gancho_segundos": 2.7,
+ "gancho_texto": "GTA 6 escondeu o Super Mario.",
+ "titulo": "GTA 6 tem um easter egg do SUPER MARIO 🍄 #shorts",
+ "formato": "segredo",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "K1uxWdRzyGE",
+ "revisado": "2026-12-09T02:04:01+00:00",
+ "alertas": []
+}

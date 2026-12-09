@@ -1,7 +1,7 @@
 {
  "t01-cinematic-instrumental-with-mi": {
   "descricao": "Cinematic instrumental with Middle Eastern flavor: oud, frame drum and soft strings, mysterious and rhythmic, building a little toward a baroque harpsichord at the end",
-  "usos": 11,
+  "usos": 12,
   "criado": "2026-12-06T02:49:59+00:00"
  },
  "t02-andean-instrumental-soft-panpi": {
@@ -21,12 +21,12 @@
  },
  "t05-synthwave-miami-anos-80": {
   "descricao": "Synthwave anos 80 (Miami à noite): baixo em colcheias, pad de sintetizador, arpejo e bateria eletrônica leve, 100 bpm. Sintetizada por código (ferramentas/synthwave.py, semente 1), sem custo e sem direitos de terceiros.",
-  "usos": 0,
+  "usos": 1,
   "criado": "2026-12-09T01:15:00+00:00"
  },
  "t06-synthwave-miami-anos-80": {
   "descricao": "Synthwave anos 80 (Miami à noite): baixo em colcheias, pad de sintetizador, arpejo e bateria eletrônica leve, 104 bpm. Sintetizada por código (ferramentas/synthwave.py, semente 2), sem custo e sem direitos de terceiros.",
-  "usos": 0,
+  "usos": 1,
   "criado": "2026-12-09T01:15:00+00:00"
  }
 }
