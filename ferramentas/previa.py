@@ -24,7 +24,10 @@ if not dest.exists():
     subprocess.run(["git", "worktree", "add", "-f", str(dest), "origin/previas"], check=True)
     subprocess.run(["git", "-C", str(dest), "checkout", "-B", "previas"], check=True)
 (dest / "previas").mkdir(exist_ok=True)
-shutil.copy(arq, dest / "previas" / f"{cid}-{vid}.mp4")
+# cópia leve só pra assistir (o vídeo de verdade tem ~200 MB e o GitHub aceita até 100 MB por arquivo)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(arq), "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264",
+                "-preset", "veryfast", "-crf", "24", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
+                str(dest / "previas" / f"{cid}-{vid}.mp4")], check=True)
 g = ["git", "-C", str(dest)]
 subprocess.run(g + ["add", "previas"], check=True)
 subprocess.run(g + ["-c", "user.name=Escritório Potinho", "-c", "user.email=escritorio@users.noreply.github.com",
