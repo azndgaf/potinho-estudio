@@ -4,360 +4,240 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": null,
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:25+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-09T04:10:25+00:00",
+   "quando": "2026-12-09T04:24:58+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
   {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 5.",
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:21+00:00",
+   "video": null,
+   "quando": "2026-12-09T04:24:57+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T04:24:56+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-09T04:24:56+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 4.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:53+00:00",
    "nivel": "alerta"
   },
   {
    "agente": "minerva",
    "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:04+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:36+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
-   "acao": "agendado: youtu.be/CXdvvAomQTw vai ao ar 11/12 19:20 (Brasília)",
+   "acao": "agendado: youtu.be/GwY9kdh2dKY vai ao ar 12/12 12:02 (Brasília)",
    "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:10:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 11/12 às 19:20. Pode subir, Hermes.",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (36.9s) ✔",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:09:24+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 35.1s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (35.1s)",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-09T04:08:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: nada fora do padrão nos números.",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/S7hxTrjqaqA vai ao ar 11/12 12:12 (Brasília)",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:41+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:33+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
    "acao": "enviando o vídeo pro YouTube",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:37+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:29+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 11/12 às 12:12. Pode subir, Hermes.",
+   "acao": "Título, descrição e horário conferidos para 12/12 às 12:02. Pode subir, Hermes.",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:37+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:29+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "vídeo aprovado ✔",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:37+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:29+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "conferindo o vídeo final",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:33+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:24+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
-   "acao": "vídeo montado (32.5s) ✔",
+   "acao": "vídeo montado (33.1s) ✔",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:31+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:23+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "legendas, CTA e mixagem",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:07:04+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:23:55+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "juntando transições, poeira dourada e cor",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:06:21+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:23:12+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "montando as cenas",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:06:07+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:59+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Conferi a narração: 30.6s, legenda alinhada com a voz (whisper 91%). Lumière, segue.",
+   "acao": "Conferi a narração: 31.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:06:07+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:59+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "narração pronta (30.6s)",
+   "acao": "narração pronta (31.2s)",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:06:07+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:59+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (91% das palavras casadas)",
+   "acao": "legenda sincronizada pelo Whisper (98% das palavras casadas)",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:06:04+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:56+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
    "acao": "gravando a narração com a voz do Google",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:05:45+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:05+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
    "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:05:45+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:04+00:00",
    "nivel": "info"
   },
   {
    "agente": "davinci",
    "acao": "imagens prontas ✔",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:05:45+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:04+00:00",
    "nivel": "info"
   },
   {
    "agente": "davinci",
    "acao": "abrindo o lote de imagens do vídeo",
    "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-09T04:05:45+00:00",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:04+00:00",
    "nivel": "info"
   },
   {
@@ -365,7 +245,7 @@
    "acao": "conferindo a agenda do YouTube",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-09T04:05:43+00:00",
+   "quando": "2026-12-09T04:22:02+00:00",
    "nivel": "info"
   },
   {
@@ -373,7 +253,7 @@
    "acao": "7 vídeos já agendados (até 11/12 06:52); meta 7",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-09T04:05:43+00:00",
+   "quando": "2026-12-09T04:22:02+00:00",
    "nivel": "info"
   },
   {
@@ -381,341 +261,829 @@
    "acao": "conferindo a agenda do YouTube",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-09T04:05:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 3.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:39+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/a-vktYM5sdA vai ao ar 10/12 13:51 (Brasília)",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 10/12 às 13:51. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (52.1s) ✔",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:05:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:04:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:03:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 50.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (50.2s)",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:58+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (98% das palavras casadas)",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada (2 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 2 imagem(ns) no acervo de domínio público",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-09T04:02:34+00:00",
+   "quando": "2026-12-09T04:22:00+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: nada fora do padrão nos números.",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:31+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:58+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
    "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:11+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:35+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
-   "acao": "agendado: youtu.be/8uXZzNhd8BA vai ao ar 09/12 22:14 (Brasília)",
+   "acao": "agendado: youtu.be/fkfeRi10pcU vai ao ar 11/12 22:38 (Brasília)",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:10+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:34+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
    "acao": "enviando o vídeo pro YouTube",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:05+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:30+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 09/12 às 22:14. Pode subir, Hermes.",
+   "acao": "Título, descrição e horário conferidos para 11/12 às 22:38. Pode subir, Hermes.",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:05+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:30+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "vídeo aprovado ✔",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:02:04+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:28+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "conferindo o vídeo final",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:01:57+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:21+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
-   "acao": "vídeo montado (47.5s) ✔",
+   "acao": "vídeo montado (51.8s) ✔",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:01:56+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:19+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "legendas, CTA e mixagem",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:01:17+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:20:34+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "juntando transições, poeira dourada e cor",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T04:00:13+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:27+00:00",
    "nivel": "info"
   },
   {
    "agente": "lumiere",
    "acao": "montando as cenas",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:54+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:07+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Conferi a narração: 45.6s, legenda alinhada com a voz (whisper 95%). Lumière, segue.",
+   "acao": "Conferi a narração: 49.9s, legenda alinhada com a voz (whisper 92%). Lumière, segue.",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:54+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:07+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "narração pronta (45.6s)",
+   "acao": "narração pronta (49.9s)",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:54+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:07+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (95% das palavras casadas)",
+   "acao": "legenda sincronizada pelo Whisper (92% das palavras casadas)",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:51+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:02+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
    "acao": "gravando a narração com a voz do Google",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:35+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:45+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada (2 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:35+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:44+00:00",
    "nivel": "info"
   },
   {
    "agente": "davinci",
    "acao": "imagens prontas ✔",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:35+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:43+00:00",
    "nivel": "info"
   },
   {
    "agente": "davinci",
    "acao": "procurando 2 imagem(ns) no acervo de domínio público",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:33+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:37+00:00",
    "nivel": "info"
   },
   {
    "agente": "davinci",
    "acao": "abrindo o lote de imagens do vídeo",
    "canal": "ciencia",
-   "video": "20261208-the-chicken-that-lived-without-a-head",
-   "quando": "2026-12-09T03:59:33+00:00",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:37+00:00",
    "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "Revisei o vídeo: nada fora do padrão nos números.",
    "canal": "ciencia",
-   "video": "20261208-the-bear-who-joined-the-army",
-   "quando": "2026-12-09T03:59:30+00:00",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:34+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
    "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
    "canal": "ciencia",
-   "video": "20261208-the-bear-who-joined-the-army",
-   "quando": "2026-12-09T03:59:12+00:00",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:15+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
-   "acao": "agendado: youtu.be/FYPcahOB11Y vai ao ar 09/12 13:20 (Brasília)",
+   "acao": "agendado: youtu.be/wYNPM-CZFxk vai ao ar 11/12 13:36 (Brasília)",
    "canal": "ciencia",
-   "video": "20261208-the-bear-who-joined-the-army",
-   "quando": "2026-12-09T03:59:11+00:00",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 11/12 às 13:36. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (45.1s) ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:02+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:17:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:31+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 43.3s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (43.3s)",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 7 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 2 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: nada fora do padrão nos números.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/-I6PQHvPzbQ vai ao ar 10/12 22:27 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 10/12 às 22:27. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:14:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (63.0s) ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:14:55+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:14:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:21+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 61.2s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:21+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (61.2s)",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 3 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:37+00:00",
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-09T04:10:21+00:00",
+ "atualizado": "2026-12-09T04:24:57+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T04:24:57+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬” pra 12/12 às 12:02. Bom trabalho, equipe!",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:56+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 4. Folha de contato guardada pra revisão no chat.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:55+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:36+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 12/12 às 12:02. Pode subir, Hermes.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:29+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:29+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 33.1s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:24:24+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 31.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:59+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (31s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:59+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:04+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:04+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬”. Separa as imagens pra gente?",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-09T04:22:03+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T04:22:02+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Pope Who Put a Dead Pope on Trial” pra 11/12 às 22:38. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:22:00+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:59+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:35+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 11/12 às 22:38. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:30+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:30+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 51.8s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:21:21+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 49.9s, legenda alinhada com a voz (whisper 92%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:07+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (50s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:19:07+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:44+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:44+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Pope Who Put a Dead Pope on Trial”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-09T04:18:36+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “He Survived an Iron Rod Through His Skull (1848)” pra 11/12 às 13:36. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:36+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:35+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:15+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 11/12 às 13:36. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:11+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:11+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 45.1s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:18:03+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 43.3s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:13+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (43s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:16:13+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 7 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:54+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "8 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:54+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “He Survived an Iron Rod Through His Skull (1848)”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "quando": "2026-12-09T04:15:47+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Strangest Olympic Marathon Ever (1904)” pra 10/12 às 22:27. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:47+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:46+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:17+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 10/12 às 22:27. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:07+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:15:07+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 63.0s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:14:57+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 61.2s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:21+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (61s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:12:20+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 9 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:52+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "10 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:52+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Strangest Olympic Marathon Ever (1904)”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-09T04:11:36+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",
@@ -1307,374 +1675,6 @@
    "canal": "vice",
    "video": "20261209-gta6-easter-egg-do-super-mario",
    "quando": "2026-12-09T02:03:46+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:03:46+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 28.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:03:42+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 26.5s, legenda alinhada com a voz (whisper 97%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:02:36+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (27s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:02:36+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:02:17+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:02:17+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “GTA 6 tem um easter egg do SUPER MARIO 🍄”. Separa as imagens pra gente?",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-09T02:02:16+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T02:02:15+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “The Loudest Sound in Recorded History” pra 12/12 às 13:29. Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:02:14+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 8. Folha de contato guardada pra revisão no chat.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:02:13+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:01:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 12/12 às 13:29. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:01:40+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:01:40+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 50.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T02:01:32+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 48.8s, legenda alinhada com a voz (whisper 97%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T01:59:30+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (49s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T01:59:30+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (2 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T01:59:08+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T01:59:08+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Loudest Sound in Recorded History”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261207-the-loudest-sound-in-recorded-history",
-   "quando": "2026-12-09T01:58:59+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Australia Went to War With Birds. The Birds Won.” foi ao ar no horário marcado.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-emu-war-1932",
-   "quando": "2026-12-09T01:58:58+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “The Day a Wave of Molasses Hit Boston” está com 3 views, 1 curtidas e 1 comentários.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-molasses-flood-1919",
-   "quando": "2026-12-09T01:58:57+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “Dá pra comprar o chapéu do ARTHUR MORGAN em GTA 6 🤠” pra 09/12 às 19:41. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:32+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:31+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:14+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 09/12 às 19:41. Pode subir, Hermes.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:08+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:08+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 37.0s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:09:04+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 35.2s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:07:30+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (35s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:07:30+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:07:09+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:07:09+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Dá pra comprar o chapéu do ARTHUR MORGAN em GTA 6 🤠”. Separa as imagens pra gente?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T01:07:08+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O BARCO roubado do Michael de GTA 5 apareceu em GTA 6 ⛵” pra 09/12 às 12:25. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:07:08+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: ritmo da fala 3.56 palavras/s. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:07:07+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:06:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 09/12 às 12:25. Pode subir, Hermes.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:06:44+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:06:44+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 30.5s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:06:40+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 28.6s, legenda alinhada com a voz (whisper 96%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:05:20+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (29s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:05:20+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:04:55+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:04:55+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “O BARCO roubado do Michael de GTA 5 apareceu em GTA 6 ⛵”. Separa as imagens pra gente?",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T01:04:54+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Hidden Secrets Found On GTA 6 Part 8”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T01:04:54+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T01:04:53+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T01:04:51+00:00"
   }
  ]
 }

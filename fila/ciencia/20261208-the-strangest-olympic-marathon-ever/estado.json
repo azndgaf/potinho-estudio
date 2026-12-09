@@ -22,13 +22,33 @@
   [
    "2026-12-07T18:28:21+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T04:11:51+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T04:12:20+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T04:14:55+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T04:15:16+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The 1904 Olympic marathon in St. Louis",
  "formato": "weird_history",
  "titulo": "The Strangest Olympic Marathon Ever (1904) #shorts",
  "motivo": null,
  "parecidos": null,
- "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo"
+ "nota_repetido": "falso positivo da regra antiga de repetidos (07/12); conferido no chat: tema novo",
+ "estilo_legenda": 2,
+ "youtube_id": "-I6PQHvPzbQ",
+ "publicar_em": "2026-12-11T01:27:19+00:00",
+ "comentario_pendente": true
 }

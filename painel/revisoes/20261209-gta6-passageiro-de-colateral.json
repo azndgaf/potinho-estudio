@@ -1,0 +1,29 @@
+{
+ "duracao": 33.07,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.0,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.27,
+ "duracao_das_cenas": [
+  2.6,
+  6.3,
+  4.8,
+  8.8,
+  4.1,
+  4.6
+ ],
+ "gancho_segundos": 2.6,
+ "gancho_texto": "Cuidado com esse passageiro em GTA 6.",
+ "titulo": "Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬 #shorts",
+ "formato": "segredo",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "GwY9kdh2dKY",
+ "revisado": "2026-12-09T04:24:45+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 4"
+ ]
+}

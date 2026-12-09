@@ -1,0 +1,31 @@
+{
+ "duracao": 63.03,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.88,
+ "duracao_das_cenas": [
+  3.9,
+  6.7,
+  6.8,
+  5.7,
+  6.5,
+  7.2,
+  7.1,
+  4.9,
+  7.8,
+  4.5
+ ],
+ "gancho_segundos": 3.9,
+ "gancho_texto": "The 1904 Olympic marathon was pure chaos.",
+ "titulo": "The Strangest Olympic Marathon Ever (1904) #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "-I6PQHvPzbQ",
+ "revisado": "2026-12-09T04:15:35+00:00",
+ "alertas": []
+}

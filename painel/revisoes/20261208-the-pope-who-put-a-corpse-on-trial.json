@@ -1,0 +1,30 @@
+{
+ "duracao": 51.77,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.0,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.97,
+ "duracao_das_cenas": [
+  2.8,
+  8.0,
+  5.8,
+  6.7,
+  6.6,
+  5.2,
+  6.5,
+  3.8,
+  4.5
+ ],
+ "gancho_segundos": 2.8,
+ "gancho_texto": "A pope once put a corpse on trial.",
+ "titulo": "The Pope Who Put a Dead Pope on Trial #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "fkfeRi10pcU",
+ "revisado": "2026-12-09T04:21:50+00:00",
+ "alertas": []
+}

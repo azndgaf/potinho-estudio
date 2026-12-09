@@ -14,10 +14,30 @@
   [
    "2026-12-07T15:14:54+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T04:18:43+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T04:19:07+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T04:21:19+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T04:21:35+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Cadaver Synod of 897",
  "formato": "weird_history",
- "titulo": "The Pope Who Put a Dead Pope on Trial #shorts"
+ "titulo": "The Pope Who Put a Dead Pope on Trial #shorts",
+ "estilo_legenda": 2,
+ "youtube_id": "fkfeRi10pcU",
+ "publicar_em": "2026-12-12T01:38:02+00:00",
+ "comentario_pendente": true
 }

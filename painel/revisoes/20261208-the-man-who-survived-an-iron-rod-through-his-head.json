@@ -1,0 +1,29 @@
+{
+ "duracao": 45.13,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.8,
+ "pico_dbfs": 0.5,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.1,
+ "duracao_das_cenas": [
+  3.4,
+  8.0,
+  7.5,
+  5.0,
+  3.6,
+  5.6,
+  6.1,
+  4.2
+ ],
+ "gancho_segundos": 3.4,
+ "gancho_texto": "He survived an iron rod through his skull.",
+ "titulo": "He Survived an Iron Rod Through His Skull (1848) #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "wYNPM-CZFxk",
+ "revisado": "2026-12-09T04:18:27+00:00",
+ "alertas": []
+}

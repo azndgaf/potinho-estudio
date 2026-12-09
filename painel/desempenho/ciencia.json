@@ -1,7 +1,7 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-09T04:10:24+00:00",
+ "atualizado": "2026-12-09T04:24:57+00:00",
  "kpis": {
   "inscritos": 0,
   "views_total": 42,
@@ -12,8 +12,8 @@
   "publicados_7d": 4,
   "meta_por_dia": 2,
   "mediana_views_24h": 15.5,
-  "curtidas_por_mil": 196.4,
-  "views_90d_escritorio": 46,
+  "curtidas_por_mil": 154.8,
+  "views_90d_escritorio": 48,
   "progresso_inscritos": 0.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -58,13 +58,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 4,
+    "views": 6,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T04:10:23+00:00"
+    "quando": "2026-12-09T04:24:57+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 250.0
+   "curtidas_por_mil": 166.7
   },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
@@ -88,7 +88,7 @@
     "views": 10,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T04:10:23+00:00"
+    "quando": "2026-12-09T04:24:57+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 100.0
@@ -119,7 +119,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T04:10:23+00:00"
+    "quando": "2026-12-09T04:24:57+00:00"
    },
    "nota": 0.19,
    "curtidas_por_mil": 333.3,
@@ -151,7 +151,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T04:10:23+00:00"
+    "quando": "2026-12-09T04:24:57+00:00"
    },
    "nota": 1.81,
    "curtidas_por_mil": 142.9,

@@ -6,12 +6,12 @@
  },
  "t02-andean-instrumental-soft-panpi": {
   "descricao": "Andean instrumental, soft panpipes and quena flute over a steady low drum pulse, rising tension, earthy and cinematic",
-  "usos": 11,
+  "usos": 12,
   "criado": "2026-12-06T05:47:11+00:00"
  },
  "t03-andean-instrumental-soft-panpi": {
   "descricao": "Andean instrumental, soft panpipes and quena flute over a steady low drum pulse, rising tension, earthy and cinematic",
-  "usos": 11,
+  "usos": 13,
   "criado": "2026-12-06T07:03:43+00:00"
  },
  "t04-synthwave-miami-anos-80": {
@@ -26,7 +26,7 @@
  },
  "t06-synthwave-miami-anos-80": {
   "descricao": "Synthwave anos 80 (Miami à noite): baixo em colcheias, pad de sintetizador, arpejo e bateria eletrônica leve, 104 bpm. Sintetizada por código (ferramentas/synthwave.py, semente 2), sem custo e sem direitos de terceiros.",
-  "usos": 1,
+  "usos": 2,
   "criado": "2026-12-09T01:15:00+00:00"
  }
 }
