@@ -4,7 +4,7 @@
 # fora do turno dos Shorts: por isso ativo: false (o turno não produz aqui, só mede).
 medir: true      # indicadores e estudo de cada vídeo (painel/desempenho/financas.*)
 automatico: true             # ligado em 08/12 depois de conferir o 1º do formato novo (reserva de emergência)
-limite_envios_24h: 10        # canal sem verificação por telefone: o YouTube barrou o 11º envio em 24h (08/12)
+limite_envios_24h: 16        # verificado por telefone em 08/12 (antes: o YouTube barrou o 11º envio em 24h). Se passar, o escritório só pausa
 agendar_adiante_dias: 3      # dias com longo + cortes já agendados no YouTube
 horarios:                    # Brasília; minuto aleatório dentro da faixa. O longo sai antes, pros cortes já levarem ao link
   longo: "10:15-10:45"
