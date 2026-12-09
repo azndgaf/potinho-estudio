@@ -1,9 +1,9 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-09T19:46:41+00:00",
+ "atualizado": "2026-12-09T21:50:25+00:00",
  "kpis": {
-  "inscritos": 2,
+  "inscritos": 3,
   "views_total": 103,
   "videos_no_canal": 9,
   "inscritos_7d": null,
@@ -12,9 +12,9 @@
   "publicados_7d": 9,
   "meta_por_dia": null,
   "mediana_views_24h": 14,
-  "curtidas_por_mil": 16.6,
-  "views_90d_escritorio": 110,
-  "progresso_inscritos": 0.2,
+  "curtidas_por_mil": 33.3,
+  "views_90d_escritorio": 137,
+  "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
@@ -32,7 +32,7 @@
   },
   {
    "data": "2026-12-09",
-   "inscritos": 2,
+   "inscritos": 3,
    "views": 103,
    "videos": 9
   }
@@ -65,13 +65,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
-    "likes": 0,
+    "views": 9,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 111.1
   },
   {
    "id": "20261209-regra-50-30-20-organizar-salario-corte1",
@@ -92,13 +92,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
-    "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "views": 16,
+    "likes": 2,
+    "comentarios": 1,
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 125.0
   },
   {
    "id": "20261209-regra-50-30-20-organizar-salario",
@@ -119,13 +119,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 0.0
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
@@ -149,7 +149,7 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 43.5
@@ -180,7 +180,7 @@
     "views": 35,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": 2.5,
    "curtidas_por_mil": 0.0,
@@ -212,7 +212,7 @@
     "views": 31,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": 2.14,
    "curtidas_por_mil": 33.3,
@@ -244,7 +244,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -276,7 +276,7 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 71.4,
@@ -308,7 +308,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:24+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,

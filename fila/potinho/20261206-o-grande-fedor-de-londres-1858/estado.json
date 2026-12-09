@@ -30,9 +30,13 @@
   [
    "2026-12-07T22:02:11+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T21:44:39+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "O Grande Fedor de Londres, 1858",
  "formato": "fato_absurdo",
  "titulo": "O verão em que Londres fedeu tanto que mudou a história #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 0,
  "youtube_id": "tGn3Jxh0QSA",
  "publicar_em": "2026-12-09T20:37:02+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-09T20:37:02+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 13,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-09T21:50:25+00:00"
+ }
 }

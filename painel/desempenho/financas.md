@@ -1,12 +1,12 @@
 # Finanças Descomplicadas — desempenho
-Atualizado: 2026-12-09T19:46:41+00:00
+Atualizado: 2026-12-09T21:50:25+00:00
 
 ## Indicadores
-- Inscritos: 2 (7 dias: —) · meta de monetização: 0.2% de 1.000
+- Inscritos: 3 (7 dias: —) · meta de monetização: 0.3% de 1.000
 - Views do canal em 7 dias: — · ontem: 88
-- Views dos vídeos do escritório (90 dias): 110 (0.0% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 137 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 9 (meta —/dia)
-- Mediana em 24h: 14 views · curtidas por mil views: 16.6
+- Mediana em 24h: 14 views · curtidas por mil views: 33.3
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 2.5x · Poupança ou 100% do CDI pra reserva de emergência? 👀 · corte · 43s · tarde

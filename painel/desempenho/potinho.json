@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T19:46:41+00:00",
+ "atualizado": "2026-12-09T21:50:25+00:00",
  "kpis": {
   "inscritos": 27,
-  "views_total": 6047,
-  "videos_no_canal": 21,
+  "views_total": 6141,
+  "videos_no_canal": 22,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 86,
-  "publicados_7d": 11,
+  "views_1d": 180,
+  "publicados_7d": 12,
   "meta_por_dia": 3,
-  "mediana_views_24h": 87.0,
-  "curtidas_por_mil": 49.2,
-  "views_90d_escritorio": 960,
+  "mediana_views_24h": 75,
+  "curtidas_por_mil": 51.0,
+  "views_90d_escritorio": 978,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -33,31 +33,64 @@
   {
    "data": "2026-12-09",
    "inscritos": 27,
-   "views": 6047,
-   "videos": 21
+   "views": 6141,
+   "videos": 22
   }
  ],
  "licoes": [
   {
+   "dimensao": "estilo_legenda",
+   "melhor": "2",
+   "pior": "0",
+   "texto": "Em estilo de legenda, “estilo 3” rende 1,3x a mediana (4 vídeos) contra 1,0x de “estilo 1” (3 vídeos)."
+  },
+  {
    "dimensao": "faixa",
    "melhor": "manhã",
    "pior": "tarde",
-   "texto": "Em horário de publicação, “manhã” rende 1,3x a mediana (3 vídeos) contra 0,9x de “tarde” (4 vídeos)."
+   "texto": "Em horário de publicação, “manhã” rende 1,5x a mediana (3 vídeos) contra 1,0x de “tarde” (5 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "45-60s",
    "pior": "60-90s",
-   "texto": "Em duração, “45-60s” rende 1,8x a mediana (3 vídeos) contra 0,7x de “60-90s” (5 vídeos)."
+   "texto": "Em duração, “45-60s” rende 2,1x a mediana (3 vídeos) contra 0,8x de “60-90s” (6 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "True",
    "pior": "False",
-   "texto": "Em número no título, “com número” rende 1,6x a mediana (2 vídeos) contra 1,0x de “sem número” (6 vídeos)."
+   "texto": "Em número no título, “com número” rende 1,9x a mediana (2 vídeos) contra 1,1x de “sem número” (7 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261206-o-grande-fedor-de-londres-1858",
+   "youtube": "tGn3Jxh0QSA",
+   "titulo": "O verão em que Londres fedeu tanto que mudou a história",
+   "publicado_em": "2026-12-09T20:37:02+00:00",
+   "formato": "fato_absurdo",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 69,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 11,
+   "gancho_palavras": 12,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 13,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-09T21:50:25+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
    "youtube": "LyDdbRZGXgA",
@@ -77,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 12,
-    "likes": 1,
+    "views": 15,
+    "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 83.3
+   "curtidas_por_mil": 133.3
   },
   {
    "id": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
@@ -107,7 +140,7 @@
     "views": 49,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 40.8
@@ -126,18 +159,23 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 9,
    "gancho_palavras": 18,
-   "m24": null,
+   "m24": {
+    "views": 56,
+    "likes": 7,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 53,
+    "views": 54,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 132.1
+   "nota": 0.75,
+   "curtidas_por_mil": 125.0,
+   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
@@ -162,14 +200,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 55,
+    "views": 56,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 0.63,
+   "nota": 0.73,
    "curtidas_por_mil": 54.5,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -197,11 +235,11 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 0.28,
+   "nota": 0.32,
    "curtidas_por_mil": 125.0,
-   "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
@@ -229,11 +267,11 @@
     "views": 84,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 0.86,
+   "nota": 1.0,
    "curtidas_por_mil": 80.0,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -261,11 +299,11 @@
     "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 2.57,
+   "nota": 2.99,
    "curtidas_por_mil": 35.7,
-   "leitura": "bem acima do normal do canal; horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
+   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
@@ -286,18 +324,22 @@
     "likes": 3,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 68,
+    "likes": 4,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 0.7,
-   "curtidas_por_mil": 49.2,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
+   "nota": 0.81,
+   "curtidas_por_mil": 58.8,
+   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-chiquinha-gonzaga-a-compositora-que-",
@@ -329,11 +371,11 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 1.46,
+   "nota": 1.69,
    "curtidas_por_mil": 29.2,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
@@ -365,11 +407,11 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 1.14,
+   "nota": 1.32,
    "curtidas_por_mil": 45.9,
-   "leitura": "horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
@@ -401,11 +443,11 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T19:46:41+00:00"
+    "quando": "2026-12-09T21:50:25+00:00"
    },
-   "nota": 1.37,
+   "nota": 1.59,
    "curtidas_por_mil": 47.6,
-   "leitura": "duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem acima do normal do canal; duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   }
  ]
 }

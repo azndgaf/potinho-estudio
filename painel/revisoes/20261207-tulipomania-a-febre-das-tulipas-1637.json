@@ -1,0 +1,34 @@
+{
+ "duracao": 72.7,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.12,
+ "duracao_das_cenas": [
+  9.6,
+  8.1,
+  7.8,
+  7.4,
+  3.4,
+  10.9,
+  8.5,
+  8.7,
+  6.4
+ ],
+ "gancho_segundos": 9.6,
+ "gancho_texto": "Já existiu uma flor que valia mais que uma casa.",
+ "titulo": "Quando uma tulipa valia mais que uma casa #shorts",
+ "formato": "fato_absurdo",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube": "jWpTy9CnoRE",
+ "revisado": "2026-12-09T21:50:11+00:00",
+ "alertas": [
+  "gancho longo (9.6s); o ideal é até ~3s",
+  "ritmo da fala 2.12 palavras/s",
+  "cena(s) longa(s) demais: 1, 2, 6, 7, 8"
+ ]
+}

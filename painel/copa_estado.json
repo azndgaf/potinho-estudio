@@ -1,14 +1,5 @@
 {
  "usados": [
-  "fila:1",
-  "views:m24:20261207-the-great-molasses-flood-1919",
-  "licao:2026-12-09T12:14:14+00:00",
-  "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
-  "views:m72:20261206-os-dias-de-rede-de-comunicacao-dos-m",
-  "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-  "fila:2",
-  "chefe:suave",
-  "revisao:20261207-the-great-emu-war-1932",
   "revisao:20261207-the-great-molasses-flood-1919",
   "revisao:20261206-a-epidemia-de-danca-de-estrasburgo-1518",
   "views:m24:20261206-chiquinha-gonzaga-a-compositora-que-",
@@ -39,6 +30,15 @@
   "revisao:20261206-as-mumias-de-animais-do-egito-e-as-1",
   "chefe:repetir",
   "chefe:fatos",
-  "chefe:custo"
+  "chefe:custo",
+  "licao:2026-12-09T21:44:35+00:00",
+  "licao:2026-12-09T21:44:35+00:00",
+  "licao:2026-12-09T21:44:35+00:00",
+  "revisao:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+  "views:m24:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "views:m24:20261206-as-mumias-de-animais-do-egito-e-as-1",
+  "chefe:erros",
+  "fila:2",
+  "chefe:cta"
  ]
 }
