@@ -1,5 +1,5 @@
 # Wait, That's Real? — desempenho
-Atualizado: 2026-12-08T23:36:55+00:00
+Atualizado: 2026-12-09T01:09:32+00:00
 
 ## Indicadores
 - Inscritos: 0 (7 dias: —) · meta de monetização: 0.0% de 1.000

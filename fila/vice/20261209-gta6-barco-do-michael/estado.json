@@ -14,10 +14,30 @@
   [
    "2026-12-09T01:03:56+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T01:04:55+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T01:05:20+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T01:06:38+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T01:06:50+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "O barco do Michael de GTA 5 em GTA 6",
  "formato": "segredo",
- "titulo": "O BARCO roubado do Michael de GTA 5 apareceu em GTA 6 ⛵ #shorts"
+ "titulo": "O BARCO roubado do Michael de GTA 5 apareceu em GTA 6 ⛵ #shorts",
+ "estilo_legenda": 2,
+ "youtube_id": "y8m2NX0RfKI",
+ "publicar_em": "2026-12-09T15:25:37+00:00",
+ "comentario_pendente": true
 }
