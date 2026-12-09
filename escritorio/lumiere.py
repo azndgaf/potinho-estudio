@@ -172,12 +172,45 @@ def pad_gratis(dur, arq, seed):
         wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(SR); wv.writeframes((st * 32767).astype("<i2").tobytes())
 
 
+# ---------------- vinhetas em rodízio (09/12/2026) ----------------
+def escolher_vinheta(cid, vid):
+    """Várias aberturas em assets/<canal>/intros/NN.mp4 (som junto no mp4 ou em NN.wav ao lado).
+    Cada vídeo leva a menos usada; nunca a mesma do vídeo anterior; o mesmo vídeo refeito leva a mesma.
+    Sem a pasta, usa a vinheta única assets/<canal>/intro.mp4 + intro.wav."""
+    pasta = comum.ASSETS / cid / "intros"
+    opcoes = sorted(pasta.glob("*.mp4")) if pasta.exists() else []
+    if not opcoes:
+        return comum.ASSETS / cid / "intro.mp4", comum.ASSETS / cid / "intro.wav"
+    reg_arq = comum.FILA / cid / "_vinhetas.json"
+    reg = comum.ler_json(reg_arq, {"usos": {}, "por_video": {}, "ultima": None})
+    nome = reg["por_video"].get(vid)
+    if nome not in [o.name for o in opcoes]:
+        cand = [o.name for o in opcoes if o.name != reg.get("ultima")] or [o.name for o in opcoes]
+        menor = min(reg["usos"].get(n, 0) for n in cand)
+        cand = [n for n in cand if reg["usos"].get(n, 0) == menor]
+        nome = cand[zlib.crc32(vid.encode()) % len(cand)]
+        reg["usos"][nome] = reg["usos"].get(nome, 0) + 1
+        reg["por_video"][vid] = nome; reg["ultima"] = nome
+        comum.gravar_json(reg_arq, reg)
+    mp4 = pasta / nome
+    wav = mp4.with_suffix(".wav")
+    tem_audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                                "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout.strip()
+    return mp4, (wav if wav.exists() else (mp4 if tem_audio else None))
+
+
+def tem_vinheta(cid):
+    pasta = comum.ASSETS / cid / "intros"
+    return (comum.ASSETS / cid / "intro.mp4").exists() or (pasta.exists() and any(pasta.glob("*.mp4")))
+
+
 # ---------------- montagem ----------------
 def montar(c, vid, imagens, sons, trilha_arq):
     global D
     cid = c["id"]
-    intro = comum.ASSETS / cid / "intro.mp4"
-    som_intro = comum.ASSETS / cid / "intro.wav"
+    intro, som_intro = escolher_vinheta(cid, vid)
+    som_intro = som_intro or comum.ASSETS / cid / "__sem_som__"
+    comum.anotar(cid, vid, vinheta=intro.name)
     rapida = c.get("abertura") == "rapida"      # canal sem marca na abertura: a voz começa já no primeiro quadro (gancho)
     D = D_VINHETA if intro.exists() else (0.25 if rapida else 2.0)
     pasta = comum.pasta(cid, vid)

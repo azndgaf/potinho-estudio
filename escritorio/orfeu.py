@@ -260,7 +260,8 @@ def narrar(c, vid):
     r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json")
     # a fala começa anunciando o episódio; o resto do roteiro não muda
     # (só quando o canal tem a vinheta padrão em assets/<canal>/intro.mp4)
-    ep = nome_episodio(r) if (comum.ASSETS / cid / "intro.mp4").exists() else ""
+    from .lumiere import tem_vinheta
+    ep = nome_episodio(r) if tem_vinheta(cid) else ""
     cenas = [dict(x) for x in r["cenas"]]
     n_pref = 0
     if ep:
