@@ -4,74 +4,154 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T21:50:25+00:00",
+   "quando": "2026-12-09T23:41:41+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T21:50:25+00:00",
+   "quando": "2026-12-09T23:41:41+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-09T21:50:25+00:00",
+   "quando": "2026-12-09T23:41:41+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T21:50:25+00:00",
+   "quando": "2026-12-09T23:41:41+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:50:25+00:00",
+   "quando": "2026-12-09T23:41:41+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 6 da narração",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:52:22+00:00",
-   "nivel": "info"
+   "quando": "2026-12-09T23:41:41+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 4 blocos (0.6 min) · corte3",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:13:00+00:00",
-   "nivel": "info"
+   "quando": "2026-12-09T23:41:41+00:00",
+   "nivel": "folga"
   },
   "hermes": {
-   "acao": "no ar: youtu.be/Rfr0NSViZtM",
+   "acao": "descansando",
    "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
-   "quando": "2026-12-09T22:14:32+00:00",
-   "nivel": "info"
+   "video": null,
+   "quando": "2026-12-09T23:41:42+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:50:26+00:00",
+   "quando": "2026-12-09T23:41:42+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T21:50:26+00:00",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
+   "quando": "2026-12-09T23:41:42+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-09T23:41:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte3",
+   "quando": "2026-12-09T23:41:40+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T23:41:39+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T23:41:38+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-09T23:41:38+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T23:41:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 12/12 06:19); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 12/12 22:19); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:33+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "no ar: youtu.be/Rfr0NSViZtM",
@@ -631,91 +711,151 @@
    "video": "20261207-o-roubo-da-mona-lisa-1911",
    "quando": "2026-12-09T16:20:01+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:19:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (60.0s) ✔",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:19:47+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:18:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:17:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:17:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 58.1s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:17:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 98% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:17:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:48+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-09T22:14:32+00:00",
+ "atualizado": "2026-12-09T23:41:41+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "davinci",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "davinci",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Mais imagens, poucos vídeos do Gemini. Imagens geradas de graça e enviadas direto para o GitHub.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Chiquinha Gonzaga: a mulher que criou o hino do carnaval”: cena(s) longa(s) demais: 9. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O brasileiro que ajudou a criar o relógio de pulso masculino”: gancho longo (8.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O resgate de 6 toneladas de ouro que não salvou o rei inca” fez 68 visualizações e 4 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Day a Wave of Molasses Hit Boston” fez 3 visualizações e 1 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "sherazade",
+   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Australia Went to War With Birds. The Birds Won.”: gancho longo (6.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 1,4x a mediana (2 vídeos) contra 0,1x de “mais de 90s” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-09T23:41:41+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T23:41:39+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T23:41:37+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T23:41:35+00:00"
+  },
   {
    "de": "tome",
    "para": "sherazade",
@@ -1604,134 +1744,6 @@
    "canal": "potinho",
    "video": null,
    "quando": "2026-12-09T16:20:56+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “sem número” rende 2,0x a mediana (2 vídeos) contra 1,0x de “com número” (2 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-09T16:20:56+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T16:20:55+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O roubo que deixou a Mona Lisa famosa” pra 11/12 às 17:25. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:53+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (9.9s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 8. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:52+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:24+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 11/12 às 17:25. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:04+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:04+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 60.0s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:19:53+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 58.1s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:17:06+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (58s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:50+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:49+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:49+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “O roubo que deixou a Mona Lisa famosa”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:16:41+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O brasileiro que ajudou a criar o relógio de pulso masculino” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-santos-dumont-e-o-relogio-de-pulso",
-   "quando": "2026-12-09T16:16:40+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “mito ou verdade” rende mais: média de 72 views em 24h (2 vídeos), contra 65 de “fato absurdo”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T16:16:37+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 94 views em 24h (4 vídeos), contra 80 de “estilo 1”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T16:16:37+00:00"
   }
  ]
 }

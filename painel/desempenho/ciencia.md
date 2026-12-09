@@ -1,12 +1,12 @@
 # Wait, That's Real? — desempenho
-Atualizado: 2026-12-09T21:50:24+00:00
+Atualizado: 2026-12-09T23:41:39+00:00
 
 ## Indicadores
 - Inscritos: 1 (7 dias: —) · meta de monetização: 0.1% de 1.000
 - Views do canal em 7 dias: — · ontem: 32
-- Views dos vídeos do escritório (90 dias): 86 (0.0% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 94 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 5 (meta 2/dia)
-- Mediana em 24h: 14 views · curtidas por mil views: 142.9
+- Mediana em 24h: 14 views · curtidas por mil views: 137.9
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 2.0x · In 1833, America Shipped Ice to India. It Worked. · forgotten_genius · 52s · tarde

@@ -1,7 +1,7 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-09T21:50:24+00:00",
+ "atualizado": "2026-12-09T23:41:39+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 51,
@@ -12,8 +12,8 @@
   "publicados_7d": 5,
   "meta_por_dia": 2,
   "mediana_views_24h": 14,
-  "curtidas_por_mil": 142.9,
-  "views_90d_escritorio": 86,
+  "curtidas_por_mil": 137.9,
+  "views_90d_escritorio": 94,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -58,13 +58,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 27,
+    "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T21:50:24+00:00"
+    "quando": "2026-12-09T23:41:39+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 148.1
+   "curtidas_por_mil": 137.9
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -85,13 +85,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 13,
+    "views": 18,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T21:50:24+00:00"
+    "quando": "2026-12-09T23:41:39+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 76.9
+   "curtidas_por_mil": 55.6
   },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
@@ -116,10 +116,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 14,
+    "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T21:50:24+00:00"
+    "quando": "2026-12-09T23:41:39+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 71.4,
@@ -151,7 +151,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T21:50:24+00:00"
+    "quando": "2026-12-09T23:41:39+00:00"
    },
    "nota": 0.21,
    "curtidas_por_mil": 333.3,
@@ -183,7 +183,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T21:50:24+00:00"
+    "quando": "2026-12-09T23:41:39+00:00"
    },
    "nota": 2.0,
    "curtidas_por_mil": 142.9,
