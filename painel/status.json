@@ -4,74 +4,138 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-09T06:22:20+00:00",
+   "quando": "2026-12-09T08:42:03+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T08:42:01+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T08:42:01+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-09T08:42:01+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T08:42:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 06:52); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T08:42:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T08:41:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 12/12 13:39); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T08:41:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T08:41:57+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -647,75 +711,35 @@
    "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
    "quando": "2026-12-09T04:18:15+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:18:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 11/12 às 13:36. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:18:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:18:09+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:18:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (45.1s) ✔",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:18:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:17:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:16:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-09T04:16:13+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-09T06:22:19+00:00",
+ "atualizado": "2026-12-09T08:42:01+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T08:42:01+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T08:42:00+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T08:41:58+00:00"
+  },
   {
    "de": "herodoto",
    "para": "equipe",
@@ -1651,30 +1675,6 @@
    "canal": "ciencia",
    "video": "20261208-the-bear-who-joined-the-army",
    "quando": "2026-12-09T03:56:36+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Bear Who Joined the Army (and Drank Beer)”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261208-the-bear-who-joined-the-army",
-   "quando": "2026-12-09T03:56:32+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” pra 10/12 às 19:03. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-fantasma-la-llorona",
-   "quando": "2026-12-09T02:06:21+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-fantasma-la-llorona",
-   "quando": "2026-12-09T02:06:20+00:00"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T06:22:20+00:00",
+ "atualizado": "2026-12-09T08:42:03+00:00",
  "kpis": {
   "inscritos": 27,
   "views_total": 5961,
@@ -13,7 +13,7 @@
   "meta_por_dia": 3,
   "mediana_views_24h": 109.0,
   "curtidas_por_mil": 50.5,
-  "views_90d_escritorio": 867,
+  "views_90d_escritorio": 879,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -83,13 +83,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 35,
+    "views": 44,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 200.0
+   "curtidas_por_mil": 159.1
   },
   {
    "id": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
@@ -110,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 45,
+    "views": 47,
     "likes": 3,
     "comentarios": 2,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 66.7
+   "curtidas_por_mil": 63.8
   },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -140,7 +140,7 @@
     "views": 23,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 130.4
@@ -171,7 +171,7 @@
     "views": 82,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 0.69,
    "curtidas_por_mil": 80.0,
@@ -203,7 +203,7 @@
     "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 2.06,
    "curtidas_por_mil": 35.7,
@@ -232,10 +232,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 67,
+    "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 0.56,
    "curtidas_por_mil": 49.2,
@@ -267,7 +267,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 1.17,
    "curtidas_por_mil": 31.5,
@@ -299,7 +299,7 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 50.5,
@@ -335,7 +335,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T06:22:20+00:00"
+    "quando": "2026-12-09T08:42:02+00:00"
    },
    "nota": 1.09,
    "curtidas_por_mil": 47.6,
