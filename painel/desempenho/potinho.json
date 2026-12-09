@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T14:28:16+00:00",
+ "atualizado": "2026-12-09T16:20:56+00:00",
  "kpis": {
   "inscritos": 27,
   "views_total": 6047,
-  "videos_no_canal": 20,
+  "videos_no_canal": 21,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 86,
-  "publicados_7d": 10,
+  "publicados_7d": 11,
   "meta_por_dia": 3,
-  "mediana_views_24h": 99,
-  "curtidas_por_mil": 52.4,
-  "views_90d_escritorio": 927,
+  "mediana_views_24h": 87.0,
+  "curtidas_por_mil": 48.8,
+  "views_90d_escritorio": 938,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -34,36 +34,57 @@
    "data": "2026-12-09",
    "inscritos": 27,
    "views": 6047,
-   "videos": 20
+   "videos": 21
   }
  ],
  "licoes": [
   {
-   "dimensao": "estilo_legenda",
-   "melhor": "2",
-   "pior": "0",
-   "texto": "Em estilo de legenda, “estilo 3” rende 1,1x a mediana (3 vídeos) contra 0,8x de “estilo 1” (2 vídeos)."
-  },
-  {
    "dimensao": "faixa",
    "melhor": "manhã",
    "pior": "tarde",
-   "texto": "Em horário de publicação, “manhã” rende 1,2x a mediana (3 vídeos) contra 0,9x de “tarde” (3 vídeos)."
+   "texto": "Em horário de publicação, “manhã” rende 1,3x a mediana (3 vídeos) contra 0,9x de “tarde” (4 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "45-60s",
    "pior": "60-90s",
-   "texto": "Em duração, “45-60s” rende 1,6x a mediana (3 vídeos) contra 0,7x de “60-90s” (4 vídeos)."
+   "texto": "Em duração, “45-60s” rende 1,8x a mediana (3 vídeos) contra 0,7x de “60-90s” (5 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "True",
    "pior": "False",
-   "texto": "Em número no título, “com número” rende 1,4x a mediana (2 vídeos) contra 0,9x de “sem número” (5 vídeos)."
+   "texto": "Em número no título, “com número” rende 1,6x a mediana (2 vídeos) contra 1,0x de “sem número” (6 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
+   "youtube": "LyDdbRZGXgA",
+   "titulo": "O brasileiro que ajudou a criar o relógio de pulso masculino",
+   "publicado_em": "2026-12-09T15:04:15+00:00",
+   "formato": "personagem_esquecido",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 75,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 11,
+   "gancho_palavras": 10,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 1,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-09T16:20:56+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
    "youtube": "zR5g6rx225g",
@@ -83,13 +104,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 36,
+    "views": 41,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 55.6
+   "curtidas_por_mil": 48.8
   },
   {
    "id": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
@@ -113,7 +134,7 @@
     "views": 51,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 137.3
@@ -132,18 +153,23 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 10,
    "gancho_palavras": 12,
-   "m24": null,
+   "m24": {
+    "views": 55,
+    "likes": 3,
+    "comentarios": 2
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 50,
+    "views": 55,
     "likes": 3,
     "comentarios": 2,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 60.0
+   "nota": 0.63,
+   "curtidas_por_mil": 54.5,
+   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -171,11 +197,11 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 0.24,
+   "nota": 0.28,
    "curtidas_por_mil": 125.0,
-   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
@@ -203,11 +229,11 @@
     "views": 83,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 0.76,
+   "nota": 0.86,
    "curtidas_por_mil": 80.0,
-   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -235,11 +261,11 @@
     "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 2.26,
+   "nota": 2.57,
    "curtidas_por_mil": 35.7,
-   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
@@ -267,11 +293,11 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 0.62,
+   "nota": 0.7,
    "curtidas_por_mil": 49.2,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
+   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-chiquinha-gonzaga-a-compositora-que-",
@@ -292,17 +318,21 @@
     "likes": 4,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 137,
+    "likes": 4,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 1.28,
-   "curtidas_por_mil": 31.5,
+   "nota": 1.46,
+   "curtidas_por_mil": 29.2,
    "leitura": "horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
@@ -335,11 +365,11 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 1.0,
+   "nota": 1.14,
    "curtidas_por_mil": 45.9,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
@@ -371,9 +401,9 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 1.2,
+   "nota": 1.37,
    "curtidas_por_mil": 47.6,
    "leitura": "duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   }

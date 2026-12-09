@@ -30,9 +30,13 @@
   [
    "2026-12-07T21:56:18+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T16:16:40+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Santos-Dumont e o relógio de pulso, 1904",
  "formato": "personagem_esquecido",
  "titulo": "O brasileiro que ajudou a criar o relógio de pulso masculino #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 0,
  "youtube_id": "LyDdbRZGXgA",
  "publicar_em": "2026-12-09T15:04:15+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-09T15:04:15+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 1,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-09T16:20:56+00:00"
+ }
 }

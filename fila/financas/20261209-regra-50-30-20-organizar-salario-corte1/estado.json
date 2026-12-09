@@ -6,13 +6,24 @@
   [
    "2026-12-08T09:28:43+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T16:20:55+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "-NH0XCsn8wY",
  "privacidade": "public",
  "duracao": 36.0,
- "comentario_pendente": "Quanto do seu salário vai pros objetivos hoje? 👇\n\n▶️ Vídeo completo: https://youtu.be/Hw0upDd343c",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-09T15:24:44+00:00"
+ "publicar_em": "2026-12-09T15:24:44+00:00",
+ "publicado_em": "2026-12-09T15:24:44+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-09T16:20:56+00:00"
+ }
 }

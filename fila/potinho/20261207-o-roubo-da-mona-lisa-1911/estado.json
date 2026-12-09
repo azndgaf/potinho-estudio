@@ -14,10 +14,31 @@
   [
    "2026-12-07T04:31:25+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T16:16:48+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T16:16:50+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T16:19:47+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T16:20:24+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "O roubo da Mona Lisa, 1911",
  "formato": "misterio",
- "titulo": "O roubo que deixou a Mona Lisa famosa #shorts"
+ "titulo": "O roubo que deixou a Mona Lisa famosa #shorts",
+ "vinheta": "01-real-mergulho.mp4",
+ "estilo_legenda": 1,
+ "youtube_id": "KD13QWKB-vE",
+ "publicar_em": "2026-12-11T20:25:23+00:00",
+ "comentario_pendente": true
 }

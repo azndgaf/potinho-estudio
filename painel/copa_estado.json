@@ -1,13 +1,5 @@
 {
  "usados": [
-  "chefe:comunidade",
-  "chefe:imagens",
-  "chefe:abertura",
-  "chefe:erros",
-  "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
-  "fila:4",
-  "views:m24:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-  "chefe:voz",
   "chefe:cta",
   "chefe:repetir",
   "licao:2026-12-08T21:29:08+00:00",
@@ -39,6 +31,14 @@
   "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
   "licao:2026-12-09T12:14:14+00:00",
   "chefe:imagens",
-  "licao:2026-12-09T12:14:14+00:00"
+  "licao:2026-12-09T12:14:14+00:00",
+  "licao:2026-12-09T16:16:37+00:00",
+  "revisao:20261207-the-ice-king-who-shipped-ice-to-india",
+  "licao:2026-12-09T16:16:37+00:00",
+  "views:m24:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
+  "views:m72:20261206-os-sapatos-de-salto-alto-usados-por-",
+  "revisao:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "chefe:erros",
+  "chefe:comunidade"
  ]
 }

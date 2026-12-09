@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-09T14:28:16+00:00",
+ "atualizado": "2026-12-09T16:20:56+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 71,
-  "videos_no_canal": 7,
+  "videos_no_canal": 8,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 56,
-  "publicados_7d": 7,
+  "publicados_7d": 8,
   "meta_por_dia": null,
-  "mediana_views_24h": 2,
+  "mediana_views_24h": 8.0,
   "curtidas_por_mil": 16.6,
-  "views_90d_escritorio": 103,
+  "views_90d_escritorio": 108,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -34,11 +34,45 @@
    "data": "2026-12-09",
    "inscritos": 1,
    "views": 71,
-   "videos": 7
+   "videos": 8
   }
  ],
- "licoes": [],
+ "licoes": [
+  {
+   "dimensao": "titulo_tem_numero",
+   "melhor": "False",
+   "pior": "True",
+   "texto": "Em número no título, “sem número” rende 2,0x a mediana (2 vídeos) contra 1,0x de “com número” (2 vídeos)."
+  }
+ ],
  "videos": [
+  {
+   "id": "20261209-regra-50-30-20-organizar-salario-corte1",
+   "youtube": "-NH0XCsn8wY",
+   "titulo": "A regra 50-30-20 em 40 segundos: organize o seu salário 💸",
+   "publicado_em": "2026-12-09T15:24:44+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 36,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 11,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-09T16:20:56+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261209-regra-50-30-20-organizar-salario",
    "youtube": "Hw0upDd343c",
@@ -61,7 +95,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -85,13 +119,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 17,
+    "views": 21,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 58.8
+   "curtidas_por_mil": 47.6
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
@@ -115,7 +149,7 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -134,7 +168,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 10,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 30,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -142,10 +180,11 @@
     "views": 30,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 33.3
+   "nota": 3.75,
+   "curtidas_por_mil": 33.3,
+   "leitura": "bem acima do normal do canal; número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -173,11 +212,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 1.0,
+   "nota": 0.25,
    "curtidas_por_mil": 0.0,
-   "leitura": ""
+   "leitura": "bem abaixo do normal do canal; número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-short-juros-compostos-300-reais",
@@ -202,14 +241,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 16,
+    "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 7.0,
+   "nota": 1.75,
    "curtidas_por_mil": 71.4,
-   "leitura": "bem acima do normal do canal"
+   "leitura": "bem acima do normal do canal; número no título: com número (o que menos rende)"
   },
   {
    "id": "20261207-juros-compostos-300-reais",
@@ -237,11 +276,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T14:28:16+00:00"
+    "quando": "2026-12-09T16:20:56+00:00"
    },
-   "nota": 1.0,
+   "nota": 0.25,
    "curtidas_por_mil": 0.0,
-   "leitura": ""
+   "leitura": "bem abaixo do normal do canal; número no título: com número (o que menos rende)"
   }
  ]
 }

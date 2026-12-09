@@ -1,0 +1,33 @@
+{
+ "duracao": 60.03,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.6,
+ "duracao_das_cenas": [
+  9.9,
+  6.5,
+  6.7,
+  6.4,
+  2.4,
+  6.5,
+  4.8,
+  9.1,
+  5.7
+ ],
+ "gancho_segundos": 9.9,
+ "gancho_texto": "O quadro mais famoso do mundo ficou famoso porque foi roubado.",
+ "titulo": "O roubo que deixou a Mona Lisa famosa #shorts",
+ "formato": "misterio",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "KD13QWKB-vE",
+ "revisado": "2026-12-09T16:20:41+00:00",
+ "alertas": [
+  "gancho longo (9.9s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 1, 8"
+ ]
+}
