@@ -1,0 +1,29 @@
+{
+ "duracao": 36.97,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.7,
+ "pico_dbfs": -0.8,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.22,
+ "duracao_das_cenas": [
+  3.5,
+  6.9,
+  5.6,
+  5.7,
+  8.3,
+  4.9
+ ],
+ "gancho_segundos": 3.5,
+ "gancho_texto": "GTA 6 quebrou a internet. Literalmente.",
+ "titulo": "Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯 #shorts",
+ "formato": "tres_coisas",
+ "voz": null,
+ "estilo_legenda": 1,
+ "youtube": "CXdvvAomQTw",
+ "revisado": "2026-12-09T04:10:14+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 5"
+ ]
+}

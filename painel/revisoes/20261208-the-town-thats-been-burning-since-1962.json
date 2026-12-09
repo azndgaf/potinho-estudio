@@ -1,0 +1,32 @@
+{
+ "duracao": 52.07,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.0,
+ "pico_dbfs": 0.9,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.81,
+ "duracao_das_cenas": [
+  3.9,
+  4.2,
+  8.1,
+  6.6,
+  8.0,
+  5.6,
+  3.1,
+  6.3,
+  4.4
+ ],
+ "gancho_segundos": 3.9,
+ "gancho_texto": "This town has been on fire since 1962.",
+ "titulo": "This Town Has Been on Fire Since 1962 #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "a-vktYM5sdA",
+ "revisado": "2026-12-09T04:05:31+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 3"
+ ]
+}

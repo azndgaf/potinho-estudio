@@ -1,0 +1,30 @@
+{
+ "duracao": 47.47,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.5,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.2,
+ "duracao_das_cenas": [
+  2.8,
+  5.8,
+  5.4,
+  4.7,
+  6.8,
+  5.3,
+  6.5,
+  4.0,
+  4.3
+ ],
+ "gancho_segundos": 2.8,
+ "gancho_texto": "This chicken lived 18 months without a head.",
+ "titulo": "The Chicken That Lived 18 Months Without a Head #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "8uXZzNhd8BA",
+ "revisado": "2026-12-09T04:02:25+00:00",
+ "alertas": []
+}

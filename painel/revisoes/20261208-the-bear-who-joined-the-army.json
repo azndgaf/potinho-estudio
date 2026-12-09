@@ -1,0 +1,30 @@
+{
+ "duracao": 48.3,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.2,
+ "pico_dbfs": 0.8,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.95,
+ "duracao_das_cenas": [
+  3.5,
+  8.0,
+  5.6,
+  4.4,
+  5.6,
+  3.5,
+  4.8,
+  6.5,
+  4.7
+ ],
+ "gancho_segundos": 3.5,
+ "gancho_texto": "This soldier was a bear. Literally.",
+ "titulo": "The Bear Who Joined the Army (and Drank Beer) #shorts",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "FYPcahOB11Y",
+ "revisado": "2026-12-09T03:59:23+00:00",
+ "alertas": []
+}

@@ -14,10 +14,30 @@
   [
    "2026-12-07T08:03:17+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T03:59:35+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T03:59:54+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T04:01:56+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T04:02:11+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Mike the Headless Chicken (1945-1947)",
  "formato": "science_shock",
- "titulo": "The Chicken That Lived 18 Months Without a Head #shorts"
+ "titulo": "The Chicken That Lived 18 Months Without a Head #shorts",
+ "estilo_legenda": 2,
+ "youtube_id": "8uXZzNhd8BA",
+ "publicar_em": "2026-12-10T01:14:25+00:00",
+ "comentario_pendente": true
 }

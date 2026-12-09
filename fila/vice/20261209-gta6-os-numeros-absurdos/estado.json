@@ -14,10 +14,30 @@
   [
    "2026-12-09T01:03:56+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T04:08:02+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T04:08:22+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T04:09:53+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T04:10:04+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Os números absurdos de GTA 6: trailers e lançamento",
  "formato": "tres_coisas",
- "titulo": "Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯 #shorts"
+ "titulo": "Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯 #shorts",
+ "estilo_legenda": 1,
+ "youtube_id": "CXdvvAomQTw",
+ "publicar_em": "2026-12-11T22:20:52+00:00",
+ "comentario_pendente": true
 }

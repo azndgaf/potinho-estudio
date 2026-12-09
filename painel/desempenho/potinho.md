@@ -1,10 +1,10 @@
 # Um Potinho de Curiosidades — desempenho
-Atualizado: 2026-12-09T02:06:22+00:00
+Atualizado: 2026-12-09T04:10:24+00:00
 
 ## Indicadores
 - Inscritos: 27 (7 dias: —) · meta de monetização: 2.7% de 1.000
-- Views do canal em 7 dias: — · ontem: 365
-- Views dos vídeos do escritório (90 dias): 824 (0.01% dos 10 milhões)
+- Views do canal em 7 dias: — · ontem: 0
+- Views dos vídeos do escritório (90 dias): 839 (0.01% dos 10 milhões)
 - Publicados em 7 dias: 9 (meta 3/dia)
 - Mediana em 24h: 109.0 views · curtidas por mil views: 50.5
 

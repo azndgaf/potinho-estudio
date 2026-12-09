@@ -1,0 +1,27 @@
+{
+ "duracao": 32.5,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -0.8,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 3.07,
+ "duracao_das_cenas": [
+  3.1,
+  4.4,
+  4.4,
+  6.2,
+  7.8,
+  4.9
+ ],
+ "gancho_segundos": 3.1,
+ "gancho_texto": "O mapa de GTA 6 existe de verdade.",
+ "titulo": "Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴 #shorts",
+ "formato": "vida_real",
+ "voz": null,
+ "estilo_legenda": 0,
+ "youtube": "S7hxTrjqaqA",
+ "revisado": "2026-12-09T04:07:52+00:00",
+ "alertas": []
+}

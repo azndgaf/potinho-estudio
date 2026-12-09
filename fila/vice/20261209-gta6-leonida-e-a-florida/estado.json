@@ -14,10 +14,30 @@
   [
    "2026-12-09T01:03:56+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T04:05:45+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T04:06:07+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T04:07:31+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T04:07:43+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Os lugares reais da Flórida por trás de Leonida",
  "formato": "vida_real",
- "titulo": "Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴 #shorts"
+ "titulo": "Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴 #shorts",
+ "estilo_legenda": 0,
+ "youtube_id": "S7hxTrjqaqA",
+ "publicar_em": "2026-12-11T15:12:47+00:00",
+ "comentario_pendente": true
 }

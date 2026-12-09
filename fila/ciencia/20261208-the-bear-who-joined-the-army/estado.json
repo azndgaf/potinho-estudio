@@ -14,10 +14,30 @@
   [
    "2026-12-07T08:01:15+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T03:56:36+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T03:57:00+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T03:58:59+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T03:59:11+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "Wojtek, the bear who served in the Polish army",
  "formato": "weird_history",
- "titulo": "The Bear Who Joined the Army (and Drank Beer) #shorts"
+ "titulo": "The Bear Who Joined the Army (and Drank Beer) #shorts",
+ "estilo_legenda": 2,
+ "youtube_id": "FYPcahOB11Y",
+ "publicar_em": "2026-12-09T16:20:35+00:00",
+ "comentario_pendente": true
 }
