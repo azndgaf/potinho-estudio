@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-09T18:05:06+00:00",
+ "atualizado": "2026-12-09T19:46:41+00:00",
  "kpis": {
   "inscritos": 2,
-  "views_total": 71,
-  "videos_no_canal": 8,
+  "views_total": 103,
+  "videos_no_canal": 9,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 56,
-  "publicados_7d": 8,
+  "views_1d": 88,
+  "publicados_7d": 9,
   "meta_por_dia": null,
-  "mediana_views_24h": 8.0,
+  "mediana_views_24h": 14,
   "curtidas_por_mil": 16.6,
-  "views_90d_escritorio": 114,
+  "views_90d_escritorio": 110,
   "progresso_inscritos": 0.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -33,19 +33,46 @@
   {
    "data": "2026-12-09",
    "inscritos": 2,
-   "views": 71,
-   "videos": 8
+   "views": 103,
+   "videos": 9
   }
  ],
  "licoes": [
   {
-   "dimensao": "titulo_tem_numero",
-   "melhor": "False",
-   "pior": "True",
-   "texto": "Em número no título, “sem número” rende 2,0x a mediana (2 vídeos) contra 1,0x de “com número” (2 vídeos)."
+   "dimensao": "duracao_faixa",
+   "melhor": "até 45s",
+   "pior": "mais de 90s",
+   "texto": "Em duração, “até 45s” rende 1,8x a mediana (2 vídeos) contra 0,1x de “mais de 90s” (2 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261209-regra-50-30-20-organizar-salario-corte2",
+   "youtube": "h8pySJcyYOw",
+   "titulo": "4 ralos que comem o seu salário sem você perceber 🕳️",
+   "publicado_em": "2026-12-09T19:24:23+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 55,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 11,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-09T19:46:41+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261209-regra-50-30-20-organizar-salario-corte1",
    "youtube": "-NH0XCsn8wY",
@@ -65,13 +92,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 3,
-    "likes": 1,
-    "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-09T19:46:41+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 333.3
+   "curtidas_por_mil": null
   },
   {
    "id": "20261209-regra-50-30-20-organizar-salario",
@@ -92,13 +119,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 2,
+    "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": null
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte3",
@@ -122,7 +149,7 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 43.5
@@ -141,18 +168,23 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 10,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 35,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 0.0
+   "nota": 2.5,
+   "curtidas_por_mil": 0.0,
+   "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
@@ -180,11 +212,11 @@
     "views": 31,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
-   "nota": 3.75,
+   "nota": 2.14,
    "curtidas_por_mil": 33.3,
-   "leitura": "bem acima do normal do canal; número no título: sem número (o que mais rende)"
+   "leitura": "bem acima do normal do canal"
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -212,11 +244,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
-   "nota": 0.25,
+   "nota": 0.14,
    "curtidas_por_mil": 0.0,
-   "leitura": "bem abaixo do normal do canal; número no título: sem número (o que mais rende)"
+   "leitura": "bem abaixo do normal do canal; duração: mais de 90s (o que menos rende)"
   },
   {
    "id": "20261207-short-juros-compostos-300-reais",
@@ -244,11 +276,11 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
-   "nota": 1.75,
+   "nota": 1.0,
    "curtidas_por_mil": 71.4,
-   "leitura": "bem acima do normal do canal; número no título: com número (o que menos rende)"
+   "leitura": "duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261207-juros-compostos-300-reais",
@@ -276,11 +308,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-09T18:05:05+00:00"
+    "quando": "2026-12-09T19:46:41+00:00"
    },
-   "nota": 0.25,
+   "nota": 0.14,
    "curtidas_por_mil": 0.0,
-   "leitura": "bem abaixo do normal do canal; número no título: com número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; duração: mais de 90s (o que menos rende)"
   }
  ]
 }

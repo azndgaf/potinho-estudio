@@ -6,13 +6,24 @@
   [
    "2026-12-08T09:28:46+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T19:46:38+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "h8pySJcyYOw",
  "privacidade": "public",
  "duracao": 54.9,
- "comentario_pendente": "Qual desses ralos está no seu extrato? 👇\n\n▶️ Vídeo completo: https://youtu.be/Hw0upDd343c",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-09T19:24:23+00:00"
+ "publicar_em": "2026-12-09T19:24:23+00:00",
+ "publicado_em": "2026-12-09T19:24:23+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-09T19:46:41+00:00"
+ }
 }

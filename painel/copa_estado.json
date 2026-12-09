@@ -1,13 +1,5 @@
 {
  "usados": [
-  "chefe:fatos",
-  "chefe:custo",
-  "chefe:repetir",
-  "chefe:abertura",
-  "views:m24:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-  "views:m24:20261206-os-dias-de-rede-de-comunicacao-dos-m",
-  "views:m24:20261206-as-mumias-de-animais-do-egito-e-as-1",
-  "chefe:janelas",
   "fila:1",
   "views:m24:20261207-the-great-molasses-flood-1919",
   "licao:2026-12-09T12:14:14+00:00",
@@ -39,6 +31,14 @@
   "views:m24:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
   "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
   "chefe:cta",
-  "chefe:duracao"
+  "chefe:duracao",
+  "chefe:janelas",
+  "views:m24:20261207-the-ice-king-who-shipped-ice-to-india",
+  "chefe:abertura",
+  "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "revisao:20261206-as-mumias-de-animais-do-egito-e-as-1",
+  "chefe:repetir",
+  "chefe:fatos",
+  "chefe:custo"
  ]
 }

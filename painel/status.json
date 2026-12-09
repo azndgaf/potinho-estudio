@@ -4,74 +4,162 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "vice",
+   "canal": "financas",
    "video": null,
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte1",
-   "quando": "2026-12-09T18:05:06+00:00",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
+   "quando": "2026-12-09T19:46:42+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-09T19:46:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
+   "quando": "2026-12-09T19:46:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:38+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T19:46:38+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-09T19:46:37+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 17:25); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:36+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 12/12 22:19); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:32+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -623,99 +711,186 @@
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
    "quando": "2026-12-09T12:19:55+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T12:19:55+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T12:19:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (9.9s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 8.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:52+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/8IxCHryPUkk vai ao ar 11/12 12:05 (Brasília)",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 11/12 às 12:05. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:18:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (64.5s) ✔",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:18:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:17:42+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-09T18:05:03+00:00",
+ "atualizado": "2026-12-09T19:46:41+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "davinci",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "tome",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Fatos sempre conferidos em fontes antes de virar roteiro.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 30 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “180 mil múmias de gato viraram adubo na Inglaterra”: gancho longo (6.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um tsunami de melaço invadiu uma cidade inteira”: gancho longo (8.6s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "davinci",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "davinci",
+   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 28 visualizações e 4 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:43+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,8x a mediana (2 vídeos) contra 0,1x de “mais de 90s” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-09T19:46:41+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T19:46:38+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T19:46:36+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:34+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Can Concrete Really Hide a Body? #shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T19:46:34+00:00"
+  },
   {
    "de": "minerva",
    "para": "sherazade",
@@ -1569,166 +1744,6 @@
    "canal": "vice",
    "video": null,
    "quando": "2026-12-09T12:19:55+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O golpista que vendeu a Torre Eiffel como sucata” pra 11/12 às 12:05. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:54+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (9.9s); o ideal é até ~3s; cena(s) longa(s) demais: 1, 8. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:53+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:19+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 11/12 às 12:05. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:10+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:19:10+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 64.5s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:18:56+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 62.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:22+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (63s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:01+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:35+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Bom dia, Da Vinci! O próximo é “O golpista que vendeu a Torre Eiffel como sucata”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:24+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“A cidade que não conseguia parar de dançar” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-09T12:14:18+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “The X-Ray That Cleared a Vietnam Operating Room #vietnamwar #navy #history #shor”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T12:14:17+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 108 views em 24h (3 vídeos), contra 80 de “estilo 1”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T12:14:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “manhã” rende mais: média de 116 views em 24h (3 vídeos), contra 88 de “tarde”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T12:14:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “Um tsunami de melaço invadiu uma cidade inteira” está com 24 views, 3 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-a-grande-inundacao-de-melaco-de-boston",
-   "quando": "2026-12-09T12:14:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 72h: “Um dia na vida de um chasqui, o mensageiro do Império Inca” está com 109 views, 5 curtidas e 2 comentários.",
-   "canal": "potinho",
-   "video": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
-   "quando": "2026-12-09T12:14:14+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T12:14:14+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T08:42:01+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T08:42:00+00:00"
   }
  ]
 }
