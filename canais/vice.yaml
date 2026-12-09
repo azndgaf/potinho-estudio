@@ -33,6 +33,7 @@ limite_claude_usd_mes: 5
 reserva_creditos_eleven: 3000      # nunca gastar os últimos créditos do mês
 sons_novos_por_video: 0            # economia: só efeitos da biblioteca (nada novo)
 trilhas_na_biblioteca: 3          # economia: só trilhas que já temos
+trilhas: [t04-synthwave-miami-anos-80, t05-synthwave-miami-anos-80, t06-synthwave-miami-anos-80]   # exclusivas do Vice (ferramentas/synthwave.py)
 
 modelos:
   roteiro: claude-sonnet-5-5

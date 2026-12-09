@@ -373,8 +373,15 @@ def trilha(c, vid):
             comum.painel("orfeu", f"trilha nova não saiu ({e}); uso a biblioteca", cid, vid, "alerta")
     if not idx:
         return None   # Lumière usa o pad sintetizado (grátis)
+    # Trilhas exclusivas: um canal com "trilhas: [prefixos]" só usa essas; as dos outros canais ficam fora pra ele.
+    exclusivas = {p for cc in comum.canais(False) for p in (cc.get("trilhas") or [])}
+    proprias = c.get("trilhas") or []
+    cand = [k for k in idx if any(k.startswith(p) for p in proprias)] if proprias else \
+           [k for k in idx if not any(k.startswith(p) for p in exclusivas)]
+    if not cand:
+        return None
     palavras = set(comum.slug(desejo).split("-"))
-    escolha = max(idx, key=lambda k: (len(palavras & set(idx[k]["descricao"].lower().split())) - 0.5 * idx[k].get("usos", 0),
+    escolha = max(cand, key=lambda k: (len(palavras & set(idx[k]["descricao"].lower().split())) - 0.5 * idx[k].get("usos", 0),
                                       random.random()))
     idx[escolha]["usos"] = idx[escolha].get("usos", 0) + 1
     comum.gravar_json(pasta / "indice.json", idx)
