@@ -1,0 +1,30 @@
+{
+ "duracao": 47.37,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.6,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.81,
+ "duracao_das_cenas": [
+  2.9,
+  6.6,
+  4.3,
+  5.2,
+  6.8,
+  7.1,
+  3.6,
+  5.1,
+  4.0
+ ],
+ "gancho_segundos": 2.9,
+ "gancho_texto": "In 1816, it snowed in June.",
+ "titulo": "The Year It Snowed in June (1816) #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "WTxUeInSDQ0",
+ "revisado": "2026-12-09T06:22:04+00:00",
+ "alertas": []
+}
