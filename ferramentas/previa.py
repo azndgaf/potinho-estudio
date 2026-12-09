@@ -8,7 +8,7 @@ from escritorio import argos, comum, davinci, lumiere, minerva, orfeu  # noqa: E
 
 cid, vid = sys.argv[1], sys.argv[2]
 c = next(x for x in comum.canais(False) if x["id"] == cid)
-imgs = davinci.preparar(c, vid, permitir_acervo=False)
+imgs = davinci.preparar(c, vid, permitir_acervo=True)   # na prévia vale acervo: o que se confere é o formato
 if not imgs:
     sys.exit("sem imagens (lote do Gemini) para esse vídeo")
 orfeu.processar(c, vid)
