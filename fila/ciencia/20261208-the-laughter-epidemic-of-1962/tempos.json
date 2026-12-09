@@ -1,0 +1,776 @@
+{
+ "voz": "Arlo",
+ "modelo": "gemini-3.8-flash-tts",
+ "duracao": 45.02356,
+ "palavras": [
+  {
+   "w": "In",
+   "ini": 0.0,
+   "fim": 0.28,
+   "cena": 0
+  },
+  {
+   "w": "1962,",
+   "ini": 0.28,
+   "fim": 0.82,
+   "cena": 0
+  },
+  {
+   "w": "laughter",
+   "ini": 1.42,
+   "fim": 1.78,
+   "cena": 0
+  },
+  {
+   "w": "spread",
+   "ini": 1.78,
+   "fim": 2.26,
+   "cena": 0
+  },
+  {
+   "w": "like",
+   "ini": 2.26,
+   "fim": 2.5,
+   "cena": 0
+  },
+  {
+   "w": "a",
+   "ini": 2.5,
+   "fim": 2.56,
+   "cena": 0
+  },
+  {
+   "w": "virus.",
+   "ini": 2.56,
+   "fim": 2.84,
+   "cena": 0
+  },
+  {
+   "w": "Tanganyika,",
+   "ini": 3.68,
+   "fim": 4.14,
+   "cena": 1
+  },
+  {
+   "w": "January",
+   "ini": 4.38,
+   "fim": 4.62,
+   "cena": 1
+  },
+  {
+   "w": "1962,",
+   "ini": 4.62,
+   "fim": 5.32,
+   "cena": 1
+  },
+  {
+   "w": "weeks",
+   "ini": 5.74,
+   "fim": 5.96,
+   "cena": 1
+  },
+  {
+   "w": "after",
+   "ini": 5.96,
+   "fim": 6.2,
+   "cena": 1
+  },
+  {
+   "w": "independence.",
+   "ini": 6.2,
+   "fim": 6.62,
+   "cena": 1
+  },
+  {
+   "w": "At",
+   "ini": 7.38,
+   "fim": 7.43,
+   "cena": 1
+  },
+  {
+   "w": "a",
+   "ini": 7.42,
+   "fim": 7.47,
+   "cena": 1
+  },
+  {
+   "w": "girls'",
+   "ini": 7.46,
+   "fim": 7.74,
+   "cena": 1
+  },
+  {
+   "w": "boarding",
+   "ini": 7.74,
+   "fim": 7.9,
+   "cena": 1
+  },
+  {
+   "w": "school",
+   "ini": 7.9,
+   "fim": 8.32,
+   "cena": 1
+  },
+  {
+   "w": "in",
+   "ini": 8.32,
+   "fim": 8.6,
+   "cena": 1
+  },
+  {
+   "w": "Kashasha,",
+   "ini": 8.6,
+   "fim": 9.0,
+   "cena": 1
+  },
+  {
+   "w": "three",
+   "ini": 9.5,
+   "fim": 9.64,
+   "cena": 1
+  },
+  {
+   "w": "students",
+   "ini": 9.64,
+   "fim": 10.08,
+   "cena": 1
+  },
+  {
+   "w": "start",
+   "ini": 10.08,
+   "fim": 10.36,
+   "cena": 1
+  },
+  {
+   "w": "laughing,",
+   "ini": 10.36,
+   "fim": 10.8,
+   "cena": 1
+  },
+  {
+   "w": "and",
+   "ini": 10.8,
+   "fim": 11.36,
+   "cena": 1
+  },
+  {
+   "w": "can't",
+   "ini": 11.36,
+   "fim": 11.62,
+   "cena": 1
+  },
+  {
+   "w": "stop.",
+   "ini": 11.62,
+   "fim": 11.88,
+   "cena": 1
+  },
+  {
+   "w": "It",
+   "ini": 12.54,
+   "fim": 12.59,
+   "cena": 2
+  },
+  {
+   "w": "spreads",
+   "ini": 12.58,
+   "fim": 12.8,
+   "cena": 2
+  },
+  {
+   "w": "to",
+   "ini": 12.8,
+   "fim": 13.06,
+   "cena": 2
+  },
+  {
+   "w": "95",
+   "ini": 13.06,
+   "fim": 13.54,
+   "cena": 2
+  },
+  {
+   "w": "of",
+   "ini": 13.54,
+   "fim": 14.0,
+   "cena": 2
+  },
+  {
+   "w": "the",
+   "ini": 14.0,
+   "fim": 14.1,
+   "cena": 2
+  },
+  {
+   "w": "school's",
+   "ini": 14.1,
+   "fim": 14.4,
+   "cena": 2
+  },
+  {
+   "w": "159",
+   "ini": 14.4,
+   "fim": 14.74,
+   "cena": 2
+  },
+  {
+   "w": "girls.",
+   "ini": 14.74,
+   "fim": 15.34,
+   "cena": 2
+  },
+  {
+   "w": "The",
+   "ini": 16.08,
+   "fim": 16.13,
+   "cena": 2
+  },
+  {
+   "w": "fits",
+   "ini": 16.12,
+   "fim": 16.24,
+   "cena": 2
+  },
+  {
+   "w": "last",
+   "ini": 16.24,
+   "fim": 16.52,
+   "cena": 2
+  },
+  {
+   "w": "for",
+   "ini": 16.52,
+   "fim": 16.76,
+   "cena": 2
+  },
+  {
+   "w": "hours,",
+   "ini": 16.76,
+   "fim": 17.08,
+   "cena": 2
+  },
+  {
+   "w": "mixed",
+   "ini": 17.08,
+   "fim": 17.52,
+   "cena": 2
+  },
+  {
+   "w": "with",
+   "ini": 17.52,
+   "fim": 17.74,
+   "cena": 2
+  },
+  {
+   "w": "crying",
+   "ini": 17.74,
+   "fim": 18.02,
+   "cena": 2
+  },
+  {
+   "w": "and",
+   "ini": 18.02,
+   "fim": 18.46,
+   "cena": 2
+  },
+  {
+   "w": "restlessness.",
+   "ini": 18.46,
+   "fim": 18.86,
+   "cena": 2
+  },
+  {
+   "w": "In",
+   "ini": 19.82,
+   "fim": 19.87,
+   "cena": 3
+  },
+  {
+   "w": "March,",
+   "ini": 19.86,
+   "fim": 20.04,
+   "cena": 3
+  },
+  {
+   "w": "the",
+   "ini": 20.32,
+   "fim": 20.38,
+   "cena": 3
+  },
+  {
+   "w": "school",
+   "ini": 20.38,
+   "fim": 20.56,
+   "cena": 3
+  },
+  {
+   "w": "is",
+   "ini": 20.56,
+   "fim": 20.74,
+   "cena": 3
+  },
+  {
+   "w": "forced",
+   "ini": 20.74,
+   "fim": 20.88,
+   "cena": 3
+  },
+  {
+   "w": "to",
+   "ini": 20.88,
+   "fim": 21.06,
+   "cena": 3
+  },
+  {
+   "w": "close",
+   "ini": 21.06,
+   "fim": 21.3,
+   "cena": 3
+  },
+  {
+   "w": "and",
+   "ini": 21.74,
+   "fim": 21.79,
+   "cena": 3
+  },
+  {
+   "w": "the",
+   "ini": 21.76,
+   "fim": 21.84,
+   "cena": 3
+  },
+  {
+   "w": "girls",
+   "ini": 21.84,
+   "fim": 21.98,
+   "cena": 3
+  },
+  {
+   "w": "are",
+   "ini": 21.98,
+   "fim": 22.12,
+   "cena": 3
+  },
+  {
+   "w": "sent",
+   "ini": 22.12,
+   "fim": 22.28,
+   "cena": 3
+  },
+  {
+   "w": "home.",
+   "ini": 22.28,
+   "fim": 22.48,
+   "cena": 3
+  },
+  {
+   "w": "But",
+   "ini": 23.18,
+   "fim": 23.23,
+   "cena": 4
+  },
+  {
+   "w": "the",
+   "ini": 23.2,
+   "fim": 23.28,
+   "cena": 4
+  },
+  {
+   "w": "laughter",
+   "ini": 23.28,
+   "fim": 23.5,
+   "cena": 4
+  },
+  {
+   "w": "goes",
+   "ini": 23.5,
+   "fim": 23.82,
+   "cena": 4
+  },
+  {
+   "w": "home",
+   "ini": 23.82,
+   "fim": 24.14,
+   "cena": 4
+  },
+  {
+   "w": "with",
+   "ini": 24.14,
+   "fim": 24.48,
+   "cena": 4
+  },
+  {
+   "w": "them,",
+   "ini": 24.48,
+   "fim": 24.74,
+   "cena": 4
+  },
+  {
+   "w": "into",
+   "ini": 25.1,
+   "fim": 25.3,
+   "cena": 4
+  },
+  {
+   "w": "villages",
+   "ini": 25.3,
+   "fim": 25.58,
+   "cena": 4
+  },
+  {
+   "w": "and",
+   "ini": 25.58,
+   "fim": 26.0,
+   "cena": 4
+  },
+  {
+   "w": "other",
+   "ini": 26.0,
+   "fim": 26.18,
+   "cena": 4
+  },
+  {
+   "w": "schools",
+   "ini": 26.18,
+   "fim": 26.52,
+   "cena": 4
+  },
+  {
+   "w": "across",
+   "ini": 26.52,
+   "fim": 26.84,
+   "cena": 4
+  },
+  {
+   "w": "the",
+   "ini": 26.84,
+   "fim": 27.02,
+   "cena": 4
+  },
+  {
+   "w": "region.",
+   "ini": 27.02,
+   "fim": 27.22,
+   "cena": 4
+  },
+  {
+   "w": "In",
+   "ini": 27.22,
+   "fim": 28.12,
+   "cena": 5
+  },
+  {
+   "w": "the",
+   "ini": 28.12,
+   "fim": 28.24,
+   "cena": 5
+  },
+  {
+   "w": "end,",
+   "ini": 28.24,
+   "fim": 28.42,
+   "cena": 5
+  },
+  {
+   "w": "about",
+   "ini": 28.42,
+   "fim": 28.68,
+   "cena": 5
+  },
+  {
+   "w": "a",
+   "ini": 28.68,
+   "fim": 28.8,
+   "cena": 5
+  },
+  {
+   "w": "thousand",
+   "ini": 28.8,
+   "fim": 29.2,
+   "cena": 5
+  },
+  {
+   "w": "people",
+   "ini": 29.2,
+   "fim": 29.56,
+   "cena": 5
+  },
+  {
+   "w": "are",
+   "ini": 29.56,
+   "fim": 29.7,
+   "cena": 5
+  },
+  {
+   "w": "affected,",
+   "ini": 29.7,
+   "fim": 29.92,
+   "cena": 5
+  },
+  {
+   "w": "and",
+   "ini": 30.56,
+   "fim": 30.61,
+   "cena": 5
+  },
+  {
+   "w": "around",
+   "ini": 30.58,
+   "fim": 30.74,
+   "cena": 5
+  },
+  {
+   "w": "14",
+   "ini": 30.74,
+   "fim": 31.08,
+   "cena": 5
+  },
+  {
+   "w": "schools",
+   "ini": 31.08,
+   "fim": 31.58,
+   "cena": 5
+  },
+  {
+   "w": "close.",
+   "ini": 31.58,
+   "fim": 32.02,
+   "cena": 5
+  },
+  {
+   "w": "Doctors",
+   "ini": 32.86,
+   "fim": 33.12,
+   "cena": 6
+  },
+  {
+   "w": "find",
+   "ini": 33.12,
+   "fim": 33.42,
+   "cena": 6
+  },
+  {
+   "w": "no",
+   "ini": 33.42,
+   "fim": 33.7,
+   "cena": 6
+  },
+  {
+   "w": "virus",
+   "ini": 33.7,
+   "fim": 33.98,
+   "cena": 6
+  },
+  {
+   "w": "and",
+   "ini": 33.98,
+   "fim": 34.3,
+   "cena": 6
+  },
+  {
+   "w": "no",
+   "ini": 34.3,
+   "fim": 34.44,
+   "cena": 6
+  },
+  {
+   "w": "toxin.",
+   "ini": 34.44,
+   "fim": 34.76,
+   "cena": 6
+  },
+  {
+   "w": "The",
+   "ini": 35.46,
+   "fim": 35.51,
+   "cena": 6
+  },
+  {
+   "w": "best",
+   "ini": 35.46,
+   "fim": 35.64,
+   "cena": 6
+  },
+  {
+   "w": "explanation",
+   "ini": 35.64,
+   "fim": 35.98,
+   "cena": 6
+  },
+  {
+   "w": "is",
+   "ini": 35.98,
+   "fim": 36.64,
+   "cena": 6
+  },
+  {
+   "w": "mass",
+   "ini": 36.64,
+   "fim": 36.88,
+   "cena": 6
+  },
+  {
+   "w": "psychogenic",
+   "ini": 36.88,
+   "fim": 37.58,
+   "cena": 6
+  },
+  {
+   "w": "illness:",
+   "ini": 37.58,
+   "fim": 37.92,
+   "cena": 6
+  },
+  {
+   "w": "stress,",
+   "ini": 38.5,
+   "fim": 38.82,
+   "cena": 6
+  },
+  {
+   "w": "spreading",
+   "ini": 39.2,
+   "fim": 39.48,
+   "cena": 6
+  },
+  {
+   "w": "from",
+   "ini": 39.48,
+   "fim": 39.72,
+   "cena": 6
+  },
+  {
+   "w": "person",
+   "ini": 39.72,
+   "fim": 39.96,
+   "cena": 6
+  },
+  {
+   "w": "to",
+   "ini": 39.96,
+   "fim": 40.12,
+   "cena": 6
+  },
+  {
+   "w": "person.",
+   "ini": 40.12,
+   "fim": 40.48,
+   "cena": 6
+  },
+  {
+   "w": "Comment",
+   "ini": 41.12,
+   "fim": 41.38,
+   "cena": 7
+  },
+  {
+   "w": "what",
+   "ini": 41.38,
+   "fim": 41.6,
+   "cena": 7
+  },
+  {
+   "w": "surprised",
+   "ini": 41.6,
+   "fim": 41.74,
+   "cena": 7
+  },
+  {
+   "w": "you,",
+   "ini": 41.74,
+   "fim": 42.08,
+   "cena": 7
+  },
+  {
+   "w": "like,",
+   "ini": 42.5,
+   "fim": 42.56,
+   "cena": 7
+  },
+  {
+   "w": "subscribe,",
+   "ini": 42.78,
+   "fim": 43.06,
+   "cena": 7
+  },
+  {
+   "w": "and",
+   "ini": 43.36,
+   "fim": 43.41,
+   "cena": 7
+  },
+  {
+   "w": "hit",
+   "ini": 43.36,
+   "fim": 43.56,
+   "cena": 7
+  },
+  {
+   "w": "the",
+   "ini": 43.56,
+   "fim": 43.66,
+   "cena": 7
+  },
+  {
+   "w": "bell",
+   "ini": 43.66,
+   "fim": 43.8,
+   "cena": 7
+  },
+  {
+   "w": "so",
+   "ini": 43.8,
+   "fim": 44.04,
+   "cena": 7
+  },
+  {
+   "w": "you",
+   "ini": 44.04,
+   "fim": 44.1,
+   "cena": 7
+  },
+  {
+   "w": "never",
+   "ini": 44.1,
+   "fim": 44.24,
+   "cena": 7
+  },
+  {
+   "w": "miss",
+   "ini": 44.24,
+   "fim": 44.4,
+   "cena": 7
+  },
+  {
+   "w": "the",
+   "ini": 44.4,
+   "fim": 44.5,
+   "cena": 7
+  },
+  {
+   "w": "next",
+   "ini": 44.5,
+   "fim": 44.64,
+   "cena": 7
+  },
+  {
+   "w": "one.",
+   "ini": 44.64,
+   "fim": 44.78,
+   "cena": 7
+  }
+ ],
+ "cenas": [
+  0.0,
+  3.68,
+  12.54,
+  19.82,
+  23.18,
+  27.22,
+  32.86,
+  41.12
+ ],
+ "prefixo": 0,
+ "episodio": "",
+ "alinhamento": "whisper 99%"
+}

@@ -1,12 +1,12 @@
 # Um Potinho de Curiosidades — desempenho
-Atualizado: 2026-12-09T16:20:56+00:00
+Atualizado: 2026-12-09T18:05:06+00:00
 
 ## Indicadores
 - Inscritos: 27 (7 dias: —) · meta de monetização: 2.7% de 1.000
 - Views do canal em 7 dias: — · ontem: 86
-- Views dos vídeos do escritório (90 dias): 938 (0.01% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 949 (0.01% dos 10 milhões)
 - Publicados em 7 dias: 11 (meta 3/dia)
-- Mediana em 24h: 87.0 views · curtidas por mil views: 48.8
+- Mediana em 24h: 87.0 views · curtidas por mil views: 49.2
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 2.6x · 180 mil múmias de gato viraram adubo na Inglaterra · tres_coisas · 53s · manhã

@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T16:20:56+00:00",
+ "atualizado": "2026-12-09T18:05:06+00:00",
  "kpis": {
   "inscritos": 27,
   "views_total": 6047,
-  "videos_no_canal": 21,
+  "videos_no_canal": 20,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 86,
   "publicados_7d": 11,
   "meta_por_dia": 3,
   "mediana_views_24h": 87.0,
-  "curtidas_por_mil": 48.8,
-  "views_90d_escritorio": 938,
+  "curtidas_por_mil": 49.2,
+  "views_90d_escritorio": 949,
   "progresso_inscritos": 2.7,
   "progresso_views_shorts_90d": 0.01
  },
@@ -34,7 +34,7 @@
    "data": "2026-12-09",
    "inscritos": 27,
    "views": 6047,
-   "videos": 21
+   "videos": 20
   }
  ],
  "licoes": [
@@ -77,13 +77,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 1,
-    "likes": 0,
+    "views": 11,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 90.9
   },
   {
    "id": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
@@ -107,7 +107,7 @@
     "views": 41,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 48.8
@@ -134,7 +134,7 @@
     "views": 51,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 137.3
@@ -165,7 +165,7 @@
     "views": 55,
     "likes": 3,
     "comentarios": 2,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 0.63,
    "curtidas_por_mil": 54.5,
@@ -197,7 +197,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 0.28,
    "curtidas_por_mil": 125.0,
@@ -226,10 +226,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 83,
+    "views": 84,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 0.86,
    "curtidas_por_mil": 80.0,
@@ -261,7 +261,7 @@
     "views": 243,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 2.57,
    "curtidas_por_mil": 35.7,
@@ -293,7 +293,7 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 0.7,
    "curtidas_por_mil": 49.2,
@@ -329,7 +329,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 1.46,
    "curtidas_por_mil": 29.2,
@@ -365,7 +365,7 @@
     "views": 109,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 1.14,
    "curtidas_por_mil": 45.9,
@@ -401,7 +401,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T16:20:56+00:00"
+    "quando": "2026-12-09T18:05:06+00:00"
    },
    "nota": 1.37,
    "curtidas_por_mil": 47.6,

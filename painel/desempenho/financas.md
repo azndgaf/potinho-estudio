@@ -1,10 +1,10 @@
 # Finanças Descomplicadas — desempenho
-Atualizado: 2026-12-09T16:20:56+00:00
+Atualizado: 2026-12-09T18:05:06+00:00
 
 ## Indicadores
-- Inscritos: 1 (7 dias: —) · meta de monetização: 0.1% de 1.000
+- Inscritos: 2 (7 dias: —) · meta de monetização: 0.2% de 1.000
 - Views do canal em 7 dias: — · ontem: 56
-- Views dos vídeos do escritório (90 dias): 108 (0.0% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 114 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 8 (meta —/dia)
 - Mediana em 24h: 8.0 views · curtidas por mil views: 16.6
 

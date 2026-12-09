@@ -1,0 +1,31 @@
+{
+ "duracao": 46.9,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -0.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.8,
+ "duracao_das_cenas": [
+  3.7,
+  8.9,
+  7.3,
+  3.4,
+  4.0,
+  5.6,
+  8.3,
+  3.9
+ ],
+ "gancho_segundos": 3.7,
+ "gancho_texto": "In 1962, laughter spread like a virus.",
+ "titulo": "The Laughter Epidemic That Closed Schools (1962) #shorts",
+ "formato": "science_shock",
+ "voz": null,
+ "estilo_legenda": 0,
+ "youtube": "VZ5yxspojLc",
+ "revisado": "2026-12-09T18:04:47+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 2, 7"
+ ]
+}

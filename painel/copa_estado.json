@@ -1,13 +1,5 @@
 {
  "usados": [
-  "chefe:cta",
-  "chefe:repetir",
-  "licao:2026-12-08T21:29:08+00:00",
-  "chefe:duracao",
-  "licao:2026-12-08T21:29:08+00:00",
-  "revisao:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
-  "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
-  "fila:3",
   "chefe:fatos",
   "chefe:custo",
   "chefe:repetir",
@@ -39,6 +31,14 @@
   "views:m72:20261206-os-sapatos-de-salto-alto-usados-por-",
   "revisao:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
   "chefe:erros",
-  "chefe:comunidade"
+  "chefe:comunidade",
+  "views:m24:20261207-the-ice-king-who-shipped-ice-to-india",
+  "views:m24:20261207-when-the-us-banned-sliced-bread",
+  "chefe:voz",
+  "revisao:20261206-os-dias-de-rede-de-comunicacao-dos-m",
+  "views:m24:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
+  "chefe:cta",
+  "chefe:duracao"
  ]
 }

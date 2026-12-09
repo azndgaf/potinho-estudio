@@ -14,10 +14,31 @@
   [
    "2026-12-09T01:03:56+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-09T18:01:33+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-09T18:01:57+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-09T18:04:18+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-09T18:04:33+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "The Tanganyika laughter epidemic (1962)",
  "formato": "science_shock",
- "titulo": "The Laughter Epidemic That Closed Schools (1962) #shorts"
+ "titulo": "The Laughter Epidemic That Closed Schools (1962) #shorts",
+ "vinheta": "intro.mp4",
+ "estilo_legenda": 0,
+ "youtube_id": "VZ5yxspojLc",
+ "publicar_em": "2026-12-13T01:19:55+00:00",
+ "comentario_pendente": true
 }

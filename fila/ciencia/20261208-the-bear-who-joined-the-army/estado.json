@@ -30,14 +30,26 @@
   [
    "2026-12-09T03:59:11+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-09T18:01:30+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Wojtek, the bear who served in the Polish army",
  "formato": "weird_history",
  "titulo": "The Bear Who Joined the Army (and Drank Beer) #shorts",
  "estilo_legenda": 2,
  "youtube_id": "FYPcahOB11Y",
  "publicar_em": "2026-12-09T16:20:35+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-09T16:20:35+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 12,
+  "likes": 1,
+  "comentarios": 1,
+  "quando": "2026-12-09T18:05:05+00:00"
+ }
 }

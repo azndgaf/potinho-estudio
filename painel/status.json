@@ -4,74 +4,298 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "financas",
+   "canal": "vice",
    "video": null,
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261209-regra-50-30-20-organizar-salario-corte1",
-   "quando": "2026-12-09T16:20:57+00:00",
+   "quando": "2026-12-09T18:05:06+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:03+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-09T18:05:03+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-09T18:05:02+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 11/12 17:25); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:04:58+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: cena(s) longa(s) demais: 2, 7.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:55+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/VZ5yxspojLc vai ao ar 12/12 22:19 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 12/12 às 22:19. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (46.9s) ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:03:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:02:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 45.0s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (45.0s)",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 7 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/FYPcahOB11Y",
+   "canal": "ciencia",
+   "video": "20261208-the-bear-who-joined-the-army",
+   "quando": "2026-12-09T18:01:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "ciencia",
+   "video": "20261208-the-bear-who-joined-the-army",
+   "quando": "2026-12-09T18:01:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T18:01:27+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
@@ -487,235 +711,248 @@
    "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
    "quando": "2026-12-09T12:17:42+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 62.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 99% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:21+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (62.6s)",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:15:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 3 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-09T12:14:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/zR5g6rx225g",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-09T12:14:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-09T12:14:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "radar do nicho atualizado (15 vídeos em alta)",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T12:14:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T12:14:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 12/12 13:39); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T12:14:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T12:14:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/zWfPLV5Y7q4",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
-   "quando": "2026-12-09T10:56:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 10/12 20:19)",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
-   "quando": "2026-12-09T10:56:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/KTvKkLzxgM0",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte2",
-   "quando": "2026-12-09T10:56:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 10/12 16:43)",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte2",
-   "quando": "2026-12-09T10:56:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/HJpM9emE5Xs",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte1",
-   "quando": "2026-12-09T10:56:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 10/12 12:32)",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte1",
-   "quando": "2026-12-09T10:56:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "capa personalizada aplicada",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:56:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/_KDD2-pI3bs",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:55:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 10/12 10:38)",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:55:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.7 min) · corte3",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:54:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 6 blocos (0.9 min) · corte2",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:52:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 7 blocos (1.0 min) · corte1",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-09T10:50:22+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-09T16:20:56+00:00",
+ "atualizado": "2026-12-09T18:05:03+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "minerva",
+   "texto": "Aprendi isso com o Victor: Duração ideal perto de 1 minuto; pode passar um pouco.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "sherazade",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Salto alto nasceu pra homem, e foi na guerra”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O resgate de 6 toneladas de ouro que não salvou o rei inca” fez 61 visualizações e 3 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "orfeu",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The U.S. Once BANNED Sliced Bread” fez 14 visualizações e 1 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 28 visualizações e 4 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-09T18:05:09+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-09T18:05:05+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-09T18:05:01+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Laughter Epidemic That Closed Schools (1962)” pra 12/12 às 22:19. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:58+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 2, 7. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:57+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:33+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 12/12 às 22:19. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:28+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:28+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 46.9s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:04:19+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 45.0s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:57+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (45s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:57+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 7 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:35+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "8 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:35+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa tarde, Da Vinci! O próximo é “The Laughter Epidemic That Closed Schools (1962)”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261208-the-laughter-epidemic-of-1962",
+   "quando": "2026-12-09T18:01:30+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Bear Who Joined the Army (and Drank Beer)” foi ao ar no horário marcado.",
+   "canal": "ciencia",
+   "video": "20261208-the-bear-who-joined-the-army",
+   "quando": "2026-12-09T18:01:30+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “The U.S. Once BANNED Sliced Bread” está com 14 views, 1 curtidas e 1 comentários.",
+   "canal": "ciencia",
+   "video": "20261207-when-the-us-banned-sliced-bread",
+   "quando": "2026-12-09T18:01:27+00:00"
+  },
   {
    "de": "hermes",
    "para": "iris",
@@ -1492,230 +1729,6 @@
    "canal": "potinho",
    "video": null,
    "quando": "2026-12-09T08:42:00+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T08:41:58+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T06:22:19+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T06:22:18+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “The Year It Snowed in June (1816)” pra 12/12 às 13:39. Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:17+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:22:16+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:21:48+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 12/12 às 13:39. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:21:40+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:21:40+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 47.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:21:31+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 45.5s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:19:04+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (46s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:19:04+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:17:18+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:17:18+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Year It Snowed in June (1816)”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261208-the-year-without-a-summer",
-   "quando": "2026-12-09T06:17:05+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T04:24:57+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬” pra 12/12 às 12:02. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:56+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 4. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:55+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:36+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 12/12 às 12:02. Pode subir, Hermes.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:29+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:29+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 33.1s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:24:24+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 31.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:22:59+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (31s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:22:59+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:22:04+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:22:04+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬”. Separa as imagens pra gente?",
-   "canal": "vice",
-   "video": "20261209-gta6-passageiro-de-colateral",
-   "quando": "2026-12-09T04:22:03+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T04:22:02+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “The Pope Who Put a Dead Pope on Trial” pra 11/12 às 22:38. Bom trabalho, equipe!",
-   "canal": "ciencia",
-   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
-   "quando": "2026-12-09T04:22:00+00:00"
   }
  ]
 }
