@@ -1,11 +1,11 @@
 {
  "agentes": {
   "herodoto": {
-   "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T08:52:40+00:00",
-   "nivel": "folga"
+   "acao": "Finanças: acabaram os roteiros prontos. Preciso de uma sessão de roteiros com o Victor.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T10:33:34+00:00",
+   "nivel": "alerta"
   },
   "sherazade": {
    "acao": "descansando",
@@ -72,6 +72,14 @@
   }
  },
  "eventos": [
+  {
+   "agente": "herodoto",
+   "acao": "Finanças: acabaram os roteiros prontos. Preciso de uma sessão de roteiros com o Victor.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T10:33:34+00:00",
+   "nivel": "alerta"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -703,17 +711,9 @@
    "video": null,
    "quando": "2026-12-09T18:05:01+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 11/12 17:25); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T18:05:01+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T08:52:39+00:00",
+ "atualizado": "2026-12-10T10:33:34+00:00",
  "turno": null,
  "conversa": [
   {
