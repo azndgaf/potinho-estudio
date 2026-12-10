@@ -4,74 +4,138 @@
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261209-regra-50-30-20-organizar-salario-corte3",
-   "quando": "2026-12-10T04:18:56+00:00",
+   "quando": "2026-12-10T06:25:43+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T06:25:42+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T06:25:42+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T06:25:42+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T06:25:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 12/12 06:19); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T06:25:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T06:25:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T06:25:39+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T06:25:37+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -647,75 +711,35 @@
    "video": "20261208-the-laughter-epidemic-of-1962",
    "quando": "2026-12-09T18:04:18+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:03:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:02:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 45.0s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (45.0s)",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "legenda sincronizada pelo Whisper (99% das palavras casadas)",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz do Google",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 7 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261208-the-laughter-epidemic-of-1962",
-   "quando": "2026-12-09T18:01:35+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T04:18:54+00:00",
+ "atualizado": "2026-12-10T06:25:42+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T06:25:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T06:25:41+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T06:25:39+00:00"
+  },
   {
    "de": "herodoto",
    "para": "equipe",
@@ -1705,33 +1729,6 @@
    "para": "hermes",
    "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
    "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T16:20:58+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T16:20:58+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T16:20:58+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
    "video": null,
    "quando": "2026-12-09T16:20:58+00:00",
    "lugar": "copa"
