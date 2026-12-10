@@ -78,22 +78,29 @@ def narrar(c, vid, blocos, trab):
         chave = hashlib.sha1((texto + json.dumps(c.get("voz_gemini"), sort_keys=True)).encode()).hexdigest()[:12]
         arq = trab / f"trecho_{chave}.mp3"
         guardado = cache / arq.name
-        if guardado.exists():
-            arq.write_bytes(guardado.read_bytes())
-            comum.painel("orfeu", f"trecho {k + 1}: reaproveitando a voz já gravada", CID, vid)
-        else:
-            comum.painel("orfeu", f"gravando o trecho {k + 1} da narração", CID, vid)
-            audio, _ = apis.gemini_fala(c, texto)
-            arq.write_bytes(audio)
-            _guardar_voz(vid, [arq])
-        try:
-            ps, lim, taxa = _tempos_whisper(arq, cenas, "pt")
-            if taxa < 0.85:
-                raise RuntimeError(f"só {taxa:.0%} das palavras casaram")
-        except Exception as e:
-            comum.painel("orfeu", f"trecho {k + 1}: alinhamento aproximado ({e})", CID, vid, "alerta")
-            APROXIMADOS.append((vid, k + 1, str(e)[:120]))
-            ps, lim = _tempos_proporcionais(str(arq), cenas)
+        for tentativa in range(3):
+            if tentativa == 0 and guardado.exists():
+                arq.write_bytes(guardado.read_bytes())
+                comum.painel("orfeu", f"trecho {k + 1}: reaproveitando a voz já gravada", CID, vid)
+            else:
+                comum.painel("orfeu", f"gravando o trecho {k + 1} da narração" + (f" (tentativa {tentativa + 1})" if tentativa else ""), CID, vid)
+                audio, _ = apis.gemini_fala(c, texto)
+                arq.write_bytes(audio)
+                _guardar_voz(vid, [arq])
+            try:
+                ps, lim, taxa = _tempos_whisper(arq, cenas, "pt")
+                if taxa < 0.85:
+                    raise RuntimeError(f"só {taxa:.0%} das palavras casaram")
+                break
+            except Exception as e:
+                erro = e
+                # a voz do Gemini às vezes repete ou inventa frases: regrava o trecho (de graça) antes de aproximar
+                if tentativa < 2:
+                    comum.painel("orfeu", f"trecho {k + 1}: a voz saiu diferente do roteiro ({str(e)[:80]}); regravando", CID, vid, "alerta")
+                    continue
+                comum.painel("orfeu", f"trecho {k + 1}: alinhamento aproximado ({erro})", CID, vid, "alerta")
+                APROXIMADOS.append((vid, k + 1, str(erro)[:120]))
+                ps, lim = _tempos_proporcionais(str(arq), cenas)
         for p in ps:
             palavras.append({"w": p["w"], "ini": p["ini"] + t0, "fim": p["fim"] + t0, "bloco": grupo[p["cena"]]})
         for j, i in enumerate(grupo):
