@@ -1,0 +1,760 @@
+{
+ "titulo_youtube": "À vista com desconto ou parcelado sem juros? A conta que ninguém faz",
+ "descricao": "À vista com desconto ou parcelado sem juros: qual compensa? Neste vídeo a gente faz a conta de verdade, mostra o juro escondido no parcelado, a regra rápida pra decidir na hora da compra e as armadilhas das parcelas.\n\nValores e rendimentos dos exemplos são hipotéticos, só para ilustrar. Não é recomendação de investimento.",
+ "hashtags": [
+  "#educacaoFinanceira",
+  "#financasPessoais",
+  "#dinheiro",
+  "#compras",
+  "#parcelamento"
+ ],
+ "tags": [
+  "à vista ou parcelado",
+  "parcelado sem juros",
+  "desconto à vista",
+  "juros embutidos",
+  "custo de oportunidade",
+  "educação financeira",
+  "finanças pessoais",
+  "cartão de crédito"
+ ],
+ "comentario": "Você costuma pedir desconto pra pagar à vista? 👇",
+ "capitulos": true,
+ "chave_tema": "cash discount vs interest-free installments opportunity cost",
+ "blocos": [
+  {
+   "fala": "Pagar à vista com desconto ou parcelar em dez vezes sem juros? Parece questão de gosto, mas não é. Tem uma conta certa, e ela leva menos de um minuto.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "À vista ou parcelado?",
+    "texto": "A conta que ninguém faz",
+    "destaques": [
+     "conta"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje você vai aprender por que o sem juros quase sempre tem juros, como comparar as duas opções de um jeito justo, uma regra rápida pra decidir no caixa, e as armadilhas que fazem as parcelas virarem bola de neve.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Neste vídeo",
+    "itens": [
+     "O juro escondido",
+     "A comparação justa",
+     "A regra rápida",
+     "As armadilhas"
+    ]
+   }
+  },
+  {
+   "fala": "Começando pelo juro escondido.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "O juro escondido",
+    "destaques": [
+     "escondido"
+    ]
+   }
+  },
+  {
+   "fala": "Quando uma loja oferece desconto pra pagar à vista, ela está te contando um segredo: o preço parcelado tem um custo embutido. Se não tivesse, ela não teria por que dar o desconto.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Se tem desconto à vista, o parcelado tem custo.",
+    "destaques": [
+     "custo."
+    ]
+   }
+  },
+  {
+   "fala": "Faz sentido do lado da loja. Quando você parcela, ela demora pra receber, paga taxa pra maquininha ou pra antecipar o dinheiro, e ainda corre o risco de calote. Esse custo vai pro preço.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Por que a loja cobra",
+    "itens": [
+     "Demora pra receber",
+     "Taxa da maquininha",
+     "Antecipação",
+     "Risco de calote"
+    ]
+   }
+  },
+  {
+   "fala": "E isso é permitido. Desde dois mil e dezessete, a lei deixa a loja cobrar preços diferentes conforme o prazo e o meio de pagamento. E o Código de Defesa do Consumidor obriga a informar o preço à vista e o total a prazo.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Loja pode cobrar diferente à vista e a prazo.",
+    "destaques": [
+     "diferente"
+    ]
+   }
+  },
+  {
+   "fala": "Então, na prática, o sem juros quer dizer só que a parcela não aumenta. Mas o preço cheio já pode estar mais alto do que o preço à vista.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Sem juros = parcela fixa. Não quer dizer preço justo."
+   }
+  },
+  {
+   "fala": "Agora, a comparação justa.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "A comparação justa",
+    "destaques": [
+     "justa"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos pra um exemplo. Um produto de três mil reais. A loja oferece dez por cento de desconto à vista, ou dez vezes de trezentos sem juros.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "À vista",
+     "valor": "R$ 2.700",
+     "linhas": [
+      "10% de desconto"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Parcelado",
+     "valor": "10x R$ 300",
+     "linhas": [
+      "total R$ 3.000"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Muita gente pensa assim: se eu parcelar, o meu dinheiro fica rendendo enquanto eu pago. Isso é verdade. E é exatamente essa conta que a gente vai fazer.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "O dinheiro rende enquanto você paga as parcelas.",
+    "destaques": [
+     "rende"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos imaginar uma aplicação de exemplo que rende um por cento ao mês. Pra pagar as dez parcelas de trezentos com o dinheiro aplicado, você precisaria ter hoje uns dois mil, oitocentos e quarenta e um reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 2841,
+    "prefixo": "R$ ",
+    "rotulo": "pra pagar as 10 parcelas com o dinheiro rendendo 1% ao mês",
+    "antes": "Valor presente das parcelas (exemplo)"
+   }
+  },
+  {
+   "fala": "E à vista, com dez por cento de desconto, você paga dois mil e setecentos. Ou seja, à vista sai mais barato. A diferença é de uns cento e quarenta reais.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "À vista",
+     "valor": "R$ 2.700",
+     "linhas": [
+      "paga hoje"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Parcelado",
+     "valor": "R$ 2.841",
+     "linhas": [
+      "em dinheiro de hoje"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Outro jeito de ver: se você aplicasse os dois mil e setecentos e fosse pagando as parcelas, o dinheiro acabaria antes. Ficariam faltando uns cento e cinquenta e seis reais no fim.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 156,
+    "prefixo": "– R$ ",
+    "rotulo": "faltando no fim das 10 parcelas",
+    "antes": "R$ 2.700 aplicados a 1% ao mês (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "E dá pra descobrir o juro escondido nesse parcelado. Quem troca dois mil e setecentos hoje por dez parcelas de trezentos está pagando uns dois por cento ao mês. Isso dá mais de vinte e seis por cento ao ano.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 1.9629979784262335,
+    "prefixo": "",
+    "sufixo": "% ao mês",
+    "casas": 1,
+    "rotulo": "de juro embutido · ~26% ao ano",
+    "antes": "10x R$ 300 no lugar de R$ 2.700",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Agora muda um detalhe: e se o desconto à vista fosse só de cinco por cento?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "E se o desconto for pequeno?",
+    "destaques": [
+     "pequeno?"
+    ]
+   }
+  },
+  {
+   "fala": "Aí o à vista sai por dois mil, oitocentos e cinquenta. E o valor de hoje das parcelas, com o rendimento de um por cento, é aqueles dois mil, oitocentos e quarenta e um. Praticamente empate.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "À vista",
+     "valor": "R$ 2.850",
+     "linhas": [
+      "5% de desconto"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Parcelado",
+     "valor": "R$ 2.841",
+     "linhas": [
+      "em dinheiro de hoje"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Se você guardasse os dois mil, oitocentos e cinquenta e fosse pagando as parcelas, no fim sobrariam uns dez reais. Ou seja: com desconto pequeno, parcelar sem juros pode empatar ou até ganhar por pouco.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 10,
+    "prefixo": "+ R$ ",
+    "rotulo": "de sobra no fim (exemplo)",
+    "antes": "R$ 2.850 aplicados a 1% ao mês",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Mas repara no tamanho da vantagem: dez reais em dez meses. E isso só se você tiver disciplina de não mexer no dinheiro aplicado. Se gastar no meio do caminho, a vantagem some.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Parcelar só ganha se o dinheiro ficar aplicado."
+   }
+  },
+  {
+   "fala": "E agora a parte mais útil: uma regra rápida pra decidir no caixa, sem calculadora financeira.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "A regra rápida",
+    "destaques": [
+     "rápida"
+    ]
+   }
+  },
+  {
+   "fala": "Pega o quanto o seu dinheiro rende por mês. Multiplica pelo número de parcelas mais um. E divide por dois. O resultado é o desconto mínimo que faz o à vista valer a pena.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Rendimento ao mês × (parcelas + 1) ÷ 2",
+    "destaques": [
+     "(parcelas",
+     "+",
+     "1)"
+    ]
+   }
+  },
+  {
+   "fala": "No nosso exemplo: um por cento, vezes onze, dividido por dois, dá cinco e meio por cento. A conta exata dá cinco vírgula três. Bem perto.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 5.5,
+    "prefixo": "",
+    "sufixo": "%",
+    "casas": 1,
+    "rotulo": "desconto mínimo pro à vista valer (exato: 5.3%)",
+    "antes": "1% × (10 + 1) ÷ 2"
+   }
+  },
+  {
+   "fala": "Então, se a loja der mais que isso de desconto, pague à vista. Se der menos, e você tiver o dinheiro aplicado e disciplina, o parcelado sem juros pode compensar.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Desconto maior",
+     "valor": "À vista",
+     "linhas": [
+      "que a regra"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Desconto menor",
+     "valor": "Parcelado",
+     "linhas": [
+      "se o dinheiro ficar aplicado"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "E repara que quanto mais parcelas, maior o desconto que você deveria exigir. Em doze vezes, com o mesmo rendimento de exemplo, a regra dá seis e meio por cento.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 6.5,
+    "prefixo": "",
+    "sufixo": "%",
+    "casas": 1,
+    "rotulo": "desconto mínimo em 12 parcelas (exemplo)",
+    "antes": "1% × (12 + 1) ÷ 2"
+   }
+  },
+  {
+   "fala": "E o contrário também vale: se o seu dinheiro rende menos, o desconto mínimo cai. Com um rendimento de exemplo de zero vírgula oito por cento ao mês, em dez vezes, a regra dá quatro vírgula quatro por cento.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 4.4,
+    "prefixo": "",
+    "sufixo": "%",
+    "casas": 1,
+    "rotulo": "desconto mínimo com 0,8% ao mês (exato: 4,3%)",
+    "antes": "0,8% × (10 + 1) ÷ 2"
+   }
+  },
+  {
+   "fala": "E se o dinheiro está parado na conta corrente, rendendo zero, aí qualquer desconto à vista já ganha do parcelado. Porque esperar não te dá nada em troca.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Dinheiro rendendo zero? Qualquer desconto ganha.",
+    "destaques": [
+     "Qualquer",
+     "desconto"
+    ]
+   }
+  },
+  {
+   "fala": "Um detalhe técnico: os rendimentos de aplicações costumam ter imposto e variam com o tempo. Então use a regra como bússola, não como conta de centavos.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "A regra é uma bússola, não conta de centavos."
+   }
+  },
+  {
+   "fala": "Vamos ver isso numa situação de verdade. A Ana quer uma geladeira de três mil reais. Ela tem o dinheiro aplicado, rendendo uns zero vírgula oito por cento ao mês. A loja oferece dez vezes sem juros, ou sete por cento de desconto no Pix.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Pix",
+     "valor": "7% off",
+     "linhas": [
+      "R$ 2.790"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Parcelado",
+     "valor": "10x R$ 300",
+     "linhas": [
+      "sem juros"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "A regra rápida da Ana: zero vírgula oito, vezes onze, dividido por dois. Dá quatro vírgula quatro por cento. Como sete é mais que quatro vírgula quatro, o Pix ganha. E ela ainda não ocupa o limite do cartão.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "7% de desconto > 4,4% da regra: Pix ganha.",
+    "destaques": [
+     "Pix",
+     "ganha."
+    ]
+   }
+  },
+  {
+   "fala": "Agora, se a loja só desse três por cento no Pix, a conta virava. Três é menos que quatro vírgula quatro. Aí, com o dinheiro aplicado e a parcela cabendo no orçamento, parcelar sem juros seria a melhor escolha.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "3% de desconto < 4,4%: parcelado ganha.",
+    "destaques": [
+     "parcelado",
+     "ganha."
+    ]
+   }
+  },
+  {
+   "fala": "Então, quando parcelar faz sentido?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "Quando parcelar faz sentido",
+    "destaques": [
+     "faz",
+     "sentido"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: quando não tem desconto à vista nenhum. Aí, se o preço é o mesmo, dividir sem juros e deixar o dinheiro rendendo é vantagem.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Sem desconto à vista? Parcelar sem juros ganha.",
+    "destaques": [
+     "ganha."
+    ]
+   }
+  },
+  {
+   "fala": "Segundo: quando a compra é necessária e você não quer mexer na sua reserva de emergência. Parcelar sem juros pode ser melhor do que zerar a reserva e ficar desprotegido.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Melhor parcelar sem juros do que zerar a reserva.",
+    "destaques": [
+     "reserva."
+    ]
+   }
+  },
+  {
+   "fala": "E terceiro: quando você já tem o dinheiro separado. O ideal é que cada parcela já esteja guardada. Parcelar o que você ainda não tem é apostar na renda do futuro.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Parcele o que você já tem, não o que espera ter."
+   }
+  },
+  {
+   "fala": "E no cartão de crédito, tem um detalhe a mais: a data da compra.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "O melhor dia de compra",
+    "destaques": [
+     "melhor",
+     "dia"
+    ]
+   }
+  },
+  {
+   "fala": "Toda fatura tem um dia de fechamento. O que você compra logo depois do fechamento só entra na fatura seguinte. Na prática, você ganha uns trinta a quarenta dias até pagar a primeira parcela.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Compre logo depois do fechamento da fatura.",
+    "destaques": [
+     "depois"
+    ]
+   }
+  },
+  {
+   "fala": "Esse prazo extra também é dinheiro rendendo. Então, numa compra parcelada sem juros feita no melhor dia, a vantagem do parcelado fica um pouco maior.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Mais prazo, mais rendimento.",
+    "destaques": [
+     "rendimento."
+    ]
+   }
+  },
+  {
+   "fala": "E se o cartão dá cashback ou pontos, isso entra na conta também. Um por cento de cashback numa compra de três mil são trinta reais. Mas atenção: nunca vale a pena pagar juros pra ganhar ponto.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Cashback de 1%",
+     "valor": "+ R$ 30",
+     "linhas": [
+      "numa compra de R$ 3.000"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Juros do rotativo",
+     "valor": "Muito mais",
+     "linhas": [
+      "nunca compensa"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Agora, a parte psicológica. Parcela pequena engana o cérebro. Trezentos reais por mês parece muito menos do que três mil de uma vez. Por isso é tão fácil fazer compras que a gente não faria à vista.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Parcela pequena engana o cérebro.",
+    "destaques": [
+     "engana"
+    ]
+   }
+  },
+  {
+   "fala": "Um teste simples antes de parcelar: eu compraria isso se tivesse que pagar o valor inteiro hoje? Se a resposta for não, o problema não é a forma de pagamento. É a compra.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Você compraria se fosse à vista?"
+   }
+  },
+  {
+   "fala": "Agora, as armadilhas. É aqui que o parcelado sem juros mais machuca.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 7",
+    "texto": "As armadilhas",
+    "destaques": [
+     "armadilhas"
+    ]
+   }
+  },
+  {
+   "fala": "Armadilha um: a bola de neve de parcelas. Uma parcela de cento e cinquenta parece pouca coisa. Mas quatro compras assim, ao mesmo tempo, já são seiscentos reais saindo todo mês, por quase um ano.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 600,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "4 compras de 10x R$ 150 ao mesmo tempo",
+    "antes": "Bola de neve de parcelas",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Armadilha dois: o limite do cartão. Quando você parcela, o valor total da compra prende o limite de uma vez, e ele vai sendo liberado aos poucos, conforme você paga cada fatura.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Parcelado prende o limite inteiro de uma vez.",
+    "destaques": [
+     "limite",
+     "inteiro"
+    ]
+   }
+  },
+  {
+   "fala": "Armadilha três: o parcelado com juros disfarçado. Às vezes o anúncio diz sem juros só até seis vezes. Na sétima, já entra juro. Sempre olhe o valor total a prazo, que a loja é obrigada a informar.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Olhe sempre o valor total a prazo.",
+    "destaques": [
+     "total"
+    ]
+   }
+  },
+  {
+   "fala": "E armadilha quatro: a fatura que não fecha. Se em algum mês você não conseguir pagar a fatura inteira, o rotativo do cartão transforma uma compra sem juros numa das dívidas mais caras que existem.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Fatura não paga transforma 'sem juros' em dívida cara."
+   }
+  },
+  {
+   "fala": "A defesa contra todas elas é a mesma: anotar. Tenha uma lista com cada parcela ativa, o valor e quantas faltam. Somando tudo, você sabe quanto da sua renda já está comprometida antes de parcelar de novo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Lista de parcelas",
+    "itens": [
+     "O que comprou",
+     "Valor da parcela",
+     "Quantas faltam",
+     "Total por mês"
+    ]
+   }
+  },
+  {
+   "fala": "Uma referência que muita gente usa: não deixar as parcelas somadas passarem de uma fatia pequena da renda, pra sobrar espaço pros gastos fixos e pra guardar dinheiro. O número exato depende do seu orçamento.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Some as parcelas antes de parcelar de novo.",
+    "destaques": [
+     "Some"
+    ]
+   }
+  },
+  {
+   "fala": "E uma dica que pouca gente usa: pedir desconto à vista mesmo quando ele não está anunciado.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 8",
+    "texto": "Peça o desconto",
+    "destaques": [
+     "desconto"
+    ]
+   }
+  },
+  {
+   "fala": "Como a loja paga taxa na maquininha e na antecipação, pagar no Pix ou no débito costuma sair mais barato pra ela. Muita loja aceita dar alguns por cento de desconto se você perguntar.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Pix ou débito: pergunte o desconto.",
+    "destaques": [
+     "pergunte"
+    ]
+   }
+  },
+  {
+   "fala": "E com a regra rápida no bolso, você já sabe o número mínimo que faz o à vista valer a pena. Pediu, ganhou mais que isso? À vista. Não ganhou? Parcela sem juros, se couber no orçamento.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "No caixa",
+    "itens": [
+     "Pergunte o desconto à vista",
+     "Faça a regra rápida",
+     "Compare",
+     "Decida sem pressa"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de fechar, dois mitos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Mitos",
+    "texto": "2 mitos sobre parcelar",
+    "destaques": [
+     "mitos"
+    ]
+   }
+  },
+  {
+   "fala": "Mito um: parcelar sempre é pior. Não. Sem desconto à vista, e com o dinheiro rendendo, parcelar sem juros é vantagem.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Parcelar nem sempre é pior.",
+    "destaques": [
+     "nem",
+     "sempre"
+    ]
+   }
+  },
+  {
+   "fala": "Mito dois: à vista sempre é melhor. Também não. Depende do tamanho do desconto, de quantas parcelas são e de quanto o seu dinheiro rende. É exatamente isso que a regra rápida resolve.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "À vista nem sempre é melhor.",
+    "destaques": [
+     "nem",
+     "sempre"
+    ]
+   }
+  },
+  {
+   "fala": "Resumindo: desconto à vista indica juro escondido no parcelado. Compare em dinheiro de hoje. Use a regra: rendimento ao mês vezes parcelas mais um, dividido por dois. E fuja da bola de neve de parcelas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo",
+    "itens": [
+     "Desconto = juro escondido",
+     "Compare em dinheiro de hoje",
+     "Regra: i × (n+1) ÷ 2",
+     "Fuja da bola de neve"
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: os números deste vídeo são exemplos. Este canal não recomenda nenhum produto específico. A ideia é você entender a conta e decidir com consciência.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Não é recomendação de investimento."
+   }
+  },
+  {
+   "fala": "Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho. E me conta aqui embaixo: você costuma pedir desconto pra pagar à vista?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13455.htm",
+  "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+ ],
+ "cortes": [
+  {
+   "titulo_youtube": "10% de desconto à vista ou 10x sem juros? Faz a conta 🧮 #shorts",
+   "descricao": "Com rendimento de exemplo de 1% ao mês, as 10 parcelas de R$ 300 valem uns R$ 2.841 hoje. À vista com 10% sai R$ 2.700. O juro escondido passa de 26% ao ano. O vídeo completo está no canal.",
+   "tags": [
+    "à vista ou parcelado",
+    "parcelado sem juros",
+    "juros embutidos",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#educacaoFinanceira",
+    "#dinheiro",
+    "#financasPessoais",
+    "#shorts"
+   ],
+   "comentario": "Você já sabia que tinha juro escondido? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    8,
+    10,
+    11,
+    13
+   ]
+  },
+  {
+   "titulo_youtube": "A regra rápida pra decidir: à vista ou parcelado 🧠 #shorts",
+   "descricao": "Rendimento ao mês × (parcelas + 1) ÷ 2 = desconto mínimo pro à vista valer a pena. Exemplos hipotéticos. O vídeo completo está no canal.",
+   "tags": [
+    "à vista ou parcelado",
+    "regra rápida",
+    "desconto à vista",
+    "finanças pessoais",
+    "shorts"
+   ],
+   "hashtags": [
+    "#financasPessoais",
+    "#dinheiro",
+    "#educacaoFinanceira",
+    "#shorts"
+   ],
+   "comentario": "Vai usar essa regra na próxima compra? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "titulo_youtube": "3 armadilhas do parcelado sem juros ⚠️ #shorts",
+   "descricao": "Bola de neve de parcelas, limite preso e o rotativo do cartão. O vídeo completo está no canal.",
+   "tags": [
+    "parcelado sem juros",
+    "cartão de crédito",
+    "dívidas",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#cartaoDeCredito",
+    "#dividas",
+    "#educacaoFinanceira",
+    "#shorts"
+   ],
+   "comentario": "Qual dessas já pegou você? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    40,
+    41,
+    43
+   ]
+  }
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "À vista ou parcelado?",
+  "de": "10x R$ 300",
+  "para": "R$ 2.700",
+  "rodape": "A conta que ninguém faz."
+ },
+ "tema": "À vista com desconto ou parcelado sem juros? A conta que ninguém faz"
+}
