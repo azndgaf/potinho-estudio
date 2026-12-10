@@ -1,0 +1,769 @@
+{
+ "titulo_youtube": "SAC ou Price? A escolha que muda dezenas de milhares no seu financiamento",
+ "descricao": "SAC ou Tabela Price no financiamento: como cada um funciona, por que um paga bem menos juros, por que o outro começa com parcela menor, o que acontece com o saldo devedor e a dica da amortização extra que pode economizar dezenas de milhares de reais.\n\nValores, prazo e juros dos exemplos são hipotéticos, só para ilustrar. Simule sempre no seu banco, com seguros, tarifas e correção. Não é recomendação financeira.",
+ "hashtags": [
+  "#financiamento",
+  "#educacaoFinanceira",
+  "#casaPropria",
+  "#financasPessoais",
+  "#dinheiro"
+ ],
+ "tags": [
+  "SAC ou Price",
+  "tabela Price",
+  "tabela SAC",
+  "financiamento imobiliário",
+  "amortização",
+  "amortização extra",
+  "saldo devedor",
+  "casa própria",
+  "educação financeira"
+ ],
+ "comentario": "Você escolheria SAC ou Price? 👇",
+ "capitulos": true,
+ "chave_tema": "sac vs price amortization mortgage brazil",
+ "blocos": [
+  {
+   "fala": "Na hora de financiar um imóvel, o banco faz uma pergunta que quase ninguém entende: SAC ou Price? E essa escolha, num financiamento comum, pode mudar dezenas de milhares de reais.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Financiamento",
+    "texto": "SAC ou Price?",
+    "destaques": [
+     "Price?"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje você vai entender como cada sistema funciona, quanto juros cada um cobra, por que um começa mais caro e termina mais barato, e a dica que pode encurtar anos do seu financiamento.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Neste vídeo",
+    "itens": [
+     "Como funciona cada um",
+     "Quanto juros cada um cobra",
+     "O saldo devedor",
+     "A amortização extra"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro, o básico.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "O que tem dentro da parcela",
+    "destaques": [
+     "parcela"
+    ]
+   }
+  },
+  {
+   "fala": "Toda parcela de financiamento tem duas partes. Os juros, que são o preço do dinheiro emprestado. E a amortização, que é o pedaço que realmente diminui a sua dívida.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Juros",
+     "valor": "Preço",
+     "linhas": [
+      "do dinheiro emprestado"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Amortização",
+     "valor": "Abate",
+     "linhas": [
+      "a dívida de verdade"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E os juros de cada mês são calculados sobre o que você ainda deve, o saldo devedor. Quanto mais rápido o saldo cai, menos juros você paga. Guarda essa frase, porque ela explica tudo.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Saldo cai mais rápido = menos juros."
+   }
+  },
+  {
+   "fala": "A diferença entre SAC e Price é só esta: como a amortização é distribuída ao longo do tempo.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "A diferença: como você amortiza.",
+    "destaques": [
+     "amortiza."
+    ]
+   }
+  },
+  {
+   "fala": "Vamos usar um exemplo pra tudo ficar concreto. Duzentos mil reais financiados em vinte anos, com juros de exemplo de um por cento ao mês. Sem seguros e sem correção, só pra comparar os sistemas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Exemplo (hipotético)",
+    "itens": [
+     "R$ 200 mil financiados",
+     "20 anos · 240 parcelas",
+     "1% ao mês de juros",
+     "Sem seguros e correção"
+    ]
+   }
+  },
+  {
+   "fala": "Começando pela Tabela Price.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "Tabela Price",
+    "destaques": [
+     "Price"
+    ]
+   }
+  },
+  {
+   "fala": "Na Price, a parcela é igual do começo ao fim. No nosso exemplo, uns dois mil, duzentos e dois reais por mês, durante vinte anos.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 2202,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "a parcela fica igual nas 240 vezes",
+    "antes": "Tabela Price (exemplo)"
+   }
+  },
+  {
+   "fala": "Parece ótimo pra planejar. Mas tem um detalhe: no começo, quase toda a parcela é juros. Na primeira, são dois mil reais de juros e só uns duzentos de amortização.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Juros",
+     "valor": "R$ 2.000",
+     "linhas": [
+      "na 1ª parcela"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Amortização",
+     "valor": "R$ 202",
+     "linhas": [
+      "na 1ª parcela"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Como a dívida cai devagar no começo, os juros ficam altos por muito tempo. No fim dos vinte anos, só de juros, a Price cobra uns trezentos e vinte e oito mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 328521,
+    "prefixo": "R$ ",
+    "casas": 0,
+    "rotulo": "só de juros em 20 anos",
+    "antes": "Tabela Price (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Agora o SAC, o Sistema de Amortização Constante.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "SAC",
+    "destaques": [
+     "SAC"
+    ]
+   }
+  },
+  {
+   "fala": "No SAC, a amortização é sempre a mesma: os duzentos mil divididos por duzentas e quarenta parcelas, uns oitocentos e trinta e três reais por mês. Os juros vêm por cima.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 833,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "de amortização fixa (R$ 200 mil ÷ 240)",
+    "antes": "SAC (exemplo)"
+   }
+  },
+  {
+   "fala": "Por isso a primeira parcela é mais alta: uns dois mil, oitocentos e trinta e três reais. Mas, como a dívida cai igual todo mês, os juros diminuem e a parcela vai caindo, até uns oitocentos e quarenta reais no fim.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "1ª parcela",
+     "valor": "R$ 2.833",
+     "linhas": [
+      "SAC"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Última parcela",
+     "valor": "R$ 842",
+     "linhas": [
+      "SAC"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E o total de juros no SAC? Uns duzentos e quarenta e um mil reais. A diferença pra Price passa de oitenta e sete mil reais, no mesmo financiamento.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 87521,
+    "prefixo": "R$ ",
+    "casas": 0,
+    "rotulo": "a menos de juros no SAC",
+    "antes": "Price R$ 328.521 × SAC R$ 241.000",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Olhando parcela por parcela fica claro. A do SAC começa em uns dois mil e oitocentos e vai descendo, ano após ano, até perto de oitocentos e quarenta. A da Price fica parada nos dois mil e duzentos.",
+   "visual": {
+    "tipo": "linha",
+    "titulo": "Parcela do SAC ao longo de 20 anos (exemplo)",
+    "valores": [
+     2833,
+     2633,
+     2433,
+     2233,
+     2033,
+     1833,
+     1633,
+     1433,
+     1233,
+     1033,
+     842
+    ],
+    "eixo": [
+     "Início",
+     "10 anos",
+     "20 anos"
+    ]
+   }
+  },
+  {
+   "fala": "Por que tanta diferença? Lembra da frase: saldo caindo mais rápido, menos juros.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "O saldo devedor",
+    "destaques": [
+     "saldo"
+    ]
+   }
+  },
+  {
+   "fala": "Depois de cinco anos, no SAC você deve cento e cinquenta mil. Na Price, ainda deve uns cento e oitenta e três mil. São mais de trinta mil reais de diferença no que falta pagar, sobre os quais os juros continuam correndo.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "SAC em 5 anos",
+     "valor": "R$ 150.000",
+     "linhas": [
+      "ainda deve"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Price em 5 anos",
+     "valor": "R$ 183.489",
+     "linhas": [
+      "ainda deve"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E tem um ponto de virada. No nosso exemplo, a partir da parcela setenta e sete, mais ou menos no sétimo ano, a parcela do SAC fica menor que a da Price. E segue caindo até o fim.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 77,
+    "prefixo": "parcela ",
+    "casas": 0,
+    "rotulo": "a partir daqui o SAC fica mais barato que a Price",
+    "antes": "Ponto de virada (exemplo)"
+   }
+  },
+  {
+   "fala": "Então por que alguém escolheria a Price?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "Quando a Price faz sentido",
+    "destaques": [
+     "Price"
+    ]
+   }
+  },
+  {
+   "fala": "Por causa da primeira parcela. Na Caixa, por exemplo, a parcela pode ser de até trinta por cento da renda familiar bruta. Com a primeira parcela do SAC, de dois mil, oitocentos e trinta e três, a renda precisaria ser de uns nove mil, quatrocentos e quarenta e quatro reais.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Renda pro SAC",
+     "valor": "R$ 9.444",
+     "linhas": [
+      "1ª parcela ≤ 30%"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Renda pra Price",
+     "valor": "R$ 7.341",
+     "linhas": [
+      "1ª parcela ≤ 30%"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Já na Price, com a parcela de dois mil, duzentos e dois, bastaria uns sete mil, trezentos e quarenta e um. Ou seja: a Price facilita a aprovação e deixa o orçamento mais folgado no começo.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Price: aprova com renda menor.",
+    "destaques": [
+     "renda",
+     "menor."
+    ]
+   }
+  },
+  {
+   "fala": "Também faz sentido pra quem espera que a renda cresça pouco e quer previsibilidade. Ou pra quem tem certeza de que vai amortizar com força nos primeiros anos. Mas, se a parcela do SAC cabe no seu bolso, ele quase sempre sai mais barato no total.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Se o SAC cabe no bolso, ele costuma sair mais barato."
+   }
+  },
+  {
+   "fala": "Antes da dica principal, duas alavancas que valem pros dois sistemas.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "Entrada e prazo",
+    "destaques": [
+     "Entrada",
+     "prazo"
+    ]
+   }
+  },
+  {
+   "fala": "Primeira: a entrada. Cada real a mais de entrada é um real a menos de dívida, rendendo juros por vinte anos. No SAC do exemplo, financiar cento e oitenta mil em vez de duzentos derruba os juros totais em uns vinte e quatro mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 24100.0,
+    "prefixo": "R$ ",
+    "casas": 0,
+    "rotulo": "a menos de juros com R$ 20 mil a mais de entrada",
+    "antes": "SAC, mesmo prazo e juros (exemplo)",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Segunda: o prazo. No SAC, se em vez de vinte anos fossem quinze, os juros cairiam de duzentos e quarenta e um mil pra cento e oitenta e um mil. Mas a primeira parcela subiria pra uns três mil, cento e onze reais.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "SAC em 20 anos",
+     "valor": "R$ 241.000",
+     "linhas": [
+      "de juros · 1ª parcela R$ 2.833"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "SAC em 15 anos",
+     "valor": "R$ 181.000",
+     "linhas": [
+      "de juros · 1ª parcela R$ 3.111"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "Ou seja, prazo menor economiza muito, mas exige parcela maior. Uma saída comum é contratar um prazo mais longo, com parcela confortável, e ir amortizando por conta própria. Que é justamente a próxima dica.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Prazo longo + amortizar por conta própria.",
+    "destaques": [
+     "amortizar"
+    ]
+   }
+  },
+  {
+   "fala": "E agora a dica mais valiosa do vídeo: a amortização extra.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 7",
+    "texto": "A amortização extra",
+    "destaques": [
+     "extra"
+    ]
+   }
+  },
+  {
+   "fala": "Em quase todo financiamento você pode pagar um valor a mais pra abater o saldo devedor. E aí o banco pergunta: você quer reduzir o prazo ou reduzir a parcela?",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Opção 1",
+     "valor": "Reduzir prazo",
+     "linhas": [
+      "mesma parcela, menos meses"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Opção 2",
+     "valor": "Reduzir parcela",
+     "linhas": [
+      "mesmo prazo, parcela menor"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Vamos ver no exemplo da Price. Você paga dez mil reais a mais no fim do primeiro ano. Se escolher reduzir o prazo, o financiamento acaba uns trinta e sete meses antes. Descontando os dez mil, a economia passa de setenta mil reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 71000.0,
+    "prefixo": "~ R$ ",
+    "casas": 0,
+    "rotulo": "economizados reduzindo o prazo (~37 meses a menos)",
+    "antes": "R$ 10 mil extras no mês 12 (exemplo)",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Se escolher reduzir a parcela, ela cai uns cento e onze reais por mês. Também ajuda. Mas a economia total fica em uns quinze mil. Bem menos.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Reduzir prazo",
+     "valor": "~ R$ 71 mil",
+     "linhas": [
+      "economia total"
+     ],
+     "cor": "verde"
+    },
+    "b": {
+     "titulo": "Reduzir parcela",
+     "valor": "~ R$ 15 mil",
+     "linhas": [
+      "economia total"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Por quê? Porque reduzindo o prazo, você corta justamente as últimas parcelas, as que iam carregar juros por mais tempo. Então, se o orçamento estiver tranquilo, reduzir o prazo costuma ser o caminho que mais economiza.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Sobrou dinheiro? Reduzir o prazo economiza mais."
+   }
+  },
+  {
+   "fala": "E a amortização extra pode vir de vários lugares: décimo terceiro, restituição do imposto de renda, um bônus. E em financiamentos habitacionais, em muitos casos dá pra usar o FGTS pra amortizar, seguindo as regras do programa.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "De onde tirar a amortização",
+    "itens": [
+     "13º salário",
+     "Restituição do IR",
+     "Bônus e PLR",
+     "FGTS (regras próprias)"
+    ]
+   }
+  },
+  {
+   "fala": "E como acompanhar isso no seu contrato? Peça ao banco a planilha de evolução do financiamento. Ela mostra, mês a mês, quanto da parcela foi juros, quanto foi amortização e quanto ainda falta.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Na planilha do banco",
+    "itens": [
+     "Parcela",
+     "Juros do mês",
+     "Amortização do mês",
+     "Saldo devedor"
+    ]
+   }
+  },
+  {
+   "fala": "Olhe principalmente a coluna da amortização. Se, no primeiro ano, ela é bem menor que os juros, você está no começo de uma Price ou de um prazo muito longo. É ali que uma amortização extra rende mais.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Amortização pequena no começo? Amortizar ali rende mais.",
+    "destaques": [
+     "rende",
+     "mais."
+    ]
+   }
+  },
+  {
+   "fala": "E mais uma carta na manga: a portabilidade. Se outro banco oferecer condições melhores, você pode levar o seu financiamento pra lá. A regra do Banco Central garante esse direito, e o banco atual pode fazer uma contraproposta.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Portabilidade: leve o financiamento pra outro banco.",
+    "destaques": [
+     "Portabilidade:"
+    ]
+   }
+  },
+  {
+   "fala": "Vale fazer essa pesquisa de tempos em tempos, principalmente quando os juros da economia caem. Uma taxa menor por muitos anos pode significar uma economia grande, mesmo depois dos custos da troca.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Juros caíram? Pesquise a portabilidade."
+   }
+  },
+  {
+   "fala": "Agora, um aviso importante sobre a vida real.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 8",
+    "texto": "O que o exemplo não mostra",
+    "destaques": [
+     "não",
+     "mostra"
+    ]
+   }
+  },
+  {
+   "fala": "No nosso exemplo, a parcela é só juros e amortização. Num financiamento de verdade, entram também os seguros obrigatórios, de morte e invalidez e de danos ao imóvel, tarifas, e muitas vezes uma correção do saldo, como a TR.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Na parcela real",
+    "itens": [
+     "Seguros obrigatórios",
+     "Tarifas",
+     "Correção do saldo (ex.: TR)",
+     "Juros e amortização"
+    ]
+   }
+  },
+  {
+   "fala": "Por isso, compare sempre o Custo Efetivo Total, o CET, que soma tudo isso. Um banco com juros um pouco menores pode ter um CET maior por causa das outras cobranças.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Compare o CET, não só os juros.",
+    "destaques": [
+     "CET,"
+    ]
+   }
+  },
+  {
+   "fala": "E faça a simulação nos sites dos bancos com o seu valor, o seu prazo e a sua renda. Eles mostram a tabela das duas opções, parcela por parcela.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Simule nos bancos: SAC e Price lado a lado.",
+    "destaques": [
+     "Simule"
+    ]
+   }
+  },
+  {
+   "fala": "E tem uma situação em que o saldo devedor pesa muito: quando você quer vender o imóvel ou quitar antes. Quem está no SAC, depois de alguns anos, deve bem menos do que quem está na Price. E isso faz diferença na hora de negociar.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Vender ou quitar antes? O saldo devedor decide.",
+    "destaques": [
+     "saldo",
+     "devedor"
+    ]
+   }
+  },
+  {
+   "fala": "Pra fechar a parte prática, um checklist antes de assinar.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Checklist",
+    "texto": "Antes de assinar",
+    "destaques": [
+     "assinar"
+    ]
+   }
+  },
+  {
+   "fala": "Simule SAC e Price no mesmo banco. Compare o CET entre bancos. Veja se a parcela do começo cabe com folga no orçamento. Confira as regras de amortização extra e de uso do FGTS. E não use toda a sua reserva de emergência na entrada.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Antes de assinar",
+    "itens": [
+     "Simule SAC e Price",
+     "Compare o CET",
+     "Parcela com folga",
+     "Regras de amortização e FGTS",
+     "Mantenha a reserva"
+    ]
+   }
+  },
+  {
+   "fala": "E lembre dos custos da compra que não entram no financiamento, como o imposto de transmissão e as taxas de cartório e registro. Eles variam de cidade pra cidade, então pergunte antes.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "ITBI, cartório e registro: inclua no planejamento."
+   }
+  },
+  {
+   "fala": "Antes de fechar, dois mitos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Mitos",
+    "texto": "2 mitos sobre SAC e Price",
+    "destaques": [
+     "mitos"
+    ]
+   }
+  },
+  {
+   "fala": "Mito um: a Price cobra juros sobre juros e o SAC não. Na verdade, nos dois sistemas os juros de cada mês incidem sobre o saldo devedor. A Price paga mais juros no total porque o saldo cai mais devagar.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Os dois cobram juros sobre o saldo devedor.",
+    "destaques": [
+     "saldo",
+     "devedor."
+    ]
+   }
+  },
+  {
+   "fala": "Mito dois: parcela fixa quer dizer que nunca muda. Se o contrato tem correção, como a TR, ou seguros que mudam com a idade, a parcela real pode variar mesmo na Price.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "'Parcela fixa' pode variar com correção e seguros.",
+    "destaques": [
+     "variar"
+    ]
+   }
+  },
+  {
+   "fala": "Resumindo: a Price tem parcela igual e facilita a aprovação, mas cobra mais juros no total. O SAC começa mais caro, cai todo mês e, no nosso exemplo, economiza mais de oitenta e sete mil. E se sobrar dinheiro, amortize reduzindo o prazo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo",
+    "itens": [
+     "Price: parcela igual, mais juros",
+     "SAC: começa alto, cai e economiza",
+     "Compare o CET",
+     "Amortize reduzindo prazo"
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: os números deste vídeo são exemplos. Este canal não recomenda nenhum banco ou produto específico. A ideia é você entender a conta e escolher com consciência.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Não é recomendação financeira."
+   }
+  },
+  {
+   "fala": "Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho. E me conta aqui embaixo: você escolheria SAC ou Price?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://www.caixa.gov.br/voce/habitacao/financiamento-de-imoveis/Paginas/default.aspx",
+  "https://www.caixa.gov.br/voce/habitacao/financiamento/perguntas-frequentes/Paginas/default.aspx",
+  "https://www.bcb.gov.br/cidadaniafinanceira",
+  "https://www.bcb.gov.br/pre/normativos/res/2013/pdf/res_4292_v1_o.pdf"
+ ],
+ "cortes": [
+  {
+   "titulo_youtube": "SAC ou Price: a diferença de R$ 87 mil no mesmo financiamento 🏠 #shorts",
+   "descricao": "R$ 200 mil em 20 anos a 1% ao mês (exemplo): a Price cobra uns R$ 328 mil de juros, o SAC uns R$ 241 mil. O vídeo completo está no canal.",
+   "tags": [
+    "SAC ou Price",
+    "financiamento imobiliário",
+    "tabela Price",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#financiamento",
+    "#casaPropria",
+    "#educacaoFinanceira",
+    "#shorts"
+   ],
+   "comentario": "Você já sabia dessa diferença? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    8,
+    10,
+    13,
+    14
+   ]
+  },
+  {
+   "titulo_youtube": "Amortizar: reduzir o prazo ou a parcela? A diferença é enorme 🤯 #shorts",
+   "descricao": "R$ 10 mil extras no fim do 1º ano (exemplo): reduzindo o prazo, a economia passa de R$ 70 mil; reduzindo a parcela, uns R$ 15 mil. O vídeo completo está no canal.",
+   "tags": [
+    "amortização extra",
+    "reduzir prazo",
+    "financiamento",
+    "finanças pessoais",
+    "shorts"
+   ],
+   "hashtags": [
+    "#financiamento",
+    "#dinheiro",
+    "#financasPessoais",
+    "#shorts"
+   ],
+   "comentario": "Você amortiza reduzindo prazo ou parcela? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "titulo_youtube": "Por que a Price aprova com renda menor (e quanto isso custa) 💸 #shorts",
+   "descricao": "A parcela costuma ter limite de 30% da renda: no exemplo, o SAC pede uns R$ 9.444 de renda e a Price uns R$ 7.341. O vídeo completo está no canal.",
+   "tags": [
+    "tabela Price",
+    "comprometimento de renda",
+    "financiamento",
+    "casa própria",
+    "shorts"
+   ],
+   "hashtags": [
+    "#casaPropria",
+    "#financiamento",
+    "#educacaoFinanceira",
+    "#shorts"
+   ],
+   "comentario": "A parcela do SAC caberia no seu orçamento? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    20,
+    21,
+    22
+   ]
+  }
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "SAC ou Price?",
+  "de": "Price R$ 328 mil",
+  "para": "SAC R$ 241 mil",
+  "rodape": "Juros no mesmo financiamento."
+ },
+ "tema": "SAC ou Price? A escolha que muda dezenas de milhares no seu financiamento"
+}
