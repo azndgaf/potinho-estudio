@@ -1,10 +1,10 @@
 # Wait, That's Real? — desempenho
-Atualizado: 2026-12-10T22:47:41+00:00
+Atualizado: 2026-12-10T23:23:28+00:00
 
 ## Indicadores
 - Inscritos: 1 (7 dias: —) · meta de monetização: 0.1% de 1.000
 - Views do canal em 7 dias: — · ontem: 98
-- Views dos vídeos do escritório (90 dias): 227 (0.0% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 232 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 7 (meta 2/dia)
 - Mediana em 24h: 19 views · curtidas por mil views: 105.3
 

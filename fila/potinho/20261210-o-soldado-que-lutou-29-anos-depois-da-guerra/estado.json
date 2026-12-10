@@ -30,6 +30,22 @@
   [
    "2026-12-10T22:40:36+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-10T23:15:21+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:15:21+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:18:10+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:18:21+00:00",
+   "renderizado"
   ]
  ],
  "estado": "renderizado",
@@ -37,7 +53,7 @@
  "formato": "personagem_esquecido",
  "titulo": "Ele lutou 29 ANOS numa guerra que já tinha acabado",
  "vinheta": "03-real-mergulho-trava.mp4",
- "estilo_legenda": 2,
- "erros": 1,
+ "estilo_legenda": 1,
+ "erros": 2,
  "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
 }

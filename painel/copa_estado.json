@@ -1,12 +1,5 @@
 {
  "usados": [
-  "licao:2026-12-10T16:17:42+00:00",
-  "licao:2026-12-10T16:17:42+00:00",
-  "views:m72:20261206-os-sapatos-de-salto-alto-usados-por-",
-  "revisao:20261206-os-dias-de-rede-de-comunicacao-dos-m",
-  "views:m24:20261206-santos-dumont-e-o-relogio-de-pulso",
-  "chefe:abertura",
-  "chefe:janelas",
   "licao:2026-12-10T18:07:19+00:00",
   "views:m72:20261207-the-ice-king-who-shipped-ice-to-india",
   "views:m24:20261208-the-bear-who-joined-the-army",
@@ -39,6 +32,13 @@
   "views:m24:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
   "revisao:20261207-krakatoa-o-som-mais-alto-da-historia",
   "revisao:20261206-santos-dumont-e-o-relogio-de-pulso",
-  "chefe:voz"
+  "chefe:voz",
+  "views:m24:20261207-when-the-us-banned-sliced-bread",
+  "revisao:20261207-the-ice-king-who-shipped-ice-to-india",
+  "fila:5",
+  "views:m24:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
+  "views:m72:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "views:m72:20261206-os-dias-de-rede-de-comunicacao-dos-m",
+  "chefe:abertura"
  ]
 }

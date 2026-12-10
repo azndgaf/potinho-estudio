@@ -14,10 +14,30 @@
   [
    "2026-12-10T22:55:19+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-10T23:06:41+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:07:07+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:08:58+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:09:07+00:00",
+   "renderizado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "renderizado",
  "tema": "The Carrington Event of 1859",
  "formato": "weird_science",
- "titulo": "The Day the SUN Set Telegraphs on Fire"
+ "titulo": "The Day the SUN Set Telegraphs on Fire",
+ "vinheta": "intro.mp4",
+ "estilo_legenda": 0,
+ "erros": 1,
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
 }

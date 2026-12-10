@@ -1,0 +1,709 @@
+{
+ "voz": "Arlo",
+ "modelo": "gemini-3.8-flash-tts",
+ "duracao": 42.593379,
+ "palavras": [
+  {
+   "w": "This",
+   "ini": 0.0,
+   "fim": 0.28,
+   "cena": 0
+  },
+  {
+   "w": "scientist",
+   "ini": 0.28,
+   "fim": 0.68,
+   "cena": 0
+  },
+  {
+   "w": "drank",
+   "ini": 0.68,
+   "fim": 1.16,
+   "cena": 0
+  },
+  {
+   "w": "cholera",
+   "ini": 1.16,
+   "fim": 1.82,
+   "cena": 0
+  },
+  {
+   "w": "on",
+   "ini": 1.82,
+   "fim": 2.16,
+   "cena": 0
+  },
+  {
+   "w": "purpose.",
+   "ini": 2.16,
+   "fim": 2.6,
+   "cena": 0
+  },
+  {
+   "w": "1892.",
+   "ini": 3.34,
+   "fim": 3.94,
+   "cena": 1
+  },
+  {
+   "w": "A",
+   "ini": 4.74,
+   "fim": 4.79,
+   "cena": 1
+  },
+  {
+   "w": "cholera",
+   "ini": 4.78,
+   "fim": 5.22,
+   "cena": 1
+  },
+  {
+   "w": "epidemic",
+   "ini": 5.22,
+   "fim": 5.66,
+   "cena": 1
+  },
+  {
+   "w": "is",
+   "ini": 5.66,
+   "fim": 5.96,
+   "cena": 1
+  },
+  {
+   "w": "killing",
+   "ini": 5.96,
+   "fim": 6.24,
+   "cena": 1
+  },
+  {
+   "w": "thousands",
+   "ini": 6.24,
+   "fim": 6.7,
+   "cena": 1
+  },
+  {
+   "w": "in",
+   "ini": 6.7,
+   "fim": 7.06,
+   "cena": 1
+  },
+  {
+   "w": "Hamburg,",
+   "ini": 7.06,
+   "fim": 7.26,
+   "cena": 1
+  },
+  {
+   "w": "Germany.",
+   "ini": 7.26,
+   "fim": 7.86,
+   "cena": 1
+  },
+  {
+   "w": "And",
+   "ini": 8.26,
+   "fim": 8.44,
+   "cena": 1
+  },
+  {
+   "w": "two",
+   "ini": 8.44,
+   "fim": 8.6,
+   "cena": 1
+  },
+  {
+   "w": "scientists",
+   "ini": 8.6,
+   "fim": 9.04,
+   "cena": 1
+  },
+  {
+   "w": "are",
+   "ini": 9.04,
+   "fim": 9.4,
+   "cena": 1
+  },
+  {
+   "w": "fighting",
+   "ini": 9.4,
+   "fim": 9.66,
+   "cena": 1
+  },
+  {
+   "w": "about",
+   "ini": 9.66,
+   "fim": 9.98,
+   "cena": 1
+  },
+  {
+   "w": "what",
+   "ini": 9.98,
+   "fim": 10.12,
+   "cena": 1
+  },
+  {
+   "w": "causes",
+   "ini": 10.12,
+   "fim": 10.38,
+   "cena": 1
+  },
+  {
+   "w": "it.",
+   "ini": 10.38,
+   "fim": 10.64,
+   "cena": 1
+  },
+  {
+   "w": "Robert",
+   "ini": 11.2,
+   "fim": 11.32,
+   "cena": 2
+  },
+  {
+   "w": "Koch",
+   "ini": 11.32,
+   "fim": 11.58,
+   "cena": 2
+  },
+  {
+   "w": "says",
+   "ini": 11.58,
+   "fim": 11.94,
+   "cena": 2
+  },
+  {
+   "w": "it's",
+   "ini": 11.94,
+   "fim": 12.16,
+   "cena": 2
+  },
+  {
+   "w": "a",
+   "ini": 12.16,
+   "fim": 12.24,
+   "cena": 2
+  },
+  {
+   "w": "bacterium.",
+   "ini": 12.24,
+   "fim": 12.86,
+   "cena": 2
+  },
+  {
+   "w": "Max",
+   "ini": 13.54,
+   "fim": 13.59,
+   "cena": 2
+  },
+  {
+   "w": "von",
+   "ini": 13.54,
+   "fim": 13.7,
+   "cena": 2
+  },
+  {
+   "w": "Pettenkofer,",
+   "ini": 13.7,
+   "fim": 14.28,
+   "cena": 2
+  },
+  {
+   "w": "Munich's",
+   "ini": 14.54,
+   "fim": 14.84,
+   "cena": 2
+  },
+  {
+   "w": "famous",
+   "ini": 14.84,
+   "fim": 15.18,
+   "cena": 2
+  },
+  {
+   "w": "hygienist,",
+   "ini": 15.18,
+   "fim": 15.74,
+   "cena": 2
+  },
+  {
+   "w": "says",
+   "ini": 16.02,
+   "fim": 16.22,
+   "cena": 2
+  },
+  {
+   "w": "germs",
+   "ini": 16.22,
+   "fim": 16.64,
+   "cena": 2
+  },
+  {
+   "w": "alone",
+   "ini": 16.64,
+   "fim": 16.88,
+   "cena": 2
+  },
+  {
+   "w": "can't",
+   "ini": 16.88,
+   "fim": 17.36,
+   "cena": 2
+  },
+  {
+   "w": "do",
+   "ini": 17.36,
+   "fim": 17.5,
+   "cena": 2
+  },
+  {
+   "w": "it.",
+   "ini": 17.5,
+   "fim": 17.64,
+   "cena": 2
+  },
+  {
+   "w": "So",
+   "ini": 18.24,
+   "fim": 18.34,
+   "cena": 3
+  },
+  {
+   "w": "on",
+   "ini": 18.34,
+   "fim": 18.56,
+   "cena": 3
+  },
+  {
+   "w": "October",
+   "ini": 18.56,
+   "fim": 18.72,
+   "cena": 3
+  },
+  {
+   "w": "7,",
+   "ini": 18.72,
+   "fim": 19.14,
+   "cena": 3
+  },
+  {
+   "w": "Pettenkofer",
+   "ini": 19.34,
+   "fim": 20.02,
+   "cena": 3
+  },
+  {
+   "w": "asks",
+   "ini": 20.02,
+   "fim": 20.32,
+   "cena": 3
+  },
+  {
+   "w": "for",
+   "ini": 20.32,
+   "fim": 20.58,
+   "cena": 3
+  },
+  {
+   "w": "a",
+   "ini": 20.58,
+   "fim": 20.66,
+   "cena": 3
+  },
+  {
+   "w": "culture",
+   "ini": 20.66,
+   "fim": 20.92,
+   "cena": 3
+  },
+  {
+   "w": "of",
+   "ini": 20.92,
+   "fim": 21.22,
+   "cena": 3
+  },
+  {
+   "w": "cholera",
+   "ini": 21.22,
+   "fim": 21.68,
+   "cena": 3
+  },
+  {
+   "w": "from",
+   "ini": 21.68,
+   "fim": 21.9,
+   "cena": 3
+  },
+  {
+   "w": "Koch's",
+   "ini": 21.9,
+   "fim": 22.2,
+   "cena": 3
+  },
+  {
+   "w": "lab.",
+   "ini": 22.2,
+   "fim": 22.42,
+   "cena": 3
+  },
+  {
+   "w": "And",
+   "ini": 22.94,
+   "fim": 23.12,
+   "cena": 3
+  },
+  {
+   "w": "in",
+   "ini": 23.12,
+   "fim": 23.3,
+   "cena": 3
+  },
+  {
+   "w": "front",
+   "ini": 23.3,
+   "fim": 23.46,
+   "cena": 3
+  },
+  {
+   "w": "of",
+   "ini": 23.46,
+   "fim": 23.58,
+   "cena": 3
+  },
+  {
+   "w": "witnesses,",
+   "ini": 23.58,
+   "fim": 23.84,
+   "cena": 3
+  },
+  {
+   "w": "he",
+   "ini": 24.4,
+   "fim": 24.5,
+   "cena": 3
+  },
+  {
+   "w": "drinks",
+   "ini": 24.5,
+   "fim": 24.64,
+   "cena": 3
+  },
+  {
+   "w": "it.",
+   "ini": 24.64,
+   "fim": 24.86,
+   "cena": 3
+  },
+  {
+   "w": "He",
+   "ini": 25.42,
+   "fim": 25.56,
+   "cena": 4
+  },
+  {
+   "w": "gets",
+   "ini": 25.56,
+   "fim": 25.68,
+   "cena": 4
+  },
+  {
+   "w": "diarrhea",
+   "ini": 25.68,
+   "fim": 25.98,
+   "cena": 4
+  },
+  {
+   "w": "for",
+   "ini": 25.98,
+   "fim": 26.44,
+   "cena": 4
+  },
+  {
+   "w": "about",
+   "ini": 26.44,
+   "fim": 26.62,
+   "cena": 4
+  },
+  {
+   "w": "a",
+   "ini": 26.62,
+   "fim": 26.7,
+   "cena": 4
+  },
+  {
+   "w": "week.",
+   "ini": 26.7,
+   "fim": 26.88,
+   "cena": 4
+  },
+  {
+   "w": "And",
+   "ini": 27.42,
+   "fim": 27.52,
+   "cena": 4
+  },
+  {
+   "w": "that's",
+   "ini": 27.52,
+   "fim": 27.72,
+   "cena": 4
+  },
+  {
+   "w": "it.",
+   "ini": 27.72,
+   "fim": 27.84,
+   "cena": 4
+  },
+  {
+   "w": "He",
+   "ini": 28.32,
+   "fim": 28.38,
+   "cena": 4
+  },
+  {
+   "w": "survives",
+   "ini": 28.38,
+   "fim": 28.64,
+   "cena": 4
+  },
+  {
+   "w": "and",
+   "ini": 28.64,
+   "fim": 29.22,
+   "cena": 4
+  },
+  {
+   "w": "claims",
+   "ini": 29.22,
+   "fim": 29.48,
+   "cena": 4
+  },
+  {
+   "w": "victory.",
+   "ini": 29.48,
+   "fim": 29.68,
+   "cena": 4
+  },
+  {
+   "w": "But",
+   "ini": 30.64,
+   "fim": 30.7,
+   "cena": 5
+  },
+  {
+   "w": "Koch",
+   "ini": 30.7,
+   "fim": 30.84,
+   "cena": 5
+  },
+  {
+   "w": "was",
+   "ini": 30.84,
+   "fim": 31.08,
+   "cena": 5
+  },
+  {
+   "w": "right.",
+   "ini": 31.08,
+   "fim": 31.32,
+   "cena": 5
+  },
+  {
+   "w": "Today",
+   "ini": 31.92,
+   "fim": 32.12,
+   "cena": 5
+  },
+  {
+   "w": "we",
+   "ini": 32.36,
+   "fim": 32.41,
+   "cena": 5
+  },
+  {
+   "w": "think",
+   "ini": 32.4,
+   "fim": 32.56,
+   "cena": 5
+  },
+  {
+   "w": "Pettenkofer",
+   "ini": 32.56,
+   "fim": 33.04,
+   "cena": 5
+  },
+  {
+   "w": "just",
+   "ini": 33.04,
+   "fim": 33.22,
+   "cena": 5
+  },
+  {
+   "w": "got",
+   "ini": 33.22,
+   "fim": 33.36,
+   "cena": 5
+  },
+  {
+   "w": "lucky,",
+   "ini": 33.36,
+   "fim": 33.58,
+   "cena": 5
+  },
+  {
+   "w": "maybe",
+   "ini": 34.12,
+   "fim": 34.3,
+   "cena": 5
+  },
+  {
+   "w": "with",
+   "ini": 34.3,
+   "fim": 34.54,
+   "cena": 5
+  },
+  {
+   "w": "some",
+   "ini": 34.54,
+   "fim": 34.7,
+   "cena": 5
+  },
+  {
+   "w": "immunity.",
+   "ini": 34.7,
+   "fim": 34.96,
+   "cena": 5
+  },
+  {
+   "w": "Still,",
+   "ini": 35.8,
+   "fim": 36.0,
+   "cena": 5
+  },
+  {
+   "w": "his",
+   "ini": 36.22,
+   "fim": 36.34,
+   "cena": 5
+  },
+  {
+   "w": "push",
+   "ini": 36.34,
+   "fim": 36.56,
+   "cena": 5
+  },
+  {
+   "w": "for",
+   "ini": 36.56,
+   "fim": 36.76,
+   "cena": 5
+  },
+  {
+   "w": "clean",
+   "ini": 36.76,
+   "fim": 36.94,
+   "cena": 5
+  },
+  {
+   "w": "water",
+   "ini": 36.94,
+   "fim": 37.28,
+   "cena": 5
+  },
+  {
+   "w": "and",
+   "ini": 37.28,
+   "fim": 37.46,
+   "cena": 5
+  },
+  {
+   "w": "sewers",
+   "ini": 37.46,
+   "fim": 37.8,
+   "cena": 5
+  },
+  {
+   "w": "helped",
+   "ini": 37.8,
+   "fim": 38.24,
+   "cena": 5
+  },
+  {
+   "w": "save",
+   "ini": 38.24,
+   "fim": 38.58,
+   "cena": 5
+  },
+  {
+   "w": "Munich",
+   "ini": 38.58,
+   "fim": 38.82,
+   "cena": 5
+  },
+  {
+   "w": "from",
+   "ini": 38.82,
+   "fim": 39.12,
+   "cena": 5
+  },
+  {
+   "w": "cholera.",
+   "ini": 39.12,
+   "fim": 39.48,
+   "cena": 5
+  },
+  {
+   "w": "Would",
+   "ini": 40.2,
+   "fim": 40.28,
+   "cena": 6
+  },
+  {
+   "w": "you",
+   "ini": 40.28,
+   "fim": 40.4,
+   "cena": 6
+  },
+  {
+   "w": "have",
+   "ini": 40.4,
+   "fim": 40.46,
+   "cena": 6
+  },
+  {
+   "w": "done",
+   "ini": 40.46,
+   "fim": 40.62,
+   "cena": 6
+  },
+  {
+   "w": "it?",
+   "ini": 40.62,
+   "fim": 40.76,
+   "cena": 6
+  },
+  {
+   "w": "Comment",
+   "ini": 41.34,
+   "fim": 41.42,
+   "cena": 6
+  },
+  {
+   "w": "NOPE.",
+   "ini": 41.92,
+   "fim": 42.1,
+   "cena": 6
+  }
+ ],
+ "cenas": [
+  0.0,
+  3.34,
+  11.2,
+  18.24,
+  25.42,
+  30.64,
+  40.2
+ ],
+ "prefixo": 0,
+ "episodio": "",
+ "alinhamento": "whisper 100%"
+}

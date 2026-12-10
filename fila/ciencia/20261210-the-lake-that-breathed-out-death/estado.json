@@ -14,10 +14,30 @@
   [
    "2026-12-10T22:55:19+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-10T23:04:13+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:04:38+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:06:28+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:06:37+00:00",
+   "renderizado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "renderizado",
  "tema": "The Lake Nyos disaster of 1986",
  "formato": "weird_science",
- "titulo": "The Lake That Breathed Out DEATH"
+ "titulo": "The Lake That Breathed Out DEATH",
+ "vinheta": "intro.mp4",
+ "estilo_legenda": 0,
+ "erros": 1,
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
 }
