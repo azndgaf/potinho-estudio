@@ -1,29 +1,29 @@
 {
- "duracao": 30.47,
+ "duracao": 31.43,
  "resolucao": "1080x1920",
  "volume_lufs": -14.0,
- "pico_dbfs": -0.1,
+ "pico_dbfs": -1.4,
  "silencios": [],
  "telas_pretas": [],
  "trocas_de_imagem": [],
- "fala_palavras_por_segundo": 3.56,
+ "fala_palavras_por_segundo": 3.45,
  "duracao_das_cenas": [
-  1.9,
-  6.7,
+  2.2,
+  7.2,
   6.2,
   4.7,
-  4.9,
+  5.0,
   4.2
  ],
- "gancho_segundos": 1.9,
+ "gancho_segundos": 2.2,
  "gancho_texto": "Lembra do barco roubado do Michael?",
- "titulo": "O BARCO roubado do Michael de GTA 5 apareceu em GTA 6 ⛵ #shorts",
+ "titulo": "O BARCO do Michael de GTA 5 está em GTA 6 ⛵",
  "formato": "segredo",
  "voz": null,
  "estilo_legenda": 2,
- "youtube": "y8m2NX0RfKI",
- "revisado": "2026-12-09T01:06:58+00:00",
+ "youtube": "tkR-ASsksZQ",
+ "revisado": "2026-12-10T23:49:41+00:00",
  "alertas": [
-  "ritmo da fala 3.56 palavras/s"
+  "ritmo da fala 3.45 palavras/s"
  ]
 }

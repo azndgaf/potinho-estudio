@@ -1,0 +1,31 @@
+{
+ "duracao": 55.63,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.4,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.51,
+ "duracao_das_cenas": [
+  5.4,
+  9.5,
+  8.4,
+  6.4,
+  8.7,
+  12.0,
+  3.3
+ ],
+ "gancho_segundos": 5.4,
+ "gancho_texto": "Ele sobreviveu a duas bombas atômicas.",
+ "titulo": "Ele sobreviveu às DUAS bombas atômicas",
+ "formato": "personagem_esquecido",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 1,
+ "youtube": "nu1v4LNIJyU",
+ "revisado": "2026-12-10T23:43:46+00:00",
+ "alertas": [
+  "gancho longo (5.4s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 2, 3, 5, 6"
+ ]
+}

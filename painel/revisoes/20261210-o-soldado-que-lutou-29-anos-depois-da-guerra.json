@@ -1,0 +1,32 @@
+{
+ "duracao": 66.83,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.3,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.14,
+ "duracao_das_cenas": [
+  5.3,
+  11.9,
+  9.9,
+  9.9,
+  9.4,
+  14.4,
+  4.1
+ ],
+ "gancho_segundos": 5.3,
+ "gancho_texto": "Ele lutou numa guerra que já tinha acabado.",
+ "titulo": "Ele lutou 29 ANOS numa guerra que já tinha acabado",
+ "formato": "personagem_esquecido",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "9nbcEGM1pUk",
+ "revisado": "2026-12-10T23:47:24+00:00",
+ "alertas": [
+  "gancho longo (5.3s); o ideal é até ~3s",
+  "ritmo da fala 2.14 palavras/s",
+  "cena(s) longa(s) demais: 2, 3, 4, 5, 6"
+ ]
+}

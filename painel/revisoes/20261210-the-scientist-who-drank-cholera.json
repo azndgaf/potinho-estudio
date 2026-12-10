@@ -1,0 +1,30 @@
+{
+ "duracao": 44.47,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": 0.5,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.7,
+ "duracao_das_cenas": [
+  3.3,
+  7.9,
+  7.0,
+  7.2,
+  5.2,
+  9.6,
+  2.4
+ ],
+ "gancho_segundos": 3.3,
+ "gancho_texto": "This scientist drank cholera on purpose.",
+ "titulo": "He Drank CHOLERA to Win an Argument",
+ "formato": "weird_science",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "Uc2PQWlQXHM",
+ "revisado": "2026-12-10T23:36:39+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 6"
+ ]
+}

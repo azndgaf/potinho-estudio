@@ -46,15 +46,34 @@
   [
    "2026-12-10T23:15:18+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-10T23:40:32+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:40:34+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:43:08+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:43:32+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "tema": "Tsutomu Yamaguchi, o homem que sobreviveu a Hiroshima e Nagasaki",
  "formato": "personagem_esquecido",
  "titulo": "Ele sobreviveu às DUAS bombas atômicas",
  "voz": "Will - Deep, Smooth and Affectionate",
  "vinheta": "01-real-mergulho.mp4",
- "estilo_legenda": 2,
+ "estilo_legenda": 1,
  "erros": 2,
- "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
+ "youtube_id": "nu1v4LNIJyU",
+ "publicar_em": "2026-12-12T20:00:00+00:00",
+ "comentario_pendente": true
 }

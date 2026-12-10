@@ -1,0 +1,30 @@
+{
+ "duracao": 51.93,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.4,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.6,
+ "duracao_das_cenas": [
+  4.2,
+  8.2,
+  7.9,
+  6.1,
+  11.0,
+  10.5,
+  2.3
+ ],
+ "gancho_segundos": 4.2,
+ "gancho_texto": "In 1908, the sky over Siberia exploded.",
+ "titulo": "The Day SIBERIA Exploded",
+ "formato": "weird_science",
+ "voz": null,
+ "estilo_legenda": 0,
+ "youtube": "U8rNbnT-EWY",
+ "revisado": "2026-12-10T23:34:01+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 2, 5, 6"
+ ]
+}

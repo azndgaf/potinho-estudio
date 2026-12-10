@@ -30,14 +30,33 @@
   [
    "2026-12-10T23:02:02+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-10T23:34:16+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:34:16+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:36:08+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:36:27+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "tema": "Max von Pettenkofer drinks cholera in 1892",
  "formato": "weird_science",
  "titulo": "He Drank CHOLERA to Win an Argument",
  "vinheta": "intro.mp4",
- "estilo_legenda": 0,
+ "estilo_legenda": 2,
  "erros": 1,
- "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
+ "youtube_id": "Uc2PQWlQXHM",
+ "publicar_em": "2026-12-14T01:00:00+00:00",
+ "comentario_pendente": true
 }

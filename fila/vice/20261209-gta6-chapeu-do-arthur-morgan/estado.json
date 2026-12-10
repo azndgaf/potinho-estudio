@@ -34,16 +34,33 @@
   [
    "2026-12-09T03:55:30+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-10T23:49:53+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:50:14+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:51:44+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:51:58+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "agendado",
  "tema": "O chapéu do Arthur Morgan e as referências a Red Dead em GTA 6",
  "formato": "tres_coisas",
  "titulo": "Dá pra comprar o chapéu do ARTHUR MORGAN em GTA 6 🤠 #shorts",
  "estilo_legenda": 0,
- "youtube_id": "5ivTaPEWMYo",
- "publicar_em": "2026-12-09T22:41:47+00:00",
+ "youtube_id": "NMALwITtj4k",
+ "publicar_em": "2026-12-13T15:00:00+00:00",
  "comentario_pendente": true,
  "youtube_antigo": "5ivTaPEWMYo",
- "motivo": "refazer com a trilha synthwave; o antigo ficou privado sem agendamento"
+ "motivo": "refazer com a trilha synthwave; o antigo ficou privado sem agendamento",
+ "vinheta": "intro.mp4"
 }

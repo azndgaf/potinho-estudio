@@ -1,0 +1,31 @@
+{
+ "duracao": 59.57,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.2,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.29,
+ "duracao_das_cenas": [
+  5.4,
+  8.8,
+  8.0,
+  8.6,
+  10.0,
+  13.3,
+  3.5
+ ],
+ "gancho_segundos": 5.4,
+ "gancho_texto": "Esse cavalo resolvia contas de matemática.",
+ "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
+ "formato": "misterio",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube": "QpHpWU0O5DI",
+ "revisado": "2026-12-10T23:40:16+00:00",
+ "alertas": [
+  "gancho longo (5.4s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 2, 4, 5, 6"
+ ]
+}

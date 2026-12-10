@@ -46,14 +46,33 @@
   [
    "2026-12-10T23:18:21+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-10T23:43:58+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T23:43:59+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T23:46:46+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:47:09+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "tema": "Hiroo Onoda, o soldado japonês que lutou 29 anos depois da guerra",
  "formato": "personagem_esquecido",
  "titulo": "Ele lutou 29 ANOS numa guerra que já tinha acabado",
  "vinheta": "03-real-mergulho-trava.mp4",
- "estilo_legenda": 1,
+ "estilo_legenda": 2,
  "erros": 2,
- "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
+ "youtube_id": "9nbcEGM1pUk",
+ "publicar_em": "2026-12-13T09:00:00+00:00",
+ "comentario_pendente": true
 }

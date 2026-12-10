@@ -4,528 +4,424 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T23:23:30+00:00",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 6 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:13:45+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:19+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 4 blocos (0.7 min) · corte3",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:27:11+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:19+00:00",
+   "nivel": "folga"
   },
   "hermes": {
-   "acao": "no ar: youtu.be/-iOP9O6Fr68",
+   "acao": "descansando",
    "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte3",
-   "quando": "2026-12-10T23:28:30+00:00",
-   "nivel": "info"
+   "video": null,
+   "quando": "2026-12-10T23:52:19+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
-   "quando": "2026-12-10T23:23:30+00:00",
+   "quando": "2026-12-10T23:52:19+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
   {
    "agente": "hermes",
-   "acao": "no ar: youtu.be/-iOP9O6Fr68",
+   "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
    "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte3",
-   "quando": "2026-12-10T23:28:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 20:30)",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte3",
-   "quando": "2026-12-10T23:28:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/rIbBC1w2lbc",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte2",
-   "quando": "2026-12-10T23:28:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 16:41)",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte2",
-   "quando": "2026-12-10T23:28:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/SHrT-zDjyB4",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte1",
-   "quando": "2026-12-10T23:28:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 12:27)",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte1",
-   "quando": "2026-12-10T23:28:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "capa personalizada aplicada",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:28:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/Llp0qYLoHJY",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:28:20+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 10:28)",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:28:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 4 blocos (0.7 min) · corte3",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:27:11+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.8 min) · corte2",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:26:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.7 min) · corte1",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:25:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 51 blocos (8.4 min) · longo",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:14:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 6 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:13:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 5 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:13:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 4 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:12:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 3 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:10:06+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 2 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:09:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 1 da narração",
-   "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-10T23:08:37+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 4 blocos (0.7 min) · corte3",
-   "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
-   "quando": "2026-12-10T23:23:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
    "video": null,
-   "quando": "2026-12-10T23:23:28+00:00",
-   "nivel": "alerta"
+   "quando": "2026-12-10T23:52:18+00:00",
+   "nivel": "info"
   },
   {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "agente": "argos",
+   "acao": "Revisei o vídeo: nada fora do padrão nos números.",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:23:28+00:00",
-   "nivel": "alerta"
+   "quando": "2026-12-10T23:52:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/NMALwITtj4k vai ao ar 13/12 12:00 (Brasília)",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 13/12 às 12:00. Pode subir, Hermes.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (36.0s) ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 34.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (34.2s)",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (98% das palavras casadas)",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:53+00:00",
+   "nivel": "info"
   },
   {
    "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "acao": "imagens prontas ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: ritmo da fala 3.45 palavras/s.",
    "canal": "vice",
    "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T23:23:28+00:00",
+   "quando": "2026-12-10T23:49:48+00:00",
    "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/tkR-ASsksZQ vai ao ar 12/12 19:00 (Brasília)",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 12/12 às 19:00. Pode subir, Hermes.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (31.4s) ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:16+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:48:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:48:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 29.6s, legenda alinhada com a voz (whisper 96%). Lumière, segue.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "narração pronta (29.6s)",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:56+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "legenda sincronizada pelo Whisper (96% das palavras casadas)",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:53+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando a narração com a voz do Google",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:37+00:00",
+   "nivel": "info"
   },
   {
    "agente": "hermes",
    "acao": "conferindo a agenda do YouTube",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-10T23:23:27+00:00",
+   "quando": "2026-12-10T23:47:34+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (5.3s); o ideal é até ~3s; ritmo da fala 2.14 palavras/s; cena(s) longa(s) demais: 2, 3, 4, 5, 6.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:47:31+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:47:09+00:00",
    "nivel": "info"
   },
   {
    "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T23:23:26+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:26+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:26+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (62.2s) ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:22:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:21:07+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 60.2s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 94% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:28+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:25+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:24+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (42.4s) ✔",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:16+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:19:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 40.4s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 95% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
+   "acao": "agendado: youtu.be/9nbcEGM1pUk vai ao ar 13/12 06:00 (Brasília)",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:21+00:00",
-   "nivel": "erro"
+   "quando": "2026-12-10T23:47:07+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:46:57+00:00",
+   "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
+   "acao": "Título, descrição e horário conferidos para 13/12 às 06:00. Pode subir, Hermes.",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:21+00:00",
-   "nivel": "alerta"
+   "quando": "2026-12-10T23:46:57+00:00",
+   "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "vídeo aprovado ✔",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:19+00:00",
+   "quando": "2026-12-10T23:46:55+00:00",
    "nivel": "info"
   },
   {
@@ -533,7 +429,7 @@
    "acao": "conferindo o vídeo final",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:12+00:00",
+   "quando": "2026-12-10T23:46:48+00:00",
    "nivel": "info"
   },
   {
@@ -541,7 +437,7 @@
    "acao": "vídeo montado (66.8s) ✔",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:10+00:00",
+   "quando": "2026-12-10T23:46:46+00:00",
    "nivel": "info"
   },
   {
@@ -549,7 +445,7 @@
    "acao": "legendas, CTA e mixagem",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:17:23+00:00",
+   "quando": "2026-12-10T23:45:59+00:00",
    "nivel": "info"
   },
   {
@@ -557,7 +453,7 @@
    "acao": "juntando transições, poeira dourada e cor",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:16:00+00:00",
+   "quando": "2026-12-10T23:44:36+00:00",
    "nivel": "info"
   },
   {
@@ -565,7 +461,7 @@
    "acao": "montando as cenas",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:34+00:00",
+   "quando": "2026-12-10T23:44:11+00:00",
    "nivel": "info"
   },
   {
@@ -573,7 +469,7 @@
    "acao": "Conferi a narração: 64.9s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:34+00:00",
+   "quando": "2026-12-10T23:44:11+00:00",
    "nivel": "info"
   },
   {
@@ -581,7 +477,7 @@
    "acao": "ouvi a narração inteira: 96% das palavras do roteiro batem",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:32+00:00",
+   "quando": "2026-12-10T23:44:10+00:00",
    "nivel": "info"
   },
   {
@@ -589,7 +485,7 @@
    "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00",
+   "quando": "2026-12-10T23:43:59+00:00",
    "nivel": "info"
   },
   {
@@ -597,7 +493,7 @@
    "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00",
+   "quando": "2026-12-10T23:43:58+00:00",
    "nivel": "info"
   },
   {
@@ -605,7 +501,7 @@
    "acao": "imagens prontas ✔",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00",
+   "quando": "2026-12-10T23:43:58+00:00",
    "nivel": "info"
   },
   {
@@ -613,7 +509,7 @@
    "acao": "procurando 1 imagem(ns) no acervo de domínio público",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:19+00:00",
+   "quando": "2026-12-10T23:43:57+00:00",
    "nivel": "info"
   },
   {
@@ -621,31 +517,55 @@
    "acao": "abrindo o lote de imagens do vídeo",
    "canal": "potinho",
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:19+00:00",
+   "quando": "2026-12-10T23:43:57+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (5.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 3, 5, 6.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:53+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:32+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/nu1v4LNIJyU vai ao ar 12/12 17:00 (Brasília)",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:18+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
+   "acao": "Título, descrição e horário conferidos para 12/12 às 17:00. Pode subir, Hermes.",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:18+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:18+00:00",
-   "nivel": "alerta"
+   "quando": "2026-12-10T23:43:18+00:00",
+   "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "vídeo aprovado ✔",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:17+00:00",
+   "quando": "2026-12-10T23:43:17+00:00",
    "nivel": "info"
   },
   {
@@ -653,7 +573,7 @@
    "acao": "conferindo o vídeo final",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:09+00:00",
+   "quando": "2026-12-10T23:43:10+00:00",
    "nivel": "info"
   },
   {
@@ -661,7 +581,7 @@
    "acao": "vídeo montado (55.6s) ✔",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:08+00:00",
+   "quando": "2026-12-10T23:43:08+00:00",
    "nivel": "info"
   },
   {
@@ -669,7 +589,7 @@
    "acao": "legendas, CTA e mixagem",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:14:21+00:00",
+   "quando": "2026-12-10T23:42:21+00:00",
    "nivel": "info"
   },
   {
@@ -677,7 +597,7 @@
    "acao": "juntando transições, poeira dourada e cor",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:13:06+00:00",
+   "quando": "2026-12-10T23:41:07+00:00",
    "nivel": "info"
   },
   {
@@ -685,7 +605,7 @@
    "acao": "montando as cenas",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:43+00:00",
+   "quando": "2026-12-10T23:40:45+00:00",
    "nivel": "info"
   },
   {
@@ -693,7 +613,7 @@
    "acao": "Conferi a narração: 53.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:43+00:00",
+   "quando": "2026-12-10T23:40:45+00:00",
    "nivel": "info"
   },
   {
@@ -701,23 +621,15 @@
    "acao": "ouvi a narração inteira: 97% das palavras do roteiro batem",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:42+00:00",
+   "quando": "2026-12-10T23:40:43+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "narração pronta (53.7s)",
+   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:15+00:00",
+   "quando": "2026-12-10T23:40:34+00:00",
    "nivel": "info"
   },
   {
@@ -725,7 +637,7 @@
    "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:15+00:00",
+   "quando": "2026-12-10T23:40:32+00:00",
    "nivel": "info"
   },
   {
@@ -733,7 +645,7 @@
    "acao": "imagens prontas ✔",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:15+00:00",
+   "quando": "2026-12-10T23:40:32+00:00",
    "nivel": "info"
   },
   {
@@ -741,7 +653,7 @@
    "acao": "procurando 1 imagem(ns) no acervo de domínio público",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:11+00:00",
+   "quando": "2026-12-10T23:40:28+00:00",
    "nivel": "info"
   },
   {
@@ -749,125 +661,836 @@
    "acao": "abrindo o lote de imagens do vídeo",
    "canal": "potinho",
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:11+00:00",
+   "quando": "2026-12-10T23:40:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (5.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 4, 5, 6.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:24+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/QpHpWU0O5DI vai ao ar 12/12 12:00 (Brasília)",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:00+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:39:49+00:00",
    "nivel": "info"
   },
   {
    "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
+   "acao": "Título, descrição e horário conferidos para 12/12 às 12:00. Pode subir, Hermes.",
    "canal": "potinho",
    "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:10+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:10+00:00",
-   "nivel": "alerta"
+   "quando": "2026-12-10T23:39:49+00:00",
+   "nivel": "info"
   },
   {
    "agente": "argos",
    "acao": "vídeo aprovado ✔",
    "canal": "potinho",
    "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (59.6s) ✔",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:11:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 57.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 94% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:11+00:00",
+   "quando": "2026-12-10T23:39:48+00:00",
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T23:28:30+00:00",
+ "atualizado": "2026-12-10T23:52:18+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "orfeu",
+   "para": "sherazade",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Duração ideal perto de 1 minuto; pode passar um pouco.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "argos",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "iris",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Salto alto nasceu pra homem, e foi na guerra” fez 126 visualizações e 6 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “180 mil múmias de gato viraram adubo na Inglaterra”: gancho longo (6.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O verão em que Londres fedeu tanto que mudou a história” fez 73 visualizações e 5 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "hermes",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "herodoto",
+   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “The Day a Wave of Molasses Hit Boston”: gancho longo (4.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "Temos 3 vídeos na fila. Com 3 por dia, dá uns 1 dia(s) de folga.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:52:20+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em número no título, “com número” rende 0,9x a mediana (8 vídeos) contra 0,7x de “sem número” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T23:52:18+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,3x a mediana (4 vídeos) contra 0,1x de “mais de 90s” (3 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T23:52:18+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,2x a mediana (2 vídeos) contra 0,1x de “manhã” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T23:52:18+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O chapéu do ARTHUR MORGAN está em GTA 6 🤠” pra 13/12 às 12:00. Bom trabalho, equipe!",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:17+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:52:16+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:59+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 13/12 às 12:00. Pode subir, Hermes.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:50+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:50+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 36.0s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:51:45+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 34.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:14+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (34s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:50:14+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:53+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:53+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “O chapéu do ARTHUR MORGAN está em GTA 6 🤠”. Separa as imagens pra gente?",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T23:49:51+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O BARCO do Michael de GTA 5 está em GTA 6 ⛵” pra 12/12 às 19:00. Bom trabalho, equipe!",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:51+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: ritmo da fala 3.45 palavras/s. Folha de contato guardada pra revisão no chat.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:49+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:32+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 12/12 às 19:00. Pode subir, Hermes.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:23+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:23+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 31.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:49:18+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 29.6s, legenda alinhada com a voz (whisper 96%). Lumière, segue.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:56+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (30s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:56+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:37+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:37+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “O BARCO do Michael de GTA 5 está em GTA 6 ⛵”. Separa as imagens pra gente?",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T23:47:36+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “Ele lutou 29 ANOS numa guerra que já tinha acabado” pra 13/12 às 06:00. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:47:34+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (5.3s); o ideal é até ~3s; ritmo da fala 2.14 palavras/s; cena(s) longa(s) demais: 2, 3, 4, 5, 6. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:47:33+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:47:09+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 13/12 às 06:00. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:46:57+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:46:57+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 66.8s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:46:48+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 64.9s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:44:11+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (65s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:43:59+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:43:58+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:43:58+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Ele lutou 29 ANOS numa guerra que já tinha acabado”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T23:43:56+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “Ele sobreviveu às DUAS bombas atômicas” pra 12/12 às 17:00. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:56+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (5.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 3, 5, 6. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:55+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:32+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 12/12 às 17:00. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:18+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:18+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 55.6s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:43:10+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 53.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:40:45+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (54s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:40:34+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:40:33+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:40:32+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “Ele sobreviveu às DUAS bombas atômicas”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T23:40:28+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “O cavalo que \"sabia\" MATEMÁTICA” pra 12/12 às 12:00. Bom trabalho, equipe!",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:27+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (5.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 4, 5, 6. Folha de contato guardada pra revisão no chat.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:26+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:40:01+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 12/12 às 12:00. Pode subir, Hermes.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:39:49+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:39:49+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 59.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:39:40+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 57.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:37:14+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (58s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:36:57+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:36:57+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:36:57+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “O cavalo que \"sabia\" MATEMÁTICA”. Separa as imagens pra gente?",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T23:36:52+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “He Drank CHOLERA to Win an Argument” pra 13/12 às 22:00. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:48+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 6. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:47+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:27+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 13/12 às 22:00. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:16+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:16+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 44.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:36:10+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 42.6s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:34:16+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (43s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:34:16+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:34:16+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:34:16+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “He Drank CHOLERA to Win an Argument”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261210-the-scientist-who-drank-cholera",
+   "quando": "2026-12-10T23:34:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Day SIBERIA Exploded” pra 13/12 às 13:00. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:34:12+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: cena(s) longa(s) demais: 2, 5, 6. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:34:11+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:33:48+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 13/12 às 13:00. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:33:37+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:33:37+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 51.9s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:33:29+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 50.1s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:31:23+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (50s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:31:23+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:31:21+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:31:21+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Day SIBERIA Exploded”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T23:31:17+00:00"
+  },
   {
    "de": "herodoto",
    "para": "lumiere",
@@ -1076,778 +1699,6 @@
    "canal": "potinho",
    "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
    "quando": "2026-12-10T23:18:32+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (40s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:22+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “A ilha do Brasil onde é PROIBIDO pisar”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:21+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:21+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:21+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:21+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 66.8s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:18:12+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 64.9s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:34+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (65s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:21+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Ele lutou 29 ANOS numa guerra que já tinha acabado”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T23:15:19+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:18+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:18+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:18+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 55.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:15:09+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 53.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:43+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (54s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:32+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:15+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:15+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Ele sobreviveu às DUAS bombas atômicas”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T23:12:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:10+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:10+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 59.6s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:12:01+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 57.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:33+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (58s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:17+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:17+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:17+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “O cavalo que \"sabia\" MATEMÁTICA”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:09:10+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:09:07+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:09:07+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:09:07+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:09:07+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 43.6s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:09:00+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 41.8s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:07:07+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (42s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:07:07+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:06:41+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:06:41+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Day the SUN Set Telegraphs on Fire”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-10T23:06:37+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:06:37+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:06:37+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:06:37+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 42.6s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:06:30+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 40.8s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:04:38+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (41s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:04:38+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:04:13+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:04:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Lake That Breathed Out DEATH”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-10T23:04:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:04:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:04:10+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:04:10+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 39.3s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:04:05+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 37.4s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:02:23+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (37s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:02:23+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:02:05+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:02:05+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Oregon Blew Up a WHALE With Dynamite”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-10T23:02:02+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:02:02+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:02:02+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:02:02+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 44.4s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:01:56+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 42.6s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:00:01+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (43s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T23:00:01+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T22:59:40+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T22:59:40+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “He Drank CHOLERA to Win an Argument”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-scientist-who-drank-cholera",
-   "quando": "2026-12-10T22:59:35+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:59:34+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:59:34+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:59:34+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 51.9s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:59:26+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 50.1s, legenda alinhada com a voz (whisper 99%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:57:12+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (50s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:57:12+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:57:11+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:57:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “The Day SIBERIA Exploded”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-day-siberia-exploded",
-   "quando": "2026-12-10T22:57:05+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "orfeu",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "orfeu",
-   "para": "davinci",
-   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “O brasileiro que ajudou a criar o relógio de pulso masculino”: gancho longo (8.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “O som mais alto da história foi ouvido a 4.800 km”: gancho longo (10.7s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O pão fatiado já foi PROIBIDO nos Estados Unidos” fez 56 visualizações e 7 curtidas em 24h.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "iris",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "iris",
-   "para": "lumiere",
-   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Australia Went to War With Birds. The Birds Won.” fez 19 visualizações e 2 curtidas em 24h.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "sherazade",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "argos",
-   "texto": "Aprendi isso com o Victor: Duração ideal perto de 1 minuto; pode passar um pouco.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T22:47:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T22:47:40+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” foi ao ar no horário marcado.",
-   "canal": "vice",
-   "video": "20261209-gta6-fantasma-la-llorona",
-   "quando": "2026-12-10T22:47:39+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T22:47:38+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T22:47:37+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T22:47:37+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T22:47:37+00:00"
   }
  ]
 }
