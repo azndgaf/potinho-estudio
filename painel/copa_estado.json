@@ -1,13 +1,5 @@
 {
  "usados": [
-  "chefe:cta",
-  "revisao:20261207-the-great-emu-war-1932",
-  "chefe:suave",
-  "views:m24:20261207-the-great-molasses-flood-1919",
-  "views:m72:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-  "revisao:20261206-santos-dumont-e-o-relogio-de-pulso",
-  "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
-  "chefe:imagens",
   "licao:2026-12-10T12:13:53+00:00",
   "views:m24:20261207-the-great-emu-war-1932",
   "licao:2026-12-10T12:13:53+00:00",
@@ -39,6 +31,14 @@
   "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
   "chefe:repetir",
   "chefe:custo",
-  "chefe:fatos"
+  "chefe:fatos",
+  "revisao:20261208-the-town-thats-been-burning-since-1962",
+  "chefe:erros",
+  "revisao:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "revisao:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
+  "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
+  "fila:2",
+  "chefe:cta",
+  "chefe:suave"
  ]
 }

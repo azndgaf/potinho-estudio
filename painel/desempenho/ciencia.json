@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T18:07:31+00:00",
+ "atualizado": "2026-12-10T20:06:29+00:00",
  "kpis": {
   "inscritos": 1,
-  "views_total": 149,
+  "views_total": 96,
   "videos_no_canal": 7,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 98,
+  "views_1d": 45,
   "publicados_7d": 7,
   "meta_por_dia": 2,
   "mediana_views_24h": 19,
   "curtidas_por_mil": 105.3,
-  "views_90d_escritorio": 207,
+  "views_90d_escritorio": 213,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -39,7 +39,7 @@
   {
    "data": "2026-12-10",
    "inscritos": 1,
-   "views": 149,
+   "views": 96,
    "videos": 7
   }
  ],
@@ -77,13 +77,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 4,
-    "likes": 0,
+    "views": 8,
+    "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 250.0
   },
   {
    "id": "20261208-the-chicken-that-lived-without-a-head",
@@ -104,13 +104,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 9,
+    "views": 10,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 111.1
+   "curtidas_por_mil": 100.0
   },
   {
    "id": "20261208-the-bear-who-joined-the-army",
@@ -135,10 +135,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 108,
+    "views": 109,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": 4.53,
    "curtidas_por_mil": 69.8,
@@ -170,7 +170,7 @@
     "views": 39,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 105.3,
@@ -202,7 +202,7 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": 0.74,
    "curtidas_por_mil": 71.4,
@@ -234,7 +234,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": 0.16,
    "curtidas_por_mil": 333.3,
@@ -270,7 +270,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:30+00:00"
+    "quando": "2026-12-10T20:06:29+00:00"
    },
    "nota": 1.47,
    "curtidas_por_mil": 137.9,

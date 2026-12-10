@@ -1,9 +1,9 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-10T18:07:31+00:00",
+ "atualizado": "2026-12-10T20:06:30+00:00",
  "kpis": {
-  "inscritos": 29,
+  "inscritos": 30,
   "views_total": 6315,
   "videos_no_canal": 24,
   "inscritos_7d": null,
@@ -12,9 +12,9 @@
   "publicados_7d": 14,
   "meta_por_dia": 3,
   "mediana_views_24h": 61,
-  "curtidas_por_mil": 56.6,
-  "views_90d_escritorio": 1147,
-  "progresso_inscritos": 2.9,
+  "curtidas_por_mil": 62.8,
+  "views_90d_escritorio": 1143,
+  "progresso_inscritos": 3.0,
   "progresso_views_shorts_90d": 0.01
  },
  "historico": [
@@ -38,7 +38,7 @@
   },
   {
    "data": "2026-12-10",
-   "inscritos": 29,
+   "inscritos": 30,
    "views": 6315,
    "videos": 24
   }
@@ -95,13 +95,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 22,
-    "likes": 1,
+    "views": 23,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 45.5
+   "curtidas_por_mil": 130.4
   },
   {
    "id": "20261207-a-explosao-de-halifax-1917",
@@ -122,13 +122,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 48,
-    "likes": 4,
+    "views": 45,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 83.3
+   "curtidas_por_mil": 66.7
   },
   {
    "id": "20261206-o-grande-fedor-de-londres-1858",
@@ -152,7 +152,7 @@
     "views": 71,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 70.4
@@ -183,7 +183,7 @@
     "views": 26,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 0.43,
    "curtidas_por_mil": 76.9,
@@ -215,7 +215,7 @@
     "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 0.97,
    "curtidas_por_mil": 33.9,
@@ -244,10 +244,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 66,
-    "likes": 7,
+    "views": 64,
+    "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 0.92,
    "curtidas_por_mil": 125.0,
@@ -279,7 +279,7 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 0.9,
    "curtidas_por_mil": 54.5,
@@ -311,7 +311,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 0.39,
    "curtidas_por_mil": 125.0,
@@ -343,7 +343,7 @@
     "views": 87,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 1.23,
    "curtidas_por_mil": 80.0,
@@ -379,7 +379,7 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 3.67,
    "curtidas_por_mil": 36.9,
@@ -415,7 +415,7 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 58.8,
@@ -451,7 +451,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 2.08,
    "curtidas_por_mil": 29.2,
@@ -487,7 +487,7 @@
     "views": 110,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 1.62,
    "curtidas_por_mil": 45.9,
@@ -523,7 +523,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T18:07:31+00:00"
+    "quando": "2026-12-10T20:06:30+00:00"
    },
    "nota": 1.95,
    "curtidas_por_mil": 47.6,

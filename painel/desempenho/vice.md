@@ -1,8 +1,8 @@
 # Segredos de Vice — desempenho
-Atualizado: 2026-12-10T18:07:32+00:00
+Atualizado: 2026-12-10T20:06:30+00:00
 
 ## Indicadores
-- Inscritos: 11 (7 dias: —) · meta de monetização: 1.1% de 1.000
+- Inscritos: 12 (7 dias: —) · meta de monetização: 1.2% de 1.000
 - Views do canal em 7 dias: — · ontem: 2
 - Views dos vídeos do escritório (90 dias): 8 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 1 (meta 2/dia)

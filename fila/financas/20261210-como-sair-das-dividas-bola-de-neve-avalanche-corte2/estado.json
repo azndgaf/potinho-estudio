@@ -6,13 +6,24 @@
   [
    "2026-12-09T10:56:06+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-10T20:06:29+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "KTvKkLzxgM0",
  "privacidade": "public",
  "duracao": 52.3,
- "comentario_pendente": "Quanto você consegue pôr a mais por mês nas dívidas? 👇\n\n▶️ Vídeo completo: https://youtu.be/_KDD2-pI3bs",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-10T19:43:41+00:00"
+ "publicar_em": "2026-12-10T19:43:41+00:00",
+ "publicado_em": "2026-12-10T19:43:41+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-10T20:06:29+00:00"
+ }
 }
