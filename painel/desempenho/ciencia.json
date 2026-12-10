@@ -1,9 +1,9 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T06:25:42+00:00",
+ "atualizado": "2026-12-10T08:52:39+00:00",
  "kpis": {
-  "inscritos": 2,
+  "inscritos": 1,
   "views_total": 96,
   "videos_no_canal": 6,
   "inscritos_7d": null,
@@ -12,9 +12,9 @@
   "publicados_7d": 6,
   "meta_por_dia": 2,
   "mediana_views_24h": 16.5,
-  "curtidas_por_mil": 123.5,
-  "views_90d_escritorio": 118,
-  "progresso_inscritos": 0.2,
+  "curtidas_por_mil": 118.0,
+  "views_90d_escritorio": 132,
+  "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
@@ -38,7 +38,7 @@
   },
   {
    "data": "2026-12-10",
-   "inscritos": 2,
+   "inscritos": 1,
    "views": 96,
    "videos": 6
   }
@@ -80,7 +80,7 @@
     "views": 8,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 125.0
@@ -104,13 +104,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 41,
-    "likes": 5,
+    "views": 54,
+    "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 122.0
+   "curtidas_por_mil": 111.1
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -135,10 +135,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 21,
+    "views": 22,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": 1.15,
    "curtidas_por_mil": 105.3,
@@ -170,7 +170,7 @@
     "views": 16,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": 0.85,
    "curtidas_por_mil": 71.4,
@@ -202,7 +202,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": 0.18,
    "curtidas_por_mil": 333.3,
@@ -234,7 +234,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T06:25:42+00:00"
+    "quando": "2026-12-10T08:52:39+00:00"
    },
    "nota": 1.7,
    "curtidas_por_mil": 142.9,

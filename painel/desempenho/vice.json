@@ -1,14 +1,14 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-10T06:25:43+00:00",
+ "atualizado": "2026-12-10T08:52:40+00:00",
  "kpis": {
   "inscritos": 10,
-  "views_total": 10666,
+  "views_total": 10668,
   "videos_no_canal": 10,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 0,
+  "views_1d": 2,
   "publicados_7d": 0,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
@@ -33,7 +33,7 @@
   {
    "data": "2026-12-10",
    "inscritos": 10,
-   "views": 10666,
+   "views": 10668,
    "videos": 10
   }
  ],
