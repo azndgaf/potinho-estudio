@@ -253,5 +253,10 @@
   "commit": "8656a8127317b2a8449fef51de7cd531794a4652",
   "por": "chat (Claude; imagem por imagem, folha conferida)",
   "quando": "2026-12-10T22:23:52+00:00"
+ },
+ "20261210-the-scientist-who-drank-cholera": {
+  "commit": "e1eca4266c841b014280e9164ea6cf4dc9f68cf4",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-10T22:35:46+00:00"
  }
 }

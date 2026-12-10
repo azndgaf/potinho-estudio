@@ -1,0 +1,108 @@
+{
+ "titulo_youtube": "He Drank CHOLERA to Win an Argument",
+ "titulo_tela": "HE DRANK CHOLERA ON PURPOSE",
+ "descricao": "On October 7, 1892, the Munich hygienist Max von Pettenkofer swallowed a culture of cholera bacteria in front of witnesses, to prove Robert Koch wrong. He only got diarrhea. He was wrong about cholera, but his fight for clean water and sewers helped make Munich one of the healthiest cities in Europe.",
+ "hashtags": [
+  "#science",
+  "#history",
+  "#medicine",
+  "#cholera",
+  "#weirdhistory",
+  "#didyouknow"
+ ],
+ "comentario": "Would you drink it to prove a point?",
+ "trilha": "Quirky Victorian-era laboratory underscore with pizzicato strings, clarinet and a tense ticking clock",
+ "formato": "weird_science",
+ "tema": "Max von Pettenkofer drinks cholera in 1892",
+ "chave_tema": "pettenkofer cholera self-experiment 1892 koch",
+ "cenas": [
+  {
+   "fala": "This scientist drank cholera on purpose.",
+   "destaques": [
+    "on purpose"
+   ],
+   "imagem": "Copo de vidro com um líquido turvo amarelado sobre uma bancada de laboratório do século XIX, tubos de ensaio e um microscópio de latão ao lado, luz dramática de janela. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "1892. A cholera epidemic is killing thousands in Hamburg, Germany. And two scientists are fighting about what causes it.",
+   "destaques": [
+    "Hamburg"
+   ],
+   "imagem": "Rua de Hamburgo de 1892 vazia e sombria, prédios antigos, cartazes ilegíveis nas paredes, neblina, clima de epidemia, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Robert Koch says it's a bacterium. Max von Pettenkofer, Munich's famous hygienist, says germs alone can't do it.",
+   "destaques": [
+    "Max von Pettenkofer"
+   ],
+   "imagem": "portrait of Max von Pettenkofer",
+   "acervo": "Max von Pettenkofer",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "So on October 7, Pettenkofer asks for a culture of cholera from Koch's lab. And in front of witnesses, he drinks it.",
+   "destaques": [
+    "he drinks it"
+   ],
+   "imagem": "Mão de um homem idoso com punho de camisa do século XIX segurando um frasco de vidro com líquido turvo diante de outros homens de terno desfocados ao fundo, sem rostos visíveis. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "He gets diarrhea for about a week. And that's it. He survives and claims victory.",
+   "destaques": [
+    "claims victory"
+   ],
+   "imagem": "Diário de laboratório antigo aberto numa mesa de madeira com anotações à mão ilegíveis, pena e tinteiro, luz de vela, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "But Koch was right. Today we think Pettenkofer just got lucky, maybe with some immunity. Still, his push for clean water and sewers helped save Munich from cholera.",
+   "destaques": [
+    "Koch was right"
+   ],
+   "imagem": "Galeria de esgoto subterrânea de tijolos do século XIX bem construída, água corrente limpa, iluminação de lampiões, perspectiva profunda, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Would you have done it? Comment NOPE.",
+   "destaques": [
+    "NOPE"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "In 1892 a cholera epidemic hit Hamburg, killing over 8,000 people.",
+  "Robert Koch held that Vibrio cholerae causes cholera; Pettenkofer argued germs alone were not enough (soil/groundwater theory).",
+  "On October 7, 1892, Pettenkofer swallowed a cholera culture obtained from Koch's lab, in front of witnesses.",
+  "He suffered diarrhea for about a week and survived; the modern view is that he had a mild case, possibly with prior immunity.",
+  "His sanitation work (clean water, sewers) helped end Munich's recurrent epidemics."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Max_Joseph_von_Pettenkofer",
+  "https://www.lmu.de/en/about-lmu/structure/central-university-administration/communications-and-media-relations/press-room/press-release/the-father-of-hygiene.html",
+  "https://www.srf.ch/wissen/forschung-nobelpreise/beruehmter-selbstversuch-es-waere-kein-selbstmord-ich-stuerbe-im-dienste-der-wissenschaft"
+ ]
+}
