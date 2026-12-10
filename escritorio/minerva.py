@@ -143,7 +143,13 @@ def antes_de_subir(c, vid, quando):
     r = comum.ler_json(comum.pasta(cid, vid) / "roteiro.json", {})
     prob = []
     t = r.get("titulo_youtube", "")
-    if not t or len(t) > 100 or "#shorts" not in t.lower():
+    if c.get("seo") == "feed":
+        # formato do feed de Shorts: título curto, sem hashtag nenhuma (nem #shorts)
+        import re
+        t2 = re.sub(r"\s*#\S+", "", t).strip()
+        if not t2 or len(t2) > 100:
+            prob.append("o título precisa ter até 100 caracteres (as hashtags saem no envio)")
+    elif not t or len(t) > 100 or "#shorts" not in t.lower():
         prob.append("o título precisa ter até 100 caracteres e #shorts")
     if not r.get("descricao"):
         prob.append("falta a descrição")

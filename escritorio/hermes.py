@@ -81,6 +81,8 @@ def publicar(c, vid, arquivo, publicar_em=None):
         cred = (im or {}).get("creditos") or []
         en = c.get("idioma", "pt-BR").startswith("en")
         desc = ("\n".join((["Archive images:" if en else "Imagens de acervo:"] + [f"▸ {x}" for x in cred[:8]])) if cred else "")
+        if c.get("aviso_feed"):     # aviso obrigatório do canal (ex.: canal de fãs, sem ligação com a Rockstar)
+            desc = (c["aviso_feed"].strip() + ("\n\n" + desc if desc else "")).strip()
         tags = []
     corpo = {"snippet": {"title": titulo, "description": desc, "tags": tags,
                          "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": c.get("idioma", "pt-BR"), "defaultAudioLanguage": c.get("idioma", "pt-BR")},
