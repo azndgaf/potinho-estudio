@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T22:47:42+00:00",
-   "nivel": "folga"
+   "acao": "trecho 6: reaproveitando a voz já gravada",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:30:06+00:00",
+   "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T22:47:42+00:00",
-   "nivel": "folga"
+   "acao": "animando 4 blocos (0.7 min) · corte3",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:51:40+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -77,7 +77,7 @@
    "acao": "animando 4 blocos (0.7 min) · corte3",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:25:17+00:00",
+   "quando": "2026-12-10T22:51:40+00:00",
    "nivel": "info"
   },
   {
@@ -85,7 +85,7 @@
    "acao": "animando 4 blocos (0.5 min) · corte2",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:24:09+00:00",
+   "quando": "2026-12-10T22:50:32+00:00",
    "nivel": "info"
   },
   {
@@ -93,7 +93,7 @@
    "acao": "animando 5 blocos (0.8 min) · corte1",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:22:28+00:00",
+   "quando": "2026-12-10T22:48:51+00:00",
    "nivel": "info"
   },
   {
@@ -101,47 +101,47 @@
    "acao": "animando 55 blocos (9.4 min) · longo",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:04:11+00:00",
+   "quando": "2026-12-10T22:30:26+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 6 da narração",
+   "acao": "trecho 6: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:03:29+00:00",
+   "quando": "2026-12-10T22:30:06+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 5 da narração",
+   "acao": "trecho 5: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:02:38+00:00",
+   "quando": "2026-12-10T22:29:42+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 4 da narração",
+   "acao": "trecho 4: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:01:48+00:00",
+   "quando": "2026-12-10T22:29:18+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 3 da narração",
+   "acao": "trecho 3: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:00:59+00:00",
+   "quando": "2026-12-10T22:28:55+00:00",
    "nivel": "info"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 2 da narração",
+   "acao": "trecho 2: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:00:12+00:00",
+   "quando": "2026-12-10T22:28:34+00:00",
    "nivel": "info"
   },
   {
@@ -149,15 +149,15 @@
    "acao": "trecho 1: alinhamento aproximado (fala fora do roteiro no áudio (0 palavras antes, 55 depois, 57 a mais no total))",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T22:00:12+00:00",
+   "quando": "2026-12-10T22:28:34+00:00",
    "nivel": "alerta"
   },
   {
    "agente": "orfeu",
-   "acao": "gravando o trecho 1 da narração",
+   "acao": "trecho 1: reaproveitando a voz já gravada",
    "canal": "financas",
    "video": "20261212-a-vista-ou-parcelado-sem-juros",
-   "quando": "2026-12-10T21:59:12+00:00",
+   "quando": "2026-12-10T22:28:05+00:00",
    "nivel": "info"
   },
   {
@@ -479,329 +479,9 @@
    "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
    "quando": "2026-12-10T22:40:36+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:40:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:40:24+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (66.8s) ✔",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:40:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:39:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:37:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:37:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 64.9s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:37:05+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 97% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:37:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:36:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:36:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:36:46+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:36:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
-   "quando": "2026-12-10T22:36:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:36:44+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:36:44+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:36:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:36:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (60.3s) ✔",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:36:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:35:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:33:47+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:33:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 58.3s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:33:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 96% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:33:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (58.3s)",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando a narração com a voz Will - Deep, Smooth and Affectionate",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:34+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "potinho",
-   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
-   "quando": "2026-12-10T22:32:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "erro: o título precisa ter até 100 caracteres e #shorts",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:32:30+00:00",
-   "nivel": "erro"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:32:30+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:32:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:32:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (59.6s) ✔",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:32:18+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:31:19+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:29:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:29:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 57.6s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:29:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 92% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:29:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "narração pronta (57.6s)",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T22:28:51+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T22:47:40+00:00",
+ "atualizado": "2026-12-10T22:51:40+00:00",
  "turno": null,
  "conversa": [
   {
