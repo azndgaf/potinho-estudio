@@ -1,20 +1,20 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-09T23:41:39+00:00",
+ "atualizado": "2026-12-10T02:29:48+00:00",
  "kpis": {
-  "inscritos": 1,
+  "inscritos": 2,
   "views_total": 51,
-  "videos_no_canal": 5,
+  "videos_no_canal": 6,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 32,
-  "publicados_7d": 5,
+  "publicados_7d": 6,
   "meta_por_dia": 2,
-  "mediana_views_24h": 14,
-  "curtidas_por_mil": 137.9,
-  "views_90d_escritorio": 94,
-  "progresso_inscritos": 0.1,
+  "mediana_views_24h": 16.5,
+  "curtidas_por_mil": 137.2,
+  "views_90d_escritorio": 113,
+  "progresso_inscritos": 0.2,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
@@ -32,13 +32,53 @@
   },
   {
    "data": "2026-12-09",
-   "inscritos": 1,
+   "inscritos": 2,
    "views": 51,
-   "videos": 5
+   "videos": 6
   }
  ],
- "licoes": [],
+ "licoes": [
+  {
+   "dimensao": "estilo_legenda",
+   "melhor": "0",
+   "pior": "1",
+   "texto": "Em estilo de legenda, “estilo 1” rende 1,3x a mediana (2 vídeos) contra 0,7x de “estilo 2” (2 vídeos)."
+  },
+  {
+   "dimensao": "faixa",
+   "melhor": "tarde",
+   "pior": "noite",
+   "texto": "Em horário de publicação, “tarde” rende 1,3x a mediana (2 vídeos) contra 0,7x de “noite” (2 vídeos)."
+  }
+ ],
  "videos": [
+  {
+   "id": "20261208-the-chicken-that-lived-without-a-head",
+   "youtube": "8uXZzNhd8BA",
+   "titulo": "The Chicken That Lived 18 Months Without a Head",
+   "publicado_em": "2026-12-10T01:14:25+00:00",
+   "formato": "science_shock",
+   "voz": null,
+   "estilo_legenda": 2,
+   "faixa": "noite",
+   "duracao": 46,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 9,
+   "gancho_palavras": 8,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 8,
+    "likes": 2,
+    "comentarios": 1,
+    "quando": "2026-12-10T02:29:48+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 250.0
+  },
   {
    "id": "20261208-the-bear-who-joined-the-army",
    "youtube": "FYPcahOB11Y",
@@ -58,13 +98,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 29,
-    "likes": 4,
+    "views": 38,
+    "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:39+00:00"
+    "quando": "2026-12-10T02:29:48+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 137.9
+   "curtidas_por_mil": 131.6
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -80,18 +120,23 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 9,
    "gancho_palavras": 11,
-   "m24": null,
+   "m24": {
+    "views": 19,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 18,
-    "likes": 1,
+    "views": 20,
+    "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:39+00:00"
+    "quando": "2026-12-10T02:29:48+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 55.6
+   "nota": 1.15,
+   "curtidas_por_mil": 105.3,
+   "leitura": "estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
   },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
@@ -117,13 +162,13 @@
    "m30d": null,
    "atual": {
     "views": 15,
-    "likes": 1,
+    "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:39+00:00"
+    "quando": "2026-12-10T02:29:48+00:00"
    },
-   "nota": 1.0,
+   "nota": 0.85,
    "curtidas_por_mil": 71.4,
-   "leitura": ""
+   "leitura": "estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
   },
   {
    "id": "20261207-the-great-molasses-flood-1919",
@@ -151,11 +196,11 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:39+00:00"
+    "quando": "2026-12-10T02:29:48+00:00"
    },
-   "nota": 0.21,
+   "nota": 0.18,
    "curtidas_por_mil": 333.3,
-   "leitura": "bem abaixo do normal do canal"
+   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
   },
   {
    "id": "20261207-the-ice-king-who-shipped-ice-to-india",
@@ -183,11 +228,11 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:39+00:00"
+    "quando": "2026-12-10T02:29:48+00:00"
    },
-   "nota": 2.0,
+   "nota": 1.7,
    "curtidas_por_mil": 142.9,
-   "leitura": "bem acima do normal do canal"
+   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
   }
  ]
 }

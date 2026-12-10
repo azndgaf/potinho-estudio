@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-09T23:41:41+00:00",
+ "atualizado": "2026-12-10T02:29:49+00:00",
  "kpis": {
   "inscritos": 28,
   "views_total": 6141,
@@ -12,8 +12,8 @@
   "publicados_7d": 12,
   "meta_por_dia": 3,
   "mediana_views_24h": 75,
-  "curtidas_por_mil": 56.6,
-  "views_90d_escritorio": 996,
+  "curtidas_por_mil": 55.5,
+  "views_90d_escritorio": 1036,
   "progresso_inscritos": 2.8,
   "progresso_views_shorts_90d": 0.01
  },
@@ -83,13 +83,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 28,
-    "likes": 2,
+    "views": 53,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 71.4
+   "curtidas_por_mil": 56.6
   },
   {
    "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
@@ -110,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 15,
+    "views": 20,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 133.3
+   "curtidas_por_mil": 100.0
   },
   {
    "id": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
@@ -137,13 +137,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 49,
+    "views": 53,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 40.8
+   "curtidas_por_mil": 37.7
   },
   {
    "id": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
@@ -168,10 +168,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 56,
-    "likes": 8,
+    "views": 60,
+    "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 0.75,
    "curtidas_por_mil": 125.0,
@@ -203,7 +203,7 @@
     "views": 56,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 0.73,
    "curtidas_por_mil": 54.5,
@@ -235,7 +235,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 0.32,
    "curtidas_por_mil": 125.0,
@@ -267,7 +267,7 @@
     "views": 85,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 80.0,
@@ -296,10 +296,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 243,
+    "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 2.99,
    "curtidas_por_mil": 35.7,
@@ -335,7 +335,7 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 0.81,
    "curtidas_por_mil": 58.8,
@@ -371,7 +371,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 1.69,
    "curtidas_por_mil": 29.2,
@@ -404,10 +404,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 109,
+    "views": 110,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 1.32,
    "curtidas_por_mil": 45.9,
@@ -443,7 +443,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-09T23:41:41+00:00"
+    "quando": "2026-12-10T02:29:49+00:00"
    },
    "nota": 1.59,
    "curtidas_por_mil": 47.6,
