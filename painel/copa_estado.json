@@ -1,14 +1,5 @@
 {
  "usados": [
-  "licao:2026-12-10T12:13:53+00:00",
-  "views:m24:20261207-the-great-emu-war-1932",
-  "licao:2026-12-10T12:13:53+00:00",
-  "views:m24:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
-  "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-  "revisao:20261206-o-grande-fedor-de-londres-1858",
-  "chefe:duracao",
-  "chefe:comunidade",
-  "chefe:imagens",
   "revisao:20261207-the-great-molasses-flood-1919",
   "revisao:20261207-the-ice-king-who-shipped-ice-to-india",
   "views:m72:20261206-os-dias-de-rede-de-comunicacao-dos-m",
@@ -39,6 +30,15 @@
   "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
   "fila:2",
   "chefe:cta",
-  "chefe:suave"
+  "chefe:suave",
+  "revisao:20261207-the-great-emu-war-1932",
+  "licao:2026-12-10T21:56:36+00:00",
+  "views:m24:20261207-the-great-molasses-flood-1919",
+  "revisao:20261207-a-revolta-da-vacina-rio-1904",
+  "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
+  "views:m24:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "chefe:imagens",
+  "chefe:suave",
+  "chefe:repetir"
  ]
 }

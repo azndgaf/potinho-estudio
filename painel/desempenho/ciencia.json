@@ -1,7 +1,7 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T20:06:29+00:00",
+ "atualizado": "2026-12-10T21:56:43+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 96,
@@ -13,7 +13,7 @@
   "meta_por_dia": 2,
   "mediana_views_24h": 19,
   "curtidas_por_mil": 105.3,
-  "views_90d_escritorio": 213,
+  "views_90d_escritorio": 229,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -77,13 +77,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 8,
+    "views": 10,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 250.0
+   "curtidas_por_mil": 200.0
   },
   {
    "id": "20261208-the-chicken-that-lived-without-a-head",
@@ -107,7 +107,7 @@
     "views": 10,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 100.0
@@ -135,10 +135,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 109,
+    "views": 122,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 4.53,
    "curtidas_por_mil": 69.8,
@@ -167,10 +167,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 39,
+    "views": 40,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 105.3,
@@ -202,7 +202,7 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.74,
    "curtidas_por_mil": 71.4,
@@ -234,7 +234,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.16,
    "curtidas_por_mil": 333.3,
@@ -270,7 +270,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.47,
    "curtidas_por_mil": 137.9,

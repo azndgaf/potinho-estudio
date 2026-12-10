@@ -1,7 +1,7 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-10T20:06:30+00:00",
+ "atualizado": "2026-12-10T21:56:43+00:00",
  "kpis": {
   "inscritos": 3,
   "views_total": 204,
@@ -13,7 +13,7 @@
   "meta_por_dia": null,
   "mediana_views_24h": 22,
   "curtidas_por_mil": 34.5,
-  "views_90d_escritorio": 222,
+  "views_90d_escritorio": 223,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -85,8 +85,8 @@
    "atual": {
     "views": 0,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -110,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 14,
+    "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 71.4
+   "curtidas_por_mil": 66.7
   },
   {
    "id": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
@@ -140,7 +140,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -167,7 +167,7 @@
     "views": 29,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 34.5
@@ -198,7 +198,7 @@
     "views": 22,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 45.5,
@@ -230,7 +230,7 @@
     "views": 42,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.86,
    "curtidas_por_mil": 48.8,
@@ -262,7 +262,7 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -294,7 +294,7 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.05,
    "curtidas_por_mil": 43.5,
@@ -326,7 +326,7 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.59,
    "curtidas_por_mil": 0.0,
@@ -358,7 +358,7 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 1.36,
    "curtidas_por_mil": 33.3,
@@ -390,7 +390,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,
@@ -426,7 +426,7 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.64,
    "curtidas_por_mil": 58.8,
@@ -462,7 +462,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T20:06:29+00:00"
+    "quando": "2026-12-10T21:56:43+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,

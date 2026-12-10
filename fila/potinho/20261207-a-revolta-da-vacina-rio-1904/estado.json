@@ -30,9 +30,13 @@
   [
    "2026-12-08T15:47:31+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-10T21:56:39+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "A Revolta da Vacina, Rio de Janeiro 1904",
  "formato": "fato_absurdo",
  "titulo": "Quando o Rio virou campo de batalha por causa de uma vacina #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 0,
  "youtube_id": "Pn2IgiSFtQ0",
  "publicar_em": "2026-12-10T20:09:53+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-10T20:09:53+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 19,
+  "likes": 2,
+  "comentarios": 1,
+  "quando": "2026-12-10T21:56:43+00:00"
+ }
 }
