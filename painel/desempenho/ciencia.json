@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T02:29:48+00:00",
+ "atualizado": "2026-12-10T04:18:55+00:00",
  "kpis": {
   "inscritos": 2,
   "views_total": 51,
   "videos_no_canal": 6,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 32,
+  "views_1d": 0,
   "publicados_7d": 6,
   "meta_por_dia": 2,
   "mediana_views_24h": 16.5,
   "curtidas_por_mil": 137.2,
-  "views_90d_escritorio": 113,
+  "views_90d_escritorio": 115,
   "progresso_inscritos": 0.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -32,6 +32,12 @@
   },
   {
    "data": "2026-12-09",
+   "inscritos": 2,
+   "views": 51,
+   "videos": 6
+  },
+  {
+   "data": "2026-12-10",
    "inscritos": 2,
    "views": 51,
    "videos": 6
@@ -73,8 +79,8 @@
    "atual": {
     "views": 8,
     "likes": 2,
-    "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "comentarios": 0,
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 250.0
@@ -101,7 +107,7 @@
     "views": 38,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 131.6
@@ -129,10 +135,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 20,
+    "views": 21,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": 1.15,
    "curtidas_por_mil": 105.3,
@@ -161,10 +167,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 15,
+    "views": 16,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": 0.85,
    "curtidas_por_mil": 71.4,
@@ -196,7 +202,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": 0.18,
    "curtidas_por_mil": 333.3,
@@ -228,7 +234,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T02:29:48+00:00"
+    "quando": "2026-12-10T04:18:54+00:00"
    },
    "nota": 1.7,
    "curtidas_por_mil": 142.9,
