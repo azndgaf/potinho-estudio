@@ -36,25 +36,25 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:30+00:00",
-   "nivel": "folga"
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:13:45+00:00",
+   "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:30+00:00",
-   "nivel": "folga"
+   "acao": "animando 4 blocos (0.7 min) · corte3",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:27:11+00:00",
+   "nivel": "info"
   },
   "hermes": {
-   "acao": "descansando",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T23:23:30+00:00",
-   "nivel": "folga"
+   "acao": "no ar: youtu.be/-iOP9O6Fr68",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte3",
+   "quando": "2026-12-10T23:28:30+00:00",
+   "nivel": "info"
   },
   "minerva": {
    "acao": "descansando",
@@ -73,8 +73,160 @@
  },
  "eventos": [
   {
-   "agente": "iris",
-   "acao": "comentário de abertura publicado",
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/-iOP9O6Fr68",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte3",
+   "quando": "2026-12-10T23:28:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 20:30)",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte3",
+   "quando": "2026-12-10T23:28:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/rIbBC1w2lbc",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte2",
+   "quando": "2026-12-10T23:28:27+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 16:41)",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte2",
+   "quando": "2026-12-10T23:28:25+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/SHrT-zDjyB4",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte1",
+   "quando": "2026-12-10T23:28:25+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 12:27)",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte1",
+   "quando": "2026-12-10T23:28:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "capa personalizada aplicada",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:28:23+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "no ar: youtu.be/Llp0qYLoHJY",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:28:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube (agendado para 12/12 10:28)",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:28:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 4 blocos (0.7 min) · corte3",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:27:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.8 min) · corte2",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:26:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.7 min) · corte1",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:25:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 51 blocos (8.4 min) · longo",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:14:05+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:13:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:13:03+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:12:18+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:10:06+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:09:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-10T23:08:37+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 4 blocos (0.7 min) · corte3",
    "canal": "financas",
    "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
    "quando": "2026-12-10T23:23:29+00:00",
@@ -713,7 +865,7 @@
    "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T23:23:29+00:00",
+ "atualizado": "2026-12-10T23:28:30+00:00",
  "turno": null,
  "conversa": [
   {

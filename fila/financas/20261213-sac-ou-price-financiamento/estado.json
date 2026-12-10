@@ -10,8 +10,22 @@
   [
    "2026-12-10T21:52:41+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-10T23:24:11+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T23:28:23+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto",
- "titulo": "SAC ou Price? A escolha que muda dezenas de milhares no seu financiamento"
+ "estado": "agendado",
+ "titulo": "SAC ou Price? A escolha que muda dezenas de milhares no seu financiamento",
+ "duracao": 501.1,
+ "capa_ok": true,
+ "youtube_id": "Llp0qYLoHJY",
+ "privacidade": "public",
+ "comentario_pendente": "Você escolheria SAC ou Price? 👇",
+ "publicar_em": "2026-12-12T13:28:33+00:00"
 }
