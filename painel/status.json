@@ -36,18 +36,18 @@
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "descansando",
+   "acao": "gravando o trecho 6 da narração",
    "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T21:56:44+00:00",
-   "nivel": "folga"
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:03:29+00:00",
+   "nivel": "info"
   },
   "lumiere": {
-   "acao": "descansando",
+   "acao": "animando 4 blocos (0.7 min) · corte3",
    "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T21:56:44+00:00",
-   "nivel": "folga"
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:25:17+00:00",
+   "nivel": "info"
   },
   "hermes": {
    "acao": "descansando",
@@ -72,6 +72,94 @@
   }
  },
  "eventos": [
+  {
+   "agente": "lumiere",
+   "acao": "animando 4 blocos (0.7 min) · corte3",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:25:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 4 blocos (0.5 min) · corte2",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:24:09+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 5 blocos (0.8 min) · corte1",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:22:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "animando 55 blocos (9.4 min) · longo",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:04:11+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 6 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:03:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 5 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:02:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 4 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:01:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 3 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:00:59+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 2 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:00:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "trecho 1: alinhamento aproximado (fala fora do roteiro no áudio (0 palavras antes, 55 depois, 57 a mais no total))",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T22:00:12+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "gravando o trecho 1 da narração",
+   "canal": "financas",
+   "video": "20261212-a-vista-ou-parcelado-sem-juros",
+   "quando": "2026-12-10T21:59:12+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -623,97 +711,9 @@
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
    "quando": "2026-12-10T08:52:39+00:00",
    "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T08:52:37+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T08:52:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 12/12 06:19); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T08:52:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "radar do nicho atualizado (15 vídeos em alta)",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T08:52:36+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T08:52:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T08:52:33+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T08:52:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T06:25:42+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T06:25:42+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T06:25:42+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T06:25:41+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T21:56:43+00:00",
+ "atualizado": "2026-12-10T22:25:17+00:00",
  "turno": null,
  "conversa": [
   {

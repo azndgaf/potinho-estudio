@@ -10,8 +10,13 @@
   [
    "2026-12-10T21:50:00+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-10T22:21:18+00:00",
+   "renderizado"
   ]
  ],
- "estado": "pronto",
- "titulo": "À vista com desconto ou parcelado sem juros? A conta que ninguém faz"
+ "estado": "renderizado",
+ "titulo": "À vista com desconto ou parcelado sem juros? A conta que ninguém faz",
+ "duracao": 563.6
 }
