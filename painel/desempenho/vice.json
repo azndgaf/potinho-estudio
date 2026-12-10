@@ -1,7 +1,7 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-10T23:52:19+00:00",
+ "atualizado": "2026-12-10T23:54:06+00:00",
  "kpis": {
   "inscritos": 13,
   "views_total": 10668,
@@ -12,7 +12,7 @@
   "publicados_7d": 2,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 55.9,
+  "curtidas_por_mil": 58.8,
   "views_90d_escritorio": 141,
   "progresso_inscritos": 1.3,
   "progresso_views_shorts_90d": 0.0
@@ -58,13 +58,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 115,
+    "views": 117,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T23:52:18+00:00"
+    "quando": "2026-12-10T23:54:06+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 34.8
+   "curtidas_por_mil": 34.2
   },
   {
    "id": "20261209-gta6-easter-egg-do-super-mario",
@@ -85,13 +85,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 26,
+    "views": 24,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T23:52:18+00:00"
+    "quando": "2026-12-10T23:54:06+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 76.9
+   "curtidas_por_mil": 83.3
   }
  ]
 }

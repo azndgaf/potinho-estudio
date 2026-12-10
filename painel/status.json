@@ -4,74 +4,122 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "financas",
+   "canal": "vice",
    "video": null,
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
-   "quando": "2026-12-10T23:52:19+00:00",
+   "quando": "2026-12-10T23:54:06+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:05+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 13/12 06:00); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:04+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 13/12 22:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:01+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:00+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
@@ -663,59 +711,188 @@
    "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
    "quando": "2026-12-10T23:40:28+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (5.4s); o ideal é até ~3s; cena(s) longa(s) demais: 2, 4, 5, 6.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:40:24+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:40:01+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/QpHpWU0O5DI vai ao ar 12/12 12:00 (Brasília)",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:40:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:39:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 12/12 às 12:00. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:39:49+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
-   "quando": "2026-12-10T23:39:48+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T23:52:18+00:00",
+ "atualizado": "2026-12-10T23:54:05+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "minerva",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "sherazade",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "herodoto",
+   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "argos",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O verão em que Londres fedeu tanto que mudou a história”: gancho longo (10.0s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um tsunami de melaço invadiu uma cidade inteira”: gancho longo (8.6s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 29 visualizações e 4 curtidas em 3 dias.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "tome",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "lumiere",
+   "texto": "Aprendi isso com o Victor: Fatos sempre conferidos em fontes antes de virar roteiro.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:08+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T23:54:05+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T23:54:04+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T23:54:01+00:00"
+  },
   {
    "de": "orfeu",
    "para": "sherazade",
@@ -1535,170 +1712,6 @@
    "video": null,
    "quando": "2026-12-10T23:23:31+00:00",
    "lugar": "copa"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "Temos 5 vídeos na fila. Com 3 por dia, dá uns 2 dia(s) de folga.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:23:31+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:23:31+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:23:31+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The U.S. Once BANNED Sliced Bread” fez 14 visualizações e 1 curtidas em 24h.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:23:31+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-10T23:23:28+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T23:23:27+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:26+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:26+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:26+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 62.2s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:23:17+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 60.2s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:41+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (60s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:29+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:28+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:28+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “A pedra que DESTRAVOU os hieróglifos”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-10T23:20:23+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Tropecei: o título precisa ter até 100 caracteres e #shorts. Anotei a lição; tentamos de novo no próximo turno.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Parei aqui: o título precisa ter até 100 caracteres e #shorts.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:23+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 42.4s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:20:18+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 40.4s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-10T23:18:32+00:00"
   }
  ]
 }

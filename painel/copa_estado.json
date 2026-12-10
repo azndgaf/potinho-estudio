@@ -1,14 +1,5 @@
 {
  "usados": [
-  "revisao:20261208-the-town-thats-been-burning-since-1962",
-  "chefe:erros",
-  "revisao:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-  "revisao:20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
-  "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
-  "fila:2",
-  "chefe:cta",
-  "chefe:suave",
-  "revisao:20261207-the-great-emu-war-1932",
   "licao:2026-12-10T21:56:36+00:00",
   "views:m24:20261207-the-great-molasses-flood-1919",
   "revisao:20261207-a-revolta-da-vacina-rio-1904",
@@ -39,6 +30,15 @@
   "views:m72:20261206-os-sapatos-de-salto-alto-usados-por-",
   "chefe:comunidade",
   "chefe:erros",
-  "chefe:duracao"
+  "chefe:duracao",
+  "chefe:fatos",
+  "chefe:custo",
+  "views:m72:20261207-the-ice-king-who-shipped-ice-to-india",
+  "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "revisao:20261206-os-dias-de-rede-de-comunicacao-dos-m",
+  "revisao:20261206-o-grande-fedor-de-londres-1858",
+  "chefe:erros",
+  "chefe:cta",
+  "chefe:custo"
  ]
 }
