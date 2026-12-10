@@ -1,0 +1,98 @@
+{
+ "titulo_youtube": "The Lake That Breathed Out DEATH",
+ "titulo_tela": "THIS LAKE KILLED A VALLEY",
+ "descricao": "On the night of August 21, 1986, Lake Nyos in Cameroon suddenly released a huge cloud of carbon dioxide from its depths. The gas, heavier than air, flowed down the valleys and killed 1,746 people and about 3,500 animals. Today pipes vent the gas from the bottom of the lake so it can't build up again.",
+ "hashtags": [
+  "#science",
+  "#geology",
+  "#lakenyos",
+  "#nature",
+  "#history",
+  "#didyouknow"
+ ],
+ "comentario": "Had you ever heard of a limnic eruption?",
+ "trilha": "Quiet, eerie documentary underscore with soft drones, night insects and a slow, sorrowful cello",
+ "formato": "weird_science",
+ "tema": "The Lake Nyos disaster of 1986",
+ "chave_tema": "lake nyos carbon dioxide disaster cameroon 1986",
+ "cenas": [
+  {
+   "fala": "This peaceful lake once killed a whole valley.",
+   "destaques": [
+    "whole valley"
+   ],
+   "imagem": "Lago de cratera vulcânica cercado de colinas verdes na África ao entardecer, água parada e escura, névoa baixa, clima calmo e inquietante, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Lake Nyos, in Cameroon, sits in an old volcanic crater. For years, carbon dioxide from below quietly dissolved into its deep water.",
+   "destaques": [
+    "carbon dioxide"
+   ],
+   "imagem": "Corte ilustrado realista de um lago profundo em cratera vulcânica mostrando bolhas de gás presas na água escura do fundo, camadas de água, estilo documentário. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "August 21, 1986, around nine thirty at night. Something disturbs the lake, and the gas erupts all at once, like opening a shaken soda.",
+   "destaques": [
+    "shaken soda"
+   ],
+   "imagem": "Superfície de um lago à noite explodindo numa enorme coluna de água e espuma sob a lua, colinas escuras ao redor, cena dramática, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Carbon dioxide is heavier than air. So the invisible cloud flows down the hills, into the villages, while people sleep.",
+   "destaques": [
+    "heavier than air"
+   ],
+   "imagem": "Névoa baixa e fantasmagórica descendo por um vale verde até um vilarejo de casas simples com telhado de zinco à noite, luar, nenhuma pessoa visível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "1,746 people and around 3,500 animals die. Today, pipes pump gas up from the bottom of the lake, so it can never build up like that again.",
+   "destaques": [
+    "pipes"
+   ],
+   "imagem": "Balsa com uma tubulação vertical no meio de um lago de cratera soltando um jato fino de água e gás, colinas verdes ao redor, dia claro, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Comment WOW if you had never heard of this.",
+   "destaques": [
+    "WOW"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Lake Nyos is a crater lake in northwestern Cameroon, in a volcanic area; CO2 from magma below dissolved into its deep water.",
+  "On August 21, 1986 (around 9:30 p.m.), a limnic eruption released a large cloud of CO2.",
+  "CO2 is about 1.5 times denser than air; the cloud flowed down valleys into villages.",
+  "1,746 people and about 3,500 livestock died.",
+  "A degassing pipe was installed in 2001 and two more in 2011."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+  "https://www.britannica.com/event/Lake-Nyos-disaster",
+  "https://blogs.scientificamerican.com/history-of-geology/august-21-1986-the-lake-nyos-catastrophe/"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "titulo_youtube": "The Day the SUN Set Telegraphs on Fire",
+ "titulo_tela": "THE SUN SET TELEGRAPHS ON FIRE",
+ "descricao": "On September 1, 1859, astronomer Richard Carrington saw a blinding flash on the Sun: the first solar flare ever recorded. Within a day, the strongest geomagnetic storm on record hit Earth. Telegraph operators got shocks, some telegraph paper caught fire, and auroras lit up the sky as far south as Cuba.",
+ "hashtags": [
+  "#science",
+  "#space",
+  "#sun",
+  "#solarstorm",
+  "#history",
+  "#didyouknow"
+ ],
+ "comentario": "What would you do if the internet went down for weeks?",
+ "trilha": "Electric, suspenseful underscore with crackling static textures, pulsing synths and a bright orchestral rise",
+ "formato": "weird_science",
+ "tema": "The Carrington Event of 1859",
+ "chave_tema": "carrington event 1859 solar storm telegraph aurora",
+ "cenas": [
+  {
+   "fala": "In 1859, the Sun set telegraphs on fire.",
+   "destaques": [
+    "on fire"
+   ],
+   "imagem": "Aparelho de telégrafo de latão do século XIX soltando faíscas e uma pequena chama sobre papel numa mesa de madeira, estação de telégrafo escura, luz dramática. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "September 1. English astronomer Richard Carrington is sketching sunspots when two blinding white flashes erupt on the Sun.",
+   "destaques": [
+    "Richard Carrington"
+   ],
+   "imagem": "Richard Carrington's drawing of the sunspots, September 1, 1859",
+   "acervo": "Carrington sunspots 1859 drawing",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "It's the first solar flare anyone ever recorded. And it's about to hit Earth.",
+   "destaques": [
+    "first solar flare"
+   ],
+   "imagem": "Erupção solar gigante na superfície do Sol, filamentos de plasma laranja e branco explodindo no espaço, visão realista de telescópio. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Less than a day later, the strongest geomagnetic storm on record arrives. Telegraph operators get electric shocks, and some telegraph paper catches fire.",
+   "destaques": [
+    "electric shocks"
+   ],
+   "imagem": "Operador de telégrafo do século XIX de costas recuando da mesa enquanto o aparelho solta faíscas azuis, estação antiga com fios no teto, rosto não visível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Auroras light up the sky as far south as Cuba. Some people even wake up thinking it's already morning.",
+   "destaques": [
+    "as far south as Cuba"
+   ],
+   "imagem": "Aurora vermelha e verde intensa no céu noturno sobre uma praça colonial tropical com palmeiras em 1859, casas antigas, sem pessoas, cena surreal. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "Back then, it was mostly telegraphs. If a storm that big hit today, power grids and satellites could be in serious trouble.",
+   "destaques": [
+    "satellites"
+   ],
+   "imagem": "Satélite moderno em órbita sobre a Terra com uma tempestade solar brilhante ao fundo, auroras sobre o planeta, estilo realista. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Comment SUN if you think it will happen again.",
+   "destaques": [
+    "SUN"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "On September 1, 1859, Richard Carrington (and independently Richard Hodgson) recorded the first observed solar flare.",
+  "The Carrington Event peaked September 1-2, 1859, the most intense geomagnetic storm on record.",
+  "Telegraph operators received shocks and some telegraph paper caught fire.",
+  "Auroras were seen at low latitudes including Cuba; some people thought it was morning.",
+  "A comparable storm today could seriously disrupt power grids and satellites."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Carrington_Event",
+  "https://www.britannica.com/event/geomagnetic-storm-of-1859",
+  "https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event"
+ ]
+}
