@@ -74,7 +74,15 @@ def publicar(c, vid, arquivo, publicar_em=None):
     yt = youtube(c)
     comum.painel("hermes", "enviando o vídeo pro YouTube", cid, vid)
     tags = [h.lstrip("#") for h in r.get("hashtags", [])][:12] + (c.get("tags_fixas") or ["história", "curiosidades", "shorts"])
-    corpo = {"snippet": {"title": r["titulo_youtube"][:100], "description": descricao(c, r, im), "tags": tags,
+    titulo, desc = r["titulo_youtube"][:100], descricao(c, r, im)
+    if c.get("seo") == "feed":
+        # Short de história vive do feed (10/12/2026): título sem hashtag, descrição só com créditos obrigatórios, sem tags
+        titulo = re.sub(r"\s*#\S+", "", titulo).strip()[:100]
+        cred = (im or {}).get("creditos") or []
+        en = c.get("idioma", "pt-BR").startswith("en")
+        desc = ("\n".join((["Archive images:" if en else "Imagens de acervo:"] + [f"▸ {x}" for x in cred[:8]])) if cred else "")
+        tags = []
+    corpo = {"snippet": {"title": titulo, "description": desc, "tags": tags,
                          "categoryId": c.get("categoria_youtube", "27"), "defaultLanguage": c.get("idioma", "pt-BR"), "defaultAudioLanguage": c.get("idioma", "pt-BR")},
              "status": {"privacyStatus": c.get("privacidade", "public"), "selfDeclaredMadeForKids": False,
                         "containsSyntheticMedia": True, "embeddable": True}}
@@ -216,6 +224,11 @@ def proximo_horario(c):
             ate = fim_t - timedelta(minutes=2)
             if (ate - de).total_seconds() < 300:
                 continue
+            if c.get("horario_fixo"):
+                # horário fixo todo dia (10/12/2026): o início exato da janela; se já passou, a próxima janela
+                if base > ini_t:
+                    continue
+                return ini_t.astimezone(timezone.utc).replace(microsecond=0)
             seg = random.randint(0, int((ate - de).total_seconds()))
             alvo = de + timedelta(seconds=seg)
             if alvo.minute in (0, 30):

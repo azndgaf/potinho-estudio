@@ -250,7 +250,9 @@ def prefixo_fala(c, ep):
     """O que o narrador fala antes do roteiro: a marca (se o canal tiver marca_falada) e o nome do episódio."""
     from .lumiere import vinhetas_novas
     m = str(c.get("marca_falada") or "").strip() if vinhetas_novas(c["id"]) else ""
-    return ((m + " ") if m else "") + f"Episódio de hoje: {ep}."
+    if m:
+        return m          # vinheta curta (10/12): só a marca; o título do episódio vai ESCRITO na tela desde o 1º quadro
+    return f"Episódio de hoje: {ep}."
 
 
 def nome_episodio(r):

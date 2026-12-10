@@ -88,3 +88,5 @@ descricao_padrao: |
   ✅ Roteiro checado com fontes. Imagens e narração criadas com IA.
 marca_falada: "Um Potinho de Curiosidades."   # o narrador fala na vinheta nova, antes de "Episódio de hoje"
 vinhetas: ligadas               # vinhetas em rodízio (assets/potinho/intros); aprovadas pelo Victor em 09/12/2026
+seo: feed                    # Short de feed (vídeo do Matheus Celtic, 10/12): título sem hashtag, descrição só com créditos, sem tags
+horario_fixo: true           # sai sempre no início exato de cada janela

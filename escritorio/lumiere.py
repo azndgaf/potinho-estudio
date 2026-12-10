@@ -143,7 +143,15 @@ def ass_legendas(t, roteiro, estilo, fim_total, cta_ini, primeira_imagem, ep="")
     entra = r"{\fad(260,150)\fscx90\fscy90\t(0,450,\fscx100\fscy100)}"
     pal = t["palavras"]; npf = t.get("prefixo", 0) or 0
     nome = (t.get("episodio") or ep or "").upper().replace("{", "(").replace("}", ")")
-    if npf and len(pal) > npf:
+    tt = (estilo.get("titulo_tela") or "").upper().replace("{", "(").replace("}", ")")
+    capa = r"{\an8\pos(540,300)\fad(0,180)}"      # visível já no quadro 0, no alto (a legenda comum fica embaixo)
+    if estilo.get("mergulho") and npf and len(pal) > npf:
+        # vinheta curta: o narrador diz só a marca; o título fica escrito do 1º quadro até ~2,4 s dentro do gancho
+        sai = pal[npf]["ini"] + D - 0.12
+        if tt:
+            ass += f"Dialogue: 1,{ts(0)},{ts(sai + 2.4)},Nome,,0,0,0,,{capa}{tt}\n"
+        pal = pal[npf:]
+    elif npf and len(pal) > npf:
         # o narrador fala "Episódio de hoje: <nome>": o texto grande acompanha a voz, sem legenda comum por cima
         nm = estilo.get("marca_palavras", 0) or 0
         a0, a1 = pal[nm]["ini"] + D, pal[min(nm + 3, npf - 1)]["ini"] + D
@@ -157,8 +165,9 @@ def ass_legendas(t, roteiro, estilo, fim_total, cta_ini, primeira_imagem, ep="")
         ass += f"Dialogue: 1,{ts(D + 0.05)},{ts(D + 1.9)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
         if nome:
             ass += f"Dialogue: 1,{ts(D + 0.35)},{ts(D + 1.9)},Nome,,0,0,0,,{entra}{nome}\n"
-    else:
-        ass += f"Dialogue: 1,{ts(0.85)},{ts(1.98)},Ep,,0,0,0,,{entra}EPISÓDIO DE HOJE:\n"
+    elif tt:
+        # abertura rápida: título escrito por cima do gancho desde o quadro 0
+        ass += f"Dialogue: 1,{ts(0)},{ts(min(2.8, max(1.8, (pal[1]['ini'] + D) if len(pal) > 1 else 2.4) + 1.6))},Nome,,0,0,0,,{capa}{tt}\n"
     pop = r"{\fad(140,60)\fscx92\fscy92\t(0,220,\fscx100\fscy100)}"
     bl = [b for b in blocos(pal) if b[0]["ini"] + D < cta_ini - 0.05]
     for k, b in enumerate(bl):
@@ -230,6 +239,15 @@ def escolher_vinheta(cid, vid):
     return mp4, (wav if wav.exists() else (mp4 if tem_audio else None))
 
 
+def _titulo_tela(c, vid):
+    """Título ESCRITO no 1º quadro (10/12/2026: no feed o Short já começa tocando, o 1º quadro é a capa).
+    roteiro.titulo_tela > roteiro.episodio > título do YouTube sem hashtag/emoji."""
+    r = comum.ler_json(comum.pasta(c["id"], vid) / "roteiro.json", {})
+    t = r.get("titulo_tela") or r.get("episodio") or re.sub(r"#\S+", "", r.get("titulo_youtube", ""))
+    t = re.sub(r"[^\w\s.,!?:'’\-–—()%$&/ÀÁÂÃÇÉÊÍÓÔÕÚÜàáâãçéêíóôõúü]", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 def vinhetas_novas(cid):
     """As vinhetas em rodízio só entram depois do OK do Victor (vinhetas: ligadas no canal) ou numa prévia."""
     import os
@@ -262,10 +280,10 @@ def montar(c, vid, imagens, sons, trilha_arq):
     estilo = dict(c["estilos_legenda"][i_estilo])
     if intro.exists():
         estilo["vinheta"] = True
-    from .orfeu import prefixo_fala
-    n_marca = (len(prefixo_fala(c, "x").split()) - 4) if mergulho else 0     # palavras da marca antes de "Episódio de hoje: x."
+    n_marca = len(str(c.get("marca_falada") or "").split()) if mergulho else 0
     estilo["marca_palavras"] = n_marca
     estilo["mergulho"] = mergulho
+    estilo["titulo_tela"] = _titulo_tela(c, vid)
     comum.anotar(cid, vid, estilo_legenda=i_estilo)
     fim = t["duracao"] + D + 1.6
     lim = [x + D for x in t["cenas"]]          # início de cada cena (tempo do vídeo)
@@ -288,8 +306,8 @@ def montar(c, vid, imagens, sons, trilha_arq):
     ini_musica = (D - 1.2) if intro.exists() else 0
     if mergulho:
         pal0 = t["palavras"]
-        t_ep = (pal0[n_marca]["ini"] + D - 0.08) if npf > n_marca else D + 1.9
-        sai = (pal0[npf]["ini"] + D - 0.12) if npf and len(pal0) > npf else D + 4.0
+        sai = (pal0[npf]["ini"] + D - 0.12) if npf and len(pal0) > npf else D + 2.2
+        t_ep = (pal0[npf - 1]["fim"] + D - 0.1) if npf else sai - 0.3     # a nuvem chega quando a marca termina de ser dita
         fim_pote = lim[1] if lim[1] - sai < 3.6 else sai + 2.6
         ini_musica = sai - 0.6
         som_intro = trab / "vinheta.wav"
@@ -347,7 +365,7 @@ def montar(c, vid, imagens, sons, trilha_arq):
     # legendas + CTA + áudio
     comum.painel("lumiere", "legendas, CTA e mixagem", cid, vid)
     from .orfeu import nome_episodio
-    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, 0.0 if rapida else fim_pote, nome_episodio(r)), encoding="utf-8")
+    (trab / "legendas.ass").write_text(ass_legendas(t, r, estilo, fim, cta_ini, 0.0 if (rapida or mergulho) else fim_pote, nome_episodio(r)), encoding="utf-8")
     cta_p = [p for p in t["palavras"] if p["cena"] == n_cenas - 1]
     alvo = c.get("cta_alvos") or ["coment", "curt", "inscrev", "sininho"]   # palavras da fala que acendem cada botão
     t_rows = []
