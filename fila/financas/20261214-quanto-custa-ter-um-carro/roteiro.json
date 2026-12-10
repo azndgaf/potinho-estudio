@@ -1,0 +1,738 @@
+{
+ "titulo_youtube": "Quanto custa ter um carro de verdade? A conta que vai te assustar",
+ "descricao": "Quanto custa ter um carro de verdade, além da gasolina: IPVA, seguro, manutenção, estacionamento, depreciação e o custo do dinheiro parado no carro. Fazemos a conta completa, o custo por quilômetro e comparamos com outras opções.\n\nValores dos exemplos são hipotéticos, só para ilustrar. Não é recomendação financeira.",
+ "hashtags": [
+  "#carro",
+  "#educacaoFinanceira",
+  "#financasPessoais",
+  "#dinheiro",
+  "#IPVA"
+ ],
+ "tags": [
+  "quanto custa ter um carro",
+  "custo de um carro",
+  "IPVA",
+  "depreciação",
+  "custo por km",
+  "carro ou aplicativo",
+  "educação financeira",
+  "finanças pessoais"
+ ],
+ "comentario": "Quanto você acha que o seu carro custa por mês? 👇",
+ "capitulos": true,
+ "chave_tema": "true cost of owning a car depreciation ipva",
+ "blocos": [
+  {
+   "fala": "Pergunta rápida: quanto custa o seu carro por mês? Se você pensou na gasolina, ou na parcela, provavelmente está errando por muito. Hoje a gente faz a conta completa.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Carro",
+    "texto": "Quanto custa de verdade?",
+    "destaques": [
+     "verdade?"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos ver os custos que todo mundo vê, os que ninguém vê, o custo por quilômetro, e como comparar com aplicativo, transporte público ou um carro mais barato.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Neste vídeo",
+    "itens": [
+     "Os custos que você vê",
+     "Os custos invisíveis",
+     "O custo por km",
+     "Como comparar"
+    ]
+   }
+  },
+  {
+   "fala": "Nosso exemplo: um carro de oitenta mil reais, rodando doze mil quilômetros por ano. Todos os valores são exemplos, então no fim você refaz a conta com os seus números.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Exemplo (hipotético)",
+    "itens": [
+     "Carro de R$ 80 mil",
+     "12 mil km por ano",
+     "Fazendo 12 km por litro",
+     "Gasolina a R$ 6"
+    ]
+   }
+  },
+  {
+   "fala": "Começando pelos custos que você vê.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 1",
+    "texto": "Os custos que você vê",
+    "destaques": [
+     "vê"
+    ]
+   }
+  },
+  {
+   "fala": "Combustível. Doze mil quilômetros, fazendo doze por litro, são mil litros por ano. Com a gasolina de exemplo a seis reais, são seis mil reais. Quinhentos por mês.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 6000.0,
+    "prefixo": "R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "de combustível (R$ 500 por mês)",
+    "antes": "12 mil km ÷ 12 km/l × R$ 6"
+   }
+  },
+  {
+   "fala": "IPVA. Em São Paulo, Minas e Rio, o imposto do carro de passeio é de quatro por cento do valor venal. No nosso carro, três mil e duzentos reais por ano. Em outros estados a alíquota é menor, como no Paraná, com um vírgula nove.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3200.0,
+    "prefixo": "R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "de IPVA (4% de R$ 80 mil)",
+    "antes": "IPVA em SP, MG e RJ"
+   }
+  },
+  {
+   "fala": "Seguro. Depende muito do carro, da cidade e do motorista. No nosso exemplo, vamos usar três mil e duzentos por ano.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 3200,
+    "prefixo": "R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "de seguro (exemplo)",
+    "antes": "Seguro"
+   }
+  },
+  {
+   "fala": "Manutenção: revisões, pneus, freios, bateria. Uns dois mil e quatrocentos por ano no exemplo. E os gastos do dia a dia, estacionamento, pedágio, lavagem: duzentos por mês, mais dois mil e quatrocentos no ano.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Manutenção",
+     "valor": "R$ 2.400",
+     "linhas": [
+      "por ano (exemplo)"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Estacionamento e cia.",
+     "valor": "R$ 2.400",
+     "linhas": [
+      "por ano (exemplo)"
+     ],
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "fala": "Somando os visíveis: uns dezessete mil reais por ano. Já é bem mais que só a gasolina. Mas a gente ainda nem chegou na parte mais cara.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 17200.0,
+    "prefixo": "R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "só nos custos que você vê",
+    "antes": "Combustível + IPVA + seguro + manutenção + dia a dia"
+   }
+  },
+  {
+   "fala": "Agora os custos invisíveis. Eles não aparecem em nenhum boleto, mas são reais.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 2",
+    "texto": "Os custos invisíveis",
+    "destaques": [
+     "invisíveis"
+    ]
+   }
+  },
+  {
+   "fala": "O primeiro é a depreciação. Todo carro perde valor com o tempo. Se o nosso carro perder dez por cento no ano, são oito mil reais que somem do seu patrimônio, sem você perceber.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 8000.0,
+    "prefixo": "– R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "de depreciação (10% no ano, exemplo)",
+    "antes": "O carro perdendo valor",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Carro zero costuma perder mais nos primeiros anos. E a depreciação varia muito de modelo pra modelo. Mas ela sempre existe, e é dinheiro seu.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Depreciação é dinheiro seu indo embora."
+   }
+  },
+  {
+   "fala": "O segundo é o custo de oportunidade. Os oitenta mil que estão no carro poderiam estar aplicados. Com um rendimento de exemplo de zero vírgula oito por cento ao mês, isso daria uns oito mil reais no ano.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 8000.0,
+    "prefixo": "R$ ",
+    "sufixo": " por ano",
+    "casas": 0,
+    "rotulo": "que o dinheiro renderia aplicado (0,8% ao mês, exemplo)",
+    "antes": "Custo de oportunidade"
+   }
+  },
+  {
+   "fala": "Juntos, os invisíveis dão uns dezesseis mil reais por ano. Quase o mesmo que todos os custos visíveis somados.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Visíveis",
+     "valor": "R$ 17.200",
+     "linhas": [
+      "por ano"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Invisíveis",
+     "valor": "R$ 16.027",
+     "linhas": [
+      "por ano"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "Então vamos ao total.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 3",
+    "texto": "A conta completa",
+    "destaques": [
+     "completa"
+    ]
+   }
+  },
+  {
+   "fala": "Somando tudo, o nosso carro de oitenta mil custa uns trinta e três mil reais por ano. Isso dá uns dois mil, setecentos e setenta por mês. Ou noventa e um reais por dia, todos os dias, andando ou parado.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 2770.0,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "≈ R$ 33.227 por ano · R$ 91 por dia",
+    "antes": "Custo total do carro (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Lembra dos quinhentos reais de gasolina? Eles são menos de um quinto do custo de verdade.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "O que parece",
+     "valor": "R$ 500",
+     "linhas": [
+      "por mês, de gasolina"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "O que é",
+     "valor": "R$ 2.770",
+     "linhas": [
+      "por mês, tudo somado"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E se o carro for financiado, ainda entram os juros do financiamento. Aí a conta sobe mais.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Financiado? Some também os juros."
+   }
+  },
+  {
+   "fala": "Fazendo a conta com um financiamento de exemplo: sessenta mil reais em quarenta e oito parcelas, com juros de um e meio por cento ao mês. A parcela fica em uns mil, setecentos e sessenta e dois, e os juros somam uns vinte e quatro mil e seiscentos reais.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 24600.0,
+    "prefixo": "R$ ",
+    "casas": 0,
+    "rotulo": "só de juros em 48 parcelas de R$ 1.762",
+    "antes": "R$ 60 mil a 1,5% ao mês (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Isso dá mais de seis mil reais por ano de juros, enquanto durar o financiamento, em cima de todo o resto. É por isso que, pra carro, juntar uma entrada maior faz tanta diferença.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Entrada maior = menos juros por anos.",
+    "destaques": [
+     "Entrada",
+     "maior"
+    ]
+   }
+  },
+  {
+   "fala": "Agora um número muito útil: o custo por quilômetro.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 4",
+    "texto": "O custo por quilômetro",
+    "destaques": [
+     "quilômetro"
+    ]
+   }
+  },
+  {
+   "fala": "Divida o custo total do ano pelos quilômetros rodados. No exemplo, trinta e três mil por doze mil quilômetros: uns dois reais e setenta e sete centavos por quilômetro.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 2.7689246247743093,
+    "prefixo": "R$ ",
+    "sufixo": " por km",
+    "casas": 2,
+    "rotulo": "R$ 33.227 ÷ 12 mil km",
+    "antes": "Custo por quilômetro (exemplo)"
+   }
+  },
+  {
+   "fala": "Com esse número, dá pra comparar de igual pra igual. Uma corrida de dez quilômetros de carro próprio, na conta completa, custa uns vinte e oito reais. Não só os cinco de gasolina.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Só gasolina",
+     "valor": "R$ 5",
+     "linhas": [
+      "em 10 km"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "Conta completa",
+     "valor": "R$ 28",
+     "linhas": [
+      "em 10 km"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E repara num detalhe importante: quanto menos você roda, mais caro fica cada quilômetro. Porque IPVA, seguro, depreciação e custo de oportunidade quase não mudam se o carro ficar parado na garagem.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Rodou pouco? Cada km fica mais caro."
+   }
+  },
+  {
+   "fala": "Por exemplo: se o mesmo carro rodasse só seis mil quilômetros por ano, metade, o custo por quilômetro não cairia pela metade. Subiria pra uns quatro reais e oitenta e quatro centavos.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "12 mil km/ano",
+     "valor": "R$ 2,77",
+     "linhas": [
+      "por km"
+     ],
+     "cor": "ouro"
+    },
+    "b": {
+     "titulo": "6 mil km/ano",
+     "valor": "R$ 4,84",
+     "linhas": [
+      "por km"
+     ],
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "fala": "E então: vale a pena ter carro?",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 5",
+    "texto": "Carro, app ou ônibus?",
+    "destaques": [
+     "app"
+    ]
+   }
+  },
+  {
+   "fala": "Depende da sua rotina. Se você roda muito, leva criança na escola, mora longe do transporte público ou usa o carro pra trabalhar, ele pode valer cada centavo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Carro faz sentido quando",
+    "itens": [
+     "Você roda muito",
+     "Rotina com filhos",
+     "Pouco transporte público",
+     "Usa pra trabalhar"
+    ]
+   }
+  },
+  {
+   "fala": "Mas se você roda pouco, mora numa cidade com bom transporte e usa o carro só no fim de semana, vale fazer a conta: transporte público no dia a dia, aplicativo quando precisar e até aluguel de carro pra viagem podem sair bem mais baratos.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Roda pouco? Faça a conta do app + transporte.",
+    "destaques": [
+     "Faça",
+     "a",
+     "conta"
+    ]
+   }
+  },
+  {
+   "fala": "Uma forma simples: anote por um mês quanto você gastaria com aplicativo e transporte nos trajetos que faz de carro. Compare com os dois mil, setecentos e setenta por mês do exemplo, ou com o seu número.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Teste: um mês de trajetos no app × custo do carro.",
+    "destaques": [
+     "Teste:"
+    ]
+   }
+  },
+  {
+   "fala": "Vamos ver um caso de exemplo. A Bia mora perto do metrô e usa o carro de oitenta mil só nos fins de semana, uns cinco mil quilômetros por ano. Mesmo rodando pouco, o carro custa pra ela mais de dois mil reais por mês, porque os custos fixos não param.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 2380.0,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "rodando só 5 mil km por ano",
+    "antes": "Carro da Bia (exemplo)",
+    "cor": "vermelho"
+   }
+  },
+  {
+   "fala": "Ela anotou um mês de trajetos: aplicativo nos fins de semana e um carro alugado em duas viagens no ano. A conta deu bem menos que isso. Pra rotina da Bia, vender o carro e aplicar o dinheiro fez mais sentido.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Pra rotina dela, vender o carro fez sentido.",
+    "destaques": [
+     "vender"
+    ]
+   }
+  },
+  {
+   "fala": "Mas repara: é a conta da Bia. Pra quem roda muito ou depende do carro todo dia, a conclusão pode ser a oposta. O importante é decidir com os números, e não no impulso.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Cada rotina tem a sua conta."
+   }
+  },
+  {
+   "fala": "E hoje existem outras opções no meio do caminho, como a assinatura de carro, em que você paga uma mensalidade que já inclui IPVA, seguro e manutenção. Ela também entra na comparação: some a mensalidade e o combustível e compare com o seu custo total.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Assinatura também entra na comparação.",
+    "destaques": [
+     "Assinatura"
+    ]
+   }
+  },
+  {
+   "fala": "E se você precisa do carro, dá pra gastar bem menos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Capítulo 6",
+    "texto": "Como gastar menos",
+    "destaques": [
+     "menos"
+    ]
+   }
+  },
+  {
+   "fala": "Um: considere um seminovo. Quem compra um carro com alguns anos de uso deixa a parte mais forte da depreciação pro primeiro dono.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "1. Seminovo: a maior depreciação já passou.",
+    "destaques": [
+     "Seminovo:"
+    ]
+   }
+  },
+  {
+   "fala": "Dois: compare o seguro todo ano. Cotar em várias seguradoras na renovação costuma render um bom desconto.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "2. Cote o seguro todo ano.",
+    "destaques": [
+     "Cote"
+    ]
+   }
+  },
+  {
+   "fala": "Três: pague o IPVA com desconto, se o seu estado oferecer desconto no pagamento à vista. Em São Paulo, por exemplo, quem paga a cota única em janeiro tem desconto.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "3. IPVA à vista com desconto.",
+    "destaques": [
+     "desconto."
+    ]
+   }
+  },
+  {
+   "fala": "Quatro: faça as revisões em dia. Manutenção preventiva é mais barata que conserto. E calibrar os pneus e dirigir com suavidade também economizam combustível.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "4. Manutenção preventiva sai mais barato.",
+    "destaques": [
+     "preventiva"
+    ]
+   }
+  },
+  {
+   "fala": "E dá pra dividir custos: carona com colegas de trabalho ou vizinhos que fazem o mesmo trajeto. Dividir o combustível e o estacionamento já alivia o mês.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Carona divide combustível e estacionamento.",
+    "destaques": [
+     "Carona"
+    ]
+   }
+  },
+  {
+   "fala": "E cinco: na troca, pense no custo total, não só na parcela. Um carro mais barato tem IPVA, seguro, depreciação e custo de oportunidade menores. Tudo junto.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Pra gastar menos",
+    "itens": [
+     "Seminovo",
+     "Cote o seguro",
+     "IPVA com desconto",
+     "Manutenção em dia",
+     "Custo total na troca"
+    ]
+   }
+  },
+  {
+   "fala": "Só pra ter uma ideia do efeito do valor do carro: com os mesmos hábitos, um carro de quarenta mil reais custaria uns mil, oitocentos e trinta por mês. Quase mil reais a menos, todo mês.",
+   "visual": {
+    "tipo": "comparar",
+    "a": {
+     "titulo": "Carro de R$ 80 mil",
+     "valor": "R$ 2.770",
+     "linhas": [
+      "por mês (exemplo)"
+     ],
+     "cor": "vermelho"
+    },
+    "b": {
+     "titulo": "Carro de R$ 40 mil",
+     "valor": "R$ 1.830",
+     "linhas": [
+      "por mês (exemplo)"
+     ],
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "fala": "E uma dica de organização que evita sufoco: crie uma reserva só pro carro. IPVA, seguro e manutenção somam, no exemplo, uns oito mil e oitocentos por ano. Guardando uns setecentos e trinta e três por mês, janeiro não te pega de surpresa.",
+   "visual": {
+    "tipo": "numero",
+    "valor": 733,
+    "prefixo": "R$ ",
+    "sufixo": " por mês",
+    "casas": 0,
+    "rotulo": "pra pagar IPVA, seguro e manutenção sem sufoco",
+    "antes": "Reserva do carro (exemplo)",
+    "cor": "verde"
+   }
+  },
+  {
+   "fala": "Deixe esse dinheiro numa aplicação com liquidez diária, separado da reserva de emergência. Quando o boleto chegar, ele já está lá.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Reserva do carro separada da de emergência.",
+    "destaques": [
+     "separada"
+    ]
+   }
+  },
+  {
+   "fala": "Agora faça a sua conta. Anote: valor do carro, quilômetros por ano, consumo, preço do combustível, IPVA do seu estado, seguro, manutenção e gastos do dia a dia.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Sua conta",
+    "itens": [
+     "Valor do carro",
+     "Km por ano e consumo",
+     "IPVA do seu estado",
+     "Seguro e manutenção",
+     "Dia a dia"
+    ]
+   }
+  },
+  {
+   "fala": "Depois some a depreciação, uns dez por cento do valor do carro por ano é um bom começo pra estimar, e o quanto esse dinheiro renderia aplicado. Divida tudo por doze, e você tem o custo mensal de verdade.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Some tudo e divida por 12.",
+    "destaques": [
+     "divida",
+     "por",
+     "12."
+    ]
+   }
+  },
+  {
+   "fala": "Antes de fechar, dois mitos.",
+   "visual": {
+    "tipo": "titulo",
+    "rotulo": "Mitos",
+    "texto": "2 mitos sobre carro",
+    "destaques": [
+     "mitos"
+    ]
+   }
+  },
+  {
+   "fala": "Mito um: carro é investimento. Na grande maioria dos casos, não. Ele perde valor todo ano e ainda gera custos. É um bem de consumo, que pode ser muito útil, mas não um investimento.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Carro não é investimento.",
+    "destaques": [
+     "não"
+    ]
+   }
+  },
+  {
+   "fala": "Mito dois: carro quitado não custa nada. Mesmo sem parcela, ele continua custando IPVA, seguro, manutenção, depreciação e o dinheiro que ficou parado nele.",
+   "visual": {
+    "tipo": "frase",
+    "texto": "Carro quitado continua custando.",
+    "destaques": [
+     "continua"
+    ]
+   }
+  },
+  {
+   "fala": "Resumindo: o carro custa muito mais que a gasolina. No exemplo, uns dois mil, setecentos e setenta por mês, ou dois e setenta e sete por quilômetro. Use esse número pra comparar com as alternativas e decidir com calma.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo",
+    "itens": [
+     "Visíveis + invisíveis",
+     "≈ R$ 2.770 por mês (exemplo)",
+     "≈ R$ 2,77 por km",
+     "Compare antes de decidir"
+    ]
+   }
+  },
+  {
+   "fala": "Lembrando: os números deste vídeo são exemplos. Este canal não recomenda nenhum produto específico. A ideia é você entender a conta e decidir com consciência.",
+   "visual": {
+    "tipo": "aviso",
+    "texto": "Não é recomendação financeira."
+   }
+  },
+  {
+   "fala": "Se esse vídeo te ajudou, se inscreve no canal e ativa o sininho. E me conta aqui embaixo: quanto você acha que o seu carro custa por mês?",
+   "visual": {
+    "tipo": "fim",
+    "texto": "Se inscreva pra descomplicar o seu dinheiro"
+   }
+  }
+ ],
+ "fontes": [
+  "https://portal.fazenda.sp.gov.br/servicos/ipva",
+  "https://valorfinal.com.br/tabela-fipe/ipva"
+ ],
+ "cortes": [
+  {
+   "titulo_youtube": "Seu carro custa muito mais que a gasolina 😳 #shorts",
+   "descricao": "Carro de R$ 80 mil (exemplo): IPVA, seguro, manutenção, depreciação e custo de oportunidade somam uns R$ 2.770 por mês. O vídeo completo está no canal.",
+   "tags": [
+    "custo de um carro",
+    "quanto custa ter carro",
+    "IPVA",
+    "finanças pessoais",
+    "shorts"
+   ],
+   "hashtags": [
+    "#carro",
+    "#dinheiro",
+    "#financasPessoais",
+    "#shorts"
+   ],
+   "comentario": "Você já tinha feito essa conta? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    4,
+    15,
+    16
+   ]
+  },
+  {
+   "titulo_youtube": "Os 2 custos invisíveis do seu carro 👻 #shorts",
+   "descricao": "Depreciação e custo de oportunidade: no exemplo, uns R$ 16 mil por ano que não aparecem em nenhum boleto. O vídeo completo está no canal.",
+   "tags": [
+    "depreciação",
+    "custo de oportunidade",
+    "carro",
+    "educação financeira",
+    "shorts"
+   ],
+   "hashtags": [
+    "#carro",
+    "#educacaoFinanceira",
+    "#dinheiro",
+    "#shorts"
+   ],
+   "comentario": "Qual desses você nunca tinha contado? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "titulo_youtube": "Quanto custa cada km do seu carro? 🚗 #shorts",
+   "descricao": "Custo total do ano ÷ km rodados. No exemplo, uns R$ 2,77 por km: 10 km custam uns R$ 28, não R$ 5. O vídeo completo está no canal.",
+   "tags": [
+    "custo por km",
+    "carro ou aplicativo",
+    "carro",
+    "finanças pessoais",
+    "shorts"
+   ],
+   "hashtags": [
+    "#carro",
+    "#financasPessoais",
+    "#dinheiro",
+    "#shorts"
+   ],
+   "comentario": "Carro próprio ou aplicativo? 👇",
+   "cartao": "O vídeo completo está no canal",
+   "blocos": [
+    20,
+    21,
+    22,
+    23
+   ]
+  }
+ ],
+ "capa": {
+  "tipo": "capa",
+  "rotulo": "Quanto custa um carro?",
+  "de": "Gasolina R$ 500",
+  "para": "Total R$ 2.770",
+  "rodape": "Por mês, na conta completa."
+ },
+ "tema": "Quanto custa ter um carro de verdade? A conta que vai te assustar"
+}
