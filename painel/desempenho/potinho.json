@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-10T12:14:01+00:00",
+ "atualizado": "2026-12-10T14:36:34+00:00",
  "kpis": {
   "inscritos": 28,
   "views_total": 6223,
@@ -13,7 +13,7 @@
   "meta_por_dia": 3,
   "mediana_views_24h": 68.0,
   "curtidas_por_mil": 58.8,
-  "views_90d_escritorio": 1089,
+  "views_90d_escritorio": 1102,
   "progresso_inscritos": 2.8,
   "progresso_views_shorts_90d": 0.01
  },
@@ -83,13 +83,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 22,
-    "likes": 2,
+    "views": 32,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 90.9
+   "curtidas_por_mil": 93.8
   },
   {
    "id": "20261206-o-grande-fedor-de-londres-1858",
@@ -110,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 65,
-    "likes": 4,
+    "views": 66,
+    "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 61.5
+   "curtidas_por_mil": 75.8
   },
   {
    "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
@@ -140,7 +140,7 @@
     "views": 24,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 83.3
@@ -168,10 +168,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 59,
+    "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 0.87,
    "curtidas_por_mil": 33.9,
@@ -203,7 +203,7 @@
     "views": 66,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 0.82,
    "curtidas_por_mil": 125.0,
@@ -235,7 +235,7 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 0.81,
    "curtidas_por_mil": 54.5,
@@ -267,7 +267,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 0.35,
    "curtidas_por_mil": 125.0,
@@ -299,7 +299,7 @@
     "views": 87,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 1.1,
    "curtidas_por_mil": 80.0,
@@ -335,7 +335,7 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 3.29,
    "curtidas_por_mil": 36.9,
@@ -371,7 +371,7 @@
     "views": 68,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 0.9,
    "curtidas_por_mil": 58.8,
@@ -407,7 +407,7 @@
     "views": 137,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 1.87,
    "curtidas_por_mil": 29.2,
@@ -443,7 +443,7 @@
     "views": 110,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 1.46,
    "curtidas_por_mil": 45.9,
@@ -479,7 +479,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T12:14:00+00:00"
+    "quando": "2026-12-10T14:36:33+00:00"
    },
    "nota": 1.75,
    "curtidas_por_mil": 47.6,

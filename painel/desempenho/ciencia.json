@@ -1,7 +1,7 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T12:14:00+00:00",
+ "atualizado": "2026-12-10T14:36:32+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 96,
@@ -13,7 +13,7 @@
   "meta_por_dia": 2,
   "mediana_views_24h": 16.5,
   "curtidas_por_mil": 108.2,
-  "views_90d_escritorio": 145,
+  "views_90d_escritorio": 147,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -80,7 +80,7 @@
     "views": 9,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 111.1
@@ -107,7 +107,7 @@
     "views": 61,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 98.4
@@ -135,10 +135,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 27,
+    "views": 29,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": 1.15,
    "curtidas_por_mil": 105.3,
@@ -170,7 +170,7 @@
     "views": 16,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": 0.85,
    "curtidas_por_mil": 71.4,
@@ -202,7 +202,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": 0.18,
    "curtidas_por_mil": 333.3,
@@ -234,7 +234,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T12:13:59+00:00"
+    "quando": "2026-12-10T14:36:32+00:00"
    },
    "nota": 1.7,
    "curtidas_por_mil": 142.9,

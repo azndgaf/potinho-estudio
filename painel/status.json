@@ -4,74 +4,154 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "vice",
+   "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T12:14:01+00:00",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-10T12:14:01+00:00",
+   "canal": "financas",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
+   "quando": "2026-12-10T14:36:34+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T14:36:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
+   "quando": "2026-12-10T14:36:33+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T14:36:32+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T14:36:32+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T14:36:30+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T14:36:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:29+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:26+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:24+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -631,91 +711,141 @@
    "video": "20261211-inflacao-explicada-poder-de-compra",
    "quando": "2026-12-09T21:52:22+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 5 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:51:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 4 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:50:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 3 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:49:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 2 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:49:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 1 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:48:12+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-09T19:46:41+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "comentário de abertura publicado",
-   "canal": "financas",
-   "video": "20261209-regra-50-30-20-organizar-salario-corte2",
-   "quando": "2026-12-09T19:46:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:38+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-09T19:46:38+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "davinci",
-   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-09T19:46:37+00:00",
-   "nivel": "alerta"
   }
  ],
- "atualizado": "2026-12-10T12:13:59+00:00",
+ "atualizado": "2026-12-10T14:36:33+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "minerva",
+   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Chiquinha Gonzaga: a mulher que criou o hino do carnaval” fez 137 visualizações e 4 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “A maior explosão antes da bomba atômica e o herói do telégrafo”: gancho longo (8.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Um dia na vida de um chasqui, o mensageiro do Império Inca” fez 109 visualizações e 5 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “The Day a Wave of Molasses Hit Boston”: gancho longo (4.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:36+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 1,9x a mediana (2 vídeos) contra 0,2x de “mais de 90s” (3 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T14:36:33+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “tarde” rende 1,4x a mediana (4 vídeos) contra 0,2x de “manhã” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T14:36:33+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T14:36:32+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T14:36:29+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T14:36:26+00:00"
+  },
   {
    "de": "herodoto",
    "para": "davinci",
@@ -1601,138 +1731,6 @@
    "video": null,
    "quando": "2026-12-09T19:46:43+00:00",
    "lugar": "copa"
-  },
-  {
-   "de": "tome",
-   "para": "orfeu",
-   "texto": "Aprendi isso com o Victor: Fatos sempre conferidos em fontes antes de virar roteiro.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "minerva",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 30 vídeos e eu confiro cada tema novo contra todos.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “180 mil múmias de gato viraram adubo na Inglaterra”: gancho longo (6.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Um tsunami de melaço invadiu uma cidade inteira”: gancho longo (8.6s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "davinci",
-   "para": "lumiere",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "davinci",
-   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 28 visualizações e 4 curtidas em 24h.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "argos",
-   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,8x a mediana (2 vídeos) contra 0,1x de “mais de 90s” (2 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-09T19:46:41+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:38+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T19:46:36+00:00"
   }
  ]
 }
