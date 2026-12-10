@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-10T14:36:33+00:00",
+ "atualizado": "2026-12-10T16:17:51+00:00",
  "kpis": {
   "inscritos": 3,
   "views_total": 144,
-  "videos_no_canal": 11,
+  "videos_no_canal": 12,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 41,
-  "publicados_7d": 11,
+  "publicados_7d": 12,
   "meta_por_dia": null,
-  "mediana_views_24h": 14,
-  "curtidas_por_mil": 35.1,
-  "views_90d_escritorio": 205,
+  "mediana_views_24h": 18.5,
+  "curtidas_por_mil": 34.5,
+  "views_90d_escritorio": 206,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -40,7 +40,7 @@
    "data": "2026-12-10",
    "inscritos": 3,
    "views": 144,
-   "videos": 11
+   "videos": 12
   }
  ],
  "licoes": [
@@ -48,16 +48,43 @@
    "dimensao": "faixa",
    "melhor": "tarde",
    "pior": "manhã",
-   "texto": "Em horário de publicação, “tarde” rende 1,4x a mediana (4 vídeos) contra 0,2x de “manhã” (2 vídeos)."
+   "texto": "Em horário de publicação, “tarde” rende 1,3x a mediana (5 vídeos) contra 0,1x de “manhã” (2 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
-   "melhor": "45-60s",
+   "melhor": "até 45s",
    "pior": "mais de 90s",
-   "texto": "Em duração, “45-60s” rende 1,9x a mediana (2 vídeos) contra 0,2x de “mais de 90s” (3 vídeos)."
+   "texto": "Em duração, “até 45s” rende 1,6x a mediana (3 vídeos) contra 0,1x de “mais de 90s” (3 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte1",
+   "youtube": "HJpM9emE5Xs",
+   "titulo": "Bola de neve ou avalanche: qual quita a dívida mais rápido? 🧮",
+   "publicado_em": "2026-12-10T15:32:50+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 62,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 12,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-10T16:17:51+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
    "youtube": "_KDD2-pI3bs",
@@ -79,8 +106,8 @@
    "atual": {
     "views": 0,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-10T16:17:51+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -104,13 +131,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 27,
+    "views": 28,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 37.0
+   "curtidas_por_mil": 35.7
   },
   {
    "id": "20261209-regra-50-30-20-organizar-salario-corte2",
@@ -134,7 +161,7 @@
     "views": 22,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 45.5
@@ -153,7 +180,11 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 11,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 41,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -161,10 +192,11 @@
     "views": 41,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 48.8
+   "nota": 2.22,
+   "curtidas_por_mil": 48.8,
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende); duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261209-regra-50-30-20-organizar-salario",
@@ -192,9 +224,9 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 0.21,
+   "nota": 0.16,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que menos rende); duração: mais de 90s (o que menos rende)"
   },
@@ -224,11 +256,11 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 1.64,
+   "nota": 1.24,
    "curtidas_por_mil": 43.5,
-   "leitura": "bem acima do normal do canal; duração: 45-60s (o que mais rende)"
+   "leitura": ""
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte2",
@@ -256,11 +288,11 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 2.5,
+   "nota": 1.89,
    "curtidas_por_mil": 0.0,
-   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende); duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde-corte1",
@@ -288,11 +320,11 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 2.14,
+   "nota": 1.62,
    "curtidas_por_mil": 33.3,
-   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende); duração: 45-60s (o que mais rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende)"
   },
   {
    "id": "20261208-reserva-de-emergencia-quanto-e-onde",
@@ -320,9 +352,9 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 0.14,
+   "nota": 0.11,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que menos rende); duração: mais de 90s (o que menos rende)"
   },
@@ -345,18 +377,22 @@
     "likes": 1,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 17,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 1.0,
-   "curtidas_por_mil": 71.4,
-   "leitura": "horário de publicação: tarde (o que mais rende)"
+   "nota": 0.76,
+   "curtidas_por_mil": 58.8,
+   "leitura": "horário de publicação: tarde (o que mais rende); duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261207-juros-compostos-300-reais",
@@ -377,16 +413,20 @@
     "likes": 0,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 2,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-10T14:36:33+00:00"
+    "quando": "2026-12-10T16:17:51+00:00"
    },
-   "nota": 0.14,
+   "nota": 0.11,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: tarde (o que mais rende); duração: mais de 90s (o que menos rende)"
   }

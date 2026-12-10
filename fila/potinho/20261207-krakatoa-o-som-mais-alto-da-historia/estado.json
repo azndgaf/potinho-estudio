@@ -38,9 +38,13 @@
   [
    "2026-12-08T09:54:21+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-10T16:17:47+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Erupção do Krakatoa, 1883",
  "formato": "tres_coisas",
  "titulo": "O som mais alto da história foi ouvido a 4.800 km #shorts",
@@ -51,5 +55,13 @@
  "estilo_legenda": 1,
  "youtube_id": "5qEtA3aw9i4",
  "publicar_em": "2026-12-10T15:46:46+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-10T15:46:46+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-10T16:17:51+00:00"
+ }
 }

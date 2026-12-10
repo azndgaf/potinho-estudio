@@ -6,13 +6,24 @@
   [
    "2026-12-09T10:56:04+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-10T16:17:51+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "HJpM9emE5Xs",
  "privacidade": "public",
  "duracao": 62.1,
- "comentario_pendente": "Você iria de bola de neve ou de avalanche? 👇\n\n▶️ Vídeo completo: https://youtu.be/_KDD2-pI3bs",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-10T15:32:50+00:00"
+ "publicar_em": "2026-12-10T15:32:50+00:00",
+ "publicado_em": "2026-12-10T15:32:50+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-10T16:17:51+00:00"
+ }
 }

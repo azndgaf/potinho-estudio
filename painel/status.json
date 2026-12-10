@@ -4,74 +4,194 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "vice",
    "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "financas",
    "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche",
-   "quando": "2026-12-10T14:36:34+00:00",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte1",
+   "quando": "2026-12-10T16:17:52+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 3 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T16:17:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte1",
+   "quando": "2026-12-10T16:17:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-chapeu-do-arthur-morgan",
+   "quando": "2026-12-10T16:17:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "sem lote de imagens; esperando a próxima sessão de lote",
+   "canal": "vice",
+   "video": "20261209-gta6-barco-do-michael",
+   "quando": "2026-12-10T16:17:50+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/K1uxWdRzyGE",
+   "canal": "vice",
+   "video": "20261209-gta6-easter-egg-do-super-mario",
+   "quando": "2026-12-10T16:17:49+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "vice",
+   "video": "20261209-gta6-easter-egg-do-super-mario",
+   "quando": "2026-12-10T16:17:49+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:48+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/5qEtA3aw9i4",
+   "canal": "potinho",
+   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
+   "quando": "2026-12-10T16:17:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "potinho",
+   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
+   "quando": "2026-12-10T16:17:46+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:37+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 1 vídeo(s) e atualizei os indicadores do canal",
@@ -591,131 +711,264 @@
    "video": null,
    "quando": "2026-12-09T23:41:35+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T23:41:33+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/Rfr0NSViZtM",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
-   "quando": "2026-12-09T22:14:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 11/12 20:36)",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
-   "quando": "2026-12-09T22:14:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/XjnV_pQ0AQg",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte2",
-   "quando": "2026-12-09T22:14:29+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 11/12 16:35)",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte2",
-   "quando": "2026-12-09T22:14:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/g_FcSCuqxIo",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte1",
-   "quando": "2026-12-09T22:14:26+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 11/12 12:30)",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte1",
-   "quando": "2026-12-09T22:14:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "capa personalizada aplicada",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:14:23+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/wsBXM8utTEU",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:14:21+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 11/12 10:41)",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:14:14+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 4 blocos (0.6 min) · corte3",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:13:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.7 min) · corte2",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:11:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 5 blocos (0.7 min) · corte1",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T22:10:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "animando 54 blocos (8.6 min) · longo",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:53:03+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "gravando o trecho 6 da narração",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra",
-   "quando": "2026-12-09T21:52:22+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-10T14:36:33+00:00",
+ "atualizado": "2026-12-10T16:17:51+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "minerva",
+   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "davinci",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "davinci",
+   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O brasileiro que ajudou a criar o relógio de pulso masculino” fez 26 visualizações e 2 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Um dia na vida de um chasqui, o mensageiro do Império Inca”: cena(s) longa(s) demais: 10. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Salto alto nasceu pra homem, e foi na guerra” fez 126 visualizações e 6 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "hermes",
+   "texto": "Vou usar isso nos próximos roteiros.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "sherazade",
+   "texto": "Olha o que os números mostraram: Em estilo de legenda, “estilo 3” rende mais: média de 87 views em 24h (5 vídeos), contra 60 de “estilo 1”.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "hermes",
+   "texto": "Vou usar isso nos próximos roteiros.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "sherazade",
+   "texto": "Olha o que os números mostraram: Em horário, “manhã” rende mais: média de 102 views em 24h (4 vídeos), contra 67 de “tarde”.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The U.S. Once BANNED Sliced Bread” fez 14 visualizações e 1 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:53+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em número no título, “com número” rende 2,3x a mediana (2 vídeos) contra 1,2x de “sem número” (9 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,6x a mediana (3 vídeos) contra 0,9x de “60-90s” (8 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,7x a mediana (4 vídeos) contra 1,1x de “tarde” (6 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 3” rende 1,4x a mediana (5 vídeos) contra 1,0x de “estilo 1” (4 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Estudo de desempenho: Em formato, “personagem esquecido” rende 1,3x a mediana (2 vídeos) contra 1,0x de “misterio” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:52+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,6x a mediana (3 vídeos) contra 0,1x de “mais de 90s” (3 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T16:17:51+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “tarde” rende 1,3x a mediana (5 vídeos) contra 0,1x de “manhã” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-10T16:17:51+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-10T16:17:50+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“GTA 6 tem um easter egg do SUPER MARIO 🍄” foi ao ar no horário marcado.",
+   "canal": "vice",
+   "video": "20261209-gta6-easter-egg-do-super-mario",
+   "quando": "2026-12-10T16:17:49+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:48+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O som mais alto da história foi ouvido a 4.800 km” foi ao ar no horário marcado.",
+   "canal": "potinho",
+   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
+   "quando": "2026-12-10T16:17:47+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "herodoto",
+   "texto": "Em formato, “personagem esquecido” rende mais: média de 76 views em 24h (2 vídeos), contra 60 de “mistério”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "lumiere",
+   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 87 views em 24h (5 vídeos), contra 60 de “estilo 1”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "hermes",
+   "texto": "Em horário, “manhã” rende mais: média de 102 views em 24h (4 vídeos), contra 67 de “tarde”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “O brasileiro que ajudou a criar o relógio de pulso masculino” está com 26 views, 2 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261206-santos-dumont-e-o-relogio-de-pulso",
+   "quando": "2026-12-10T16:17:42+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:42+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Can Concrete Really Hide a Body? #shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-10T16:17:41+00:00"
+  },
   {
    "de": "minerva",
    "para": "orfeu",
@@ -1484,252 +1737,6 @@
    "canal": "ciencia",
    "video": null,
    "quando": "2026-12-09T21:50:27+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Olha o que os números mostraram: Em horário, “manhã” rende mais: média de 116 views em 24h (3 vídeos), contra 75 de “tarde”.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T21:50:27+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "hermes",
-   "texto": "Vou usar isso nos próximos roteiros.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T21:50:27+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Olha o que os números mostraram: Em formato, “mito ou verdade” rende mais: média de 66 views em 24h (3 vídeos), contra 65 de “fato absurdo”.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T21:50:27+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,9x a mediana (2 vídeos) contra 1,1x de “sem número” (7 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:50:25+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,1x a mediana (3 vídeos) contra 0,8x de “60-90s” (6 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:50:25+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,5x a mediana (3 vídeos) contra 1,0x de “tarde” (5 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:50:25+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 3” rende 1,3x a mediana (4 vídeos) contra 1,0x de “estilo 1” (3 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:50:25+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T21:50:24+00:00"
-  },
-  {
-   "de": "iris",
-   "para": "herodoto",
-   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Hidden Secrets Found On GTA 6 Part 8”. Heródoto, vale olhar o tema pras próximas pautas.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T21:50:23+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “Quando uma tulipa valia mais que uma casa” pra 12/12 às 06:19. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:50:22+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (9.6s); o ideal é até ~3s; ritmo da fala 2.12 palavras/s; cena(s) longa(s) demais: 1, 2, 6, 7, 8. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:50:21+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:49:47+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 12/12 às 06:19. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:49:38+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:49:38+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 72.7s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:49:24+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 70.7s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:45:31+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (71s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:45:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 8 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:44:49+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "9 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:44:49+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “Quando uma tulipa valia mais que uma casa”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-09T21:44:39+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O verão em que Londres fedeu tanto que mudou a história” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261206-o-grande-fedor-de-londres-1858",
-   "quando": "2026-12-09T21:44:39+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “mito ou verdade” rende mais: média de 66 views em 24h (3 vídeos), contra 65 de “fato absurdo”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:44:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 94 views em 24h (4 vídeos), contra 72 de “estilo 1”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:44:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “manhã” rende mais: média de 116 views em 24h (3 vídeos), contra 75 de “tarde”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-09T21:44:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “O pão fatiado já foi PROIBIDO nos Estados Unidos” está com 56 views, 7 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
-   "quando": "2026-12-09T21:44:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 72h: “O resgate de 6 toneladas de ouro que não salvou o rei inca” está com 68 views, 4 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-09T21:44:35+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-09T21:44:34+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "davinci",
-   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "orfeu",
-   "para": "tome",
-   "texto": "Anotado. Vou seguir isso à risca.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-09T19:46:43+00:00",
    "lugar": "copa"
   }
  ]

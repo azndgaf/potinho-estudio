@@ -1,19 +1,19 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-10T14:36:34+00:00",
+ "atualizado": "2026-12-10T16:17:52+00:00",
  "kpis": {
   "inscritos": 10,
   "views_total": 10668,
-  "videos_no_canal": 10,
+  "videos_no_canal": 11,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 2,
-  "publicados_7d": 0,
+  "publicados_7d": 1,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": null,
-  "views_90d_escritorio": 0,
+  "curtidas_por_mil": 0.0,
+  "views_90d_escritorio": 1,
   "progresso_inscritos": 1.0,
   "progresso_views_shorts_90d": 0.0
  },
@@ -34,9 +34,37 @@
    "data": "2026-12-10",
    "inscritos": 10,
    "views": 10668,
-   "videos": 10
+   "videos": 11
   }
  ],
  "licoes": [],
- "videos": []
+ "videos": [
+  {
+   "id": "20261209-gta6-easter-egg-do-super-mario",
+   "youtube": "K1uxWdRzyGE",
+   "titulo": "GTA 6 tem um easter egg do SUPER MARIO 🍄",
+   "publicado_em": "2026-12-10T15:28:43+00:00",
+   "formato": "segredo",
+   "voz": null,
+   "estilo_legenda": 2,
+   "faixa": "tarde",
+   "duracao": 27,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 10,
+   "gancho_palavras": 6,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 1,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-10T16:17:52+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  }
+ ]
 }
