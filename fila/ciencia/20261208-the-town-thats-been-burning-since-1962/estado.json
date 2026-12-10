@@ -30,14 +30,26 @@
   [
    "2026-12-09T04:05:18+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-10T18:07:21+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Centralia, Pennsylvania, the town on fire since 1962",
  "formato": "science_shock",
  "titulo": "This Town Has Been on Fire Since 1962 #shorts",
  "estilo_legenda": 2,
  "youtube_id": "a-vktYM5sdA",
  "publicar_em": "2026-12-10T16:51:21+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-10T16:51:21+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 4,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-10T18:07:30+00:00"
+ }
 }

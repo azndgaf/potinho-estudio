@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T16:17:51+00:00",
+ "atualizado": "2026-12-10T18:07:31+00:00",
  "kpis": {
   "inscritos": 1,
-  "views_total": 96,
-  "videos_no_canal": 6,
+  "views_total": 149,
+  "videos_no_canal": 7,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 45,
-  "publicados_7d": 6,
+  "views_1d": 98,
+  "publicados_7d": 7,
   "meta_por_dia": 2,
-  "mediana_views_24h": 16.5,
-  "curtidas_por_mil": 108.2,
-  "views_90d_escritorio": 164,
+  "mediana_views_24h": 19,
+  "curtidas_por_mil": 105.3,
+  "views_90d_escritorio": 207,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -39,8 +39,8 @@
   {
    "data": "2026-12-10",
    "inscritos": 1,
-   "views": 96,
-   "videos": 6
+   "views": 149,
+   "videos": 7
   }
  ],
  "licoes": [
@@ -48,16 +48,43 @@
    "dimensao": "estilo_legenda",
    "melhor": "0",
    "pior": "1",
-   "texto": "Em estilo de legenda, “estilo 1” rende 1,3x a mediana (2 vídeos) contra 0,7x de “estilo 2” (2 vídeos)."
+   "texto": "Em estilo de legenda, “estilo 1” rende 1,1x a mediana (2 vídeos) contra 0,6x de “estilo 2” (2 vídeos)."
   },
   {
    "dimensao": "faixa",
    "melhor": "tarde",
    "pior": "noite",
-   "texto": "Em horário de publicação, “tarde” rende 1,3x a mediana (2 vídeos) contra 0,7x de “noite” (2 vídeos)."
+   "texto": "Em horário de publicação, “tarde” rende 2,2x a mediana (3 vídeos) contra 0,6x de “noite” (2 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261208-the-town-thats-been-burning-since-1962",
+   "youtube": "a-vktYM5sdA",
+   "titulo": "This Town Has Been on Fire Since 1962",
+   "publicado_em": "2026-12-10T16:51:21+00:00",
+   "formato": "science_shock",
+   "voz": null,
+   "estilo_legenda": 2,
+   "faixa": "tarde",
+   "duracao": 50,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 8,
+   "gancho_palavras": 8,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 4,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-10T18:07:30+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261208-the-chicken-that-lived-without-a-head",
    "youtube": "8uXZzNhd8BA",
@@ -80,7 +107,7 @@
     "views": 9,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 111.1
@@ -99,18 +126,23 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 9,
    "gancho_palavras": 6,
-   "m24": null,
+   "m24": {
+    "views": 86,
+    "likes": 6,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 80,
+    "views": 108,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 75.0
+   "nota": 4.53,
+   "curtidas_por_mil": 69.8,
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende)"
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -135,12 +167,12 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 27,
+    "views": 39,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
-   "nota": 1.15,
+   "nota": 1.0,
    "curtidas_por_mil": 105.3,
    "leitura": "estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
   },
@@ -167,12 +199,12 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 16,
+    "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
-   "nota": 0.85,
+   "nota": 0.74,
    "curtidas_por_mil": 71.4,
    "leitura": "estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
   },
@@ -202,9 +234,9 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
-   "nota": 0.18,
+   "nota": 0.16,
    "curtidas_por_mil": 333.3,
    "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
   },
@@ -227,18 +259,22 @@
     "likes": 4,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 29,
+    "likes": 4,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T16:17:50+00:00"
+    "quando": "2026-12-10T18:07:30+00:00"
    },
-   "nota": 1.7,
-   "curtidas_por_mil": 142.9,
-   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
+   "nota": 1.47,
+   "curtidas_por_mil": 137.9,
+   "leitura": "estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
   }
  ]
 }
