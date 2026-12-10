@@ -1,0 +1,110 @@
+{
+ "titulo_youtube": "O cavalo que \"sabia\" MATEMÁTICA",
+ "titulo_tela": "O CAVALO QUE SABIA CONTAR",
+ "descricao": "Em Berlim, no começo do século XX, o cavalo Hans respondia contas batendo o casco no chão e virou sensação. Uma comissão não achou truque. Em 1907, o psicólogo Oskar Pfungst descobriu o segredo: Hans lia, sem ninguém perceber, os sinais do corpo de quem fazia a pergunta. Isso hoje se chama efeito Hans Esperto.",
+ "hashtags": [
+  "#curiosidades",
+  "#historia",
+  "#psicologia",
+  "#cavalo",
+  "#ciencia",
+  "#voceSabia"
+ ],
+ "comentario": "Você acha que o seu pet também lê os seus sinais?",
+ "rotulo_pote": "BERLIM 1904",
+ "episodio": "O cavalo que sabia fazer contas",
+ "trilha": "Playful early 1900s German music-box and pizzicato strings underscore with a mysterious twist",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma história curiosa para um amigo.",
+ "formato": "misterio",
+ "tema": "Hans Esperto, o cavalo que parecia saber matemática",
+ "chave_tema": "clever hans horse counting berlin pfungst 1907",
+ "cenas": [
+  {
+   "fala": "Esse cavalo resolvia contas de matemática.",
+   "destaques": [
+    "contas"
+   ],
+   "imagem": "Cavalo trotador escuro num pátio de pedra em Berlim no início do século XX, um quadro-negro de giz ao lado com rabiscos ilegíveis, plateia de chapéus ao fundo desfocada, luz de fim de tarde. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Berlim, começo do século vinte. O cavalo Hans responde contas batendo o casco no chão, uma batida pra cada número.",
+   "destaques": [
+    "batendo o casco"
+   ],
+   "imagem": "Clever Hans the horse with Wilhelm von Osten, Berlin",
+   "acervo": "Clever Hans",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Quanto é dois mais três? Cinco batidas. Ele parecia acertar até frações e datas. Virou sensação na Alemanha.",
+   "destaques": [
+    "sensação"
+   ],
+   "imagem": "Close do casco de um cavalo batendo no chão de pedra de um pátio antigo, poeira levantando, luz dourada, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Uma comissão de especialistas investigou e não achou nenhum truque. O dono, um professor de matemática, nem cobrava pra mostrar.",
+   "destaques": [
+    "nenhum truque"
+   ],
+   "imagem": "Grupo de homens de terno e chapéu-coco do início do século XX observando um cavalo num pátio, vistos de costas, cadernos nas mãos, rostos não visíveis. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Até que o psicólogo Oskar Pfungst testou o cavalo com antolhos, e com perguntas que quem perguntava não sabia a resposta. Hans errava tudo.",
+   "destaques": [
+    "errava tudo"
+   ],
+   "imagem": "Cavalo com grandes antolhos de couro num pátio antigo, expressão confusa, luz suave, fundo desfocado. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "O segredo: quando o número certo chegava, a pessoa relaxava sem perceber, e Hans parava. Ele não sabia contar. Ele sabia ler gente. Até hoje isso se chama efeito Hans Esperto.",
+   "destaques": [
+    "ler gente"
+   ],
+   "imagem": "Close do olho grande e atento de um cavalo refletindo a silhueta de uma pessoa, luz dramática, profundidade de campo rasa. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Comenta CAVALO se o seu pet também lê você.",
+   "destaques": [
+    "CAVALO"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Hans era um cavalo de Wilhelm von Osten, professor de matemática, exibido em Berlim no início do século XX; respondia batendo o casco.",
+  "Uma comissão concluiu em setembro de 1904 que não havia truque; von Osten não cobrava pelas exibições.",
+  "Em 1907, Oskar Pfungst mostrou que Hans errava quando não via o questionador (antolhos) ou quando o questionador não sabia a resposta.",
+  "Hans reagia a sinais involuntários de quem perguntava; o fenômeno é chamado de efeito Hans Esperto (Clever Hans effect)."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Clever_Hans",
+  "https://www.britannica.com/topic/Clever-Hans",
+  "https://www.gutenberg.org/ebooks/33936"
+ ]
+}

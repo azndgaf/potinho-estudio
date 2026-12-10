@@ -1,0 +1,111 @@
+{
+ "titulo_youtube": "Ele lutou 29 ANOS numa guerra que já tinha acabado",
+ "titulo_tela": "LUTOU 29 ANOS SEM SABER",
+ "descricao": "Hiroo Onoda chegou à ilha de Lubang, nas Filipinas, em dezembro de 1944 com uma ordem: não se render. A Segunda Guerra acabou em 1945, mas ele só largou as armas em março de 1974, quando o seu antigo comandante, o major Yoshimi Taniguchi, foi até a ilha e leu a ordem de cessar fogo.",
+ "hashtags": [
+  "#historia",
+  "#segundaguerra",
+  "#curiosidades",
+  "#japao",
+  "#onoda",
+  "#historiamundial"
+ ],
+ "comentario": "Você teria acreditado nos panfletos ou ficaria na selva também?",
+ "rotulo_pote": "LUBANG 1974",
+ "episodio": "O soldado que não sabia que a guerra tinha acabado",
+ "trilha": "Tense jungle documentary underscore with low taiko drums and a lonely bamboo flute",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma história curiosa para um amigo.",
+ "formato": "personagem_esquecido",
+ "tema": "Hiroo Onoda, o soldado japonês que lutou 29 anos depois da guerra",
+ "chave_tema": "hiroo onoda japanese holdout lubang 1974",
+ "cenas": [
+  {
+   "fala": "Ele lutou numa guerra que já tinha acabado.",
+   "destaques": [
+    "já tinha acabado"
+   ],
+   "imagem": "Silhueta de costas de um soldado japonês da Segunda Guerra com uniforme gasto e rifle, parado no meio de uma selva densa nas Filipinas, névoa e raios de sol entre as árvores, rosto não visível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Dezembro de 1944. O tenente Hiroo Onoda chega à ilha de Lubang, nas Filipinas, com uma ordem: não se render, nunca.",
+   "destaques": [
+    "não se render"
+   ],
+   "imagem": "Praia de uma ilha tropical das Filipinas em 1944 vista de longe, mar calmo, montanhas cobertas de selva ao fundo, céu nublado dramático, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "A guerra acaba em 1945. Panfletos são jogados na selva avisando. Ele acha que é truque do inimigo e continua escondido.",
+   "destaques": [
+    "truque do inimigo"
+   ],
+   "imagem": "Panfletos de papel antigos espalhados no chão de uma selva úmida, folhas e lama, luz filtrada entre as copas, nenhum texto legível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Os anos passam. Os companheiros dele se rendem ou morrem. E Onoda segue sozinho na selva, limpando o rifle e esperando ordens.",
+   "destaques": [
+    "sozinho"
+   ],
+   "imagem": "Acampamento improvisado e escondido na selva, um rifle antigo encostado numa árvore, um uniforme militar remendado secando num galho, chuva fina, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "Em 1974, um jovem aventureiro japonês o encontra. Mesmo assim, ele só aceita sair com uma ordem do próprio comandante.",
+   "destaques": [
+    "próprio comandante"
+   ],
+   "imagem": "Duas silhuetas de costas frente a frente numa clareira da selva ao entardecer, uma de uniforme militar antigo, outra de mochila de viajante dos anos 70, rostos não visíveis. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Então o seu antigo major, que já trabalhava vendendo livros, voa até a ilha e lê a ordem. Em março de 1974, quase 29 anos depois do fim da guerra, Onoda finalmente se rende.",
+   "destaques": [
+    "vendendo livros"
+   ],
+   "imagem": "Lubang Island, Philippines",
+   "acervo": "Lubang Island Philippines",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Comenta SELVA se você também ia desconfiar dos panfletos.",
+   "destaques": [
+    "SELVA"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Onoda foi enviado a Lubang em dezembro de 1944 e recebeu ordens de não se render.",
+  "Ele considerou os panfletos e avisos sobre o fim da guerra como truque do inimigo.",
+  "Os companheiros: um se rendeu em 1950 e dois morreram, em 1954 e 1972.",
+  "Em fevereiro de 1974 o japonês Norio Suzuki o encontrou; Onoda exigiu ordem do comandante.",
+  "O major Yoshimi Taniguchi, que tinha virado livreiro, foi a Lubang e o dispensou em 9 de março de 1974; a rendição formal foi em 10 de março."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Hiroo_Onoda",
+  "https://www.nippon.com/en/japan-topics/today03120/",
+  "https://news.usni.org/2014/01/17/japanese-soldier-surrendered-29-years-world-war-ii-dies-91"
+ ]
+}

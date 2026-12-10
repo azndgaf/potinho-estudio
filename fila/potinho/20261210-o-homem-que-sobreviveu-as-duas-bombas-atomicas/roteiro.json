@@ -1,0 +1,110 @@
+{
+ "titulo_youtube": "Ele sobreviveu às DUAS bombas atômicas",
+ "titulo_tela": "SOBREVIVEU ÀS DUAS BOMBAS",
+ "descricao": "Tsutomu Yamaguchi, engenheiro da Mitsubishi, estava em Hiroshima a trabalho em 6 de agosto de 1945. Voltou para casa, em Nagasaki, e três dias depois sobreviveu à segunda bomba. Em 2009 o Japão o reconheceu oficialmente como sobrevivente das duas. Ele viveu até os 93 anos e passou a defender o fim das armas nucleares.",
+ "hashtags": [
+  "#historia",
+  "#segundaguerra",
+  "#curiosidades",
+  "#japao",
+  "#hiroshima",
+  "#historiamundial"
+ ],
+ "comentario": "Você já conhecia a história do Yamaguchi?",
+ "rotulo_pote": "1945",
+ "episodio": "O homem que sobreviveu duas vezes",
+ "trilha": "Somber, restrained documentary underscore with soft piano and low strings, respectful tone",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma história curiosa para um amigo.",
+ "formato": "personagem_esquecido",
+ "tema": "Tsutomu Yamaguchi, o homem que sobreviveu a Hiroshima e Nagasaki",
+ "chave_tema": "tsutomu yamaguchi hiroshima nagasaki survivor 1945",
+ "cenas": [
+  {
+   "fala": "Ele sobreviveu a duas bombas atômicas.",
+   "destaques": [
+    "duas bombas"
+   ],
+   "imagem": "Silhueta de costas de um homem japonês de terno e chapéu dos anos 1940 parado numa estação de trem vazia ao amanhecer, mala de couro na mão, luz dourada difusa, rosto não visível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Agosto de 1945. Tsutomu Yamaguchi, engenheiro de navios, está em Hiroshima a trabalho. É o último dia da viagem.",
+   "destaques": [
+    "Hiroshima"
+   ],
+   "imagem": "Prancheta de desenho técnico antiga com plantas de navio, régua T e lápis, num escritório japonês dos anos 1940, luz suave da manhã pela janela, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Às oito e quinze da manhã, a bomba explode a uns três quilômetros dele. Ele fica com queimaduras e os tímpanos estourados, mas sobrevive.",
+   "destaques": [
+    "oito e quinze"
+   ],
+   "imagem": "mushroom cloud over Hiroshima, August 6, 1945",
+   "acervo": "Hiroshima atomic bomb cloud 1945",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "No dia seguinte, enfaixado, ele pega o trem de volta pra casa. E a casa dele fica em Nagasaki.",
+   "destaques": [
+    "Nagasaki"
+   ],
+   "imagem": "Trem a vapor japonês dos anos 1940 atravessando o campo ao entardecer, fumaça no ar, vista de longe, clima melancólico. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Três dias depois, ele está no escritório contando ao chefe sobre a bomba de Hiroshima, quando a sala fica toda branca. Era a segunda bomba.",
+   "destaques": [
+    "segunda bomba"
+   ],
+   "imagem": "Janela de um escritório japonês dos anos 1940 tomada por um clarão branco intenso, papéis voando no ar, mesa de madeira, sem pessoas, sem ferimentos. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "Ele sobrevive de novo. Em 2009, o Japão o reconhece oficialmente como sobrevivente das duas bombas. Ele viveu até os 93 anos e passou a lutar contra as armas nucleares.",
+   "destaques": [
+    "93 anos"
+   ],
+   "imagem": "Grou de papel branco de origami sobre uma mesa de madeira perto de uma janela, luz suave do fim da tarde, clima de paz e memória, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Se você não conhecia essa história, comenta DUAS.",
+   "destaques": [
+    "DUAS"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Yamaguchi, engenheiro naval da Mitsubishi Heavy Industries, estava em Hiroshima a trabalho em 6/8/1945 (último dia de uma viagem de três meses).",
+  "A bomba explodiu às 8h15, a cerca de 3 km dele; teve queimaduras e tímpanos rompidos.",
+  "Voltou a Nagasaki no dia seguinte e, em 9/8/1945, contava ao chefe sobre Hiroshima quando a segunda bomba explodiu.",
+  "Em 24 de março de 2009 foi oficialmente reconhecido como sobrevivente das duas bombas; morreu em 2010, aos 93 anos, e se tornou ativista contra armas nucleares."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi",
+  "https://www.history.com/articles/the-man-who-survived-two-atomic-bombs",
+  "https://www.npr.org/2010/01/09/122394498/survivor-of-two-atom-bombings-dies"
+ ]
+}

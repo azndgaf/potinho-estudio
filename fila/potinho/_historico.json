@@ -178,5 +178,23 @@
   "tema": "O roubo da Mona Lisa, 1911",
   "formato": "misterio",
   "quando": "2026-12-07T04:31:25+00:00"
+ },
+ {
+  "id": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+  "tema": "Hiroo Onoda, o soldado japonês que lutou 29 anos depois da guerra",
+  "formato": "personagem_esquecido",
+  "quando": "2026-12-10T21:59:00+00:00"
+ },
+ {
+  "id": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+  "tema": "Tsutomu Yamaguchi, o homem que sobreviveu a Hiroshima e Nagasaki",
+  "formato": "personagem_esquecido",
+  "quando": "2026-12-10T21:59:00+00:00"
+ },
+ {
+  "id": "20261210-o-cavalo-que-sabia-fazer-contas",
+  "tema": "Hans Esperto, o cavalo que parecia saber matemática",
+  "formato": "misterio",
+  "quando": "2026-12-10T21:59:00+00:00"
  }
 ]
