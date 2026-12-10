@@ -1,0 +1,110 @@
+{
+ "titulo_youtube": "A pedra que DESTRAVOU os hieróglifos",
+ "titulo_tela": "A PEDRA QUE DECIFROU O EGITO",
+ "descricao": "Em julho de 1799, soldados franceses de Napoleão derrubavam um muro perto de Roseta, no Egito, e acharam uma pedra com o mesmo decreto escrito três vezes: em hieróglifos, em demótico e em grego antigo. Em 1822, Jean-François Champollion anunciou a decifração dos hieróglifos. A pedra hoje está no Museu Britânico.",
+ "hashtags": [
+  "#historia",
+  "#egito",
+  "#curiosidades",
+  "#pedraderoseta",
+  "#arqueologia",
+  "#voceSabia"
+ ],
+ "comentario": "Qual língua antiga você queria saber ler?",
+ "rotulo_pote": "ROSETA 1799",
+ "episodio": "A pedra que decifrou os hieróglifos",
+ "trilha": "Mysterious Egyptian-inspired documentary underscore with oud, frame drum and airy choir",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma história curiosa para um amigo.",
+ "formato": "misterio",
+ "tema": "A Pedra de Roseta e a decifração dos hieróglifos",
+ "chave_tema": "rosetta stone champollion hieroglyphs 1822",
+ "cenas": [
+  {
+   "fala": "Uma pedra achada num muro mudou a história.",
+   "destaques": [
+    "num muro"
+   ],
+   "imagem": "Laje de pedra escura e pesada meio enterrada nos escombros de um muro antigo derrubado no Egito, poeira no ar, luz forte do deserto, inscrições gastas e ilegíveis. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "Durante mais de mil anos, ninguém sabia ler os hieróglifos do Egito antigo. Eram só desenhos misteriosos.",
+   "destaques": [
+    "ninguém sabia ler"
+   ],
+   "imagem": "Parede de templo egípcio antigo coberta de hieróglifos entalhados em relevo, luz lateral dourada do fim de tarde, poeira, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Julho de 1799. Soldados de Napoleão derrubam um muro perto da cidade de Roseta, no Egito, e acham uma pedra escura cheia de inscrições.",
+   "destaques": [
+    "Napoleão"
+   ],
+   "imagem": "Soldados franceses de 1799 com casacas azuis e chapéus bicornes, vistos de costas, removendo blocos de um muro antigo no Egito, poeira e sol forte, rostos não visíveis. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "O segredo: era o mesmo texto escrito três vezes. Em hieróglifos, em demótico e em grego antigo. E grego, os estudiosos sabiam ler.",
+   "destaques": [
+    "três vezes"
+   ],
+   "imagem": "The Rosetta Stone, British Museum",
+   "acervo": "Rosetta Stone",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Mesmo assim, levou mais de vinte anos. Em 1822, o francês Jean-François Champollion anunciou: tinha decifrado os hieróglifos.",
+   "destaques": [
+    "decifrado"
+   ],
+   "imagem": "Mesa de estudioso do século XIX à luz de vela, papéis com desenhos de hieróglifos copiados à mão, pena e tinteiro, livros empilhados, sem pessoas, nenhuma letra legível. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "A descoberta abriu milhares de anos de história egípcia. E a pedra hoje está no Museu Britânico, em Londres.",
+   "destaques": [
+    "Museu Britânico"
+   ],
+   "imagem": "Salão de museu clássico com uma laje de pedra escura dentro de uma vitrine de vidro, iluminação dramática de museu, visitantes desfocados de costas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Comenta EGITO se você queria saber ler hieróglifos.",
+   "destaques": [
+    "EGITO"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "A pedra foi achada em julho de 1799 por soldados franceses durante a campanha de Napoleão no Egito, perto de Roseta (Rashid), ao demolir um muro.",
+  "Traz o mesmo decreto (de 196 a.C.) em hieróglifos, demótico e grego antigo.",
+  "Champollion anunciou a decifração em 1822 (carta de 27/9/1822 à Academia), com contribuições anteriores de Thomas Young.",
+  "A pedra está no Museu Britânico, em Londres."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Rosetta_Stone",
+  "https://www.britannica.com/topic/hieroglyphic-writing/Discovery-of-the-Rosetta-Stone",
+  "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/"
+ ]
+}

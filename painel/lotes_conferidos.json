@@ -238,5 +238,15 @@
   "commit": "b8614e15173e871d203e523c2b79fea42f39e019",
   "por": "chat (Claude; imagem por imagem, folha conferida)",
   "quando": "2026-12-10T21:59:00+00:00"
+ },
+ "20261210-a-ilha-das-cobras-de-sao-paulo": {
+  "commit": "ef5ad7b44e96e78b3f15e31e6ecc7607afb67155",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-10T22:09:35+00:00"
+ },
+ "20261210-a-pedra-que-decifrou-os-hieroglifos": {
+  "commit": "3b56d9321b4cffe2abde8fa62c7e822c2b4e22ff",
+  "por": "chat (Claude; imagem por imagem, folha conferida)",
+  "quando": "2026-12-10T22:09:35+00:00"
  }
 }

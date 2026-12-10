@@ -1,0 +1,100 @@
+{
+ "titulo_youtube": "A ilha do Brasil onde é PROIBIDO pisar",
+ "titulo_tela": "A ILHA PROIBIDA DO BRASIL",
+ "descricao": "A Ilha da Queimada Grande fica a uns 35 km do litoral sul de São Paulo, entre Itanhaém e Peruíbe. É o único lugar do mundo onde vive a jararaca-ilhoa, uma serpente criticamente ameaçada. O desembarque é proibido para visitantes e só pesquisadores autorizados pelo ICMBio podem entrar.",
+ "hashtags": [
+  "#curiosidades",
+  "#brasil",
+  "#ilhadascobras",
+  "#natureza",
+  "#saopaulo",
+  "#voceSabia"
+ ],
+ "comentario": "Você teria coragem de ir com os pesquisadores?",
+ "rotulo_pote": "QUEIMADA GRANDE",
+ "episodio": "A ilha das cobras",
+ "trilha": "Suspenseful nature documentary underscore with ocean waves, soft tribal percussion and rising strings",
+ "voz": "Voz masculina grave e envolvente, com ritmo de quem conta uma história curiosa para um amigo.",
+ "formato": "lugar_proibido",
+ "tema": "Queimada Grande, a ilha das cobras do litoral de São Paulo",
+ "chave_tema": "queimada grande snake island golden lancehead brazil",
+ "cenas": [
+  {
+   "fala": "No Brasil existe uma ilha proibida.",
+   "destaques": [
+    "ilha proibida"
+   ],
+   "imagem": "Ilha rochosa coberta de mata atlântica no meio do oceano, vista de um barco ao longe, mar agitado, céu nublado dramático, clima de mistério. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "É a Ilha da Queimada Grande, a uns trinta e cinco quilômetros do litoral sul de São Paulo, entre Itanhaém e Peruíbe.",
+   "destaques": [
+    "Queimada Grande"
+   ],
+   "imagem": "Vista aérea de uma ilha verde e rochosa isolada no oceano azul, ondas quebrando nas pedras, sem construções, luz do fim da tarde. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "Lá vive uma serpente que não existe em nenhum outro lugar do mundo: a jararaca-ilhoa.",
+   "destaques": [
+    "jararaca-ilhoa"
+   ],
+   "imagem": "Close de uma serpente jararaca amarelada enrolada num galho de árvore na mata úmida, folhas verdes, gotas de chuva, foco nítido. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "Isolada no mar há milhares de anos, ela aprendeu a caçar pássaros nas árvores. E o veneno dela é considerado muito potente.",
+   "destaques": [
+    "caçar pássaros"
+   ],
+   "imagem": "Serpente jararaca amarelada esticada num galho alto entre folhas, um pássaro pequeno pousado ao longe, luz filtrada pela mata, foco dramático. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "Por isso, o desembarque é proibido. Só pesquisadores com autorização do ICMBio podem entrar. A espécie está criticamente ameaçada.",
+   "destaques": [
+    "criticamente ameaçada"
+   ],
+   "imagem": "Pesquisadores de costas com perneiras grossas e luvas caminhando por uma trilha estreita na mata densa de uma ilha, rostos não visíveis, luz suave. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "Comenta ILHA se você teria coragem de ir com os pesquisadores.",
+   "destaques": [
+    "ILHA"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "A Ilha da Queimada Grande fica a cerca de 35 km do litoral sul de SP, entre Itanhaém e Peruíbe.",
+  "É o único habitat da jararaca-ilhoa (Bothrops insularis), espécie endêmica classificada como criticamente ameaçada.",
+  "Faz parte da ARIE Ilhas da Queimada Pequena e Queimada Grande, gerida pelo ICMBio; o desembarque é restrito a pesquisadores autorizados.",
+  "A espécie se alimenta principalmente de aves, que caça nas árvores; o veneno é considerado potente (o número 'X vezes mais' não é usado por ser incerto)."
+ ],
+ "fontes": [
+  "https://www.nationalgeographicbrasil.com/animais/2024/07/ilha-das-cobras-onde-fica-a-ilha-tomada-por-serpentes",
+  "https://www.cnnbrasil.com.br/nacional/sudeste/sp/ilha-das-cobras-como-e-a-regiao-proibida-em-sp-onde-lancha-desapareceu/",
+  "https://en.wikipedia.org/wiki/Ilha_da_Queimada_Grande"
+ ]
+}

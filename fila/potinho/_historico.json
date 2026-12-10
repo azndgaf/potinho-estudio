@@ -196,5 +196,17 @@
   "tema": "Hans Esperto, o cavalo que parecia saber matemática",
   "formato": "misterio",
   "quando": "2026-12-10T21:59:00+00:00"
+ },
+ {
+  "id": "20261210-a-ilha-das-cobras-de-sao-paulo",
+  "tema": "Queimada Grande, a ilha das cobras do litoral de São Paulo",
+  "formato": "lugar_proibido",
+  "quando": "2026-12-10T22:09:36+00:00"
+ },
+ {
+  "id": "20261210-a-pedra-que-decifrou-os-hieroglifos",
+  "tema": "A Pedra de Roseta e a decifração dos hieróglifos",
+  "formato": "misterio",
+  "quando": "2026-12-10T22:09:36+00:00"
  }
 ]
