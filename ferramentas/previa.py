@@ -18,11 +18,11 @@ arq, dur = lumiere.montar(c, vid, imgs["imagens"], audio["sons"], audio["trilha"
 prob = argos.conferir_video(c, vid, arq, dur)
 print(f"duração {dur:.1f}s; Argos: {'; '.join(prob) if prob else 'aprovado'}")
 dest = Path("/tmp/previa_repo")
-subprocess.run(["git", "worktree", "add", "-f", "--orphan", "-b", "previas", str(dest)], check=False, capture_output=True)
-if not dest.exists():
-    subprocess.run(["git", "fetch", "-q", "origin", "previas"], check=False)
-    subprocess.run(["git", "worktree", "add", "-f", str(dest), "origin/previas"], check=True)
-    subprocess.run(["git", "-C", str(dest), "checkout", "-B", "previas"], check=True)
+tem = subprocess.run(["git", "fetch", "-q", "origin", "previas:refs/remotes/origin/previas"], capture_output=True).returncode == 0
+if tem:
+    subprocess.run(["git", "worktree", "add", "-f", "-B", "previas", str(dest), "origin/previas"], check=True)
+else:
+    subprocess.run(["git", "worktree", "add", "-f", "--orphan", "-b", "previas", str(dest)], check=True)
 (dest / "previas").mkdir(exist_ok=True)
 # cópia leve só pra assistir (o vídeo de verdade tem ~200 MB e o GitHub aceita até 100 MB por arquivo)
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(arq), "-vf", "scale=720:1280:flags=lanczos", "-c:v", "libx264",
