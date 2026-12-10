@@ -1,0 +1,108 @@
+{
+ "titulo_youtube": "The Day SIBERIA Exploded",
+ "titulo_tela": "SIBERIA EXPLODED IN 1908",
+ "descricao": "On the morning of June 30, 1908, something exploded several kilometers above the Siberian taiga near the Podkamennaya Tunguska River. About 80 million trees were flattened over roughly 2,150 square kilometers. When Leonid Kulik's expedition finally reached the site in 1927, there was no crater. The most accepted explanation: a small asteroid or comet that burst in the air.",
+ "hashtags": [
+  "#science",
+  "#space",
+  "#tunguska",
+  "#asteroid",
+  "#history",
+  "#didyouknow"
+ ],
+ "comentario": "Asteroid or comet: what's your bet?",
+ "trilha": "Ominous cinematic underscore with deep rumbling bass, distant wind and a slow-building orchestral swell",
+ "formato": "weird_science",
+ "tema": "The Tunguska event of 1908",
+ "chave_tema": "tunguska event 1908 siberia airburst",
+ "cenas": [
+  {
+   "fala": "In 1908, the sky over Siberia exploded.",
+   "destaques": [
+    "exploded"
+   ],
+   "imagem": "Clarão gigantesco e ofuscante no céu sobre uma floresta de pinheiros da Sibéria ao amanhecer, bola de fogo riscando o céu, árvores em silhueta, clima apocalíptico. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 1
+  },
+  {
+   "fala": "June 30, a little after seven in the morning. Locals see a ball of fire cross the sky, then a blast that knocks people off their feet.",
+   "destaques": [
+    "ball of fire"
+   ],
+   "imagem": "Cabana de madeira rústica siberiana de 1908 com janelas estouradas e telhado danificado, poeira no ar, floresta ao fundo, luz forte e estranha, sem pessoas. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 2
+  },
+  {
+   "fala": "The blast flattens around 80 million trees across about 2,150 square kilometers. That's bigger than the city of London.",
+   "destaques": [
+    "80 million trees"
+   ],
+   "imagem": "trees knocked down by the 1908 Tunguska explosion",
+   "acervo": "Tunguska event fallen trees",
+   "fonte": "acervo",
+   "som": ""
+  },
+  {
+   "fala": "Bright nights glow over Europe for days. In London, people can read outside near midnight.",
+   "destaques": [
+    "near midnight"
+   ],
+   "imagem": "Rua de Londres de 1908 à meia-noite com o céu estranhamente claro e brilhante, lampiões a gás acesos, sem pessoas, atmosfera surreal. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 3
+  },
+  {
+   "fala": "But nobody reaches the site until 1927. When Leonid Kulik's expedition finally arrives, they find the trees all pointing away from one spot. And no crater.",
+   "destaques": [
+    "no crater"
+   ],
+   "imagem": "Expedição de 1927 com cavalos e mochilas de lona atravessando uma floresta destruída com troncos caídos todos na mesma direção, vista de longe, céu cinza. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 4
+  },
+  {
+   "fala": "The best explanation today: a space rock, maybe 50 meters wide, exploded in the air several kilometers up. Big enough to erase a forest, without ever touching the ground.",
+   "destaques": [
+    "exploded in the air"
+   ],
+   "imagem": "Asteroide em chamas se desfazendo na atmosfera alta sobre a Terra, vista do alto com a floresta siberiana lá embaixo, estilo cinematográfico realista. Imagem vertical 9:16, fotográfica, cinematográfica e realista. Sem nenhum texto na imagem.",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": "",
+   "gemini": 5
+  },
+  {
+   "fala": "If this blew your mind, comment BOOM.",
+   "destaques": [
+    "BOOM"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "gemini",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "The Tunguska event happened on the morning of June 30, 1908 (around 7:14 local time) near the Podkamennaya Tunguska River in Siberia.",
+  "It flattened an estimated 80 million trees over about 2,150 square km (London's Greater London area is ~1,572 square km).",
+  "Bright nights were observed over western Eurasia for days afterwards.",
+  "Leonid Kulik's expedition reached the epicentre in 1927 and found radially felled trees and no crater.",
+  "It is thought to be the air burst of a small asteroid or comet, about 50-60 m, exploding 5-10 km up."
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Tunguska_event",
+  "https://www.britannica.com/event/Tunguska-event",
+  "https://aps.org/apsnews/2018/06/tunguska-event"
+ ]
+}
