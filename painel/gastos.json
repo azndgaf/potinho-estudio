@@ -1,15 +1,15 @@
 {
  "mes": "2026-12",
- "claude_usd": 1.0885,
- "eleven_creditos": 10543,
+ "claude_usd": 1.099,
+ "eleven_creditos": 11806,
  "buscas": 13,
  "por_canal": {
   "potinho": {
-   "claude_usd": 1.0235,
-   "eleven_creditos": 10543
+   "claude_usd": 1.0306,
+   "eleven_creditos": 11806
   },
   "ciencia": {
-   "claude_usd": 0.065,
+   "claude_usd": 0.0684,
    "eleven_creditos": 0
   }
  }

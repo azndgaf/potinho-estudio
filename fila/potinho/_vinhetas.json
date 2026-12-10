@@ -1,13 +1,18 @@
 {
  "usos": {
-  "02-anime-mergulho.mp4": 1,
-  "01-real-mergulho.mp4": 1,
-  "03-real-mergulho-trava.mp4": 1
+  "02-anime-mergulho.mp4": 3,
+  "01-real-mergulho.mp4": 3,
+  "03-real-mergulho-trava.mp4": 2
  },
  "por_video": {
   "20261207-o-homem-que-vendeu-a-torre-eiffel": "02-anime-mergulho.mp4",
   "20261207-o-roubo-da-mona-lisa-1911": "01-real-mergulho.mp4",
-  "20261207-tulipomania-a-febre-das-tulipas-1637": "03-real-mergulho-trava.mp4"
+  "20261207-tulipomania-a-febre-das-tulipas-1637": "03-real-mergulho-trava.mp4",
+  "20261210-o-cavalo-que-sabia-fazer-contas": "02-anime-mergulho.mp4",
+  "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas": "01-real-mergulho.mp4",
+  "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra": "03-real-mergulho-trava.mp4",
+  "20261210-a-ilha-das-cobras-de-sao-paulo": "01-real-mergulho.mp4",
+  "20261210-a-pedra-que-decifrou-os-hieroglifos": "02-anime-mergulho.mp4"
  },
- "ultima": "03-real-mergulho-trava.mp4"
+ "ultima": "02-anime-mergulho.mp4"
 }

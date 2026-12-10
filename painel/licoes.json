@@ -1,6 +1,48 @@
 {
  "itens": [
   {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
+   "quando": "2026-12-10T22:47:37+00:00"
+  },
+  {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
+   "quando": "2026-12-10T22:43:30+00:00"
+  },
+  {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-o-soldado-que-lutou-29-anos-depois-da-guerra",
+   "quando": "2026-12-10T22:40:36+00:00"
+  },
+  {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "quando": "2026-12-10T22:36:44+00:00"
+  },
+  {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-10T22:32:30+00:00"
+  },
+  {
+   "tipo": "erro",
+   "agente": "minerva",
+   "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
+   "video": "20261210-the-day-siberia-exploded",
+   "quando": "2026-12-10T22:28:27+00:00"
+  },
+  {
    "tipo": "desempenho",
    "dimensao": "faixa",
    "melhor": "manhã",

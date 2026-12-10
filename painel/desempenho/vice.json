@@ -1,19 +1,19 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-10T21:56:44+00:00",
+ "atualizado": "2026-12-10T22:47:42+00:00",
  "kpis": {
   "inscritos": 12,
   "views_total": 10668,
-  "videos_no_canal": 11,
+  "videos_no_canal": 12,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 2,
-  "publicados_7d": 1,
+  "publicados_7d": 2,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 181.8,
-  "views_90d_escritorio": 11,
+  "curtidas_por_mil": 38.5,
+  "views_90d_escritorio": 28,
   "progresso_inscritos": 1.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -34,11 +34,38 @@
    "data": "2026-12-10",
    "inscritos": 12,
    "views": 10668,
-   "videos": 11
+   "videos": 12
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261209-gta6-fantasma-la-llorona",
+   "youtube": "gxtlaw4O1Ss",
+   "titulo": "A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻",
+   "publicado_em": "2026-12-10T22:03:00+00:00",
+   "formato": "segredo",
+   "voz": null,
+   "estilo_legenda": 1,
+   "faixa": "noite",
+   "duracao": 33,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 12,
+   "gancho_palavras": 8,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 2,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-10T22:47:41+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261209-gta6-easter-egg-do-super-mario",
    "youtube": "K1uxWdRzyGE",
@@ -58,13 +85,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 11,
+    "views": 26,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T21:56:43+00:00"
+    "quando": "2026-12-10T22:47:41+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 181.8
+   "curtidas_por_mil": 76.9
   }
  ]
 }

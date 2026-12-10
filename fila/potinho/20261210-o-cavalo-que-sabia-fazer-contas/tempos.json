@@ -1,0 +1,811 @@
+{
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "modelo": "eleven_v3",
+ "duracao": 57.6,
+ "palavras": [
+  {
+   "w": "Um",
+   "ini": 0.0,
+   "fim": 0.08,
+   "cena": 0
+  },
+  {
+   "w": "Potinho",
+   "ini": 0.18,
+   "fim": 0.72,
+   "cena": 0
+  },
+  {
+   "w": "de",
+   "ini": 0.773,
+   "fim": 0.88,
+   "cena": 0
+  },
+  {
+   "w": "Curiosidades.",
+   "ini": 0.94,
+   "fim": 1.92,
+   "cena": 0
+  },
+  {
+   "w": "Esse",
+   "ini": 2.507,
+   "fim": 2.88,
+   "cena": 0
+  },
+  {
+   "w": "cavalo",
+   "ini": 2.96,
+   "fim": 3.36,
+   "cena": 0
+  },
+  {
+   "w": "resolvia",
+   "ini": 3.4,
+   "fim": 3.84,
+   "cena": 0
+  },
+  {
+   "w": "contas",
+   "ini": 3.92,
+   "fim": 4.32,
+   "cena": 0
+  },
+  {
+   "w": "de",
+   "ini": 4.347,
+   "fim": 4.4,
+   "cena": 0
+  },
+  {
+   "w": "matemática.",
+   "ini": 4.46,
+   "fim": 5.12,
+   "cena": 0
+  },
+  {
+   "w": "Berlim,",
+   "ini": 5.38,
+   "fim": 6.16,
+   "cena": 1
+  },
+  {
+   "w": "começo",
+   "ini": 6.464,
+   "fim": 6.88,
+   "cena": 1
+  },
+  {
+   "w": "do",
+   "ini": 6.933,
+   "fim": 7.04,
+   "cena": 1
+  },
+  {
+   "w": "século",
+   "ini": 7.093,
+   "fim": 7.36,
+   "cena": 1
+  },
+  {
+   "w": "vinte.",
+   "ini": 7.44,
+   "fim": 7.76,
+   "cena": 1
+  },
+  {
+   "w": "O",
+   "ini": 8.16,
+   "fim": 8.4,
+   "cena": 1
+  },
+  {
+   "w": "cavalo",
+   "ini": 8.46,
+   "fim": 8.88,
+   "cena": 1
+  },
+  {
+   "w": "Hans",
+   "ini": 8.96,
+   "fim": 9.28,
+   "cena": 1
+  },
+  {
+   "w": "responde",
+   "ini": 9.38,
+   "fim": 10.0,
+   "cena": 1
+  },
+  {
+   "w": "contas",
+   "ini": 10.048,
+   "fim": 10.4,
+   "cena": 1
+  },
+  {
+   "w": "batendo",
+   "ini": 10.46,
+   "fim": 10.8,
+   "cena": 1
+  },
+  {
+   "w": "o",
+   "ini": 10.88,
+   "fim": 10.96,
+   "cena": 1
+  },
+  {
+   "w": "casco",
+   "ini": 11.02,
+   "fim": 11.28,
+   "cena": 1
+  },
+  {
+   "w": "no",
+   "ini": 11.333,
+   "fim": 11.44,
+   "cena": 1
+  },
+  {
+   "w": "chão,",
+   "ini": 11.493,
+   "fim": 11.68,
+   "cena": 1
+  },
+  {
+   "w": "uma",
+   "ini": 11.9,
+   "fim": 12.32,
+   "cena": 1
+  },
+  {
+   "w": "batida",
+   "ini": 12.38,
+   "fim": 12.8,
+   "cena": 1
+  },
+  {
+   "w": "pra",
+   "ini": 12.84,
+   "fim": 12.96,
+   "cena": 1
+  },
+  {
+   "w": "cada",
+   "ini": 13.024,
+   "fim": 13.28,
+   "cena": 1
+  },
+  {
+   "w": "número.",
+   "ini": 13.349,
+   "fim": 13.76,
+   "cena": 1
+  },
+  {
+   "w": "Quanto",
+   "ini": 14.187,
+   "fim": 14.56,
+   "cena": 2
+  },
+  {
+   "w": "é",
+   "ini": 14.6,
+   "fim": 14.65,
+   "cena": 2
+  },
+  {
+   "w": "dois",
+   "ini": 14.688,
+   "fim": 14.88,
+   "cena": 2
+  },
+  {
+   "w": "mais",
+   "ini": 14.944,
+   "fim": 15.2,
+   "cena": 2
+  },
+  {
+   "w": "três?",
+   "ini": 15.264,
+   "fim": 15.52,
+   "cena": 2
+  },
+  {
+   "w": "Cinco",
+   "ini": 15.86,
+   "fim": 16.48,
+   "cena": 2
+  },
+  {
+   "w": "batidas.",
+   "ini": 16.54,
+   "fim": 17.12,
+   "cena": 2
+  },
+  {
+   "w": "Ele",
+   "ini": 17.57,
+   "fim": 17.84,
+   "cena": 2
+  },
+  {
+   "w": "parecia",
+   "ini": 17.888,
+   "fim": 18.32,
+   "cena": 2
+  },
+  {
+   "w": "acertar",
+   "ini": 18.373,
+   "fim": 18.72,
+   "cena": 2
+  },
+  {
+   "w": "até",
+   "ini": 18.78,
+   "fim": 18.96,
+   "cena": 2
+  },
+  {
+   "w": "frações",
+   "ini": 19.02,
+   "fim": 19.6,
+   "cena": 2
+  },
+  {
+   "w": "e",
+   "ini": 19.72,
+   "fim": 19.84,
+   "cena": 2
+  },
+  {
+   "w": "datas.",
+   "ini": 19.88,
+   "fim": 20.08,
+   "cena": 2
+  },
+  {
+   "w": "Virou",
+   "ini": 20.28,
+   "fim": 20.72,
+   "cena": 2
+  },
+  {
+   "w": "sensação",
+   "ini": 20.8,
+   "fim": 21.44,
+   "cena": 2
+  },
+  {
+   "w": "na",
+   "ini": 21.467,
+   "fim": 21.52,
+   "cena": 2
+  },
+  {
+   "w": "Alemanha.",
+   "ini": 21.58,
+   "fim": 22.0,
+   "cena": 2
+  },
+  {
+   "w": "Uma",
+   "ini": 22.22,
+   "fim": 22.64,
+   "cena": 3
+  },
+  {
+   "w": "comissão",
+   "ini": 22.7,
+   "fim": 23.12,
+   "cena": 3
+  },
+  {
+   "w": "de",
+   "ini": 23.173,
+   "fim": 23.28,
+   "cena": 3
+  },
+  {
+   "w": "especialistas",
+   "ini": 23.333,
+   "fim": 24.08,
+   "cena": 3
+  },
+  {
+   "w": "investigou",
+   "ini": 24.133,
+   "fim": 24.8,
+   "cena": 3
+  },
+  {
+   "w": "e",
+   "ini": 24.92,
+   "fim": 25.04,
+   "cena": 3
+  },
+  {
+   "w": "não",
+   "ini": 25.08,
+   "fim": 25.2,
+   "cena": 3
+  },
+  {
+   "w": "achou",
+   "ini": 25.26,
+   "fim": 25.6,
+   "cena": 3
+  },
+  {
+   "w": "nenhum",
+   "ini": 25.66,
+   "fim": 26.0,
+   "cena": 3
+  },
+  {
+   "w": "truque.",
+   "ini": 26.053,
+   "fim": 26.48,
+   "cena": 3
+  },
+  {
+   "w": "O",
+   "ini": 26.9,
+   "fim": 27.04,
+   "cena": 3
+  },
+  {
+   "w": "dono,",
+   "ini": 27.12,
+   "fim": 27.44,
+   "cena": 3
+  },
+  {
+   "w": "um",
+   "ini": 27.627,
+   "fim": 27.68,
+   "cena": 3
+  },
+  {
+   "w": "professor",
+   "ini": 27.728,
+   "fim": 28.16,
+   "cena": 3
+  },
+  {
+   "w": "de",
+   "ini": 28.187,
+   "fim": 28.24,
+   "cena": 3
+  },
+  {
+   "w": "matemática,",
+   "ini": 28.28,
+   "fim": 28.96,
+   "cena": 3
+  },
+  {
+   "w": "nem",
+   "ini": 29.26,
+   "fim": 29.44,
+   "cena": 3
+  },
+  {
+   "w": "cobrava",
+   "ini": 29.5,
+   "fim": 29.92,
+   "cena": 3
+  },
+  {
+   "w": "pra",
+   "ini": 29.96,
+   "fim": 30.08,
+   "cena": 3
+  },
+  {
+   "w": "mostrar.",
+   "ini": 30.14,
+   "fim": 30.56,
+   "cena": 3
+  },
+  {
+   "w": "Até",
+   "ini": 30.827,
+   "fim": 31.28,
+   "cena": 4
+  },
+  {
+   "w": "que",
+   "ini": 31.3,
+   "fim": 31.36,
+   "cena": 4
+  },
+  {
+   "w": "o",
+   "ini": 31.4,
+   "fim": 31.45,
+   "cena": 4
+  },
+  {
+   "w": "psicólogo",
+   "ini": 31.52,
+   "fim": 32.16,
+   "cena": 4
+  },
+  {
+   "w": "Oskar",
+   "ini": 32.32,
+   "fim": 32.72,
+   "cena": 4
+  },
+  {
+   "w": "Pfungst",
+   "ini": 32.8,
+   "fim": 33.44,
+   "cena": 4
+  },
+  {
+   "w": "testou",
+   "ini": 33.552,
+   "fim": 34.08,
+   "cena": 4
+  },
+  {
+   "w": "o",
+   "ini": 34.12,
+   "fim": 34.169999999999995,
+   "cena": 4
+  },
+  {
+   "w": "cavalo",
+   "ini": 34.22,
+   "fim": 34.56,
+   "cena": 4
+  },
+  {
+   "w": "com",
+   "ini": 34.62,
+   "fim": 34.8,
+   "cena": 4
+  },
+  {
+   "w": "antolhos,",
+   "ini": 34.86,
+   "fim": 35.44,
+   "cena": 4
+  },
+  {
+   "w": "e",
+   "ini": 35.72,
+   "fim": 35.92,
+   "cena": 4
+  },
+  {
+   "w": "com",
+   "ini": 35.96,
+   "fim": 36.08,
+   "cena": 4
+  },
+  {
+   "w": "perguntas",
+   "ini": 36.144,
+   "fim": 36.72,
+   "cena": 4
+  },
+  {
+   "w": "que",
+   "ini": 36.76,
+   "fim": 36.88,
+   "cena": 4
+  },
+  {
+   "w": "quem",
+   "ini": 36.928,
+   "fim": 37.12,
+   "cena": 4
+  },
+  {
+   "w": "perguntava",
+   "ini": 37.168,
+   "fim": 37.76,
+   "cena": 4
+  },
+  {
+   "w": "não",
+   "ini": 37.8,
+   "fim": 37.92,
+   "cena": 4
+  },
+  {
+   "w": "sabia",
+   "ini": 38.0,
+   "fim": 38.32,
+   "cena": 4
+  },
+  {
+   "w": "a",
+   "ini": 38.36,
+   "fim": 38.41,
+   "cena": 4
+  },
+  {
+   "w": "resposta.",
+   "ini": 38.471,
+   "fim": 39.04,
+   "cena": 4
+  },
+  {
+   "w": "Hans",
+   "ini": 39.232,
+   "fim": 39.68,
+   "cena": 4
+  },
+  {
+   "w": "errava",
+   "ini": 39.72,
+   "fim": 40.0,
+   "cena": 4
+  },
+  {
+   "w": "tudo.",
+   "ini": 40.096,
+   "fim": 40.48,
+   "cena": 4
+  },
+  {
+   "w": "O",
+   "ini": 40.84,
+   "fim": 41.12,
+   "cena": 5
+  },
+  {
+   "w": "segredo:",
+   "ini": 41.18,
+   "fim": 41.68,
+   "cena": 5
+  },
+  {
+   "w": "quando",
+   "ini": 41.954,
+   "fim": 42.159,
+   "cena": 5
+  },
+  {
+   "w": "o",
+   "ini": 42.16,
+   "fim": 42.209999999999994,
+   "cena": 5
+  },
+  {
+   "w": "número",
+   "ini": 42.206,
+   "fim": 42.48,
+   "cena": 5
+  },
+  {
+   "w": "certo",
+   "ini": 42.547,
+   "fim": 42.88,
+   "cena": 5
+  },
+  {
+   "w": "chegava,",
+   "ini": 42.928,
+   "fim": 43.44,
+   "cena": 5
+  },
+  {
+   "w": "a",
+   "ini": 43.68,
+   "fim": 43.76,
+   "cena": 5
+  },
+  {
+   "w": "pessoa",
+   "ini": 43.817,
+   "fim": 44.16,
+   "cena": 5
+  },
+  {
+   "w": "relaxava",
+   "ini": 44.227,
+   "fim": 44.8,
+   "cena": 5
+  },
+  {
+   "w": "sem",
+   "ini": 44.86,
+   "fim": 45.04,
+   "cena": 5
+  },
+  {
+   "w": "perceber,",
+   "ini": 45.107,
+   "fim": 45.6,
+   "cena": 5
+  },
+  {
+   "w": "e",
+   "ini": 45.84,
+   "fim": 46.0,
+   "cena": 5
+  },
+  {
+   "w": "Hans",
+   "ini": 46.048,
+   "fim": 46.24,
+   "cena": 5
+  },
+  {
+   "w": "parava.",
+   "ini": 46.3,
+   "fim": 46.72,
+   "cena": 5
+  },
+  {
+   "w": "Ele",
+   "ini": 46.96,
+   "fim": 47.44,
+   "cena": 5
+  },
+  {
+   "w": "não",
+   "ini": 47.48,
+   "fim": 47.6,
+   "cena": 5
+  },
+  {
+   "w": "sabia",
+   "ini": 47.68,
+   "fim": 48.08,
+   "cena": 5
+  },
+  {
+   "w": "contar.",
+   "ini": 48.149,
+   "fim": 48.56,
+   "cena": 5
+  },
+  {
+   "w": "Ele",
+   "ini": 48.86,
+   "fim": 49.04,
+   "cena": 5
+  },
+  {
+   "w": "sabia",
+   "ini": 49.1,
+   "fim": 49.44,
+   "cena": 5
+  },
+  {
+   "w": "ler",
+   "ini": 49.52,
+   "fim": 49.76,
+   "cena": 5
+  },
+  {
+   "w": "gente.",
+   "ini": 49.827,
+   "fim": 50.16,
+   "cena": 5
+  },
+  {
+   "w": "Até",
+   "ini": 50.507,
+   "fim": 50.96,
+   "cena": 5
+  },
+  {
+   "w": "hoje",
+   "ini": 51.04,
+   "fim": 51.36,
+   "cena": 5
+  },
+  {
+   "w": "isso",
+   "ini": 51.424,
+   "fim": 51.68,
+   "cena": 5
+  },
+  {
+   "w": "se",
+   "ini": 51.733,
+   "fim": 51.84,
+   "cena": 5
+  },
+  {
+   "w": "chama",
+   "ini": 51.893,
+   "fim": 52.16,
+   "cena": 5
+  },
+  {
+   "w": "efeito",
+   "ini": 52.4,
+   "fim": 52.96,
+   "cena": 5
+  },
+  {
+   "w": "Hans",
+   "ini": 53.024,
+   "fim": 53.28,
+   "cena": 5
+  },
+  {
+   "w": "Esperto.",
+   "ini": 53.34,
+   "fim": 53.84,
+   "cena": 5
+  },
+  {
+   "w": "Comenta",
+   "ini": 54.1,
+   "fim": 54.88,
+   "cena": 6
+  },
+  {
+   "w": "CAVALO",
+   "ini": 54.987,
+   "fim": 55.68,
+   "cena": 6
+  },
+  {
+   "w": "se",
+   "ini": 55.733,
+   "fim": 55.84,
+   "cena": 6
+  },
+  {
+   "w": "o",
+   "ini": 55.88,
+   "fim": 55.93,
+   "cena": 6
+  },
+  {
+   "w": "seu",
+   "ini": 55.98,
+   "fim": 56.16,
+   "cena": 6
+  },
+  {
+   "w": "pet",
+   "ini": 56.24,
+   "fim": 56.48,
+   "cena": 6
+  },
+  {
+   "w": "também",
+   "ini": 56.549,
+   "fim": 56.96,
+   "cena": 6
+  },
+  {
+   "w": "lê",
+   "ini": 57.0,
+   "fim": 57.12,
+   "cena": 6
+  },
+  {
+   "w": "você.",
+   "ini": 57.2,
+   "fim": 57.52,
+   "cena": 6
+  }
+ ],
+ "cenas": [
+  0.0,
+  5.38,
+  14.187,
+  22.22,
+  30.827,
+  40.84,
+  54.1
+ ],
+ "prefixo": 4,
+ "episodio": "O cavalo que sabia fazer contas",
+ "alinhamento": "elevenlabs"
+}

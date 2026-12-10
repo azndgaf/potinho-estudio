@@ -1,0 +1,612 @@
+{
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "modelo": "eleven_v3",
+ "duracao": 40.4,
+ "palavras": [
+  {
+   "w": "Um",
+   "ini": 0.0,
+   "fim": 0.08,
+   "cena": 0
+  },
+  {
+   "w": "Potinho",
+   "ini": 0.16,
+   "fim": 0.64,
+   "cena": 0
+  },
+  {
+   "w": "de",
+   "ini": 0.693,
+   "fim": 0.8,
+   "cena": 0
+  },
+  {
+   "w": "Curiosidades.",
+   "ini": 0.88,
+   "fim": 1.76,
+   "cena": 0
+  },
+  {
+   "w": "No",
+   "ini": 2.133,
+   "fim": 2.72,
+   "cena": 0
+  },
+  {
+   "w": "Brasil",
+   "ini": 2.789,
+   "fim": 3.2,
+   "cena": 0
+  },
+  {
+   "w": "existe",
+   "ini": 3.291,
+   "fim": 3.84,
+   "cena": 0
+  },
+  {
+   "w": "uma",
+   "ini": 3.88,
+   "fim": 4.0,
+   "cena": 0
+  },
+  {
+   "w": "ilha",
+   "ini": 4.053,
+   "fim": 4.24,
+   "cena": 0
+  },
+  {
+   "w": "proibida.",
+   "ini": 4.32,
+   "fim": 4.88,
+   "cena": 0
+  },
+  {
+   "w": "É",
+   "ini": 5.2,
+   "fim": 5.44,
+   "cena": 1
+  },
+  {
+   "w": "a",
+   "ini": 5.48,
+   "fim": 5.53,
+   "cena": 1
+  },
+  {
+   "w": "Ilha",
+   "ini": 5.573,
+   "fim": 5.76,
+   "cena": 1
+  },
+  {
+   "w": "da",
+   "ini": 5.813,
+   "fim": 5.92,
+   "cena": 1
+  },
+  {
+   "w": "Queimada",
+   "ini": 5.96,
+   "fim": 6.4,
+   "cena": 1
+  },
+  {
+   "w": "Grande,",
+   "ini": 6.469,
+   "fim": 6.88,
+   "cena": 1
+  },
+  {
+   "w": "a",
+   "ini": 7.16,
+   "fim": 7.21,
+   "cena": 1
+  },
+  {
+   "w": "uns",
+   "ini": 7.24,
+   "fim": 7.36,
+   "cena": 1
+  },
+  {
+   "w": "trinta",
+   "ini": 7.413,
+   "fim": 7.68,
+   "cena": 1
+  },
+  {
+   "w": "e",
+   "ini": 7.76,
+   "fim": 7.84,
+   "cena": 1
+  },
+  {
+   "w": "cinco",
+   "ini": 7.867,
+   "fim": 8.0,
+   "cena": 1
+  },
+  {
+   "w": "quilômetros",
+   "ini": 8.048,
+   "fim": 8.72,
+   "cena": 1
+  },
+  {
+   "w": "do",
+   "ini": 8.747,
+   "fim": 8.8,
+   "cena": 1
+  },
+  {
+   "w": "litoral",
+   "ini": 8.84,
+   "fim": 9.2,
+   "cena": 1
+  },
+  {
+   "w": "sul",
+   "ini": 9.28,
+   "fim": 9.52,
+   "cena": 1
+  },
+  {
+   "w": "de",
+   "ini": 9.547,
+   "fim": 9.6,
+   "cena": 1
+  },
+  {
+   "w": "São",
+   "ini": 9.64,
+   "fim": 9.76,
+   "cena": 1
+  },
+  {
+   "w": "Paulo,",
+   "ini": 9.827,
+   "fim": 10.16,
+   "cena": 1
+  },
+  {
+   "w": "entre",
+   "ini": 10.487,
+   "fim": 10.72,
+   "cena": 1
+  },
+  {
+   "w": "Itanhaém",
+   "ini": 10.8,
+   "fim": 11.52,
+   "cena": 1
+  },
+  {
+   "w": "e",
+   "ini": 11.56,
+   "fim": 11.610000000000001,
+   "cena": 1
+  },
+  {
+   "w": "Peruíbe.",
+   "ini": 11.664,
+   "fim": 12.24,
+   "cena": 1
+  },
+  {
+   "w": "Lá",
+   "ini": 12.56,
+   "fim": 12.88,
+   "cena": 2
+  },
+  {
+   "w": "vive",
+   "ini": 12.928,
+   "fim": 13.12,
+   "cena": 2
+  },
+  {
+   "w": "uma",
+   "ini": 13.16,
+   "fim": 13.28,
+   "cena": 2
+  },
+  {
+   "w": "serpente",
+   "ini": 13.36,
+   "fim": 13.92,
+   "cena": 2
+  },
+  {
+   "w": "que",
+   "ini": 13.96,
+   "fim": 14.08,
+   "cena": 2
+  },
+  {
+   "w": "não",
+   "ini": 14.12,
+   "fim": 14.24,
+   "cena": 2
+  },
+  {
+   "w": "existe",
+   "ini": 14.297,
+   "fim": 14.64,
+   "cena": 2
+  },
+  {
+   "w": "em",
+   "ini": 14.693,
+   "fim": 14.8,
+   "cena": 2
+  },
+  {
+   "w": "nenhum",
+   "ini": 14.84,
+   "fim": 15.12,
+   "cena": 2
+  },
+  {
+   "w": "outro",
+   "ini": 15.173,
+   "fim": 15.44,
+   "cena": 2
+  },
+  {
+   "w": "lugar",
+   "ini": 15.48,
+   "fim": 15.68,
+   "cena": 2
+  },
+  {
+   "w": "do",
+   "ini": 15.733,
+   "fim": 15.84,
+   "cena": 2
+  },
+  {
+   "w": "mundo:",
+   "ini": 15.893,
+   "fim": 16.16,
+   "cena": 2
+  },
+  {
+   "w": "a",
+   "ini": 16.64,
+   "fim": 16.72,
+   "cena": 2
+  },
+  {
+   "w": "jararaca-ilhoa.",
+   "ini": 16.8,
+   "fim": 17.84,
+   "cena": 2
+  },
+  {
+   "w": "Isolada",
+   "ini": 18.187,
+   "fim": 18.96,
+   "cena": 3
+  },
+  {
+   "w": "no",
+   "ini": 19.013,
+   "fim": 19.12,
+   "cena": 3
+  },
+  {
+   "w": "mar",
+   "ini": 19.18,
+   "fim": 19.36,
+   "cena": 3
+  },
+  {
+   "w": "há",
+   "ini": 19.387,
+   "fim": 19.44,
+   "cena": 3
+  },
+  {
+   "w": "milhares",
+   "ini": 19.5,
+   "fim": 20.0,
+   "cena": 3
+  },
+  {
+   "w": "de",
+   "ini": 20.053,
+   "fim": 20.16,
+   "cena": 3
+  },
+  {
+   "w": "anos,",
+   "ini": 20.224,
+   "fim": 20.48,
+   "cena": 3
+  },
+  {
+   "w": "ela",
+   "ini": 20.84,
+   "fim": 20.96,
+   "cena": 3
+  },
+  {
+   "w": "aprendeu",
+   "ini": 21.006,
+   "fim": 21.36,
+   "cena": 3
+  },
+  {
+   "w": "a",
+   "ini": 21.4,
+   "fim": 21.45,
+   "cena": 3
+  },
+  {
+   "w": "caçar",
+   "ini": 21.493,
+   "fim": 21.76,
+   "cena": 3
+  },
+  {
+   "w": "pássaros",
+   "ini": 21.867,
+   "fim": 22.4,
+   "cena": 3
+  },
+  {
+   "w": "nas",
+   "ini": 22.44,
+   "fim": 22.56,
+   "cena": 3
+  },
+  {
+   "w": "árvores.",
+   "ini": 22.64,
+   "fim": 23.04,
+   "cena": 3
+  },
+  {
+   "w": "E",
+   "ini": 23.36,
+   "fim": 23.52,
+   "cena": 3
+  },
+  {
+   "w": "o",
+   "ini": 23.56,
+   "fim": 23.61,
+   "cena": 3
+  },
+  {
+   "w": "veneno",
+   "ini": 23.66,
+   "fim": 24.08,
+   "cena": 3
+  },
+  {
+   "w": "dela",
+   "ini": 24.144,
+   "fim": 24.4,
+   "cena": 3
+  },
+  {
+   "w": "é",
+   "ini": 24.56,
+   "fim": 24.72,
+   "cena": 3
+  },
+  {
+   "w": "considerado",
+   "ini": 24.764,
+   "fim": 25.36,
+   "cena": 3
+  },
+  {
+   "w": "muito",
+   "ini": 25.44,
+   "fim": 25.84,
+   "cena": 3
+  },
+  {
+   "w": "potente.",
+   "ini": 25.88,
+   "fim": 26.32,
+   "cena": 3
+  },
+  {
+   "w": "Por",
+   "ini": 26.52,
+   "fim": 26.88,
+   "cena": 4
+  },
+  {
+   "w": "isso,",
+   "ini": 26.944,
+   "fim": 27.2,
+   "cena": 4
+  },
+  {
+   "w": "o",
+   "ini": 27.44,
+   "fim": 27.52,
+   "cena": 4
+  },
+  {
+   "w": "desembarque",
+   "ini": 27.56,
+   "fim": 28.16,
+   "cena": 4
+  },
+  {
+   "w": "é",
+   "ini": 28.24,
+   "fim": 28.32,
+   "cena": 4
+  },
+  {
+   "w": "proibido.",
+   "ini": 28.36,
+   "fim": 28.8,
+   "cena": 4
+  },
+  {
+   "w": "Só",
+   "ini": 29.16,
+   "fim": 29.52,
+   "cena": 4
+  },
+  {
+   "w": "pesquisadores",
+   "ini": 29.58,
+   "fim": 30.32,
+   "cena": 4
+  },
+  {
+   "w": "com",
+   "ini": 30.36,
+   "fim": 30.48,
+   "cena": 4
+  },
+  {
+   "w": "autorização",
+   "ini": 30.533,
+   "fim": 31.28,
+   "cena": 4
+  },
+  {
+   "w": "do",
+   "ini": 31.333,
+   "fim": 31.44,
+   "cena": 4
+  },
+  {
+   "w": "ICMBio",
+   "ini": 31.573,
+   "fim": 32.24,
+   "cena": 4
+  },
+  {
+   "w": "podem",
+   "ini": 32.32,
+   "fim": 32.72,
+   "cena": 4
+  },
+  {
+   "w": "entrar.",
+   "ini": 32.777,
+   "fim": 33.12,
+   "cena": 4
+  },
+  {
+   "w": "A",
+   "ini": 33.44,
+   "fim": 33.68,
+   "cena": 4
+  },
+  {
+   "w": "espécie",
+   "ini": 33.76,
+   "fim": 34.24,
+   "cena": 4
+  },
+  {
+   "w": "está",
+   "ini": 34.288,
+   "fim": 34.48,
+   "cena": 4
+  },
+  {
+   "w": "criticamente",
+   "ini": 34.549,
+   "fim": 35.28,
+   "cena": 4
+  },
+  {
+   "w": "ameaçada.",
+   "ini": 35.307,
+   "fim": 35.92,
+   "cena": 4
+  },
+  {
+   "w": "Comenta",
+   "ini": 36.16,
+   "fim": 36.96,
+   "cena": 5
+  },
+  {
+   "w": "ILHA",
+   "ini": 37.04,
+   "fim": 37.36,
+   "cena": 5
+  },
+  {
+   "w": "se",
+   "ini": 37.44,
+   "fim": 37.6,
+   "cena": 5
+  },
+  {
+   "w": "você",
+   "ini": 37.664,
+   "fim": 37.92,
+   "cena": 5
+  },
+  {
+   "w": "teria",
+   "ini": 37.96,
+   "fim": 38.24,
+   "cena": 5
+  },
+  {
+   "w": "coragem",
+   "ini": 38.32,
+   "fim": 38.88,
+   "cena": 5
+  },
+  {
+   "w": "de",
+   "ini": 38.933,
+   "fim": 39.04,
+   "cena": 5
+  },
+  {
+   "w": "ir",
+   "ini": 39.093,
+   "fim": 39.2,
+   "cena": 5
+  },
+  {
+   "w": "com",
+   "ini": 39.24,
+   "fim": 39.36,
+   "cena": 5
+  },
+  {
+   "w": "os",
+   "ini": 39.387,
+   "fim": 39.44,
+   "cena": 5
+  },
+  {
+   "w": "pesquisadores.",
+   "ini": 39.5,
+   "fim": 40.24,
+   "cena": 5
+  }
+ ],
+ "cenas": [
+  0.0,
+  5.2,
+  12.56,
+  18.187,
+  26.52,
+  36.16
+ ],
+ "prefixo": 4,
+ "episodio": "A ilha das cobras",
+ "alinhamento": "elevenlabs"
+}

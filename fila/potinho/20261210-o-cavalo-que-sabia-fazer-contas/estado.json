@@ -14,10 +14,31 @@
   [
    "2026-12-10T21:59:00+00:00",
    "pronto_para_imagens"
+  ],
+  [
+   "2026-12-10T22:28:35+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-10T22:28:52+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-10T22:32:18+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-10T22:32:30+00:00",
+   "renderizado"
   ]
  ],
- "estado": "pronto_para_imagens",
+ "estado": "renderizado",
  "tema": "Hans Esperto, o cavalo que parecia saber matemática",
  "formato": "misterio",
- "titulo": "O cavalo que \"sabia\" MATEMÁTICA"
+ "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "vinheta": "02-anime-mergulho.mp4",
+ "estilo_legenda": 1,
+ "erros": 1,
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
 }

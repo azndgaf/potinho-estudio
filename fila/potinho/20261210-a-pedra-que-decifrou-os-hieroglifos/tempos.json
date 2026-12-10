@@ -1,0 +1,745 @@
+{
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "modelo": "eleven_v3",
+ "duracao": 60.24,
+ "palavras": [
+  {
+   "w": "Um",
+   "ini": 0.0,
+   "fim": 0.08,
+   "cena": 0
+  },
+  {
+   "w": "Potinho",
+   "ini": 0.18,
+   "fim": 0.72,
+   "cena": 0
+  },
+  {
+   "w": "de",
+   "ini": 0.773,
+   "fim": 0.88,
+   "cena": 0
+  },
+  {
+   "w": "Curiosidades.",
+   "ini": 0.96,
+   "fim": 2.0,
+   "cena": 0
+  },
+  {
+   "w": "Uma",
+   "ini": 2.32,
+   "fim": 3.04,
+   "cena": 0
+  },
+  {
+   "w": "pedra",
+   "ini": 3.12,
+   "fim": 3.44,
+   "cena": 0
+  },
+  {
+   "w": "achada",
+   "ini": 3.5,
+   "fim": 3.84,
+   "cena": 0
+  },
+  {
+   "w": "num",
+   "ini": 3.88,
+   "fim": 4.0,
+   "cena": 0
+  },
+  {
+   "w": "muro",
+   "ini": 4.08,
+   "fim": 4.4,
+   "cena": 0
+  },
+  {
+   "w": "mudou",
+   "ini": 4.56,
+   "fim": 5.12,
+   "cena": 0
+  },
+  {
+   "w": "a",
+   "ini": 5.16,
+   "fim": 5.21,
+   "cena": 0
+  },
+  {
+   "w": "história.",
+   "ini": 5.253,
+   "fim": 5.68,
+   "cena": 0
+  },
+  {
+   "w": "Durante",
+   "ini": 6.04,
+   "fim": 7.2,
+   "cena": 1
+  },
+  {
+   "w": "mais",
+   "ini": 7.248,
+   "fim": 7.44,
+   "cena": 1
+  },
+  {
+   "w": "de",
+   "ini": 7.493,
+   "fim": 7.6,
+   "cena": 1
+  },
+  {
+   "w": "mil",
+   "ini": 7.68,
+   "fim": 7.92,
+   "cena": 1
+  },
+  {
+   "w": "anos,",
+   "ini": 8.0,
+   "fim": 8.32,
+   "cena": 1
+  },
+  {
+   "w": "ninguém",
+   "ini": 8.6,
+   "fim": 8.96,
+   "cena": 1
+  },
+  {
+   "w": "sabia",
+   "ini": 9.02,
+   "fim": 9.36,
+   "cena": 1
+  },
+  {
+   "w": "ler",
+   "ini": 9.42,
+   "fim": 9.6,
+   "cena": 1
+  },
+  {
+   "w": "os",
+   "ini": 9.653,
+   "fim": 9.76,
+   "cena": 1
+  },
+  {
+   "w": "hieróglifos",
+   "ini": 9.808,
+   "fim": 10.48,
+   "cena": 1
+  },
+  {
+   "w": "do",
+   "ini": 10.507,
+   "fim": 10.56,
+   "cena": 1
+  },
+  {
+   "w": "Egito",
+   "ini": 10.64,
+   "fim": 10.96,
+   "cena": 1
+  },
+  {
+   "w": "antigo.",
+   "ini": 11.02,
+   "fim": 11.44,
+   "cena": 1
+  },
+  {
+   "w": "Eram",
+   "ini": 11.76,
+   "fim": 12.24,
+   "cena": 1
+  },
+  {
+   "w": "só",
+   "ini": 12.293,
+   "fim": 12.4,
+   "cena": 1
+  },
+  {
+   "w": "desenhos",
+   "ini": 12.48,
+   "fim": 12.96,
+   "cena": 1
+  },
+  {
+   "w": "misteriosos.",
+   "ini": 13.0,
+   "fim": 13.84,
+   "cena": 1
+  },
+  {
+   "w": "Julho",
+   "ini": 14.24,
+   "fim": 15.04,
+   "cena": 2
+  },
+  {
+   "w": "de",
+   "ini": 15.093,
+   "fim": 15.2,
+   "cena": 2
+  },
+  {
+   "w": "1799.",
+   "ini": 15.28,
+   "fim": 17.0,
+   "cena": 2
+  },
+  {
+   "w": "Soldados",
+   "ini": 17.152,
+   "fim": 17.92,
+   "cena": 2
+  },
+  {
+   "w": "de",
+   "ini": 17.947,
+   "fim": 18.0,
+   "cena": 2
+  },
+  {
+   "w": "Napoleão",
+   "ini": 18.06,
+   "fim": 18.56,
+   "cena": 2
+  },
+  {
+   "w": "derrubam",
+   "ini": 18.76,
+   "fim": 19.36,
+   "cena": 2
+  },
+  {
+   "w": "um",
+   "ini": 19.387,
+   "fim": 19.44,
+   "cena": 2
+  },
+  {
+   "w": "muro",
+   "ini": 19.52,
+   "fim": 19.84,
+   "cena": 2
+  },
+  {
+   "w": "perto",
+   "ini": 19.88,
+   "fim": 20.16,
+   "cena": 2
+  },
+  {
+   "w": "da",
+   "ini": 20.187,
+   "fim": 20.24,
+   "cena": 2
+  },
+  {
+   "w": "cidade",
+   "ini": 20.309,
+   "fim": 20.72,
+   "cena": 2
+  },
+  {
+   "w": "de",
+   "ini": 20.773,
+   "fim": 20.88,
+   "cena": 2
+  },
+  {
+   "w": "Roseta,",
+   "ini": 20.96,
+   "fim": 21.44,
+   "cena": 2
+  },
+  {
+   "w": "no",
+   "ini": 21.707,
+   "fim": 21.76,
+   "cena": 2
+  },
+  {
+   "w": "Egito,",
+   "ini": 21.813,
+   "fim": 22.16,
+   "cena": 2
+  },
+  {
+   "w": "e",
+   "ini": 22.64,
+   "fim": 22.72,
+   "cena": 2
+  },
+  {
+   "w": "acham",
+   "ini": 22.78,
+   "fim": 23.04,
+   "cena": 2
+  },
+  {
+   "w": "uma",
+   "ini": 23.1,
+   "fim": 23.28,
+   "cena": 2
+  },
+  {
+   "w": "pedra",
+   "ini": 23.34,
+   "fim": 23.6,
+   "cena": 2
+  },
+  {
+   "w": "escura",
+   "ini": 23.68,
+   "fim": 24.16,
+   "cena": 2
+  },
+  {
+   "w": "cheia",
+   "ini": 24.28,
+   "fim": 24.72,
+   "cena": 2
+  },
+  {
+   "w": "de",
+   "ini": 24.773,
+   "fim": 24.88,
+   "cena": 2
+  },
+  {
+   "w": "inscrições.",
+   "ini": 24.92,
+   "fim": 25.6,
+   "cena": 2
+  },
+  {
+   "w": "O",
+   "ini": 25.92,
+   "fim": 26.24,
+   "cena": 3
+  },
+  {
+   "w": "segredo:",
+   "ini": 26.32,
+   "fim": 26.8,
+   "cena": 3
+  },
+  {
+   "w": "era",
+   "ini": 27.14,
+   "fim": 27.68,
+   "cena": 3
+  },
+  {
+   "w": "o",
+   "ini": 27.72,
+   "fim": 27.77,
+   "cena": 3
+  },
+  {
+   "w": "mesmo",
+   "ini": 27.84,
+   "fim": 28.24,
+   "cena": 3
+  },
+  {
+   "w": "texto",
+   "ini": 28.32,
+   "fim": 28.72,
+   "cena": 3
+  },
+  {
+   "w": "escrito",
+   "ini": 28.76,
+   "fim": 29.12,
+   "cena": 3
+  },
+  {
+   "w": "três",
+   "ini": 29.216,
+   "fim": 29.6,
+   "cena": 3
+  },
+  {
+   "w": "vezes.",
+   "ini": 29.68,
+   "fim": 30.08,
+   "cena": 3
+  },
+  {
+   "w": "Em",
+   "ini": 30.427,
+   "fim": 30.8,
+   "cena": 3
+  },
+  {
+   "w": "hieróglifos,",
+   "ini": 30.848,
+   "fim": 31.6,
+   "cena": 3
+  },
+  {
+   "w": "em",
+   "ini": 31.92,
+   "fim": 32.08,
+   "cena": 3
+  },
+  {
+   "w": "demótico",
+   "ini": 32.14,
+   "fim": 32.72,
+   "cena": 3
+  },
+  {
+   "w": "e",
+   "ini": 32.88,
+   "fim": 33.04,
+   "cena": 3
+  },
+  {
+   "w": "em",
+   "ini": 33.093,
+   "fim": 33.2,
+   "cena": 3
+  },
+  {
+   "w": "grego",
+   "ini": 33.28,
+   "fim": 33.6,
+   "cena": 3
+  },
+  {
+   "w": "antigo.",
+   "ini": 33.66,
+   "fim": 34.08,
+   "cena": 3
+  },
+  {
+   "w": "E",
+   "ini": 34.52,
+   "fim": 34.88,
+   "cena": 3
+  },
+  {
+   "w": "grego,",
+   "ini": 34.96,
+   "fim": 35.36,
+   "cena": 3
+  },
+  {
+   "w": "os",
+   "ini": 35.52,
+   "fim": 35.68,
+   "cena": 3
+  },
+  {
+   "w": "estudiosos",
+   "ini": 35.747,
+   "fim": 36.48,
+   "cena": 3
+  },
+  {
+   "w": "sabiam",
+   "ini": 36.54,
+   "fim": 36.88,
+   "cena": 3
+  },
+  {
+   "w": "ler.",
+   "ini": 36.96,
+   "fim": 37.2,
+   "cena": 3
+  },
+  {
+   "w": "Mesmo",
+   "ini": 37.44,
+   "fim": 38.0,
+   "cena": 4
+  },
+  {
+   "w": "assim,",
+   "ini": 38.053,
+   "fim": 38.32,
+   "cena": 4
+  },
+  {
+   "w": "levou",
+   "ini": 38.5,
+   "fim": 38.88,
+   "cena": 4
+  },
+  {
+   "w": "mais",
+   "ini": 38.928,
+   "fim": 39.12,
+   "cena": 4
+  },
+  {
+   "w": "de",
+   "ini": 39.173,
+   "fim": 39.28,
+   "cena": 4
+  },
+  {
+   "w": "vinte",
+   "ini": 39.36,
+   "fim": 39.68,
+   "cena": 4
+  },
+  {
+   "w": "anos.",
+   "ini": 39.776,
+   "fim": 40.16,
+   "cena": 4
+  },
+  {
+   "w": "Em",
+   "ini": 40.427,
+   "fim": 40.8,
+   "cena": 4
+  },
+  {
+   "w": "1822,",
+   "ini": 40.88,
+   "fim": 42.4,
+   "cena": 4
+  },
+  {
+   "w": "o",
+   "ini": 42.68,
+   "fim": 42.73,
+   "cena": 4
+  },
+  {
+   "w": "francês",
+   "ini": 42.773,
+   "fim": 43.28,
+   "cena": 4
+  },
+  {
+   "w": "Jean-François",
+   "ini": 43.376,
+   "fim": 44.32,
+   "cena": 4
+  },
+  {
+   "w": "Champollion",
+   "ini": 44.373,
+   "fim": 44.96,
+   "cena": 4
+  },
+  {
+   "w": "anunciou:",
+   "ini": 45.051,
+   "fim": 45.68,
+   "cena": 4
+  },
+  {
+   "w": "tinha",
+   "ini": 45.973,
+   "fim": 46.64,
+   "cena": 4
+  },
+  {
+   "w": "decifrado",
+   "ini": 46.74,
+   "fim": 47.52,
+   "cena": 4
+  },
+  {
+   "w": "os",
+   "ini": 47.547,
+   "fim": 47.6,
+   "cena": 4
+  },
+  {
+   "w": "hieróglifos.",
+   "ini": 47.648,
+   "fim": 48.4,
+   "cena": 4
+  },
+  {
+   "w": "A",
+   "ini": 48.72,
+   "fim": 48.96,
+   "cena": 5
+  },
+  {
+   "w": "descoberta",
+   "ini": 49.024,
+   "fim": 49.68,
+   "cena": 5
+  },
+  {
+   "w": "abriu",
+   "ini": 49.707,
+   "fim": 49.92,
+   "cena": 5
+  },
+  {
+   "w": "milhares",
+   "ini": 49.98,
+   "fim": 50.56,
+   "cena": 5
+  },
+  {
+   "w": "de",
+   "ini": 50.587,
+   "fim": 50.64,
+   "cena": 5
+  },
+  {
+   "w": "anos",
+   "ini": 50.72,
+   "fim": 51.04,
+   "cena": 5
+  },
+  {
+   "w": "de",
+   "ini": 51.067,
+   "fim": 51.12,
+   "cena": 5
+  },
+  {
+   "w": "história",
+   "ini": 51.164,
+   "fim": 51.52,
+   "cena": 5
+  },
+  {
+   "w": "egípcia.",
+   "ini": 51.573,
+   "fim": 52.0,
+   "cena": 5
+  },
+  {
+   "w": "E",
+   "ini": 52.36,
+   "fim": 52.64,
+   "cena": 5
+  },
+  {
+   "w": "a",
+   "ini": 52.68,
+   "fim": 52.73,
+   "cena": 5
+  },
+  {
+   "w": "pedra",
+   "ini": 52.8,
+   "fim": 53.12,
+   "cena": 5
+  },
+  {
+   "w": "hoje",
+   "ini": 53.2,
+   "fim": 53.52,
+   "cena": 5
+  },
+  {
+   "w": "está",
+   "ini": 53.6,
+   "fim": 53.92,
+   "cena": 5
+  },
+  {
+   "w": "no",
+   "ini": 53.947,
+   "fim": 54.0,
+   "cena": 5
+  },
+  {
+   "w": "Museu",
+   "ini": 54.064,
+   "fim": 54.52,
+   "cena": 5
+  },
+  {
+   "w": "Britânico,",
+   "ini": 54.56,
+   "fim": 55.04,
+   "cena": 5
+  },
+  {
+   "w": "em",
+   "ini": 55.227,
+   "fim": 55.28,
+   "cena": 5
+  },
+  {
+   "w": "Londres.",
+   "ini": 55.344,
+   "fim": 55.84,
+   "cena": 5
+  },
+  {
+   "w": "Comenta",
+   "ini": 56.14,
+   "fim": 57.04,
+   "cena": 6
+  },
+  {
+   "w": "EGITO",
+   "ini": 57.227,
+   "fim": 58.0,
+   "cena": 6
+  },
+  {
+   "w": "se",
+   "ini": 58.053,
+   "fim": 58.16,
+   "cena": 6
+  },
+  {
+   "w": "você",
+   "ini": 58.224,
+   "fim": 58.48,
+   "cena": 6
+  },
+  {
+   "w": "queria",
+   "ini": 58.512,
+   "fim": 58.8,
+   "cena": 6
+  },
+  {
+   "w": "saber",
+   "ini": 58.853,
+   "fim": 59.12,
+   "cena": 6
+  },
+  {
+   "w": "ler",
+   "ini": 59.18,
+   "fim": 59.36,
+   "cena": 6
+  },
+  {
+   "w": "hieróglifos.",
+   "ini": 59.408,
+   "fim": 60.16,
+   "cena": 6
+  }
+ ],
+ "cenas": [
+  0.0,
+  6.04,
+  14.24,
+  25.92,
+  37.44,
+  48.72,
+  56.14
+ ],
+ "prefixo": 4,
+ "episodio": "A pedra que decifrou os hieróglifos",
+ "alinhamento": "elevenlabs"
+}
