@@ -1,0 +1,112 @@
+{
+ "titulo_youtube": "O PALHAÇO escondido no elevador de GTA 6 🎈",
+ "titulo_tela": "NÃO PEGUE ESSE ELEVADOR",
+ "chave_tema": "gta6 pennywise clown elevator haymarket ocean beach",
+ "descricao": "No prédio Haymarket, em Ocean Beach, entre 22h e 2h: um elevador com placa de fora de serviço e um balão vermelho. Pegue o do lado. Canal de fãs, sem ligação com a Rockstar Games.",
+ "hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#easteregg",
+  "#pennywise",
+  "#segredosdevice"
+ ],
+ "comentario": "Você teria coragem de pegar esse elevador?",
+ "formato": "segredo",
+ "tema": "O palhaço do elevador do Haymarket em GTA 6",
+ "cenas": [
+  {
+   "fala": "Nunca pegue esse elevador em GTA 6.",
+   "destaques": [
+    "elevador"
+   ],
+   "imagem": "Prédio antigo de hotel na orla à noite, palmeiras e letreiro neon",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "hotel_praia",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Ele fica no prédio Haymarket, em Ocean Beach, de frente pra Starfish Island. Mas só funciona entre dez da noite e duas da manhã.",
+   "destaques": [
+    "dez da noite"
+   ],
+   "imagem": "Relógio digital neon marcando 22:00 e depois 02:00",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "relogio_neon",
+    "P": {}
+   }
+  },
+  {
+   "fala": "No saguão, o elevador da esquerda tem uma placa de fora de serviço e um balão vermelho do lado.",
+   "destaques": [
+    "balão vermelho"
+   ],
+   "imagem": "Saguão com dois elevadores, placa de fora de serviço e balão vermelho",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "saguao_elevador",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Você pega o elevador do lado. Ele vai enchendo de balões, eles estouram um por um e a luz apaga.",
+   "destaques": [
+    "a luz apaga"
+   ],
+   "imagem": "Interior de elevador cheio de balões coloridos, luz piscando até apagar",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "elevador_baloes",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Aí um palhaço te ataca, igualzinho ao Pennywise de It: A Coisa. E o prêmio por sobreviver é um cupom de cueca limpa grátis.",
+   "destaques": [
+    "cueca limpa grátis"
+   ],
+   "imagem": "Cupom rosa de parque de diversões caído no chão do corredor",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "cupom_chao",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Comenta BALÃO se você teria coragem de entrar, curte e se inscreve pro próximo segredo de Vice.",
+   "destaques": [
+    "BALÃO"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "3d",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Easter egg no prédio Haymarket, em (West) Ocean Beach, Vice Beach, de frente para Starfish Island, entre 22h e 2h do jogo.",
+  "O elevador da esquerda tem placa 'Sorry Out of Order' e um balão vermelho; pega-se o elevador ao lado.",
+  "Balões enchem o elevador, estouram, a luz apaga e um palhaço no estilo Pennywise (It, de Stephen King) ataca.",
+  "Depois, no chão do lado de fora, há um Carnival Ticket que anuncia um par de cuecas limpas grátis."
+ ],
+ "fontes": [
+  "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+  "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+  "https://www.theclick.gg/?p=133966",
+  "https://www.noobfeed.com/articles/gta-6-pennywise-easter-egg"
+ ]
+}

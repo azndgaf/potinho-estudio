@@ -353,11 +353,15 @@ def montar(c, vid, imagens, sons, trilha_arq):
     for i, (arq, a, tr) in enumerate(feitos[1:], start=1):
         fc += f"[{cur}][s{i}]xfade=transition={tr}:duration={T}:offset={a:.3f}[x{i}];"; cur = f"x{i}"
     di = len(feitos)
-    ins += ["-stream_loop", "-1", "-i", str(COMUM / "poeira.mp4")]
     grade = [("1.05", "1.08", "1.0"), ("1.06", "1.02", "0.98"), ("1.04", "1.12", "1.02")][int(rng.integers(3))]
-    fc += (f"[{di}:v]scale={W}:{H},format=gbrp,colorchannelmixer=rr=1:gg=0.82:bb=0.5[du];"
-           f"[{cur}]format=gbrp[bg];[bg][du]blend=all_mode=screen:all_opacity=0.40,"
-           f"eq=contrast={grade[0]}:saturation={grade[1]}:gamma={grade[2]},vignette=angle=PI/4.2,noise=alls=5:allf=t,format=yuv420p[v]")
+    po = float(c.get("poeira", 0.40))   # 11/12/2026: o Vice em 3D não usa a poeira dourada do Potinho
+    if po > 0:
+        ins += ["-stream_loop", "-1", "-i", str(COMUM / "poeira.mp4")]
+        fc += (f"[{di}:v]scale={W}:{H},format=gbrp,colorchannelmixer=rr=1:gg=0.82:bb=0.5[du];"
+               f"[{cur}]format=gbrp[bg];[bg][du]blend=all_mode=screen:all_opacity={po:.2f},"
+               f"eq=contrast={grade[0]}:saturation={grade[1]}:gamma={grade[2]},vignette=angle=PI/4.2,noise=alls=5:allf=t,format=yuv420p[v]")
+    else:
+        fc += f"[{cur}]eq=contrast=1.04:saturation=1.06,vignette=angle=PI/5,noise=alls=3:allf=t,format=yuv420p[v]"
     visual = trab / "visual.mp4"
     run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "[v]", "-t", f"{fim:.3f}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(visual)])
