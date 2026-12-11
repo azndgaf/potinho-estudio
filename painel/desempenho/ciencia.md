@@ -1,12 +1,12 @@
 # Wait, That's Real? — desempenho
-Atualizado: 2026-12-11T02:27:02+00:00
+Atualizado: 2026-12-11T04:14:33+00:00
 
 ## Indicadores
 - Inscritos: 1 (7 dias: —) · meta de monetização: 0.1% de 1.000
-- Views do canal em 7 dias: — · ontem: 98
-- Views dos vídeos do escritório (90 dias): 243 (0.0% dos 10 milhões)
+- Views do canal em 7 dias: — · ontem: 0
+- Views dos vídeos do escritório (90 dias): 245 (0.0% dos 10 milhões)
 - Publicados em 7 dias: 8 (meta 2/dia)
-- Mediana em 24h: 16.5 views · curtidas por mil views: 102.7
+- Mediana em 24h: 16.5 views · curtidas por mil views: 121.6
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 5.2x · The Bear Who Joined the Army (and Drank Beer) · weird_history · 46s · tarde
