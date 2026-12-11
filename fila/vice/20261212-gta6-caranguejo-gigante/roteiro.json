@@ -1,0 +1,114 @@
+{
+ "titulo_youtube": "O CARANGUEJO gigante escondido em GTA 6 🦀",
+ "titulo_tela": "UM CARANGUEJO GIGANTE",
+ "chave_tema": "gta6 giant crab karkinos pelican valley gullet marsh",
+ "descricao": "Numa base de pesquisa abandonada em Gullet Marsh: religue a energia, use a senha CLEAVES no computador e cuidado com o teto. Canal de fãs, sem ligação com a Rockstar Games.",
+ "hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#easteregg",
+  "#segredosdevice"
+ ],
+ "comentario": "Você lembra do meme do caranguejo gigante?",
+ "formato": "segredo",
+ "tema": "O caranguejo gigante Karkinos escondido em GTA 6",
+ "cenas": [
+  {
+   "fala": "Tem um caranguejo gigante escondido em GTA 6.",
+   "destaques": [
+    "caranguejo gigante"
+   ],
+   "imagem": "Base de pesquisa abandonada no meio do pântano",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "pantano_base",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Ele fica numa base de pesquisa abandonada no pântano de Gullet Marsh, cercada de jacarés.",
+   "destaques": [
+    "jacarés"
+   ],
+   "imagem": "Olhos de jacaré na água do pântano à noite",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "pantano_base",
+    "P": {
+     "jacares": 1
+    }
+   }
+  },
+  {
+   "fala": "Religue a energia no disjuntor e digite a senha CLEAVES no computador do laboratório.",
+   "destaques": [
+    "CLEAVES"
+   ],
+   "imagem": "Tela de computador antigo com a senha CLEAVES",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "computador_senha",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Quando você termina de ler o diário da pesquisa, o caranguejo cai do teto e te prende no chão.",
+   "destaques": [
+    "cai do teto"
+   ],
+   "imagem": "Caranguejo gigante caindo do teto do laboratório",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "caranguejo_cai",
+    "P": {}
+   }
+  },
+  {
+   "fala": "O nome dele é Karkinos, o caranguejo da mitologia grega, e é uma piada com o meme do caranguejo gigante da E3 de 2006. E os códigos da base rendem mais de dez mil dólares.",
+   "destaques": [
+    "dez mil dólares"
+   ],
+   "imagem": "Cofre aberto com maços de dinheiro",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "cofre_dinheiro",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Comenta CARANGUEJO se você já tinha visto ele, curte e se inscreve pro próximo segredo de Vice.",
+   "destaques": [
+    "CARANGUEJO"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "3d",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Fica no Pelican Valley Outpost, base de pesquisa abandonada em Gullet Marsh (sudoeste de Pelican Valley, norte das Leonida Keys); o pântano tem jacarés.",
+  "É preciso religar a energia no disjuntor; a senha do computador é CLEAVES; ao sair do diário, o caranguejo cai e prende o personagem.",
+  "O caranguejo se chama Karkinos (mitologia grega) e é referência ao meme 'giant enemy crab' da E3 2006 (Genji 2).",
+  "Os códigos da base liberam mais de US$ 10 mil e a submetralhadora Crabshack VF5."
+ ],
+ "fontes": [
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg",
+  "https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/",
+  "https://www.theclick.gg/?p=134216",
+  "https://journalarta.com/en/2026/11/21/gta-6-giant-enemy-crab-meme/",
+  "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-mutant-crab"
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "titulo_youtube": "A mensagem SINISTRA escondida na rádio de GTA 6 📻",
+ "titulo_tela": "TEM UMA VOZ NA RÁDIO",
+ "chave_tema": "gta6 radio hidden message lighthouse circoloco mystery",
+ "descricao": "No meio de uma música da CircoLoco Records Radio entra uma mensagem de quase um minuto sobre um farol que aparece e some. Ninguém resolveu ainda. Canal de fãs, sem ligação com a Rockstar Games.",
+ "hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#misterio",
+  "#segredosdevice"
+ ],
+ "comentario": "O que você acha que tem nesse farol?",
+ "formato": "misterio",
+ "tema": "A mensagem sinistra escondida numa rádio de GTA 6",
+ "cenas": [
+  {
+   "fala": "A rádio de GTA 6 esconde uma voz.",
+   "destaques": [
+    "esconde uma voz"
+   ],
+   "imagem": "Rádio de carro brilhando no painel à noite",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "radio_carro",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Na CircoLoco Records Radio, no meio de uma música, entra uma mensagem de quase um minuto.",
+   "destaques": [
+    "quase um minuto"
+   ],
+   "imagem": "Onda sonora neon atravessando a tela",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "onda_sonora",
+    "P": {}
+   }
+  },
+  {
+   "fala": "A voz fala de um farol que aparece longe da costa e depois some.",
+   "destaques": [
+    "farol"
+   ],
+   "imagem": "Farol no mar à noite que acende e apaga",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "farol_mar",
+    "P": {}
+   }
+  },
+  {
+   "fala": "E os jogadores acharam: um farol perto da base aérea pisca e apaga, e outro perto de Key Lento às vezes pisca vermelho.",
+   "destaques": [
+    "pisca vermelho"
+   ],
+   "imagem": "Farol piscando vermelho perto de ilhas",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "farol_mar",
+    "P": {
+     "vermelho": 1
+    }
+   }
+  },
+  {
+   "fala": "A mensagem ainda fala de uma cidade debaixo da grama e de runas. Ninguém resolveu, e a Rockstar não disse nada.",
+   "destaques": [
+    "Ninguém resolveu"
+   ],
+   "imagem": "Campo de grama à noite com runas brilhando no chão",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "runas_grama",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Comenta FAROL se você acha que isso leva a algum lugar, curte e se inscreve pro próximo segredo de Vice.",
+   "destaques": [
+    "FAROL"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "3d",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "A mensagem toca no meio de uma música na estação CircoLoco Records Radio e dura cerca de um minuto.",
+  "Ela fala de um farol que aparece longe da costa e some, de uma voz no rádio, de uma cidade sob a grama e de runas.",
+  "Jogadores notaram um farol a nordeste da base aérea que às vezes pisca e apaga, e outro perto de Key Lento que às vezes pisca vermelho.",
+  "O mistério não foi resolvido e a Rockstar não comentou (Forbes, 09/12/2026; GameByte, 11/12/2026)."
+ ],
+ "fontes": [
+  "https://www.forbes.com/sites/paultassi/2026/12/09/listen-to-the-gta-6-creepy-radio-message-and-new-unsolved-mystery/",
+  "https://www.gamebyte.com/gta-6-hidden-message/"
+ ]
+}

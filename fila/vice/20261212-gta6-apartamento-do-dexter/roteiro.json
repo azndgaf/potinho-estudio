@@ -1,0 +1,118 @@
+{
+ "titulo_youtube": "O apartamento do DEXTER está em GTA 6 🚤",
+ "titulo_tela": "O DEXTER MORA AQUI",
+ "chave_tema": "gta6 dexter morgan apartment trinity washington island",
+ "descricao": "Em Washington Island, Vice City: o prédio azul-claro Trinity Apartments, o apartamento de canto do segundo andar, o telhado e o barco no cais. Canal de fãs, sem ligação com a Rockstar Games.",
+ "hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#dexter",
+  "#easteregg",
+  "#segredosdevice"
+ ],
+ "comentario": "Qual temporada de Dexter é a melhor?",
+ "formato": "segredo",
+ "tema": "O apartamento do Dexter em GTA 6",
+ "cenas": [
+  {
+   "fala": "O Dexter mora em Vice City.",
+   "destaques": [
+    "Dexter"
+   ],
+   "imagem": "Prédio azul-claro de dois andares de frente para um canal, à noite",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "predio_dexter",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Em Washington Island tem um prédio azul-claro de frente pra água chamado Trinity Apartments.",
+   "destaques": [
+    "Trinity Apartments"
+   ],
+   "imagem": "Vista aérea do prédio azul-claro e do canal",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "predio_dexter",
+    "P": {
+     "aereo": 1
+    }
+   }
+  },
+  {
+   "fala": "Trinity é o vilão da quarta temporada da série. E o apartamento de canto do segundo andar é igualzinho ao do Dexter.",
+   "destaques": [
+    "segundo andar"
+   ],
+   "imagem": "Janela e porta azul do apartamento de canto",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "predio_dexter",
+    "P": {
+     "perto": 1
+    }
+   }
+  },
+  {
+   "fala": "No telhado tem uma caixa com as ferramentas dele, e no cais, um barco igual ao do Dexter.",
+   "destaques": [
+    "barco"
+   ],
+   "imagem": "Lancha parada num cais ao pôr do sol",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "barco_cais",
+    "P": {}
+   }
+  },
+  {
+   "fala": "A Rockstar nunca confirmou oficialmente. Mas a semelhança é tanta que virou um dos segredos favoritos dos fãs.",
+   "destaques": [
+    "nunca confirmou"
+   ],
+   "imagem": "Prédio azul-claro à noite visto do canal",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "predio_dexter",
+    "P": {
+     "final": 1
+    }
+   }
+  },
+  {
+   "fala": "Comenta DEXTER se você assistia a série, curte e se inscreve pro próximo segredo de Vice.",
+   "destaques": [
+    "DEXTER"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "3d",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Trinity Apartments, prédio azul-claro de frente para a água em Washington Island, Vice Beach (Vice City).",
+  "O nome é referência ao Trinity Killer, vilão da 4ª temporada de Dexter; o apartamento de canto do 2º andar replica o do personagem.",
+  "No telhado há um 'kit' de ferramentas e no cais próximo há um barco que lembra o Slice of Life do Dexter.",
+  "A Rockstar não identificou oficialmente o local como a casa do Dexter (Dexerto, via kami-labs)."
+ ],
+ "fontes": [
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/dexter-easter-eggs/",
+  "https://www.keengamer.com/articles/guides/gta-6-dexter-easter-egg-apartment-location-and-clues/",
+  "https://www.comicbasics.com/?p=204379",
+  "https://gmtreks.com/gta6/page/01M7WCKXGERR64ASJH4ACH7B1V",
+  "https://kami-labs.fr/en/grand-theft-auto-6/gta-6-appartement-dexter-trinity-apartments/"
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "titulo_youtube": "GTA 6 escondeu as TARTARUGAS Ninja no esgoto 🍕",
+ "titulo_tela": "QUEM MORA NESSE ESGOTO?",
+ "chave_tema": "gta6 teenage mutant ninja turtles sewer tallaloko pizza",
+ "descricao": "No esgoto ao sul do Lago Tallaloko, no condado de Lummox: de dia, caixas de pizza vazias; depois das 22h, quatro tartarugas e um rato dividindo uma pizza. Canal de fãs, sem ligação com a Rockstar Games.",
+ "hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#easteregg",
+  "#tartarugasninja",
+  "#segredosdevice"
+ ],
+ "comentario": "Qual era a sua tartaruga favorita?",
+ "formato": "segredo",
+ "tema": "As Tartarugas Ninja escondidas no esgoto de GTA 6",
+ "cenas": [
+  {
+   "fala": "GTA 6 tem tartarugas morando no esgoto.",
+   "destaques": [
+    "tartarugas"
+   ],
+   "imagem": "Lago com represa ao entardecer",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "lago_represa",
+    "P": {}
+   }
+  },
+  {
+   "fala": "É um esgoto ao sul do Lago Tallaloko, no condado de Lummox, perto de Millport.",
+   "destaques": [
+    "Lago Tallaloko"
+   ],
+   "imagem": "Boca de esgoto de concreto entre pedras, com água escorrendo",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "boca_esgoto",
+    "P": {}
+   }
+  },
+  {
+   "fala": "De dia, só tem umas caixas de pizza vazias. Parece lixo.",
+   "destaques": [
+    "caixas de pizza"
+   ],
+   "imagem": "Caixas de pizza vazias na boca do esgoto, de dia",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "boca_esgoto",
+    "P": {
+     "perto": 1
+    }
+   }
+  },
+  {
+   "fala": "Mas volte depois das dez da noite. Tem uma gosma verde brilhando na água...",
+   "destaques": [
+    "gosma verde"
+   ],
+   "imagem": "Água com gosma verde brilhante e fumaça à noite",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "gosma_verde",
+    "P": {}
+   }
+  },
+  {
+   "fala": "...e quatro tartarugas e um rato dividindo uma pizza. É a turma das Tartarugas Ninja com o Mestre Splinter.",
+   "destaques": [
+    "Mestre Splinter"
+   ],
+   "imagem": "Quatro tartarugas e um rato em volta de uma pizza, à noite",
+   "acervo": "",
+   "fonte": "3d",
+   "som": "",
+   "cena3d": {
+    "nome": "tartarugas_pizza",
+    "P": {}
+   }
+  },
+  {
+   "fala": "Comenta PIZZA se você já sabia desse, curte e se inscreve pro próximo segredo de Vice.",
+   "destaques": [
+    "PIZZA"
+   ],
+   "cta": true,
+   "imagem": "",
+   "acervo": "",
+   "fonte": "3d",
+   "som": ""
+  }
+ ],
+ "fatos": [
+  "Fica num esgoto ao sul do Lago Tallaloko, em East Lummox County, ao norte de Millport.",
+  "De dia há só caixas de pizza vazias; à noite (depois das 22h do jogo) aparecem quatro tartarugas e um rato dividindo pizza.",
+  "A gosma verde brilhante é uma referência ao mutagênico que criou as Tartarugas Ninja e o Mestre Splinter."
+ ],
+ "fontes": [
+  "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/",
+  "https://games.gg/grand-theft-auto-vi/guides/where-to-find-teenage-mutant-ninja-turtles-easter-egg/",
+  "https://www.noobfeed.com/articles/gta-6-teenage-mutant-ninja-turtles-easter-egg",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/teenage-mutant-ninja-turtles/"
+ ]
+}
