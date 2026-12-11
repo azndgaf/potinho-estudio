@@ -4,74 +4,122 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 6 da narração",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261214-quanto-custa-ter-um-carro",
-   "quando": "2026-12-11T10:30:42+00:00",
-   "nivel": "info"
+   "quando": "2026-12-11T12:01:17+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 5 blocos (0.6 min) · corte3",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261214-quanto-custa-ter-um-carro",
-   "quando": "2026-12-11T10:40:54+00:00",
-   "nivel": "info"
+   "quando": "2026-12-11T12:01:17+00:00",
+   "nivel": "folga"
   },
   "hermes": {
-   "acao": "no ar: youtu.be/WIGD7LNX-PI",
-   "canal": "financas",
-   "video": "20261214-quanto-custa-ter-um-carro-corte3",
-   "quando": "2026-12-11T10:41:59+00:00",
-   "nivel": "info"
+   "acao": "descansando",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:17+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261210-a-ilha-das-cobras-de-sao-paulo",
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-11T10:23:35+00:00",
+   "quando": "2026-12-11T12:01:17+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:14+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 13/12 12:00); meta 7",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:13+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 14/12 13:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:10+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:08+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "no ar: youtu.be/WIGD7LNX-PI",
@@ -663,59 +711,179 @@
    "video": "20261210-the-day-oregon-blew-up-a-whale",
    "quando": "2026-12-11T02:26:17+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:25:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:24:35+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:24:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 37.4s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:24:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:24:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-day-oregon-blew-up-a-whale",
-   "quando": "2026-12-11T02:24:16+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-11T10:41:59+00:00",
+ "atualizado": "2026-12-11T12:01:14+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "hermes",
+   "texto": "Vou usar isso nos próximos roteiros.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "sherazade",
+   "texto": "Olha o que os números mostraram: Em estilo de legenda, “estilo 3” rende mais: média de 87 views em 24h (5 vídeos), contra 65 de “estilo 1”.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "minerva",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 19 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O rei tão rico que derrubou o preço do ouro”: gancho longo (9.5s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O imperador do Brasil que gritou: 'Meu Deus, isto fala!'”: gancho longo (9.3s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "minerva",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 35 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Chicken That Lived 18 Months Without a Head” fez 10 visualizações e 1 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Bear Who Joined the Army (and Drank Beer)” fez 86 visualizações e 6 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "minerva",
+   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:19+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T12:01:16+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T12:01:13+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T12:01:10+00:00"
+  },
   {
    "de": "minerva",
    "para": "davinci",
@@ -1566,160 +1734,6 @@
    "video": null,
    "quando": "2026-12-10T23:52:20+00:00",
    "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “The Day a Wave of Molasses Hit Boston”: gancho longo (4.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:52:20+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "Temos 3 vídeos na fila. Com 3 por dia, dá uns 1 dia(s) de folga.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-10T23:52:20+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 0,9x a mediana (8 vídeos) contra 0,7x de “sem número” (2 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-10T23:52:18+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,3x a mediana (4 vídeos) contra 0,1x de “mais de 90s” (3 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-10T23:52:18+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,2x a mediana (2 vídeos) contra 0,1x de “manhã” (2 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-10T23:52:18+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O chapéu do ARTHUR MORGAN está em GTA 6 🤠” pra 13/12 às 12:00. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:17+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: nada fora do padrão nos números. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:52:16+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:51:59+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 13/12 às 12:00. Pode subir, Hermes.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:51:50+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:51:50+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 36.0s em 1080x1920, legenda estilo 1, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:51:45+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 34.2s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:50:14+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Arlo (34s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:50:14+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:49:53+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "6 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:49:53+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa noite, Da Vinci! O próximo é “O chapéu do ARTHUR MORGAN está em GTA 6 🤠”. Separa as imagens pra gente?",
-   "canal": "vice",
-   "video": "20261209-gta6-chapeu-do-arthur-morgan",
-   "quando": "2026-12-10T23:49:51+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “O BARCO do Michael de GTA 5 está em GTA 6 ⛵” pra 12/12 às 19:00. Bom trabalho, equipe!",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T23:49:51+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: ritmo da fala 3.45 palavras/s. Folha de contato guardada pra revisão no chat.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T23:49:49+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "vice",
-   "video": "20261209-gta6-barco-do-michael",
-   "quando": "2026-12-10T23:49:32+00:00"
   }
  ]
 }
