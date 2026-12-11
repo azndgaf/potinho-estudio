@@ -4,74 +4,154 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "orfeu": {
-   "acao": "gravando o trecho 6 da narração",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T21:51:11+00:00",
-   "nivel": "info"
+   "quando": "2026-12-11T23:39:55+00:00",
+   "nivel": "folga"
   },
   "lumiere": {
-   "acao": "animando 4 blocos (0.6 min) · corte3",
+   "acao": "descansando",
    "canal": "financas",
    "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T22:03:05+00:00",
-   "nivel": "info"
+   "quando": "2026-12-11T23:39:55+00:00",
+   "nivel": "folga"
   },
   "hermes": {
-   "acao": "no ar: youtu.be/zb48OnBkV0w",
+   "acao": "descansando",
    "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte3",
-   "quando": "2026-12-11T22:04:04+00:00",
-   "nivel": "info"
+   "video": null,
+   "quando": "2026-12-11T23:39:55+00:00",
+   "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte2",
-   "quando": "2026-12-11T21:43:22+00:00",
+   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
+   "quando": "2026-12-11T23:39:55+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-11T23:39:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
+   "quando": "2026-12-11T23:39:54+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:53+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/CXdvvAomQTw",
+   "canal": "vice",
+   "video": "20261209-gta6-os-numeros-absurdos",
+   "quando": "2026-12-11T23:39:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "vice",
+   "video": "20261209-gta6-os-numeros-absurdos",
+   "quando": "2026-12-11T23:39:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:49+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 14/12 22:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:43+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "no ar: youtu.be/zb48OnBkV0w",
@@ -631,91 +711,202 @@
    "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
    "quando": "2026-12-11T16:15:37+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (62.2s) ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:14:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:40+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 60.2s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:40+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "ouvi a narração inteira: 94% das palavras do roteiro batem",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-11T22:04:04+00:00",
+ "atualizado": "2026-12-11T23:39:54+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” fez 289 visualizações e 9 curtidas em 24h.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "orfeu",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O roubo que deixou a Mona Lisa famosa”: gancho longo (9.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O brasileiro que ajudou a criar o relógio de pulso masculino” fez 26 visualizações e 2 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Chiquinha Gonzaga: a mulher que criou o hino do carnaval” fez 137 visualizações e 4 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "lumiere",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "iris",
+   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Australia Went to War With Birds. The Birds Won.”: gancho longo (6.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “The Day a Wave of Molasses Hit Boston”: gancho longo (4.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:56+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,6x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (4 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-11T23:39:54+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (3 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-11T23:39:54+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-11T23:39:53+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯” foi ao ar no horário marcado.",
+   "canal": "vice",
+   "video": "20261209-gta6-os-numeros-absurdos",
+   "quando": "2026-12-11T23:39:52+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” está com 289 views, 9 curtidas e 1 comentários.",
+   "canal": "vice",
+   "video": "20261209-gta6-fantasma-la-llorona",
+   "quando": "2026-12-11T23:39:51+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-11T23:39:50+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-11T23:39:45+00:00"
+  },
   {
    "de": "tome",
    "para": "minerva",
@@ -1549,182 +1740,6 @@
    "canal": "potinho",
    "video": null,
    "quando": "2026-12-11T16:16:11+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,2x a mediana (8 vídeos) contra 0,6x de “sem número” (4 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T16:16:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,6x a mediana (4 vídeos) contra 0,1x de “mais de 90s” (4 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T16:16:10+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,5x a mediana (2 vídeos) contra 0,1x de “manhã” (3 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T16:16:10+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:09+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴” foi ao ar no horário marcado.",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-11T16:16:08+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “GTA 6 tem um easter egg do SUPER MARIO 🍄” está com 40 views, 2 curtidas e 1 comentários.",
-   "canal": "vice",
-   "video": "20261209-gta6-easter-egg-do-super-mario",
-   "quando": "2026-12-11T16:16:07+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Subi e agendei “A pedra que DESTRAVOU os hieróglifos” pra 13/12 às 17:00. Bom trabalho, equipe!",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:16:07+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "equipe",
-   "texto": "Revisei o vídeo: gancho longo (6.0s); o ideal é até ~3s; ritmo da fala 2.01 palavras/s; cena(s) longa(s) demais: 2, 3, 4, 5. Folha de contato guardada pra revisão no chat.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:16:06+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "equipe",
-   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:45+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Título, descrição e horário conferidos para 13/12 às 17:00. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:39+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:39+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 62.2s em 1080x1920, legenda estilo 2, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:31+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 60.2s, legenda alinhada com a voz (elevenlabs). Lumière, segue.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:40+00:00"
-  },
-  {
-   "de": "orfeu",
-   "para": "lumiere",
-   "texto": "Narração gravada com a voz Will - Deep, Smooth and Affectionate (60s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "orfeu",
-   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00"
-  },
-  {
-   "de": "davinci",
-   "para": "minerva",
-   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:27+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “A pedra que DESTRAVOU os hieróglifos”. Separa as imagens pra gente?",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:13:23+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O golpista que vendeu a Torre Eiffel como sucata” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
-   "quando": "2026-12-11T16:13:22+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “3 coisas” rende mais: média de 142 views em 24h (2 vídeos), contra 60 de “mistério”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:13:16+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 2” rende mais: média de 94 views em 24h (2 vídeos), contra 65 de “estilo 1”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:13:16+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “manhã” rende mais: média de 96 views em 24h (5 vídeos), contra 67 de “tarde”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:13:16+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “O som mais alto da história foi ouvido a 4.800 km” está com 60 views, 4 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261207-krakatoa-o-som-mais-alto-da-historia",
-   "quando": "2026-12-11T16:13:16+00:00"
   }
  ]
 }

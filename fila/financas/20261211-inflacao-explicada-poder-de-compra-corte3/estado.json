@@ -6,13 +6,24 @@
   [
    "2026-12-09T22:14:32+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T23:39:53+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "Rfr0NSViZtM",
  "privacidade": "public",
  "duracao": 35.3,
- "comentario_pendente": "Você acreditava em algum desses mitos? 👇\n\n▶️ Vídeo completo: https://youtu.be/wsBXM8utTEU",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-11T23:36:09+00:00"
+ "publicar_em": "2026-12-11T23:36:09+00:00",
+ "publicado_em": "2026-12-11T23:36:09+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-11T23:39:54+00:00"
+ }
 }
