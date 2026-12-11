@@ -18,14 +18,25 @@
   [
    "2026-12-09T22:14:23+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T14:24:47+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "titulo": "Inflação explicada: por que o seu dinheiro vale menos todo ano",
  "duracao": 517.7,
  "capa_ok": true,
  "youtube_id": "wsBXM8utTEU",
  "privacidade": "public",
- "comentario_pendente": "Qual preço você mais sentiu subir nos últimos tempos? 👇",
- "publicar_em": "2026-12-11T13:41:27+00:00"
+ "comentario_pendente": null,
+ "publicar_em": "2026-12-11T13:41:27+00:00",
+ "publicado_em": "2026-12-11T13:41:27+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-11T14:24:48+00:00"
+ }
 }
