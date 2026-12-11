@@ -1,12 +1,5 @@
 {
  "usados": [
-  "licao:2026-12-10T21:56:36+00:00",
-  "views:m24:20261207-the-great-molasses-flood-1919",
-  "revisao:20261207-a-revolta-da-vacina-rio-1904",
-  "revisao:20261206-os-sapatos-de-salto-alto-usados-por-",
-  "views:m24:20261206-a-grande-inundacao-de-melaco-de-boston",
-  "chefe:imagens",
-  "chefe:suave",
   "chefe:repetir",
   "chefe:duracao",
   "views:m24:20261207-the-great-emu-war-1932",
@@ -39,6 +32,13 @@
   "revisao:20261206-o-grande-fedor-de-londres-1858",
   "chefe:erros",
   "chefe:cta",
-  "chefe:custo"
+  "chefe:custo",
+  "licao:2026-12-11T10:20:24+00:00",
+  "revisao:20261207-the-great-emu-war-1932",
+  "fila:2",
+  "revisao:20261207-a-revolta-da-vacina-rio-1904",
+  "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
+  "revisao:20261206-a-epidemia-de-danca-de-estrasburgo-1518",
+  "chefe:imagens"
  ]
 }

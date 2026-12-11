@@ -1,0 +1,30 @@
+{
+ "duracao": 42.37,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.1,
+ "pico_dbfs": -1.1,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.45,
+ "duracao_das_cenas": [
+  5.2,
+  7.4,
+  5.6,
+  8.3,
+  9.6,
+  4.2
+ ],
+ "gancho_segundos": 5.2,
+ "gancho_texto": "No Brasil existe uma ilha proibida.",
+ "titulo": "A ilha do Brasil onde é PROIBIDO pisar",
+ "formato": "lugar_proibido",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 2,
+ "youtube": "rzKIjL32wCw",
+ "revisado": "2026-12-11T10:23:22+00:00",
+ "alertas": [
+  "gancho longo (5.2s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 4, 5"
+ ]
+}

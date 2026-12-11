@@ -30,9 +30,13 @@
   [
    "2026-12-08T21:34:04+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T10:20:28+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Mansa Musa, o rei mais rico da história",
  "formato": "personagem_esquecido",
  "titulo": "O rei tão rico que derrubou o preço do ouro #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 2,
  "youtube_id": "iHruMacI3qw",
  "publicar_em": "2026-12-11T09:52:41+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-11T09:52:41+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-11T10:23:34+00:00"
+ }
 }

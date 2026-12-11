@@ -1,7 +1,7 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-11T08:35:31+00:00",
+ "atualizado": "2026-12-11T10:23:35+00:00",
  "kpis": {
   "inscritos": 12,
   "views_total": 10696,
@@ -12,8 +12,8 @@
   "publicados_7d": 2,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 41.0,
-  "views_90d_escritorio": 311,
+  "curtidas_por_mil": 39.6,
+  "views_90d_escritorio": 313,
   "progresso_inscritos": 1.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -67,7 +67,7 @@
     "views": 273,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-11T08:35:30+00:00"
+    "quando": "2026-12-11T10:23:35+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 29.3
@@ -91,13 +91,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 38,
+    "views": 40,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T08:35:30+00:00"
+    "quando": "2026-12-11T10:23:35+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 52.6
+   "curtidas_por_mil": 50.0
   }
  ]
 }

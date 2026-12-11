@@ -46,9 +46,25 @@
   [
    "2026-12-10T23:20:23+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-11T10:20:31+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-11T10:20:32+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-11T10:22:32+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-11T10:23:12+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "tema": "Queimada Grande, a ilha das cobras do litoral de São Paulo",
  "formato": "lugar_proibido",
  "titulo": "A ilha do Brasil onde é PROIBIDO pisar",
@@ -56,5 +72,8 @@
  "vinheta": "01-real-mergulho.mp4",
  "estilo_legenda": 2,
  "erros": 2,
- "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
+ "youtube_id": "rzKIjL32wCw",
+ "publicar_em": "2026-12-13T15:00:00+00:00",
+ "comentario_pendente": true
 }
