@@ -1,19 +1,19 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-11T04:14:34+00:00",
+ "atualizado": "2026-12-11T06:16:55+00:00",
  "kpis": {
   "inscritos": 12,
-  "views_total": 10668,
+  "views_total": 10696,
   "videos_no_canal": 12,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 0,
+  "views_1d": 28,
   "publicados_7d": 2,
   "meta_por_dia": 2,
   "mediana_views_24h": null,
-  "curtidas_por_mil": 43.0,
-  "views_90d_escritorio": 288,
+  "curtidas_por_mil": 39.8,
+  "views_90d_escritorio": 311,
   "progresso_inscritos": 1.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -39,7 +39,7 @@
   {
    "data": "2026-12-11",
    "inscritos": 12,
-   "views": 10668,
+   "views": 10696,
    "videos": 12
   }
  ],
@@ -64,13 +64,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 251,
+    "views": 271,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-11T04:14:34+00:00"
+    "quando": "2026-12-11T06:16:54+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 31.9
+   "curtidas_por_mil": 29.5
   },
   {
    "id": "20261209-gta6-easter-egg-do-super-mario",
@@ -91,13 +91,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 37,
+    "views": 40,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T04:14:34+00:00"
+    "quando": "2026-12-11T06:16:54+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 54.1
+   "curtidas_por_mil": 50.0
   }
  ]
 }
