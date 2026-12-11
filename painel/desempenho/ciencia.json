@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-11T16:16:09+00:00",
+ "atualizado": "2026-12-11T18:05:40+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 253,
-  "videos_no_canal": 8,
+  "videos_no_canal": 9,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 104,
-  "publicados_7d": 8,
+  "publicados_7d": 9,
   "meta_por_dia": 2,
-  "mediana_views_24h": 16.5,
-  "curtidas_por_mil": 121.6,
-  "views_90d_escritorio": 253,
+  "mediana_views_24h": 14,
+  "curtidas_por_mil": 105.3,
+  "views_90d_escritorio": 259,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -46,30 +46,63 @@
    "data": "2026-12-11",
    "inscritos": 1,
    "views": 253,
-   "videos": 8
+   "videos": 9
   }
  ],
  "licoes": [
   {
+   "dimensao": "formato",
+   "melhor": "weird_history",
+   "pior": "science_shock",
+   "texto": "Em formato, “weird history” rende 2,2x a mediana (4 vídeos) contra 0,8x de “science shock” (2 vídeos)."
+  },
+  {
    "dimensao": "estilo_legenda",
    "melhor": "2",
    "pior": "1",
-   "texto": "Em estilo de legenda, “estilo 3” rende 2,9x a mediana (2 vídeos) contra 0,7x de “estilo 2” (2 vídeos)."
+   "texto": "Em estilo de legenda, “estilo 3” rende 2,5x a mediana (3 vídeos) contra 0,8x de “estilo 2” (2 vídeos)."
   },
   {
    "dimensao": "faixa",
    "melhor": "tarde",
    "pior": "noite",
-   "texto": "Em horário de publicação, “tarde” rende 2,6x a mediana (3 vídeos) contra 0,6x de “noite” (3 vídeos)."
+   "texto": "Em horário de publicação, “tarde” rende 2,5x a mediana (4 vídeos) contra 0,8x de “noite” (3 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "False",
    "pior": "True",
-   "texto": "Em número no título, “sem número” rende 1,8x a mediana (4 vídeos) contra 1,2x de “com número” (2 vídeos)."
+   "texto": "Em número no título, “sem número” rende 2,2x a mediana (4 vídeos) contra 1,2x de “com número” (3 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
+   "youtube": "wYNPM-CZFxk",
+   "titulo": "He Survived an Iron Rod Through His Skull (1848)",
+   "publicado_em": "2026-12-11T16:36:32+00:00",
+   "formato": "science_shock",
+   "voz": null,
+   "estilo_legenda": 2,
+   "faixa": "tarde",
+   "duracao": 43,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 9,
+   "gancho_palavras": 8,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 3,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-11T18:05:39+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261208-the-strangest-olympic-marathon-ever",
    "youtube": "-I6PQHvPzbQ",
@@ -92,7 +125,7 @@
     "views": 7,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 142.9
@@ -111,7 +144,11 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 8,
    "gancho_palavras": 8,
-   "m24": null,
+   "m24": {
+    "views": 11,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -119,10 +156,11 @@
     "views": 11,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 181.8
+   "nota": 0.79,
+   "curtidas_por_mil": 181.8,
+   "leitura": "formato: science shock (o que menos rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que mais rende); número no título: com número (o que menos rende)"
   },
   {
    "id": "20261208-the-chicken-that-lived-without-a-head",
@@ -147,14 +185,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 10,
+    "views": 11,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 0.61,
+   "nota": 0.71,
    "curtidas_por_mil": 100.0,
-   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: noite (o que menos rende); número no título: com número (o que menos rende)"
+   "leitura": "formato: science shock (o que menos rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: noite (o que menos rende); número no título: com número (o que menos rende)"
   },
   {
    "id": "20261208-the-bear-who-joined-the-army",
@@ -179,14 +217,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 132,
+    "views": 134,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 5.21,
+   "nota": 6.14,
    "curtidas_por_mil": 69.8,
-   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
+   "leitura": "bem acima do normal do canal; formato: weird history (o que mais rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -214,11 +252,11 @@
     "views": 46,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 1.15,
+   "nota": 1.36,
    "curtidas_por_mil": 105.3,
-   "leitura": "estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
+   "leitura": "formato: weird history (o que mais rende); estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
@@ -239,18 +277,22 @@
     "likes": 1,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 15,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 0.85,
-   "curtidas_por_mil": 71.4,
-   "leitura": "horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
+   "nota": 1.0,
+   "curtidas_por_mil": 66.7,
+   "leitura": "formato: weird history (o que mais rende); horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-great-molasses-flood-1919",
@@ -282,11 +324,11 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 0.18,
+   "nota": 0.21,
    "curtidas_por_mil": 333.3,
-   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
+   "leitura": "bem abaixo do normal do canal; formato: weird history (o que mais rende); estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-ice-king-who-shipped-ice-to-india",
@@ -318,9 +360,9 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-11T16:16:09+00:00"
+    "quando": "2026-12-11T18:05:39+00:00"
    },
-   "nota": 1.7,
+   "nota": 2.0,
    "curtidas_por_mil": 137.9,
    "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende); número no título: com número (o que menos rende)"
   }

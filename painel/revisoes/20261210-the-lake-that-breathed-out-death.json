@@ -1,0 +1,29 @@
+{
+ "duracao": 42.63,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.5,
+ "pico_dbfs": -0.7,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.7,
+ "duracao_das_cenas": [
+  3.3,
+  8.9,
+  9.5,
+  7.2,
+  9.6,
+  2.3
+ ],
+ "gancho_segundos": 3.3,
+ "gancho_texto": "This peaceful lake once killed a whole valley.",
+ "titulo": "The Lake That Breathed Out DEATH",
+ "formato": "weird_science",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "FeTULrqDp8Q",
+ "revisado": "2026-12-11T18:05:24+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 2, 3, 5"
+ ]
+}
