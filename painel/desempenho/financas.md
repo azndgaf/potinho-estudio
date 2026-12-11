@@ -1,5 +1,5 @@
 # Finanças Descomplicadas — desempenho
-Atualizado: 2026-12-11T06:16:54+00:00
+Atualizado: 2026-12-11T08:35:30+00:00
 
 ## Indicadores
 - Inscritos: 3 (7 dias: —) · meta de monetização: 0.3% de 1.000
