@@ -1,0 +1,29 @@
+{
+ "duracao": 39.27,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.7,
+ "pico_dbfs": -0.9,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.89,
+ "duracao_das_cenas": [
+  3.0,
+  8.9,
+  6.5,
+  7.9,
+  8.6,
+  2.6
+ ],
+ "gancho_segundos": 3.0,
+ "gancho_texto": "In 1970, Oregon blew up a whale.",
+ "titulo": "Oregon Blew Up a WHALE With Dynamite",
+ "formato": "weird_history",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "tUzrO5lZEOA",
+ "revisado": "2026-12-11T02:26:45+00:00",
+ "alertas": [
+  "cena(s) longa(s) demais: 2, 5"
+ ]
+}

@@ -38,9 +38,13 @@
   [
    "2026-12-09T04:15:16+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T02:24:15+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "The 1904 Olympic marathon in St. Louis",
  "formato": "weird_history",
  "titulo": "The Strangest Olympic Marathon Ever (1904) #shorts",
@@ -50,5 +54,13 @@
  "estilo_legenda": 2,
  "youtube_id": "-I6PQHvPzbQ",
  "publicar_em": "2026-12-11T01:27:19+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-11T01:27:19+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 1,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-11T02:27:02+00:00"
+ }
 }

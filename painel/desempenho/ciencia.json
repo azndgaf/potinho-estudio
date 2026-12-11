@@ -1,19 +1,19 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-10T23:54:05+00:00",
+ "atualizado": "2026-12-11T02:27:02+00:00",
  "kpis": {
   "inscritos": 1,
   "views_total": 149,
-  "videos_no_canal": 7,
+  "videos_no_canal": 8,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 98,
-  "publicados_7d": 7,
+  "publicados_7d": 8,
   "meta_por_dia": 2,
-  "mediana_views_24h": 19,
-  "curtidas_por_mil": 105.3,
-  "views_90d_escritorio": 232,
+  "mediana_views_24h": 16.5,
+  "curtidas_por_mil": 102.7,
+  "views_90d_escritorio": 243,
   "progresso_inscritos": 0.1,
   "progresso_views_shorts_90d": 0.0
  },
@@ -40,24 +40,57 @@
    "data": "2026-12-10",
    "inscritos": 1,
    "views": 149,
-   "videos": 7
+   "videos": 8
   }
  ],
  "licoes": [
   {
    "dimensao": "estilo_legenda",
-   "melhor": "0",
+   "melhor": "2",
    "pior": "1",
-   "texto": "Em estilo de legenda, “estilo 1” rende 1,1x a mediana (2 vídeos) contra 0,6x de “estilo 2” (2 vídeos)."
+   "texto": "Em estilo de legenda, “estilo 3” rende 2,9x a mediana (2 vídeos) contra 0,7x de “estilo 2” (2 vídeos)."
   },
   {
    "dimensao": "faixa",
    "melhor": "tarde",
    "pior": "noite",
-   "texto": "Em horário de publicação, “tarde” rende 2,2x a mediana (3 vídeos) contra 0,6x de “noite” (2 vídeos)."
+   "texto": "Em horário de publicação, “tarde” rende 2,6x a mediana (3 vídeos) contra 0,6x de “noite” (3 vídeos)."
+  },
+  {
+   "dimensao": "titulo_tem_numero",
+   "melhor": "False",
+   "pior": "True",
+   "texto": "Em número no título, “sem número” rende 1,8x a mediana (4 vídeos) contra 1,2x de “com número” (2 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261208-the-strangest-olympic-marathon-ever",
+   "youtube": "-I6PQHvPzbQ",
+   "titulo": "The Strangest Olympic Marathon Ever (1904)",
+   "publicado_em": "2026-12-11T01:27:19+00:00",
+   "formato": "weird_history",
+   "voz": null,
+   "estilo_legenda": 2,
+   "faixa": "noite",
+   "duracao": 61,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 6,
+   "gancho_palavras": 7,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 1,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-11T02:27:02+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261208-the-town-thats-been-burning-since-1962",
    "youtube": "a-vktYM5sdA",
@@ -77,13 +110,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 10,
+    "views": 11,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 200.0
+   "curtidas_por_mil": 181.8
   },
   {
    "id": "20261208-the-chicken-that-lived-without-a-head",
@@ -99,7 +132,11 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 9,
    "gancho_palavras": 8,
-   "m24": null,
+   "m24": {
+    "views": 10,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -107,10 +144,11 @@
     "views": 10,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 100.0
+   "nota": 0.61,
+   "curtidas_por_mil": 100.0,
+   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: noite (o que menos rende); número no título: com número (o que menos rende)"
   },
   {
    "id": "20261208-the-bear-who-joined-the-army",
@@ -135,14 +173,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 125,
+    "views": 129,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": 4.53,
+   "nota": 5.21,
    "curtidas_por_mil": 69.8,
-   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende)"
+   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-great-emu-war-1932",
@@ -167,14 +205,14 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 40,
+    "views": 45,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": 1.0,
+   "nota": 1.15,
    "curtidas_por_mil": 105.3,
-   "leitura": "estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
+   "leitura": "estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-when-the-us-banned-sliced-bread",
@@ -202,11 +240,11 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": 0.74,
+   "nota": 0.85,
    "curtidas_por_mil": 71.4,
-   "leitura": "estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
+   "leitura": "horário de publicação: tarde (o que mais rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-great-molasses-flood-1919",
@@ -227,18 +265,22 @@
     "likes": 1,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 3,
+    "likes": 1,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": 0.16,
+   "nota": 0.18,
    "curtidas_por_mil": 333.3,
-   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: noite (o que menos rende); número no título: sem número (o que mais rende)"
   },
   {
    "id": "20261207-the-ice-king-who-shipped-ice-to-india",
@@ -270,11 +312,11 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-10T23:54:05+00:00"
+    "quando": "2026-12-11T02:27:02+00:00"
    },
-   "nota": 1.47,
+   "nota": 1.7,
    "curtidas_por_mil": 137.9,
-   "leitura": "estilo de legenda: estilo 1 (o que mais rende); horário de publicação: tarde (o que mais rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: tarde (o que mais rende); número no título: com número (o que menos rende)"
   }
  ]
 }
