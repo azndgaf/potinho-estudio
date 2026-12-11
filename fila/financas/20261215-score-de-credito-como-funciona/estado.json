@@ -10,8 +10,22 @@
   [
    "2026-12-10T21:57:47+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-11T22:00:25+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-11T22:03:59+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Score de crédito: como funciona de verdade e o que faz ele subir"
+ "estado": "agendado",
+ "titulo": "Score de crédito: como funciona de verdade e o que faz ele subir",
+ "duracao": 469.6,
+ "capa_ok": true,
+ "youtube_id": "t45nwQgUJz8",
+ "privacidade": "public",
+ "comentario_pendente": "Qual dúvida você tinha sobre o score? 👇",
+ "publicar_em": "2026-12-14T13:44:07+00:00"
 }
