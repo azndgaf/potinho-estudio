@@ -29,7 +29,7 @@ roteiros_por_turno: 0            # roteiros são escritos no chat (sem gastar AP
 sem_lote: esperar        # sem acervo público para GTA: sem lote conferido, não posta
 
 # Limites de gasto (os agentes param sozinhos ao chegar neles)
-limite_claude_usd_mes: 5
+limite_claude_usd_mes: 0     # regra do Victor (11/12): não gastar nada
 reserva_creditos_eleven: 3000      # nunca gastar os últimos créditos do mês
 sons_novos_por_video: 0            # economia: só efeitos da biblioteca (nada novo)
 trilhas_na_biblioteca: 3          # economia: só trilhas que já temos

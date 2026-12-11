@@ -32,7 +32,7 @@ roteiros_por_turno: 0
 
 sem_lote: dominio_publico     # cenas marcadas como acervo vêm do Wikimedia (domínio público); o resto vem do lote
 
-limite_claude_usd_mes: 1          # regra do Victor: nada de gastar; só o mínimo das checagens
+limite_claude_usd_mes: 0          # regra do Victor (11/12): não gastar nada
 reserva_creditos_eleven: 3000
 sons_novos_por_video: 0
 trilhas_na_biblioteca: 3
