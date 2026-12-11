@@ -1,13 +1,5 @@
 {
  "usados": [
-  "revisao:20261207-the-great-emu-war-1932",
-  "fila:2",
-  "revisao:20261207-a-revolta-da-vacina-rio-1904",
-  "revisao:20261206-frederic-tudor-o-rei-do-gelo-e-o-pri",
-  "revisao:20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-  "chefe:imagens",
-  "chefe:suave",
-  "views:m24:20261208-the-bear-who-joined-the-army",
   "views:m24:20261208-the-chicken-that-lived-without-a-head",
   "chefe:repetir",
   "revisao:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
@@ -39,6 +31,14 @@
   "views:m24:20261207-a-explosao-de-halifax-1917",
   "chefe:fatos",
   "chefe:duracao",
-  "chefe:erros"
+  "chefe:erros",
+  "fila:1",
+  "views:m72:20261207-when-the-us-banned-sliced-bread",
+  "chefe:custo",
+  "views:m72:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
+  "views:m72:20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
+  "revisao:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "chefe:imagens",
+  "chefe:cta"
  ]
 }

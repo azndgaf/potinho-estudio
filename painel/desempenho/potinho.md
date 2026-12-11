@@ -1,5 +1,5 @@
 # Um Potinho de Curiosidades — desempenho
-Atualizado: 2026-12-11T18:05:42+00:00
+Atualizado: 2026-12-11T20:03:02+00:00
 
 ## Indicadores
 - Inscritos: 29 (7 dias: —) · meta de monetização: 2.9% de 1.000

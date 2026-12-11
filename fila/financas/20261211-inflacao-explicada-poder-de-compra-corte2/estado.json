@@ -6,13 +6,24 @@
   [
    "2026-12-09T22:14:29+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T20:03:01+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "XjnV_pQ0AQg",
  "privacidade": "public",
  "duracao": 41.9,
- "comentario_pendente": "Você tem dinheiro parado rendendo zero? 👇\n\n▶️ Vídeo completo: https://youtu.be/wsBXM8utTEU",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-11T19:35:33+00:00"
+ "publicar_em": "2026-12-11T19:35:33+00:00",
+ "publicado_em": "2026-12-11T19:35:33+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-11T20:03:01+00:00"
+ }
 }
