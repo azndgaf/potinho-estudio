@@ -114,7 +114,7 @@ CENAS.cupom_chao = async (scene, P, dur) => {
   const cup = placa('VALE 1\nCUECA LIMPA\nGRÁTIS', { fundo: '#ff7ac0', cor: '#3a0626', fs: 64, alt: 0.55, brilho: false });
   cup.rotation.x = -Math.PI / 2; cup.rotation.z = 0.35; cup.position.set(0.1, 0.03, 0); scene.add(cup);
   const bal = balao('#e0141e', { emi: 0.3 }); bal.position.set(1.2, 0.35, -3); bal.scale.setScalar(0.8); bal.rotation.z = 1.2; scene.add(bal);
-  return { cam: { de: [0.6, 1.8, 2.4], para: [0.15, 0.85, 0.75], olhar: [0, 0, -0.6], olhar2: [0.05, 0, 0], fov: 45 }, bloom: 0.45, bloomLimiar: 0.9 };
+  return { cam: { de: [0.6, 1.8, 2.4], para: [0.15, 0.95, 0.85], olhar: [0, 0, 0.3], olhar2: [0.05, 0, 0.62], fov: 45 }, bloom: 0.45, bloomLimiar: 0.9 };
 };
 
 // ================= 2. MENSAGEM NA RÁDIO =================
@@ -242,7 +242,7 @@ CENAS.boca_esgoto = async (scene, P, dur) => {
   const agua = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 30), new THREE.MeshStandardMaterial({ color: '#5a7a72', roughness: 0.1, metalness: 0.5 })); agua.rotation.x = -Math.PI / 2; agua.position.set(0, 0.08, 9); scene.add(agua);
   for (const [x, z, ry, ab] of [[2.6, -1.2, 0.4, 1.4], [-2.4, -0.4, -0.6, 0], [3.4, 0.6, 1.2, 0], [-1.2, 1.4, 2.1, 1.1]]) { const c = caixaPizza({ aberta: ab }); c.position.set(x, 0.06, z); c.rotation.y = ry; scene.add(c); }
   for (let i = 0; i < 30; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.35, 1.6, 4), new THREE.MeshStandardMaterial({ color: '#4f6b2c', flatShading: true })); m.position.set((r() - 0.5) * 24, 0.6, 2 + r() * 8); if (Math.abs(m.position.x) < 2.5) m.position.x += 4; scene.add(m); }
-  const cam = perto ? { de: [1.5, 5.5, 5.5], para: [1.2, 4.6, 4.0], olhar: [0.8, 0.2, -0.2], fov: 50 } : { de: [-3, 4, 16], para: [1, 3.2, 10], olhar: [0, 2, -5], fov: 50 };
+  const cam = perto ? { de: [6.5, 2.2, 5.5], para: [5.4, 1.7, 4.0], olhar: [2.8, 0.2, -0.2], fov: 50 } : { de: [-3, 4, 16], para: [1, 3.2, 10], olhar: [0, 2, -5], fov: 50 };
   return { cam, bloom: 0.25, bloomLimiar: 0.95 };
 };
 
@@ -410,19 +410,20 @@ CENAS.caranguejo_cai = async (scene, P, dur) => {
 CENAS.cofre_dinheiro = async (scene, P, dur) => {
   scene.background = new THREE.Color('#06050a'); scene.fog = new THREE.Fog('#06050a', 3, 16);
   sala(scene, { w: 8, h: 4, d: 8, parede: '#3a3640', piso: '#24222a' });
-  scene.add(new THREE.HemisphereLight('#ffe0b0', '#100c08', 0.35));
-  const luz = new THREE.PointLight('#ffd27a', 10, 8, 1.4); luz.position.set(0, 2.4, -1.4); scene.add(luz);
+  scene.add(new THREE.HemisphereLight('#ffe0b0', '#302418', 1.0));
+  const luz = new THREE.PointLight('#ffd27a', 10, 8, 1.4); luz.position.set(-1.5, 3.2, 0.5); scene.add(luz);
   const cofre = new THREE.Group(); cofre.position.set(0, 0, -3); scene.add(cofre);
-  cofre.add(caixa(2.4, 2.6, 2, '#3a3d44', { pos: [0, 1.3, 0], met: 0.8, rug: 0.35 }));
-  cofre.add(caixa(2.0, 2.2, 0.1, '#0a0a0e', { pos: [0, 1.3, 1.01] }));
+  for (const [w, h, d, x, y, z] of [[2.4, 2.6, 0.2, 0, 1.3, -0.9], [0.2, 2.6, 2, -1.1, 1.3, 0], [0.2, 2.6, 2, 1.1, 1.3, 0], [2.4, 0.2, 2, 0, 2.5, 0], [2.4, 0.2, 2, 0, 0.1, 0]])
+    cofre.add(caixa(w, h, d, '#6a6f7a', { pos: [x, y, z], met: 0.3, rug: 0.45 }));
+  cofre.add(caixa(2.0, 0.06, 1.7, '#5a5f6a', { pos: [0, 1.25, 0] }));
   const porta = new THREE.Group(); porta.position.set(1.1, 1.3, 1.05); cofre.add(porta);
-  const pm = caixa(2.2, 2.4, 0.25, '#4a4e56', { met: 0.85, rug: 0.3 }); pm.position.x = -1.1; porta.add(pm);
+  const pm = caixa(2.2, 2.4, 0.25, '#7a808c', { met: 0.3, rug: 0.4 }); pm.position.x = -1.1; porta.add(pm);
   const vol = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.35, 0.12, 24), new THREE.MeshStandardMaterial({ color: '#c8c8d0', metalness: 1, roughness: 0.2 })); vol.rotation.x = Math.PI / 2; vol.position.set(-1.1, 0, 0.18); porta.add(vol);
   const notas = new THREE.Group(); cofre.add(notas);
-  for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) for (let k = 0; k < 2; k++) { const n = caixa(0.6, 0.22, 0.3, '#3f8f4a', { pos: [-0.68 + i * 0.45, 0.4 + j * 0.24 + k * 0.9, 0.1 - k * 0.2], rug: 0.9 });
-    const fita = caixa(0.12, 0.23, 0.31, '#e8d9a0', { pos: [n.position.x, n.position.y, n.position.z] }); notas.add(n, fita); }
-  const dentro = new THREE.PointLight('#ffe6a8', 4, 3, 1.2); dentro.position.set(0, 1.6, -2.2); scene.add(dentro);
-  return { cam: { de: [-2.4, 2.2, 3.2], para: [-1.3, 1.9, 1.0], olhar: [0, 1.1, -3], fov: 50 }, bloom: 0.4, bloomLimiar: 0.9,
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 3; j++) for (let k = 0; k < 2; k++) { const n = caixa(0.4, 0.2, 0.6, '#3f8f4a', { pos: [-0.68 + i * 0.45, 0.32 + j * 0.21 + k * 1.15, 0.3 - k * 0.1], rug: 0.9 });
+    const fita = caixa(0.41, 0.21, 0.12, '#e8d9a0', { pos: [n.position.x, n.position.y, n.position.z] }); notas.add(n, fita); }
+  const dentro = new THREE.PointLight('#ffe6a8', 5, 3, 1.2); dentro.position.set(0, 1.9, -2.3); scene.add(dentro);
+  return { cam: { de: [-3.0, 2.4, 3.6], para: [-2.0, 2.1, 2.2], olhar: [0, 1.2, -2.4], fov: 50 }, bloom: 0.4, bloomLimiar: 0.9,
     update: (t) => { const u = clamp01((t - dur * 0.15) / (dur * 0.35)); porta.rotation.y = ease(u) * 1.75; vol.rotation.z = t * 2 * (u < 1 ? 1 : 0); luz.intensity = 6 + 8 * ease(u); } };
 };
 
