@@ -1,19 +1,19 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-11T14:24:49+00:00",
+ "atualizado": "2026-12-11T16:16:11+00:00",
  "kpis": {
   "inscritos": 12,
   "views_total": 10696,
-  "videos_no_canal": 12,
+  "videos_no_canal": 13,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 28,
-  "publicados_7d": 2,
+  "publicados_7d": 3,
   "meta_por_dia": 2,
-  "mediana_views_24h": null,
-  "curtidas_por_mil": 39.4,
-  "views_90d_escritorio": 318,
+  "mediana_views_24h": 40,
+  "curtidas_por_mil": 28.8,
+  "views_90d_escritorio": 320,
   "progresso_inscritos": 1.2,
   "progresso_views_shorts_90d": 0.0
  },
@@ -40,11 +40,38 @@
    "data": "2026-12-11",
    "inscritos": 12,
    "views": 10696,
-   "videos": 12
+   "videos": 13
   }
  ],
  "licoes": [],
  "videos": [
+  {
+   "id": "20261209-gta6-leonida-e-a-florida",
+   "youtube": "S7hxTrjqaqA",
+   "titulo": "Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴",
+   "publicado_em": "2026-12-11T15:12:47+00:00",
+   "formato": "vida_real",
+   "voz": null,
+   "estilo_legenda": 0,
+   "faixa": "tarde",
+   "duracao": 31,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 13,
+   "gancho_palavras": 8,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 2,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-11T16:16:11+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261209-gta6-fantasma-la-llorona",
    "youtube": "gxtlaw4O1Ss",
@@ -67,7 +94,7 @@
     "views": 278,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-11T14:24:48+00:00"
+    "quando": "2026-12-11T16:16:11+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 28.8
@@ -86,7 +113,11 @@
    "titulo_tem_numero": true,
    "titulo_palavras": 10,
    "gancho_palavras": 6,
-   "m24": null,
+   "m24": {
+    "views": 40,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -94,10 +125,11 @@
     "views": 40,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T14:24:48+00:00"
+    "quando": "2026-12-11T16:16:11+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 50.0
+   "nota": 1.0,
+   "curtidas_por_mil": 50.0,
+   "leitura": ""
   }
  ]
 }

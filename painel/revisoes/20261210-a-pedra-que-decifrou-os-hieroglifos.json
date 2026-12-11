@@ -1,0 +1,32 @@
+{
+ "duracao": 62.2,
+ "resolucao": "1080x1920",
+ "volume_lufs": -14.3,
+ "pico_dbfs": -1.2,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.01,
+ "duracao_das_cenas": [
+  6.0,
+  8.2,
+  11.7,
+  11.5,
+  11.3,
+  7.4,
+  4.1
+ ],
+ "gancho_segundos": 6.0,
+ "gancho_texto": "Uma pedra achada num muro mudou a história.",
+ "titulo": "A pedra que DESTRAVOU os hieróglifos",
+ "formato": "misterio",
+ "voz": "Will - Deep, Smooth and Affectionate",
+ "estilo_legenda": 1,
+ "youtube": "bHsQGvd95X4",
+ "revisado": "2026-12-11T16:15:57+00:00",
+ "alertas": [
+  "gancho longo (6.0s); o ideal é até ~3s",
+  "ritmo da fala 2.01 palavras/s",
+  "cena(s) longa(s) demais: 2, 3, 4, 5"
+ ]
+}

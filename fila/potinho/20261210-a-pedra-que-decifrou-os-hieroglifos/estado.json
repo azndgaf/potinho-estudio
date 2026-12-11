@@ -46,15 +46,34 @@
   [
    "2026-12-10T23:23:26+00:00",
    "renderizado"
+  ],
+  [
+   "2026-12-11T16:13:27+00:00",
+   "imagens_ok"
+  ],
+  [
+   "2026-12-11T16:13:27+00:00",
+   "voz_ok"
+  ],
+  [
+   "2026-12-11T16:15:30+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-11T16:15:45+00:00",
+   "agendado"
   ]
  ],
- "estado": "renderizado",
+ "estado": "agendado",
  "tema": "A Pedra de Roseta e a decifração dos hieróglifos",
  "formato": "misterio",
  "titulo": "A pedra que DESTRAVOU os hieróglifos",
  "voz": "Will - Deep, Smooth and Affectionate",
  "vinheta": "02-anime-mergulho.mp4",
- "estilo_legenda": 2,
+ "estilo_legenda": 1,
  "erros": 2,
- "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts"
+ "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
+ "youtube_id": "bHsQGvd95X4",
+ "publicar_em": "2026-12-13T20:00:00+00:00",
+ "comentario_pendente": true
 }

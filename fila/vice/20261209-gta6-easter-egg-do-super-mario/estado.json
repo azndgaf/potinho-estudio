@@ -34,6 +34,10 @@
   [
    "2026-12-10T16:17:49+00:00",
    "publicado"
+  ],
+  [
+   "2026-12-11T16:16:07+00:00",
+   "publicado"
   ]
  ],
  "estado": "publicado",
@@ -50,6 +54,11 @@
   "views": 40,
   "likes": 2,
   "comentarios": 1,
-  "quando": "2026-12-11T14:24:48+00:00"
+  "quando": "2026-12-11T16:16:11+00:00"
+ },
+ "m24": {
+  "views": 40,
+  "likes": 2,
+  "comentarios": 1
  }
 }

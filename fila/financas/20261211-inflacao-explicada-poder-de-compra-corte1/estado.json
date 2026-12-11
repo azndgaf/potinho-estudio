@@ -6,13 +6,24 @@
   [
    "2026-12-09T22:14:26+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T16:16:09+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "g_FcSCuqxIo",
  "privacidade": "public",
  "duracao": 41.9,
- "comentario_pendente": "Você já olhava o juro real? 👇\n\n▶️ Vídeo completo: https://youtu.be/wsBXM8utTEU",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-11T15:30:03+00:00"
+ "publicar_em": "2026-12-11T15:30:03+00:00",
+ "publicado_em": "2026-12-11T15:30:03+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-11T16:16:10+00:00"
+ }
 }
