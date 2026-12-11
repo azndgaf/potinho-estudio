@@ -10,8 +10,22 @@
   [
    "2026-12-10T21:54:42+00:00",
    "pronto"
+  ],
+  [
+   "2026-12-11T10:38:40+00:00",
+   "renderizado"
+  ],
+  [
+   "2026-12-11T10:41:50+00:00",
+   "agendado"
   ]
  ],
- "estado": "pronto",
- "titulo": "Quanto custa ter um carro de verdade? A conta que vai te assustar"
+ "estado": "agendado",
+ "titulo": "Quanto custa ter um carro de verdade? A conta que vai te assustar",
+ "duracao": 471.8,
+ "capa_ok": true,
+ "youtube_id": "NpXOEPMdhGM",
+ "privacidade": "public",
+ "comentario_pendente": "Quanto você acha que o seu carro custa por mês? 👇",
+ "publicar_em": "2026-12-13T13:23:05+00:00"
 }
