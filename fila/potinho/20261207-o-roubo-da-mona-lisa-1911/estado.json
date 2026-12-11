@@ -30,9 +30,13 @@
   [
    "2026-12-09T16:20:24+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-11T21:43:18+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "O roubo da Mona Lisa, 1911",
  "formato": "misterio",
  "titulo": "O roubo que deixou a Mona Lisa famosa #shorts",
@@ -40,5 +44,13 @@
  "estilo_legenda": 1,
  "youtube_id": "KD13QWKB-vE",
  "publicar_em": "2026-12-11T20:25:23+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-11T20:25:23+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-11T21:43:21+00:00"
+ }
 }

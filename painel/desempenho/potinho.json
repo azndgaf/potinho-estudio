@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-11T20:03:02+00:00",
+ "atualizado": "2026-12-11T21:43:22+00:00",
  "kpis": {
   "inscritos": 29,
   "views_total": 6515,
-  "videos_no_canal": 27,
+  "videos_no_canal": 28,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 200,
-  "publicados_7d": 17,
+  "publicados_7d": 18,
   "meta_por_dia": 3,
-  "mediana_views_24h": 67.0,
+  "mediana_views_24h": 61,
   "curtidas_por_mil": 66.7,
-  "views_90d_escritorio": 1269,
+  "views_90d_escritorio": 1272,
   "progresso_inscritos": 2.9,
   "progresso_views_shorts_90d": 0.01
  },
@@ -46,42 +46,69 @@
    "data": "2026-12-11",
    "inscritos": 29,
    "views": 6515,
-   "videos": 27
+   "videos": 28
   }
  ],
  "licoes": [
   {
    "dimensao": "formato",
    "melhor": "tres_coisas",
-   "pior": "misterio",
-   "texto": "Em formato, “tres coisas” rende 2,1x a mediana (2 vídeos) contra 0,9x de “misterio” (2 vídeos)."
+   "pior": "fato_absurdo",
+   "texto": "Em formato, “tres coisas” rende 2,3x a mediana (2 vídeos) contra 1,0x de “fato absurdo” (4 vídeos)."
   },
   {
    "dimensao": "estilo_legenda",
    "melhor": "1",
    "pior": "0",
-   "texto": "Em estilo de legenda, “estilo 2” rende 1,4x a mediana (2 vídeos) contra 1,0x de “estilo 1” (6 vídeos)."
+   "texto": "Em estilo de legenda, “estilo 2” rende 1,5x a mediana (2 vídeos) contra 1,0x de “estilo 1” (7 vídeos)."
   },
   {
    "dimensao": "faixa",
    "melhor": "manhã",
    "pior": "tarde",
-   "texto": "Em horário de publicação, “manhã” rende 1,4x a mediana (5 vídeos) contra 1,0x de “tarde” (8 vídeos)."
+   "texto": "Em horário de publicação, “manhã” rende 1,6x a mediana (5 vídeos) contra 1,0x de “tarde” (9 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "45-60s",
    "pior": "60-90s",
-   "texto": "Em duração, “45-60s” rende 2,3x a mediana (3 vídeos) contra 0,9x de “60-90s” (11 vídeos)."
+   "texto": "Em duração, “45-60s” rende 2,6x a mediana (3 vídeos) contra 0,9x de “60-90s” (12 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "True",
    "pior": "False",
-   "texto": "Em número no título, “com número” rende 1,7x a mediana (3 vídeos) contra 1,1x de “sem número” (11 vídeos)."
+   "texto": "Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,1x de “sem número” (12 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261207-o-roubo-da-mona-lisa-1911",
+   "youtube": "KD13QWKB-vE",
+   "titulo": "O roubo que deixou a Mona Lisa famosa",
+   "publicado_em": "2026-12-11T20:25:23+00:00",
+   "formato": "misterio",
+   "voz": null,
+   "estilo_legenda": 1,
+   "faixa": "tarde",
+   "duracao": 58,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 8,
+   "gancho_palavras": 11,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-11T21:43:21+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261207-o-homem-que-vendeu-a-torre-eiffel",
    "youtube": "8IxCHryPUkk",
@@ -101,10 +128,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -128,13 +155,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 7,
-    "likes": 2,
+    "views": 9,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 285.7
+   "curtidas_por_mil": 333.3
   },
   {
    "id": "20261207-a-revolta-da-vacina-rio-1904",
@@ -150,7 +177,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 12,
    "gancho_palavras": 14,
-   "m24": null,
+   "m24": {
+    "views": 30,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -158,10 +189,11 @@
     "views": 30,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 66.7
+   "nota": 0.49,
+   "curtidas_por_mil": 66.7,
+   "leitura": "bem abaixo do normal do canal; formato: fato absurdo (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-krakatoa-o-som-mais-alto-da-historia",
@@ -189,9 +221,9 @@
     "views": 62,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.9,
+   "nota": 0.98,
    "curtidas_por_mil": 66.7,
    "leitura": "formato: tres coisas (o que mais rende); estilo de legenda: estilo 2 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
@@ -221,9 +253,9 @@
     "views": 77,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.12,
+   "nota": 1.23,
    "curtidas_por_mil": 53.3,
    "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -253,11 +285,11 @@
     "views": 74,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.09,
+   "nota": 1.2,
    "curtidas_por_mil": 68.5,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "formato: fato absurdo (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
@@ -285,9 +317,9 @@
     "views": 31,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.39,
+   "nota": 0.43,
    "curtidas_por_mil": 76.9,
    "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -317,11 +349,11 @@
     "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.88,
+   "nota": 0.97,
    "curtidas_por_mil": 33.9,
-   "leitura": "formato: misterio (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
@@ -342,17 +374,21 @@
     "likes": 7,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 64,
+    "likes": 7,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 64,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.84,
-   "curtidas_por_mil": 125.0,
+   "nota": 0.92,
+   "curtidas_por_mil": 109.4,
    "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
@@ -385,11 +421,11 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.82,
+   "nota": 0.9,
    "curtidas_por_mil": 70.2,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "formato: fato absurdo (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-a-grande-inundacao-de-melaco-de-boston",
@@ -421,9 +457,9 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.36,
+   "nota": 0.39,
    "curtidas_por_mil": 125.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -457,11 +493,11 @@
     "views": 87,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.12,
+   "nota": 1.23,
    "curtidas_por_mil": 80.5,
-   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "formato: fato absurdo (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-as-mumias-de-animais-do-egito-e-as-1",
@@ -493,9 +529,9 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 3.34,
+   "nota": 3.67,
    "curtidas_por_mil": 36.9,
    "leitura": "bem acima do normal do canal; formato: tres coisas (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
   },
@@ -529,11 +565,11 @@
     "views": 69,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 0.91,
+   "nota": 1.0,
    "curtidas_por_mil": 58.8,
-   "leitura": "formato: misterio (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
+   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-chiquinha-gonzaga-a-compositora-que-",
@@ -565,9 +601,9 @@
     "views": 138,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.9,
+   "nota": 2.08,
    "curtidas_por_mil": 29.2,
    "leitura": "bem acima do normal do canal; estilo de legenda: estilo 2 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
@@ -601,11 +637,11 @@
     "views": 117,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.48,
+   "nota": 1.62,
    "curtidas_por_mil": 45.9,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
@@ -637,9 +673,9 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-11T20:03:02+00:00"
+    "quando": "2026-12-11T21:43:21+00:00"
    },
-   "nota": 1.78,
+   "nota": 1.95,
    "curtidas_por_mil": 47.6,
    "leitura": "bem acima do normal do canal; duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   }
