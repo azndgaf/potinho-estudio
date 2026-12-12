@@ -38,9 +38,13 @@
   [
    "2026-12-09T06:21:48+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T17:39:22+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "1816, the Year Without a Summer",
  "formato": "science_shock",
  "titulo": "The Year It Snowed in June (1816) #shorts",
@@ -50,5 +54,13 @@
  "estilo_legenda": 2,
  "youtube_id": "WTxUeInSDQ0",
  "publicar_em": "2026-12-12T16:39:37+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-12T16:39:37+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 2,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-12T17:39:30+00:00"
+ }
 }

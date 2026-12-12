@@ -1,20 +1,20 @@
 {
  "canal": "vice",
  "nome": "Segredos de Vice",
- "atualizado": "2026-12-12T15:40:53+00:00",
+ "atualizado": "2026-12-12T17:39:31+00:00",
  "kpis": {
-  "inscritos": 14,
-  "views_total": 11092,
+  "inscritos": 16,
+  "views_total": 11512,
   "videos_no_canal": 15,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 109,
+  "views_1d": 529,
   "publicados_7d": 5,
   "meta_por_dia": 2,
   "mediana_views_24h": 157,
-  "curtidas_por_mil": 31.1,
-  "views_90d_escritorio": 863,
-  "progresso_inscritos": 1.4,
+  "curtidas_por_mil": 38.2,
+  "views_90d_escritorio": 946,
+  "progresso_inscritos": 1.6,
   "progresso_views_shorts_90d": 0.01
  },
  "historico": [
@@ -44,8 +44,8 @@
   },
   {
    "data": "2026-12-12",
-   "inscritos": 14,
-   "views": 11092,
+   "inscritos": 16,
+   "views": 11512,
    "videos": 15
   }
  ],
@@ -70,13 +70,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 2,
-    "likes": 0,
+    "views": 72,
+    "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:53+00:00"
+    "quando": "2026-12-12T17:39:31+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 55.6
   },
   {
    "id": "20261209-gta6-os-numeros-absurdos",
@@ -97,13 +97,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 356,
+    "views": 353,
     "likes": 8,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:53+00:00"
+    "quando": "2026-12-12T17:39:31+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 22.5
+   "curtidas_por_mil": 22.7
   },
   {
    "id": "20261209-gta6-leonida-e-a-florida",
@@ -128,10 +128,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 157,
-    "likes": 6,
+    "views": 169,
+    "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:53+00:00"
+    "quando": "2026-12-12T17:39:31+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 38.2,
@@ -160,10 +160,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 303,
+    "views": 307,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:53+00:00"
+    "quando": "2026-12-12T17:39:31+00:00"
    },
    "nota": 1.84,
    "curtidas_por_mil": 31.1,
@@ -195,7 +195,7 @@
     "views": 45,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:53+00:00"
+    "quando": "2026-12-12T17:39:31+00:00"
    },
    "nota": 0.25,
    "curtidas_por_mil": 50.0,

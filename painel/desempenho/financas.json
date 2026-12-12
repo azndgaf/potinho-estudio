@@ -1,7 +1,7 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-12T15:40:52+00:00",
+ "atualizado": "2026-12-12T17:39:31+00:00",
  "kpis": {
   "inscritos": 3,
   "views_total": 411,
@@ -13,7 +13,7 @@
   "meta_por_dia": null,
   "mediana_views_24h": 21.5,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 415,
+  "views_90d_escritorio": 418,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -89,13 +89,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 0.0
   },
   {
    "id": "20261213-sac-ou-price-financiamento",
@@ -119,7 +119,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -146,7 +146,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -170,10 +170,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 44,
+    "views": 41,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -201,10 +201,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 37,
+    "views": 40,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.72,
    "curtidas_por_mil": 0.0,
@@ -236,7 +236,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -265,10 +265,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 64,
+    "views": 60,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 2.56,
    "curtidas_por_mil": 0.0,
@@ -297,10 +297,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 28,
+    "views": 27,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.98,
    "curtidas_por_mil": 0.0,
@@ -332,7 +332,7 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.7,
    "curtidas_por_mil": 66.7,
@@ -364,7 +364,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -396,7 +396,7 @@
     "views": 42,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.44,
    "curtidas_por_mil": 32.3,
@@ -428,7 +428,7 @@
     "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.02,
    "curtidas_por_mil": 45.5,
@@ -464,7 +464,7 @@
     "views": 43,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.91,
    "curtidas_por_mil": 46.5,
@@ -500,7 +500,7 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -536,7 +536,7 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.07,
    "curtidas_por_mil": 43.5,
@@ -572,7 +572,7 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.63,
    "curtidas_por_mil": 0.0,
@@ -608,7 +608,7 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 1.4,
    "curtidas_por_mil": 31.2,
@@ -644,7 +644,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,
@@ -680,7 +680,7 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.65,
    "curtidas_por_mil": 58.8,
@@ -716,7 +716,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T15:40:52+00:00"
+    "quando": "2026-12-12T17:39:30+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,

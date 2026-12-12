@@ -1,6 +1,30 @@
 {
  "itens": [
   {
+   "tipo": "desempenho",
+   "dimensao": "faixa",
+   "melhor": "tarde",
+   "texto": "Em horário, “tarde” rende mais: média de 29 views em 24h (5 vídeos), contra 10 de “noite”.",
+   "base": 9,
+   "quando": "2026-12-12T17:39:19+00:00"
+  },
+  {
+   "tipo": "desempenho",
+   "dimensao": "estilo_legenda",
+   "melhor": "2",
+   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 24 views em 24h (5 vídeos), contra 11 de “estilo 2”.",
+   "base": 9,
+   "quando": "2026-12-12T17:39:19+00:00"
+  },
+  {
+   "tipo": "desempenho",
+   "dimensao": "formato",
+   "melhor": "weird_history",
+   "texto": "Em formato, “weird_history” rende mais: média de 26 views em 24h (5 vídeos), contra 9 de “science_shock”.",
+   "base": 9,
+   "quando": "2026-12-12T17:39:19+00:00"
+  },
+  {
    "tipo": "erro",
    "agente": "minerva",
    "texto": "Minerva tropeçou: o título precisa ter até 100 caracteres e #shorts",
@@ -71,5 +95,5 @@
    "quando": "2026-12-10T22:59:34+00:00"
   }
  ],
- "atualizado": "2026-12-12T15:40:49+00:00"
+ "atualizado": "2026-12-12T17:39:19+00:00"
 }
