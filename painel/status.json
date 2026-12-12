@@ -4,74 +4,138 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "vice",
+   "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T11:44:22+00:00",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-12T11:44:22+00:00",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-12T13:58:29+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T13:58:29+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento",
+   "quando": "2026-12-12T13:58:28+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:27+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:24+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 15/12 13:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:18+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -647,75 +711,168 @@
    "video": "20261215-score-de-credito-como-funciona-corte3",
    "quando": "2026-12-11T22:04:04+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 14/12 20:27)",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte3",
-   "quando": "2026-12-11T22:04:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/IKzbgBSnmAo",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte2",
-   "quando": "2026-12-11T22:04:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 14/12 16:31)",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte2",
-   "quando": "2026-12-11T22:04:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/DaNoxQjVl7Q",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte1",
-   "quando": "2026-12-11T22:04:00+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 14/12 12:28)",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte1",
-   "quando": "2026-12-11T22:03:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "capa personalizada aplicada",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T22:03:59+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/t45nwQgUJz8",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T22:03:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube (agendado para 14/12 10:44)",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T22:03:52+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-12T11:44:21+00:00",
+ "atualizado": "2026-12-12T13:58:29+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "hermes",
+   "para": "minerva",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Aprendi isso com o Victor: Gastar o mínimo possível: até uns 10 centavos por vídeo. Roteiros são escritos com o Claude no chat.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "orfeu",
+   "para": "argos",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "orfeu",
+   "texto": "Aprendi isso com o Victor: Não errar: conferir tudo antes de cada etapa.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "davinci",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "davinci",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Mais imagens, poucos vídeos do Gemini. Imagens geradas de graça e enviadas direto para o GitHub.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O primeiro gelo do Brasil veio de navio dos EUA” fez 87 visualizações e 7 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“180 mil múmias de gato viraram adubo na Inglaterra” fez 244 visualizações e 9 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O imperador do Brasil que gritou: 'Meu Deus, isto fala!'”: gancho longo (9.3s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“This Town Has Been on Fire Since 1962” fez 11 visualizações e 2 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Day a Wave of Molasses Hit Boston” fez 3 visualizações e 1 curtidas em 3 dias.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Bear Who Joined the Army (and Drank Beer)” fez 86 visualizações e 6 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:31+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,7x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (5 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T13:58:29+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (4 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T13:58:29+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T13:58:27+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T13:58:26+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T13:58:20+00:00"
+  },
   {
    "de": "orfeu",
    "para": "tome",
@@ -1576,160 +1733,6 @@
    "video": null,
    "quando": "2026-12-11T21:43:24+00:00",
    "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "tome",
-   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 19 vídeos e eu confiro cada tema novo contra todos.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “O som mais alto da história foi ouvido a 4.800 km”: gancho longo (10.7s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O pão fatiado já foi PROIBIDO nos Estados Unidos” fez 64 visualizações e 7 curtidas em 3 dias.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Salto alto nasceu pra homem, e foi na guerra” fez 126 visualizações e 6 curtidas em 3 dias.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 29 visualizações e 4 curtidas em 3 dias.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "hermes",
-   "texto": "Vou usar isso nos próximos roteiros.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Olha o que os números mostraram: Em formato, “3 coisas” rende mais: média de 142 views em 24h (2 vídeos), contra 58 de “fato absurdo”.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "hermes",
-   "texto": "Vou usar isso nos próximos roteiros.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Olha o que os números mostraram: Em horário, “manhã” rende mais: média de 96 views em 24h (5 vídeos), contra 63 de “tarde”.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,1x de “sem número” (12 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:22+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,6x a mediana (3 vídeos) contra 0,9x de “60-90s” (12 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:22+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,6x a mediana (5 vídeos) contra 1,0x de “tarde” (9 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:22+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 2” rende 1,5x a mediana (2 vídeos) contra 1,0x de “estilo 1” (7 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:22+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Estudo de desempenho: Em formato, “tres coisas” rende 2,3x a mediana (2 vídeos) contra 1,0x de “fato absurdo” (4 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:22+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T21:43:20+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T21:43:19+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O roubo que deixou a Mona Lisa famosa” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261207-o-roubo-da-mona-lisa-1911",
-   "quando": "2026-12-11T21:43:18+00:00"
   }
  ]
 }

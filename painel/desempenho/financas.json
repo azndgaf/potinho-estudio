@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-12T11:44:21+00:00",
+ "atualizado": "2026-12-12T13:58:29+00:00",
  "kpis": {
   "inscritos": 3,
   "views_total": 385,
-  "videos_no_canal": 18,
+  "videos_no_canal": 19,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 157,
-  "publicados_7d": 18,
+  "publicados_7d": 19,
   "meta_por_dia": null,
-  "mediana_views_24h": 21.5,
+  "mediana_views_24h": 21,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 411,
+  "views_90d_escritorio": 412,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -52,7 +52,7 @@
    "data": "2026-12-12",
    "inscritos": 3,
    "views": 385,
-   "videos": 18
+   "videos": 19
   }
  ],
  "licoes": [
@@ -60,16 +60,43 @@
    "dimensao": "faixa",
    "melhor": "noite",
    "pior": "manhã",
-   "texto": "Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (3 vídeos)."
+   "texto": "Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (4 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "até 45s",
    "pior": "mais de 90s",
-   "texto": "Em duração, “até 45s” rende 1,6x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (4 vídeos)."
+   "texto": "Em duração, “até 45s” rende 1,7x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (5 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261213-sac-ou-price-financiamento",
+   "youtube": "Llp0qYLoHJY",
+   "titulo": "SAC ou Price? A escolha que muda dezenas de milhares no seu financiamento",
+   "publicado_em": "2026-12-12T13:28:33+00:00",
+   "formato": null,
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "manhã",
+   "duracao": 501,
+   "duracao_faixa": "mais de 90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 13,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-12T13:58:28+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261211-inflacao-explicada-poder-de-compra-corte3",
    "youtube": "Rfr0NSViZtM",
@@ -92,7 +119,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -119,7 +146,7 @@
     "views": 44,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -146,7 +173,7 @@
     "views": 35,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -165,7 +192,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 11,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -173,10 +204,11 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": null
+   "nota": 0.0,
+   "curtidas_por_mil": null,
+   "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que menos rende); duração: mais de 90s (o que menos rende)"
   },
   {
    "id": "20261210-como-sair-das-dividas-bola-de-neve-avalanche-corte3",
@@ -201,12 +233,12 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 62,
+    "views": 63,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 2.56,
+   "nota": 2.62,
    "curtidas_por_mil": 0.0,
    "leitura": "bem acima do normal do canal; horário de publicação: noite (o que mais rende); duração: até 45s (o que mais rende)"
   },
@@ -236,9 +268,9 @@
     "views": 28,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 0.98,
+   "nota": 1.0,
    "curtidas_por_mil": 0.0,
    "leitura": ""
   },
@@ -268,9 +300,9 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 0.7,
+   "nota": 0.71,
    "curtidas_por_mil": 66.7,
    "leitura": ""
   },
@@ -300,7 +332,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -332,9 +364,9 @@
     "views": 42,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.44,
+   "nota": 1.48,
    "curtidas_por_mil": 32.3,
    "leitura": "horário de publicação: noite (o que mais rende); duração: até 45s (o que mais rende)"
   },
@@ -364,9 +396,9 @@
     "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.02,
+   "nota": 1.05,
    "curtidas_por_mil": 45.5,
    "leitura": ""
   },
@@ -396,9 +428,9 @@
     "views": 43,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.91,
+   "nota": 1.95,
    "curtidas_por_mil": 48.8,
    "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
@@ -421,14 +453,18 @@
     "likes": 0,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 3,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -464,9 +500,9 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.07,
+   "nota": 1.1,
    "curtidas_por_mil": 43.5,
    "leitura": "horário de publicação: noite (o que mais rende)"
   },
@@ -500,9 +536,9 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.63,
+   "nota": 1.67,
    "curtidas_por_mil": 0.0,
    "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
@@ -536,9 +572,9 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 1.4,
+   "nota": 1.43,
    "curtidas_por_mil": 31.2,
    "leitura": ""
   },
@@ -572,9 +608,9 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 0.09,
+   "nota": 0.1,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que menos rende); duração: mais de 90s (o que menos rende)"
   },
@@ -608,9 +644,9 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 0.65,
+   "nota": 0.67,
    "curtidas_por_mil": 58.8,
    "leitura": "duração: até 45s (o que mais rende)"
   },
@@ -644,9 +680,9 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:28+00:00"
    },
-   "nota": 0.09,
+   "nota": 0.1,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; duração: mais de 90s (o que menos rende)"
   }

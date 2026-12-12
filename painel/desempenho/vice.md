@@ -1,12 +1,12 @@
 # Segredos de Vice — desempenho
-Atualizado: 2026-12-12T11:44:22+00:00
+Atualizado: 2026-12-12T13:58:29+00:00
 
 ## Indicadores
 - Inscritos: 13 (7 dias: —) · meta de monetização: 1.3% de 1.000
 - Views do canal em 7 dias: — · ontem: 109
-- Views dos vídeos do escritório (90 dias): 835 (0.01% dos 10 milhões)
+- Views dos vídeos do escritório (90 dias): 850 (0.01% dos 10 milhões)
 - Publicados em 7 dias: 4 (meta 2/dia)
-- Mediana em 24h: 164.5 views · curtidas por mil views: 35.0
+- Mediana em 24h: 164.5 views · curtidas por mil views: 34.7
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 1.8x · A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻 · segredo · 33s · noite

@@ -1,7 +1,7 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-12T11:44:22+00:00",
+ "atualizado": "2026-12-12T13:58:29+00:00",
  "kpis": {
   "inscritos": 29,
   "views_total": 6536,
@@ -13,7 +13,7 @@
   "meta_por_dia": 3,
   "mediana_views_24h": 60.5,
   "curtidas_por_mil": 58.8,
-  "views_90d_escritorio": 1286,
+  "views_90d_escritorio": 1288,
   "progresso_inscritos": 2.9,
   "progresso_views_shorts_90d": 0.01
  },
@@ -110,7 +110,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -137,7 +137,7 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -164,7 +164,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -195,7 +195,7 @@
     "views": 13,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.21,
    "curtidas_por_mil": 230.8,
@@ -224,10 +224,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 31,
-    "likes": 2,
+    "views": 33,
+    "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.5,
    "curtidas_por_mil": 66.7,
@@ -259,7 +259,7 @@
     "views": 63,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.99,
    "curtidas_por_mil": 66.7,
@@ -291,7 +291,7 @@
     "views": 79,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.24,
    "curtidas_por_mil": 53.3,
@@ -323,7 +323,7 @@
     "views": 74,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.21,
    "curtidas_por_mil": 68.5,
@@ -355,7 +355,7 @@
     "views": 31,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.43,
    "curtidas_por_mil": 76.9,
@@ -391,7 +391,7 @@
     "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.98,
    "curtidas_por_mil": 32.8,
@@ -427,7 +427,7 @@
     "views": 64,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.93,
    "curtidas_por_mil": 109.4,
@@ -463,7 +463,7 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 70.2,
@@ -499,7 +499,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 0.4,
    "curtidas_por_mil": 125.0,
@@ -535,7 +535,7 @@
     "views": 88,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.24,
    "curtidas_por_mil": 80.5,
@@ -571,7 +571,7 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 3.7,
    "curtidas_por_mil": 36.9,
@@ -607,7 +607,7 @@
     "views": 69,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.01,
    "curtidas_por_mil": 58.8,
@@ -643,7 +643,7 @@
     "views": 138,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 2.1,
    "curtidas_por_mil": 29.2,
@@ -679,7 +679,7 @@
     "views": 118,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.64,
    "curtidas_por_mil": 45.9,
@@ -715,7 +715,7 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-12T11:44:21+00:00"
+    "quando": "2026-12-12T13:58:29+00:00"
    },
    "nota": 1.97,
    "curtidas_por_mil": 47.6,
