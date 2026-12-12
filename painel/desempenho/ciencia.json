@@ -1,9 +1,9 @@
 {
  "canal": "ciencia",
  "nome": "Wait, That's Real?",
- "atualizado": "2026-12-12T17:39:30+00:00",
+ "atualizado": "2026-12-12T19:55:43+00:00",
  "kpis": {
-  "inscritos": 1,
+  "inscritos": 2,
   "views_total": 268,
   "videos_no_canal": 11,
   "inscritos_7d": null,
@@ -12,9 +12,9 @@
   "publicados_7d": 11,
   "meta_por_dia": 2,
   "mediana_views_24h": 11,
-  "curtidas_por_mil": 66.7,
-  "views_90d_escritorio": 271,
-  "progresso_inscritos": 0.1,
+  "curtidas_por_mil": 100.0,
+  "views_90d_escritorio": 275,
+  "progresso_inscritos": 0.2,
   "progresso_views_shorts_90d": 0.0
  },
  "historico": [
@@ -50,7 +50,7 @@
   },
   {
    "data": "2026-12-12",
-   "inscritos": 1,
+   "inscritos": 2,
    "views": 268,
    "videos": 11
   }
@@ -101,13 +101,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 2,
-    "likes": 0,
+    "views": 5,
+    "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": 0.0
+   "curtidas_por_mil": 200.0
   },
   {
    "id": "20261208-the-pope-who-put-a-corpse-on-trial",
@@ -128,10 +128,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -162,7 +162,7 @@
     "views": 7,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 0.64,
    "curtidas_por_mil": 0.0,
@@ -194,7 +194,7 @@
     "views": 8,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 0.64,
    "curtidas_por_mil": 142.9,
@@ -226,7 +226,7 @@
     "views": 11,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 1.0,
    "curtidas_por_mil": 181.8,
@@ -258,7 +258,7 @@
     "views": 11,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 0.91,
    "curtidas_por_mil": 100.0,
@@ -294,7 +294,7 @@
     "views": 135,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 7.82,
    "curtidas_por_mil": 51.9,
@@ -330,7 +330,7 @@
     "views": 46,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 1.73,
    "curtidas_por_mil": 43.5,
@@ -366,7 +366,7 @@
     "views": 15,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 1.27,
    "curtidas_por_mil": 66.7,
@@ -402,7 +402,7 @@
     "views": 3,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 0.27,
    "curtidas_por_mil": 333.3,
@@ -438,7 +438,7 @@
     "views": 29,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T17:39:30+00:00"
+    "quando": "2026-12-12T19:55:43+00:00"
    },
    "nota": 2.55,
    "curtidas_por_mil": 137.9,

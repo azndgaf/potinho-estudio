@@ -6,13 +6,24 @@
   [
    "2026-12-10T23:28:27+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T19:55:43+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "rIbBC1w2lbc",
  "privacidade": "public",
  "duracao": 47.3,
- "comentario_pendente": "Você amortiza reduzindo prazo ou parcela? 👇\n\n▶️ Vídeo completo: https://youtu.be/Llp0qYLoHJY",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-12T19:41:59+00:00"
+ "publicar_em": "2026-12-12T19:41:59+00:00",
+ "publicado_em": "2026-12-12T19:41:59+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-12T19:55:44+00:00"
+ }
 }

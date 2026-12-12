@@ -4,74 +4,138 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "vice",
+   "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento-corte1",
-   "quando": "2026-12-12T17:39:31+00:00",
+   "video": "20261213-sac-ou-price-financiamento-corte2",
+   "quando": "2026-12-12T19:55:45+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T19:55:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte2",
+   "quando": "2026-12-12T19:55:44+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:43+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:41+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:40+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:35+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:35+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:32+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -647,75 +711,160 @@
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
    "quando": "2026-12-12T02:27:39+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:27:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:27:31+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (43.6s) ✔",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:27:30+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:26:47+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:25:38+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:25:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 41.8s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:25:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "ciencia",
-   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T02:25:17+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-12T17:39:30+00:00",
+ "atualizado": "2026-12-12T19:55:44+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Todo vídeo abre com o pote da marca, depois “Episódio de hoje” e o pote do tema.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "tome",
+   "para": "iris",
+   "texto": "Anotado. Vou seguir isso à risca.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "iris",
+   "para": "tome",
+   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“GTA 6 tem um easter egg do SUPER MARIO 🍄” fez 40 visualizações e 2 curtidas em 24h.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O som mais alto da história foi ouvido a 4.800 km”: gancho longo (10.7s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Chiquinha Gonzaga: a mulher que criou o hino do carnaval” fez 137 visualizações e 4 curtidas em 3 dias.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “A cidade que não conseguia parar de dançar”: gancho longo (9.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“In 1833, America Shipped Ice to India. It Worked.” fez 29 visualizações e 4 curtidas em 3 dias.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“He Survived an Iron Rod Through His Skull (1848)” fez 7 visualizações e 0 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Strangest Olympic Marathon Ever (1904)” fez 7 visualizações e 1 curtidas em 24h.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:46+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,6x a mediana (7 vídeos) contra 0,1x de “mais de 90s” (5 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T19:55:44+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T19:55:43+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T19:55:41+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T19:55:35+00:00"
+  },
   {
    "de": "lumiere",
    "para": "argos",
@@ -1602,147 +1751,6 @@
    "video": null,
    "quando": "2026-12-12T09:57:59+00:00",
    "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Quando o Rio virou campo de batalha por causa de uma vacina”: gancho longo (10.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:59+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T09:57:59+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T09:57:59+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Australia Went to War With Birds. The Birds Won.” fez 46 visualizações e 2 curtidas em 3 dias.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T09:57:59+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The Strangest Olympic Marathon Ever (1904)” fez 7 visualizações e 1 curtidas em 24h.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T09:57:59+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,1x de “sem número” (13 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:57+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,0x a mediana (4 vídeos) contra 1,0x de “60-90s” (12 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:57+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,4x a mediana (6 vídeos) contra 1,0x de “tarde” (9 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:57+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-12T09:57:56+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:55+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Quando uma tulipa valia mais que uma casa” foi ao ar no horário marcado.",
-   "canal": "potinho",
-   "video": "20261207-tulipomania-a-febre-das-tulipas-1637",
-   "quando": "2026-12-12T09:57:54+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “3 coisas” rende mais: média de 142 views em 24h (2 vídeos), contra 58 de “fato absurdo”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:48+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 2” rende mais: média de 94 views em 24h (2 vídeos), contra 60 de “estilo 1”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:48+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “manhã” rende mais: média de 82 views em 24h (6 vídeos), contra 63 de “tarde”. Vou usar isso nas próximas escolhas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-12T09:57:48+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “O rei tão rico que derrubou o preço do ouro” está com 13 views, 3 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
-   "quando": "2026-12-12T09:57:48+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 72h: “A cidade que não conseguia parar de dançar” está com 61 views, 2 curtidas e 1 comentários.",
-   "canal": "potinho",
-   "video": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-   "quando": "2026-12-12T09:57:48+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T09:57:48+00:00"
   }
  ]
 }
