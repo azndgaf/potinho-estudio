@@ -30,14 +30,26 @@
   [
    "2026-12-09T04:24:36+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T15:40:51+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "O passageiro de GTA 6 inspirado no filme Colateral",
  "formato": "segredo",
  "titulo": "Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬 #shorts",
  "estilo_legenda": 2,
  "youtube_id": "GwY9kdh2dKY",
  "publicar_em": "2026-12-12T15:02:10+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-12T15:02:10+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 2,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-12T15:40:53+00:00"
+ }
 }

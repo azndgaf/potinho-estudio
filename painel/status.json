@@ -4,74 +4,170 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "financas",
-   "video": "20261213-sac-ou-price-financiamento",
-   "quando": "2026-12-12T13:58:29+00:00",
+   "video": "20261213-sac-ou-price-financiamento-corte1",
+   "quando": "2026-12-12T15:40:53+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T15:40:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "iris",
+   "acao": "comentário de abertura publicado",
+   "canal": "financas",
+   "video": "20261213-sac-ou-price-financiamento-corte1",
+   "quando": "2026-12-12T15:40:52+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:51+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/GwY9kdh2dKY",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-12T15:40:51+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-12T15:40:50+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:49+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:49+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/QpHpWU0O5DI",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-12T15:40:48+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-12T15:40:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 15/12 13:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:40+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
@@ -615,107 +711,255 @@
    "video": "20261208-the-pope-who-put-a-corpse-on-trial",
    "quando": "2026-12-12T02:25:12+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T02:25:09+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T23:39:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "comentário de abertura publicado",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
-   "quando": "2026-12-11T23:39:54+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:53+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/CXdvvAomQTw",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-11T23:39:52+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-11T23:39:52+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:50+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:49+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 14/12 22:00); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:43+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "no ar: youtu.be/zb48OnBkV0w",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona-corte3",
-   "quando": "2026-12-11T22:04:04+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-12T13:58:29+00:00",
+ "atualizado": "2026-12-12T15:40:52+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬”: cena(s) longa(s) demais: 4. Fica de olho nisso nos próximos?",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴” fez 157 visualizações e 6 curtidas em 24h.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "minerva",
+   "texto": "Combinado, isso vale pra mim também.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "argos",
+   "texto": "Aprendi isso com o Victor: Nunca repetir um tema que já existe no canal. Hoje a lista do canal tem 19 vídeos e eu confiro cada tema novo contra todos.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "argos",
+   "para": "lumiere",
+   "texto": "Revisei “O cavalo que \"sabia\" MATEMÁTICA”: gancho longo (5.4s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O golpista que vendeu a Torre Eiffel como sucata” fez 2 visualizações e 0 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Quando o Rio virou campo de batalha por causa de uma vacina” fez 30 visualizações e 2 curtidas em 24h.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The U.S. Once BANNED Sliced Bread” fez 15 visualizações e 1 curtidas em 3 dias.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Boa, o Victor é bem claro nisso. Sigo junto.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "sherazade",
+   "para": "minerva",
+   "texto": "Aprendi isso com o Victor: Fechar cada vídeo com o chamado: comenta, curte, se inscreve e ativa o sininho.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:54+00:00",
+   "lugar": "copa"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,0x de “sem número” (14 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,0x a mediana (4 vídeos) contra 0,9x de “60-90s” (13 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,4x a mediana (6 vídeos) contra 0,9x de “tarde” (10 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 3” rende 1,2x a mediana (6 vídeos) contra 1,0x de “estilo 1” (7 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Estudo de desempenho: Em formato, “tres coisas” rende 2,4x a mediana (2 vídeos) contra 0,8x de “personagem esquecido” (5 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:53+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,7x a mediana (6 vídeos) contra 0,1x de “mais de 90s” (5 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "financas",
+   "video": null,
+   "quando": "2026-12-12T15:40:52+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T15:40:51+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“Esse PASSAGEIRO de GTA 6 é do filme Colateral 🎬” foi ao ar no horário marcado.",
+   "canal": "vice",
+   "video": "20261209-gta6-passageiro-de-colateral",
+   "quando": "2026-12-12T15:40:51+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “Os lugares REAIS da Flórida por trás do mapa de GTA 6 🌴” está com 157 views, 6 curtidas e 1 comentários.",
+   "canal": "vice",
+   "video": "20261209-gta6-leonida-e-a-florida",
+   "quando": "2026-12-12T15:40:49+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:49+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“O cavalo que \"sabia\" MATEMÁTICA” foi ao ar no horário marcado.",
+   "canal": "potinho",
+   "video": "20261210-o-cavalo-que-sabia-fazer-contas",
+   "quando": "2026-12-12T15:40:48+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "herodoto",
+   "texto": "Em formato, “3 coisas” rende mais: média de 142 views em 24h (2 vídeos), contra 49 de “personagem esquecido”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "lumiere",
+   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 75 views em 24h (6 vídeos), contra 60 de “estilo 1”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "hermes",
+   "texto": "Em horário, “manhã” rende mais: média de 82 views em 24h (6 vídeos), contra 56 de “tarde”. Vou usar isso nas próximas escolhas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “O golpista que vendeu a Torre Eiffel como sucata” está com 2 views, 0 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261207-o-homem-que-vendeu-a-torre-eiffel",
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 72h: “O brasileiro que ajudou a criar o relógio de pulso masculino” está com 31 views, 2 curtidas e 1 comentários.",
+   "canal": "potinho",
+   "video": "20261206-santos-dumont-e-o-relogio-de-pulso",
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T15:40:42+00:00"
+  },
   {
    "de": "hermes",
    "para": "minerva",
@@ -1485,254 +1729,6 @@
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
    "quando": "2026-12-12T02:25:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The Pope Who Put a Dead Pope on Trial” foi ao ar no horário marcado.",
-   "canal": "ciencia",
-   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
-   "quando": "2026-12-12T02:25:12+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “weird_history” rende mais: média de 26 views em 24h (5 vídeos), contra 10 de “science_shock”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T02:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 28 views em 24h (4 vídeos), contra 11 de “estilo 2”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T02:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “tarde” rende mais: média de 35 views em 24h (4 vídeos), contra 10 de “noite”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-12T02:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “The Strangest Olympic Marathon Ever (1904)” está com 7 views, 1 curtidas e 1 comentários.",
-   "canal": "ciencia",
-   "video": "20261208-the-strangest-olympic-marathon-ever",
-   "quando": "2026-12-12T02:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 72h: “Australia Went to War With Birds. The Birds Won.” está com 46 views, 2 curtidas e 1 comentários.",
-   "canal": "ciencia",
-   "video": "20261207-the-great-emu-war-1932",
-   "quando": "2026-12-12T02:25:10+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” fez 289 visualizações e 9 curtidas em 24h.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "orfeu",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "orfeu",
-   "para": "hermes",
-   "texto": "Aprendi isso com o Victor: Usar os créditos do ElevenLabs até acabarem (4/1); depois trocar para a voz Arlo do Google, de graça.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯”: cena(s) longa(s) demais: 5. Fica de olho nisso nos próximos?",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “O roubo que deixou a Mona Lisa famosa”: gancho longo (9.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O brasileiro que ajudou a criar o relógio de pulso masculino” fez 26 visualizações e 2 curtidas em 24h.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Chiquinha Gonzaga: a mulher que criou o hino do carnaval” fez 137 visualizações e 4 curtidas em 3 dias.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "iris",
-   "para": "lumiere",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "iris",
-   "texto": "Aprendi isso com o Victor: Transições suaves, com fade. Nada de efeitos barulhentos.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “Australia Went to War With Birds. The Birds Won.”: gancho longo (6.9s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “The Day a Wave of Molasses Hit Boston”: gancho longo (4.8s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:56+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “até 45s” rende 1,6x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (4 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T23:39:54+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (3 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T23:39:54+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T23:39:53+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Os números ABSURDOS de GTA 6 (bilhões em 1 dia) 🤯” foi ao ar no horário marcado.",
-   "canal": "vice",
-   "video": "20261209-gta6-os-numeros-absurdos",
-   "quando": "2026-12-11T23:39:52+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “A MULHER FANTASMA de GTA 6 que assombra o seu carro 👻” está com 289 views, 9 curtidas e 1 comentários.",
-   "canal": "vice",
-   "video": "20261209-gta6-fantasma-la-llorona",
-   "quando": "2026-12-11T23:39:51+00:00"
-  },
-  {
-   "de": "herodoto",
-   "para": "equipe",
-   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T23:39:50+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T23:39:45+00:00"
-  },
-  {
-   "de": "tome",
-   "para": "minerva",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T21:43:24+00:00",
-   "lugar": "copa"
   }
  ]
 }

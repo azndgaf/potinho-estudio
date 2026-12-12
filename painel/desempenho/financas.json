@@ -1,19 +1,19 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-12T13:58:29+00:00",
+ "atualizado": "2026-12-12T15:40:52+00:00",
  "kpis": {
   "inscritos": 3,
-  "views_total": 385,
-  "videos_no_canal": 19,
+  "views_total": 411,
+  "videos_no_canal": 20,
   "inscritos_7d": null,
   "views_7d": null,
-  "views_1d": 157,
-  "publicados_7d": 19,
+  "views_1d": 183,
+  "publicados_7d": 20,
   "meta_por_dia": null,
-  "mediana_views_24h": 21,
+  "mediana_views_24h": 21.5,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 412,
+  "views_90d_escritorio": 415,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -51,8 +51,8 @@
   {
    "data": "2026-12-12",
    "inscritos": 3,
-   "views": 385,
-   "videos": 19
+   "views": 411,
+   "videos": 20
   }
  ],
  "licoes": [
@@ -66,10 +66,37 @@
    "dimensao": "duracao_faixa",
    "melhor": "até 45s",
    "pior": "mais de 90s",
-   "texto": "Em duração, “até 45s” rende 1,7x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (5 vídeos)."
+   "texto": "Em duração, “até 45s” rende 1,7x a mediana (6 vídeos) contra 0,1x de “mais de 90s” (5 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261213-sac-ou-price-financiamento-corte1",
+   "youtube": "SHrT-zDjyB4",
+   "titulo": "SAC ou Price: a diferença de R$ 87 mil no mesmo financiamento 🏠",
+   "publicado_em": "2026-12-12T15:27:39+00:00",
+   "formato": "corte",
+   "voz": null,
+   "estilo_legenda": null,
+   "faixa": "tarde",
+   "duracao": 41,
+   "duracao_faixa": "até 45s",
+   "titulo_tem_numero": true,
+   "titulo_palavras": 13,
+   "gancho_palavras": null,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 0,
+    "quando": "2026-12-12T15:40:52+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261213-sac-ou-price-financiamento",
    "youtube": "Llp0qYLoHJY",
@@ -91,8 +118,8 @@
    "atual": {
     "views": 0,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -119,7 +146,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -146,7 +173,7 @@
     "views": 44,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -165,18 +192,23 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 12,
    "gancho_palavras": null,
-   "m24": null,
+   "m24": {
+    "views": 37,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 35,
+    "views": 37,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 0.0
+   "nota": 1.72,
+   "curtidas_por_mil": 0.0,
+   "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
   {
    "id": "20261211-inflacao-explicada-poder-de-compra",
@@ -204,7 +236,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -233,12 +265,12 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 63,
+    "views": 64,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 2.62,
+   "nota": 2.56,
    "curtidas_por_mil": 0.0,
    "leitura": "bem acima do normal do canal; horário de publicação: noite (o que mais rende); duração: até 45s (o que mais rende)"
   },
@@ -268,9 +300,9 @@
     "views": 28,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.0,
+   "nota": 0.98,
    "curtidas_por_mil": 0.0,
    "leitura": ""
   },
@@ -300,9 +332,9 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 0.71,
+   "nota": 0.7,
    "curtidas_por_mil": 66.7,
    "leitura": ""
   },
@@ -332,7 +364,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -364,9 +396,9 @@
     "views": 42,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.48,
+   "nota": 1.44,
    "curtidas_por_mil": 32.3,
    "leitura": "horário de publicação: noite (o que mais rende); duração: até 45s (o que mais rende)"
   },
@@ -396,9 +428,9 @@
     "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.05,
+   "nota": 1.02,
    "curtidas_por_mil": 45.5,
    "leitura": ""
   },
@@ -421,17 +453,21 @@
     "likes": 2,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 43,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 43,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.95,
-   "curtidas_por_mil": 48.8,
+   "nota": 1.91,
+   "curtidas_por_mil": 46.5,
    "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
   {
@@ -464,7 +500,7 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -500,9 +536,9 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.1,
+   "nota": 1.07,
    "curtidas_por_mil": 43.5,
    "leitura": "horário de publicação: noite (o que mais rende)"
   },
@@ -536,9 +572,9 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.67,
+   "nota": 1.63,
    "curtidas_por_mil": 0.0,
    "leitura": "bem acima do normal do canal; duração: até 45s (o que mais rende)"
   },
@@ -572,9 +608,9 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 1.43,
+   "nota": 1.4,
    "curtidas_por_mil": 31.2,
    "leitura": ""
   },
@@ -608,9 +644,9 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 0.1,
+   "nota": 0.09,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que menos rende); duração: mais de 90s (o que menos rende)"
   },
@@ -644,9 +680,9 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 0.67,
+   "nota": 0.65,
    "curtidas_por_mil": 58.8,
    "leitura": "duração: até 45s (o que mais rende)"
   },
@@ -680,9 +716,9 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T13:58:28+00:00"
+    "quando": "2026-12-12T15:40:52+00:00"
    },
-   "nota": 0.1,
+   "nota": 0.09,
    "curtidas_por_mil": 0.0,
    "leitura": "bem abaixo do normal do canal; duração: mais de 90s (o que menos rende)"
   }

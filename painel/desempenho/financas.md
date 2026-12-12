@@ -1,19 +1,19 @@
 # Finanças Descomplicadas — desempenho
-Atualizado: 2026-12-12T13:58:29+00:00
+Atualizado: 2026-12-12T15:40:52+00:00
 
 ## Indicadores
 - Inscritos: 3 (7 dias: —) · meta de monetização: 0.3% de 1.000
-- Views do canal em 7 dias: — · ontem: 157
-- Views dos vídeos do escritório (90 dias): 412 (0.0% dos 10 milhões)
-- Publicados em 7 dias: 19 (meta —/dia)
-- Mediana em 24h: 21 views · curtidas por mil views: 0.0
+- Views do canal em 7 dias: — · ontem: 183
+- Views dos vídeos do escritório (90 dias): 415 (0.0% dos 10 milhões)
+- Publicados em 7 dias: 20 (meta —/dia)
+- Mediana em 24h: 21.5 views · curtidas por mil views: 0.0
 
 ## Melhores (nota = views em 24h ÷ mediana do canal)
 - 2.6x · A dívida do cartão não pode mais que dobrar: a lei do rotativo ⚖️ · corte · 40s · noite
 - 1.9x · A regra 50-30-20 em 40 segundos: organize o seu salário 💸 · corte · 36s · tarde
-- 1.7x · Poupança ou 100% do CDI pra reserva de emergência? 👀 · corte · 43s · tarde
-- 1.5x · Ganha pouco? Use a regra 70-20-10 no lugar da 50-30-20 👇 · corte · 36s · noite
-- 1.4x · Quanto guardar de reserva de emergência? Faz essa conta 👇 · corte · 48s · tarde
+- 1.7x · Juro real: o número que quase ninguém olha antes de investir 📉 · corte · 42s · tarde
+- 1.6x · Poupança ou 100% do CDI pra reserva de emergência? 👀 · corte · 43s · tarde
+- 1.4x · Ganha pouco? Use a regra 70-20-10 no lugar da 50-30-20 👇 · corte · 36s · noite
 
 ## Piores
 - 0.0x · Como sair das dívidas: bola de neve ou avalanche? (com contas) · None · 515s · manhã
@@ -24,4 +24,4 @@ Atualizado: 2026-12-12T13:58:29+00:00
 
 ## Lições (só com 2+ vídeos de cada lado e diferença de 25% ou mais)
 - Em horário de publicação, “noite” rende 1,7x a mediana (3 vídeos) contra 0,1x de “manhã” (4 vídeos).
-- Em duração, “até 45s” rende 1,7x a mediana (5 vídeos) contra 0,1x de “mais de 90s” (5 vídeos).
+- Em duração, “até 45s” rende 1,7x a mediana (6 vídeos) contra 0,1x de “mais de 90s” (5 vídeos).

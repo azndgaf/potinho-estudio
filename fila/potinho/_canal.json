@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-12T13:58:24+00:00",
+ "atualizado": "2026-12-12T15:40:48+00:00",
  "videos": [
+  {
+   "id": "QpHpWU0O5DI",
+   "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
+   "descricao": "Imagens de acervo:\n▸ Hans mit Photographien.jpg (Public domain, Wikimedia Commons)",
+   "publicado": "2026-12-12T15:00:32Z",
+   "visibilidade": "public",
+   "origem": "canal"
+  },
   {
    "id": "jWpTy9CnoRE",
    "titulo": "Quando uma tulipa valia mais que uma casa #shorts",
@@ -62,14 +70,6 @@
    "titulo": "Ele sobreviveu às DUAS bombas atômicas",
    "descricao": "Imagens de acervo:\n▸ Atomic Explosion over Hiroshima.jpg (Public domain, Wikimedia Commons)",
    "publicado": "2026-12-10T23:43:19Z",
-   "visibilidade": "private",
-   "origem": "canal"
-  },
-  {
-   "id": "QpHpWU0O5DI",
-   "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
-   "descricao": "Imagens de acervo:\n▸ Hans mit Photographien.jpg (Public domain, Wikimedia Commons)",
-   "publicado": "2026-12-10T23:39:50Z",
    "visibilidade": "private",
    "origem": "canal"
   },

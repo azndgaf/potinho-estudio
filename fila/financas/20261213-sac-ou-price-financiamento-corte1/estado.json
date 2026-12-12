@@ -6,13 +6,24 @@
   [
    "2026-12-10T23:28:25+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T15:40:51+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "youtube_id": "SHrT-zDjyB4",
  "privacidade": "public",
  "duracao": 41.4,
- "comentario_pendente": "Você já sabia dessa diferença? 👇\n\n▶️ Vídeo completo: https://youtu.be/Llp0qYLoHJY",
+ "comentario_pendente": null,
  "formato": "corte",
- "publicar_em": "2026-12-12T15:27:39+00:00"
+ "publicar_em": "2026-12-12T15:27:39+00:00",
+ "publicado_em": "2026-12-12T15:27:39+00:00",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 0,
+  "quando": "2026-12-12T15:40:52+00:00"
+ }
 }

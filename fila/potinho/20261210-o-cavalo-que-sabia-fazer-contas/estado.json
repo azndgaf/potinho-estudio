@@ -62,9 +62,13 @@
   [
    "2026-12-10T23:40:01+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T15:40:48+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Hans Esperto, o cavalo que parecia saber matemática",
  "formato": "misterio",
  "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
@@ -75,5 +79,13 @@
  "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
  "youtube_id": "QpHpWU0O5DI",
  "publicar_em": "2026-12-12T15:00:00+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-12T15:00:00+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-12T15:40:52+00:00"
+ }
 }
