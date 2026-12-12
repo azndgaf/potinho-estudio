@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-12T19:55:44+00:00",
+ "atualizado": "2026-12-12T21:43:36+00:00",
  "kpis": {
   "inscritos": 29,
   "views_total": 6545,
-  "videos_no_canal": 30,
+  "videos_no_canal": 31,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 30,
-  "publicados_7d": 20,
+  "publicados_7d": 21,
   "meta_por_dia": 3,
-  "mediana_views_24h": 60,
-  "curtidas_por_mil": 56.0,
-  "views_90d_escritorio": 1319,
+  "mediana_views_24h": 59.5,
+  "curtidas_por_mil": 53.3,
+  "views_90d_escritorio": 1323,
   "progresso_inscritos": 2.9,
   "progresso_views_shorts_90d": 0.01
  },
@@ -52,42 +52,69 @@
    "data": "2026-12-12",
    "inscritos": 29,
    "views": 6545,
-   "videos": 30
+   "videos": 31
   }
  ],
  "licoes": [
   {
    "dimensao": "formato",
    "melhor": "tres_coisas",
-   "pior": "personagem_esquecido",
-   "texto": "Em formato, “tres coisas” rende 2,4x a mediana (2 vídeos) contra 0,8x de “personagem esquecido” (5 vídeos)."
+   "pior": "misterio",
+   "texto": "Em formato, “tres coisas” rende 2,4x a mediana (2 vídeos) contra 0,7x de “misterio” (3 vídeos)."
   },
   {
    "dimensao": "estilo_legenda",
    "melhor": "2",
-   "pior": "0",
-   "texto": "Em estilo de legenda, “estilo 3” rende 1,2x a mediana (6 vídeos) contra 1,0x de “estilo 1” (7 vídeos)."
+   "pior": "1",
+   "texto": "Em estilo de legenda, “estilo 3” rende 1,3x a mediana (6 vídeos) contra 0,8x de “estilo 2” (4 vídeos)."
   },
   {
    "dimensao": "faixa",
    "melhor": "manhã",
    "pior": "tarde",
-   "texto": "Em horário de publicação, “manhã” rende 1,4x a mediana (6 vídeos) contra 0,9x de “tarde” (10 vídeos)."
+   "texto": "Em horário de publicação, “manhã” rende 1,4x a mediana (6 vídeos) contra 0,9x de “tarde” (11 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "45-60s",
    "pior": "60-90s",
-   "texto": "Em duração, “45-60s” rende 2,0x a mediana (4 vídeos) contra 0,9x de “60-90s” (13 vídeos)."
+   "texto": "Em duração, “45-60s” rende 1,6x a mediana (5 vídeos) contra 0,9x de “60-90s” (13 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "True",
    "pior": "False",
-   "texto": "Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,0x de “sem número” (14 vídeos)."
+   "texto": "Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 0,9x de “sem número” (15 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261210-o-homem-que-sobreviveu-as-duas-bombas-atomicas",
+   "youtube": "nu1v4LNIJyU",
+   "titulo": "Ele sobreviveu às DUAS bombas atômicas",
+   "publicado_em": "2026-12-12T20:00:00+00:00",
+   "formato": "personagem_esquecido",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 1,
+   "faixa": "tarde",
+   "duracao": 54,
+   "duracao_faixa": "45-60s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 6,
+   "gancho_palavras": 6,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 4,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-12T21:43:35+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": 0.0
+  },
   {
    "id": "20261210-o-cavalo-que-sabia-fazer-contas",
    "youtube": "QpHpWU0O5DI",
@@ -110,7 +137,7 @@
     "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 41.7
@@ -137,7 +164,7 @@
     "views": 1,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -156,7 +183,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 8,
    "gancho_palavras": 11,
-   "m24": null,
+   "m24": {
+    "views": 4,
+    "likes": 0,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -164,10 +195,11 @@
     "views": 4,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 0.0
+   "nota": 0.07,
+   "curtidas_por_mil": 0.0,
+   "leitura": "bem abaixo do normal do canal; formato: misterio (o que menos rende); estilo de legenda: estilo 2 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-o-homem-que-vendeu-a-torre-eiffel",
@@ -195,11 +227,11 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": 0.03,
    "curtidas_por_mil": 0.0,
-   "leitura": "bem abaixo do normal do canal; formato: personagem esquecido (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
@@ -227,11 +259,11 @@
     "views": 16,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": 0.22,
    "curtidas_por_mil": 230.8,
-   "leitura": "bem abaixo do normal do canal; formato: personagem esquecido (o que menos rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-a-revolta-da-vacina-rio-1904",
@@ -259,11 +291,11 @@
     "views": 33,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": 0.5,
    "curtidas_por_mil": 66.7,
-   "leitura": "bem abaixo do normal do canal; estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-krakatoa-o-som-mais-alto-da-historia",
@@ -291,11 +323,11 @@
     "views": 63,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.0,
+   "nota": 1.01,
    "curtidas_por_mil": 66.7,
-   "leitura": "formato: tres coisas (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
+   "leitura": "formato: tres coisas (o que mais rende); estilo de legenda: estilo 2 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261207-a-explosao-de-halifax-1917",
@@ -323,11 +355,11 @@
     "views": 79,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.25,
+   "nota": 1.26,
    "curtidas_por_mil": 53.3,
-   "leitura": "formato: personagem esquecido (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-o-grande-fedor-de-londres-1858",
@@ -348,18 +380,22 @@
     "likes": 5,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 74,
+    "likes": 5,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 74,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.22,
-   "curtidas_por_mil": 68.5,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "nota": 1.23,
+   "curtidas_por_mil": 67.6,
+   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-santos-dumont-e-o-relogio-de-pulso",
@@ -391,11 +427,11 @@
     "views": 31,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 0.43,
+   "nota": 0.44,
    "curtidas_por_mil": 64.5,
-   "leitura": "bem abaixo do normal do canal; formato: personagem esquecido (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem abaixo do normal do canal; horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-a-epidemia-de-danca-de-estrasburgo-1518",
@@ -427,11 +463,11 @@
     "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 0.98,
+   "nota": 0.99,
    "curtidas_por_mil": 32.8,
-   "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "formato: misterio (o que menos rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-pao-de-forma-e-a-primeira-fatiadora-de-p",
@@ -463,11 +499,11 @@
     "views": 64,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 0.93,
+   "nota": 0.94,
    "curtidas_por_mil": 109.4,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-dom-pedro-ii-e-o-telefone-de-graham-be",
@@ -499,7 +535,7 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": 0.92,
    "curtidas_por_mil": 70.2,
@@ -535,7 +571,7 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
    "nota": 0.4,
    "curtidas_por_mil": 125.0,
@@ -571,9 +607,9 @@
     "views": 89,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.25,
+   "nota": 1.26,
    "curtidas_por_mil": 80.5,
    "leitura": "estilo de legenda: estilo 3 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -607,9 +643,9 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 3.73,
+   "nota": 3.76,
    "curtidas_por_mil": 36.9,
    "leitura": "bem acima do normal do canal; formato: tres coisas (o que mais rende); estilo de legenda: estilo 3 (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
   },
@@ -643,11 +679,11 @@
     "views": 69,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.02,
+   "nota": 1.03,
    "curtidas_por_mil": 58.8,
-   "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
+   "leitura": "formato: misterio (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
   {
    "id": "20261206-chiquinha-gonzaga-a-compositora-que-",
@@ -679,11 +715,11 @@
     "views": 140,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 2.12,
+   "nota": 2.13,
    "curtidas_por_mil": 29.2,
-   "leitura": "bem acima do normal do canal; formato: personagem esquecido (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 2 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-dias-de-rede-de-comunicacao-dos-m",
@@ -715,11 +751,11 @@
     "views": 118,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.65,
+   "nota": 1.66,
    "curtidas_por_mil": 45.9,
-   "leitura": "bem acima do normal do canal; estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
+   "leitura": "bem acima do normal do canal; horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261206-os-sapatos-de-salto-alto-usados-por-",
@@ -751,9 +787,9 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-12T19:55:44+00:00"
+    "quando": "2026-12-12T21:43:35+00:00"
    },
-   "nota": 1.98,
+   "nota": 2.0,
    "curtidas_por_mil": 47.6,
    "leitura": "bem acima do normal do canal; duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   }

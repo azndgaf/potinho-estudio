@@ -1,6 +1,14 @@
 {
- "atualizado": "2026-12-12T19:55:39+00:00",
+ "atualizado": "2026-12-12T21:43:33+00:00",
  "videos": [
+  {
+   "id": "nu1v4LNIJyU",
+   "titulo": "Ele sobreviveu às DUAS bombas atômicas",
+   "descricao": "Imagens de acervo:\n▸ Atomic Explosion over Hiroshima.jpg (Public domain, Wikimedia Commons)",
+   "publicado": "2026-12-12T20:00:07Z",
+   "visibilidade": "public",
+   "origem": "canal"
+  },
   {
    "id": "QpHpWU0O5DI",
    "titulo": "O cavalo que \"sabia\" MATEMÁTICA",
@@ -62,14 +70,6 @@
    "titulo": "Ele lutou 29 ANOS numa guerra que já tinha acabado",
    "descricao": "",
    "publicado": "2026-12-10T23:46:57Z",
-   "visibilidade": "private",
-   "origem": "canal"
-  },
-  {
-   "id": "nu1v4LNIJyU",
-   "titulo": "Ele sobreviveu às DUAS bombas atômicas",
-   "descricao": "Imagens de acervo:\n▸ Atomic Explosion over Hiroshima.jpg (Public domain, Wikimedia Commons)",
-   "publicado": "2026-12-10T23:43:19Z",
    "visibilidade": "private",
    "origem": "canal"
   },

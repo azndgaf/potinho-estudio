@@ -62,9 +62,13 @@
   [
    "2026-12-10T23:43:32+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T21:43:33+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Tsutomu Yamaguchi, o homem que sobreviveu a Hiroshima e Nagasaki",
  "formato": "personagem_esquecido",
  "titulo": "Ele sobreviveu às DUAS bombas atômicas",
@@ -75,5 +79,13 @@
  "ultimo_erro": "o título precisa ter até 100 caracteres e #shorts",
  "youtube_id": "nu1v4LNIJyU",
  "publicar_em": "2026-12-12T20:00:00+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-12T20:00:00+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 4,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-12T21:43:35+00:00"
+ }
 }
