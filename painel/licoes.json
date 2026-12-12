@@ -3,26 +3,26 @@
   {
    "tipo": "desempenho",
    "dimensao": "faixa",
-   "melhor": "tarde",
-   "texto": "Em horário, “tarde” rende mais: média de 35 views em 24h (4 vídeos), contra 10 de “noite”.",
-   "base": 8,
-   "quando": "2026-12-12T02:25:10+00:00"
+   "melhor": "manhã",
+   "texto": "Em horário, “manhã” rende mais: média de 82 views em 24h (6 vídeos), contra 63 de “tarde”.",
+   "base": 16,
+   "quando": "2026-12-12T09:57:48+00:00"
   },
   {
    "tipo": "desempenho",
    "dimensao": "estilo_legenda",
-   "melhor": "2",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 28 views em 24h (4 vídeos), contra 11 de “estilo 2”.",
-   "base": 8,
-   "quando": "2026-12-12T02:25:10+00:00"
+   "melhor": "1",
+   "texto": "Em estilo de legenda, “estilo 2” rende mais: média de 94 views em 24h (2 vídeos), contra 60 de “estilo 1”.",
+   "base": 16,
+   "quando": "2026-12-12T09:57:48+00:00"
   },
   {
    "tipo": "desempenho",
    "dimensao": "formato",
-   "melhor": "weird_history",
-   "texto": "Em formato, “weird_history” rende mais: média de 26 views em 24h (5 vídeos), contra 10 de “science_shock”.",
-   "base": 8,
-   "quando": "2026-12-12T02:25:10+00:00"
+   "melhor": "tres_coisas",
+   "texto": "Em formato, “3 coisas” rende mais: média de 142 views em 24h (2 vídeos), contra 58 de “fato absurdo”.",
+   "base": 16,
+   "quando": "2026-12-12T09:57:48+00:00"
   },
   {
    "tipo": "erro",
@@ -95,5 +95,5 @@
    "quando": "2026-12-10T22:59:34+00:00"
   }
  ],
- "atualizado": "2026-12-12T02:25:10+00:00"
+ "atualizado": "2026-12-12T09:57:48+00:00"
 }

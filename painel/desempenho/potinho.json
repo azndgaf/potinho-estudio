@@ -1,19 +1,19 @@
 {
  "canal": "potinho",
  "nome": "Um Potinho de Curiosidades",
- "atualizado": "2026-12-12T08:24:15+00:00",
+ "atualizado": "2026-12-12T09:57:57+00:00",
  "kpis": {
   "inscritos": 29,
   "views_total": 6536,
-  "videos_no_canal": 28,
+  "videos_no_canal": 29,
   "inscritos_7d": null,
   "views_7d": null,
   "views_1d": 21,
-  "publicados_7d": 18,
+  "publicados_7d": 19,
   "meta_por_dia": 3,
-  "mediana_views_24h": 61,
+  "mediana_views_24h": 60.5,
   "curtidas_por_mil": 62.8,
-  "views_90d_escritorio": 1282,
+  "views_90d_escritorio": 1284,
   "progresso_inscritos": 2.9,
   "progresso_views_shorts_90d": 0.01
  },
@@ -52,7 +52,7 @@
    "data": "2026-12-12",
    "inscritos": 29,
    "views": 6536,
-   "videos": 28
+   "videos": 29
   }
  ],
  "licoes": [
@@ -72,22 +72,49 @@
    "dimensao": "faixa",
    "melhor": "manhã",
    "pior": "tarde",
-   "texto": "Em horário de publicação, “manhã” rende 1,6x a mediana (5 vídeos) contra 1,0x de “tarde” (9 vídeos)."
+   "texto": "Em horário de publicação, “manhã” rende 1,4x a mediana (6 vídeos) contra 1,0x de “tarde” (9 vídeos)."
   },
   {
    "dimensao": "duracao_faixa",
    "melhor": "45-60s",
    "pior": "60-90s",
-   "texto": "Em duração, “45-60s” rende 2,6x a mediana (3 vídeos) contra 0,9x de “60-90s” (12 vídeos)."
+   "texto": "Em duração, “45-60s” rende 2,0x a mediana (4 vídeos) contra 1,0x de “60-90s” (12 vídeos)."
   },
   {
    "dimensao": "titulo_tem_numero",
    "melhor": "True",
    "pior": "False",
-   "texto": "Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,1x de “sem número” (12 vídeos)."
+   "texto": "Em número no título, “com número” rende 1,9x a mediana (3 vídeos) contra 1,1x de “sem número” (13 vídeos)."
   }
  ],
  "videos": [
+  {
+   "id": "20261207-tulipomania-a-febre-das-tulipas-1637",
+   "youtube": "jWpTy9CnoRE",
+   "titulo": "Quando uma tulipa valia mais que uma casa",
+   "publicado_em": "2026-12-12T09:19:02+00:00",
+   "formato": "fato_absurdo",
+   "voz": "Will - Deep, Smooth and Affectionate",
+   "estilo_legenda": 2,
+   "faixa": "manhã",
+   "duracao": 71,
+   "duracao_faixa": "60-90s",
+   "titulo_tem_numero": false,
+   "titulo_palavras": 8,
+   "gancho_palavras": 10,
+   "m24": null,
+   "m72": null,
+   "m7d": null,
+   "m30d": null,
+   "atual": {
+    "views": 0,
+    "likes": 0,
+    "comentarios": 1,
+    "quando": "2026-12-12T09:57:57+00:00"
+   },
+   "nota": null,
+   "curtidas_por_mil": null
+  },
   {
    "id": "20261207-o-roubo-da-mona-lisa-1911",
    "youtube": "KD13QWKB-vE",
@@ -107,10 +134,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -137,7 +164,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -156,7 +183,11 @@
    "titulo_tem_numero": false,
    "titulo_palavras": 10,
    "gancho_palavras": 15,
-   "m24": null,
+   "m24": {
+    "views": 13,
+    "likes": 3,
+    "comentarios": 1
+   },
    "m72": null,
    "m7d": null,
    "m30d": null,
@@ -164,10 +195,11 @@
     "views": 13,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": null,
-   "curtidas_por_mil": 230.8
+   "nota": 0.21,
+   "curtidas_por_mil": 230.8,
+   "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
   {
    "id": "20261207-a-revolta-da-vacina-rio-1904",
@@ -195,9 +227,9 @@
     "views": 31,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.49,
+   "nota": 0.5,
    "curtidas_por_mil": 66.7,
    "leitura": "bem abaixo do normal do canal; formato: fato absurdo (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -227,9 +259,9 @@
     "views": 63,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.98,
+   "nota": 0.99,
    "curtidas_por_mil": 66.7,
    "leitura": "formato: tres coisas (o que mais rende); estilo de legenda: estilo 2 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
@@ -259,9 +291,9 @@
     "views": 79,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.23,
+   "nota": 1.24,
    "curtidas_por_mil": 53.3,
    "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -291,9 +323,9 @@
     "views": 74,
     "likes": 5,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.2,
+   "nota": 1.21,
    "curtidas_por_mil": 68.5,
    "leitura": "formato: fato absurdo (o que menos rende); estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -323,7 +355,7 @@
     "views": 31,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
    "nota": 0.43,
    "curtidas_por_mil": 76.9,
@@ -348,17 +380,21 @@
     "likes": 2,
     "comentarios": 1
    },
-   "m72": null,
+   "m72": {
+    "views": 61,
+    "likes": 2,
+    "comentarios": 1
+   },
    "m7d": null,
    "m30d": null,
    "atual": {
     "views": 61,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.97,
-   "curtidas_por_mil": 33.9,
+   "nota": 0.98,
+   "curtidas_por_mil": 32.8,
    "leitura": "horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
   {
@@ -391,9 +427,9 @@
     "views": 64,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.92,
+   "nota": 0.93,
    "curtidas_por_mil": 109.4,
    "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -427,9 +463,9 @@
     "views": 57,
     "likes": 4,
     "comentarios": 2,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.9,
+   "nota": 0.91,
    "curtidas_por_mil": 70.2,
    "leitura": "formato: fato absurdo (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -463,9 +499,9 @@
     "views": 24,
     "likes": 3,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 0.39,
+   "nota": 0.4,
    "curtidas_por_mil": 125.0,
    "leitura": "bem abaixo do normal do canal; horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -496,12 +532,12 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 87,
+    "views": 88,
     "likes": 7,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.23,
+   "nota": 1.24,
    "curtidas_por_mil": 80.5,
    "leitura": "formato: fato absurdo (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -535,9 +571,9 @@
     "views": 244,
     "likes": 9,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 3.67,
+   "nota": 3.7,
    "curtidas_por_mil": 36.9,
    "leitura": "bem acima do normal do canal; formato: tres coisas (o que mais rende); horário de publicação: manhã (o que mais rende); duração: 45-60s (o que mais rende); número no título: com número (o que mais rende)"
   },
@@ -571,9 +607,9 @@
     "views": 69,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.0,
+   "nota": 1.01,
    "curtidas_por_mil": 58.8,
    "leitura": "estilo de legenda: estilo 1 (o que menos rende); horário de publicação: tarde (o que menos rende); duração: 60-90s (o que menos rende); número no título: com número (o que mais rende)"
   },
@@ -607,9 +643,9 @@
     "views": 138,
     "likes": 4,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 2.08,
+   "nota": 2.1,
    "curtidas_por_mil": 29.2,
    "leitura": "bem acima do normal do canal; estilo de legenda: estilo 2 (o que mais rende); horário de publicação: tarde (o que menos rende); duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   },
@@ -643,9 +679,9 @@
     "views": 118,
     "likes": 5,
     "comentarios": 2,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.62,
+   "nota": 1.64,
    "curtidas_por_mil": 45.9,
    "leitura": "bem acima do normal do canal; estilo de legenda: estilo 1 (o que menos rende); horário de publicação: manhã (o que mais rende); duração: 60-90s (o que menos rende); número no título: sem número (o que menos rende)"
   },
@@ -679,9 +715,9 @@
     "views": 126,
     "likes": 6,
     "comentarios": 1,
-    "quando": "2026-12-12T08:24:15+00:00"
+    "quando": "2026-12-12T09:57:57+00:00"
    },
-   "nota": 1.95,
+   "nota": 1.97,
    "curtidas_por_mil": 47.6,
    "leitura": "bem acima do normal do canal; duração: 45-60s (o que mais rende); número no título: sem número (o que menos rende)"
   }

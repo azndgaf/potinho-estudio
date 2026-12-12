@@ -30,9 +30,13 @@
   [
    "2026-12-09T21:49:46+00:00",
    "agendado"
+  ],
+  [
+   "2026-12-12T09:57:54+00:00",
+   "publicado"
   ]
  ],
- "estado": "agendado",
+ "estado": "publicado",
  "tema": "Tulipomania, Holanda 1637",
  "formato": "fato_absurdo",
  "titulo": "Quando uma tulipa valia mais que uma casa #shorts",
@@ -41,5 +45,13 @@
  "estilo_legenda": 2,
  "youtube_id": "jWpTy9CnoRE",
  "publicar_em": "2026-12-12T09:19:02+00:00",
- "comentario_pendente": true
+ "comentario_pendente": false,
+ "publicado_em": "2026-12-12T09:19:02+00:00",
+ "privacidade": "public",
+ "atual": {
+  "views": 0,
+  "likes": 0,
+  "comentarios": 1,
+  "quando": "2026-12-12T09:57:57+00:00"
+ }
 }
