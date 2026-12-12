@@ -4,74 +4,122 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
    "canal": "vice",
    "video": null,
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
    "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
    "canal": "potinho",
    "video": null,
-   "quando": "2026-12-12T04:07:41+00:00",
+   "quando": "2026-12-12T06:07:29+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T06:07:28+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T06:07:26+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T06:07:24+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T06:07:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "7 vídeos já agendados (até 15/12 13:00); meta 7",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T06:07:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T06:07:18+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "nada pronto pra publicar neste turno",
@@ -663,59 +711,35 @@
    "video": null,
    "quando": "2026-12-11T20:02:57+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 13/12 17:00); meta 7",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T20:02:57+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T20:02:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "7 vídeos já agendados (até 14/12 22:00); meta 7",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T20:02:53+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T20:02:51+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T18:05:39+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T18:05:38+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-12T04:07:39+00:00",
+ "atualizado": "2026-12-12T06:07:28+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T06:07:28+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T06:07:26+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Temos 7 vídeos agendados, a meta é 7. Podem descansar.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T06:07:20+00:00"
+  },
   {
    "de": "herodoto",
    "para": "equipe",
@@ -1704,30 +1728,6 @@
    "canal": "ciencia",
    "video": "20261210-the-lake-that-breathed-out-death",
    "quando": "2026-12-11T18:05:04+00:00"
-  },
-  {
-   "de": "argos",
-   "para": "hermes",
-   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:05:04+00:00"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Montado: 42.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:04:56+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Conferi a narração: 40.8s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00"
   }
  ]
 }
