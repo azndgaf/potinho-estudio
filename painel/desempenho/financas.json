@@ -1,7 +1,7 @@
 {
  "canal": "financas",
  "nome": "Finanças Descomplicadas",
- "atualizado": "2026-12-11T23:39:54+00:00",
+ "atualizado": "2026-12-12T02:28:23+00:00",
  "kpis": {
   "inscritos": 3,
   "views_total": 228,
@@ -13,7 +13,7 @@
   "meta_por_dia": null,
   "mediana_views_24h": 21.5,
   "curtidas_por_mil": 0.0,
-  "views_90d_escritorio": 387,
+  "views_90d_escritorio": 394,
   "progresso_inscritos": 0.3,
   "progresso_views_shorts_90d": 0.0
  },
@@ -83,13 +83,13 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
-    "comentarios": 0,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "comentarios": 1,
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": null,
-   "curtidas_por_mil": null
+   "curtidas_por_mil": 0.0
   },
   {
    "id": "20261211-inflacao-explicada-poder-de-compra-corte2",
@@ -110,10 +110,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 37,
+    "views": 41,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -140,7 +140,7 @@
     "views": 30,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": null,
    "curtidas_por_mil": 0.0
@@ -167,7 +167,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": null,
    "curtidas_por_mil": null
@@ -195,10 +195,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 55,
+    "views": 56,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 2.56,
    "curtidas_por_mil": 0.0,
@@ -230,7 +230,7 @@
     "views": 26,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.98,
    "curtidas_por_mil": 0.0,
@@ -262,7 +262,7 @@
     "views": 16,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.7,
    "curtidas_por_mil": 66.7,
@@ -294,7 +294,7 @@
     "views": 0,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.0,
    "curtidas_por_mil": null,
@@ -326,7 +326,7 @@
     "views": 42,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.44,
    "curtidas_por_mil": 32.3,
@@ -358,7 +358,7 @@
     "views": 24,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.02,
    "curtidas_por_mil": 45.5,
@@ -387,10 +387,10 @@
    "m7d": null,
    "m30d": null,
    "atual": {
-    "views": 42,
+    "views": 43,
     "likes": 2,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.91,
    "curtidas_por_mil": 48.8,
@@ -422,7 +422,7 @@
     "views": 3,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.14,
    "curtidas_por_mil": 0.0,
@@ -458,7 +458,7 @@
     "views": 23,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.07,
    "curtidas_por_mil": 43.5,
@@ -494,7 +494,7 @@
     "views": 36,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.63,
    "curtidas_por_mil": 0.0,
@@ -530,7 +530,7 @@
     "views": 32,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 1.4,
    "curtidas_por_mil": 31.2,
@@ -566,7 +566,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,
@@ -602,7 +602,7 @@
     "views": 17,
     "likes": 1,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.65,
    "curtidas_por_mil": 58.8,
@@ -638,7 +638,7 @@
     "views": 2,
     "likes": 0,
     "comentarios": 1,
-    "quando": "2026-12-11T23:39:54+00:00"
+    "quando": "2026-12-12T02:28:22+00:00"
    },
    "nota": 0.09,
    "curtidas_por_mil": 0.0,

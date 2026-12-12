@@ -1,0 +1,31 @@
+{
+ "duracao": 43.67,
+ "resolucao": "1080x1920",
+ "volume_lufs": -13.7,
+ "pico_dbfs": -1.0,
+ "silencios": [],
+ "telas_pretas": [],
+ "trocas_de_imagem": [],
+ "fala_palavras_por_segundo": 2.7,
+ "duracao_das_cenas": [
+  4.6,
+  7.5,
+  5.1,
+  9.2,
+  5.5,
+  7.1,
+  2.8
+ ],
+ "gancho_segundos": 4.6,
+ "gancho_texto": "In 1859, the Sun set telegraphs on fire.",
+ "titulo": "The Day the SUN Set Telegraphs on Fire",
+ "formato": "weird_science",
+ "voz": null,
+ "estilo_legenda": 2,
+ "youtube": "jqPL2k71wQc",
+ "revisado": "2026-12-12T02:28:01+00:00",
+ "alertas": [
+  "gancho longo (4.6s); o ideal é até ~3s",
+  "cena(s) longa(s) demais: 4"
+ ]
+}

@@ -4,74 +4,290 @@
    "acao": "descansando",
    "canal": "financas",
    "video": null,
-   "quando": "2026-12-11T23:39:55+00:00",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "sherazade": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "tome": {
    "acao": "descansando",
    "canal": "potinho",
    "video": "20261206-chiquinha-gonzaga-a-compositora-que-",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "davinci": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "argos": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "orfeu": {
    "acao": "descansando",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "lumiere": {
    "acao": "descansando",
-   "canal": "financas",
-   "video": "20261215-score-de-credito-como-funciona",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "hermes": {
    "acao": "descansando",
-   "canal": "financas",
+   "canal": "vice",
    "video": null,
-   "quando": "2026-12-11T23:39:55+00:00",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "minerva": {
    "acao": "descansando",
    "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   },
   "iris": {
    "acao": "descansando",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte3",
-   "quando": "2026-12-11T23:39:55+00:00",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:23+00:00",
    "nivel": "folga"
   }
  },
  "eventos": [
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T02:28:20+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "nada pronto pra publicar neste turno",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:19+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "iris",
+   "acao": "radar do nicho atualizado (15 vídeos em alta)",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:19+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "Revisei o vídeo: gancho longo (4.6s); o ideal é até ~3s; cena(s) longa(s) demais: 4.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:12+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "agendado: youtu.be/jqPL2k71wQc vai ao ar 15/12 13:00 (Brasília)",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:45+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "enviando o vídeo pro YouTube",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Título, descrição e horário conferidos para 15/12 às 13:00. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:39+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "vídeo aprovado ✔",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "conferindo o vídeo final",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:31+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "vídeo montado (43.6s) ✔",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:30+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "legendas, CTA e mixagem",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:26:47+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "juntando transições, poeira dourada e cor",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:38+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "lumiere",
+   "acao": "montando as cenas",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi a narração: 41.8s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "orfeu",
+   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:17+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "minerva",
+   "acao": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "imagens prontas ✔",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:15+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "argos",
+   "acao": "não consegui avaliar imagens: limite mensal do Claude atingido",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:15+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "argos",
+   "acao": "não consegui avaliar imagens: limite mensal do Claude atingido",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:14+00:00",
+   "nivel": "alerta"
+  },
+  {
+   "agente": "davinci",
+   "acao": "procurando 1 imagem(ns) no acervo de domínio público",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "davinci",
+   "acao": "abrindo o lote de imagens do vídeo",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:14+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "foi ao ar: youtu.be/fkfeRi10pcU",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-12T02:25:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "comentário publicado",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-12T02:25:12+00:00",
+   "nivel": "info"
+  },
+  {
+   "agente": "hermes",
+   "acao": "conferindo a agenda do YouTube",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:25:09+00:00",
+   "nivel": "info"
+  },
   {
    "agente": "hermes",
    "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
@@ -495,227 +711,203 @@
    "video": "20261210-the-lake-that-breathed-out-death",
    "quando": "2026-12-11T18:05:04+00:00",
    "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 14/12 às 22:00. Pode subir, Hermes.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:05:04+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:05:02+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "conferindo o vídeo final",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:04:56+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "vídeo montado (42.6s) ✔",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:04:55+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "legendas, CTA e mixagem",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:04:22+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "juntando transições, poeira dourada e cor",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:32+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "lumiere",
-   "acao": "montando as cenas",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi a narração: 40.8s, legenda alinhada com a voz (whisper 98%). Lumière, segue.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "orfeu",
-   "acao": "reaproveitando a narração já gravada (áudio e tempos conferidos)",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi: roteiro com 5 cenas, uma imagem para cada e a abertura do tema pronta. Pode gravar, Orfeu.",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "imagens prontas ✔",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "davinci",
-   "acao": "abrindo o lote de imagens do vídeo",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:17+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/wYNPM-CZFxk",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-11T18:03:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-11T18:03:15+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T18:03:13+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "medi 2 vídeo(s) e atualizei os indicadores do canal",
-   "canal": "financas",
-   "video": null,
-   "quando": "2026-12-11T16:16:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "iris",
-   "acao": "comentário de abertura publicado",
-   "canal": "financas",
-   "video": "20261211-inflacao-explicada-poder-de-compra-corte1",
-   "quando": "2026-12-11T16:16:10+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "nada pronto pra publicar neste turno",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:09+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "hermes",
-   "acao": "foi ao ar: youtu.be/S7hxTrjqaqA",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-11T16:16:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "comentário publicado",
-   "canal": "vice",
-   "video": "20261209-gta6-leonida-e-a-florida",
-   "quando": "2026-12-11T16:16:08+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "conferindo a agenda do YouTube",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:07+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "Revisei o vídeo: gancho longo (6.0s); o ideal é até ~3s; ritmo da fala 2.01 palavras/s; cena(s) longa(s) demais: 2, 3, 4, 5.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:16:04+00:00",
-   "nivel": "alerta"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:45+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "agendado: youtu.be/bHsQGvd95X4 vai ao ar 13/12 17:00 (Brasília)",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:44+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "hermes",
-   "acao": "enviando o vídeo pro YouTube",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "minerva",
-   "acao": "Título, descrição e horário conferidos para 13/12 às 17:00. Pode subir, Hermes.",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:39+00:00",
-   "nivel": "info"
-  },
-  {
-   "agente": "argos",
-   "acao": "vídeo aprovado ✔",
-   "canal": "potinho",
-   "video": "20261210-a-pedra-que-decifrou-os-hieroglifos",
-   "quando": "2026-12-11T16:15:37+00:00",
-   "nivel": "info"
   }
  ],
- "atualizado": "2026-12-11T23:39:54+00:00",
+ "atualizado": "2026-12-12T02:28:22+00:00",
  "turno": null,
  "conversa": [
+  {
+   "de": "minerva",
+   "para": "sherazade",
+   "texto": "Estudo de desempenho: Em número no título, “sem número” rende 2,4x a mediana (4 vídeos) contra 1,1x de “com número” (4 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Estudo de desempenho: Em horário de publicação, “tarde” rende 2,8x a mediana (4 vídeos) contra 0,8x de “noite” (4 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 3” rende 2,3x a mediana (4 vídeos) contra 0,9x de “estilo 2” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "herodoto",
+   "texto": "Estudo de desempenho: Em formato, “weird history” rende 2,1x a mediana (5 vídeos) contra 0,8x de “science shock” (2 vídeos). Vamos puxar mais pro lado que rende.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "vice",
+   "video": null,
+   "quando": "2026-12-12T02:28:22+00:00"
+  },
+  {
+   "de": "herodoto",
+   "para": "equipe",
+   "texto": "A fila acabou. Preciso de uma sessão com o Victor: roteiros novos e imagens no Gemini.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:20+00:00"
+  },
+  {
+   "de": "iris",
+   "para": "herodoto",
+   "texto": "Radar do dia: o Short que mais cresceu no nicho foi “Our History is Myth, your History is Literature, WOW 👏🏽 | #shorts”. Heródoto, vale olhar o tema pras próximas pautas.",
+   "canal": "potinho",
+   "video": null,
+   "quando": "2026-12-12T02:28:19+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Subi e agendei “The Day the SUN Set Telegraphs on Fire” pra 15/12 às 13:00. Bom trabalho, equipe!",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:14+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "equipe",
+   "texto": "Revisei o vídeo: gancho longo (4.6s); o ideal é até ~3s; cena(s) longa(s) demais: 4. Folha de contato guardada pra revisão no chat.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:28:13+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "equipe",
+   "texto": "Conferi direto no YouTube: tudo certo. Agendado no horário combinado.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:46+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "hermes",
+   "texto": "Título, descrição e horário conferidos para 15/12 às 13:00. Pode subir, Hermes.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:39+00:00"
+  },
+  {
+   "de": "argos",
+   "para": "hermes",
+   "texto": "Aprovado: duração de Short, 1080x1920, sem tela preta e volume no padrão. Pode subir.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:39+00:00"
+  },
+  {
+   "de": "lumiere",
+   "para": "argos",
+   "texto": "Montado: 43.6s em 1080x1920, legenda estilo 3, fades suaves e poeira dourada. Argos, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:27:31+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "lumiere",
+   "texto": "Conferi a narração: 41.8s, legenda alinhada com a voz (whisper 100%). Lumière, segue.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:17+00:00"
+  },
+  {
+   "de": "orfeu",
+   "para": "lumiere",
+   "texto": "Narração gravada com a voz Arlo (42s), 0 efeitos e trilha da biblioteca. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:17+00:00"
+  },
+  {
+   "de": "minerva",
+   "para": "orfeu",
+   "texto": "Conferi: roteiro com 6 cenas, uma imagem para cada (1 cena(s) reaproveitam a imagem vizinha) e a abertura do tema pronta. Pode gravar, Orfeu.",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:16+00:00"
+  },
+  {
+   "de": "davinci",
+   "para": "minerva",
+   "texto": "7 imagens prontas, do lote do Gemini, com a abertura do tema. Minerva, confere?",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:15+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "davinci",
+   "texto": "Boa noite, Da Vinci! O próximo é “The Day the SUN Set Telegraphs on Fire”. Separa as imagens pra gente?",
+   "canal": "ciencia",
+   "video": "20261210-the-solar-storm-that-set-telegraphs-on-fire",
+   "quando": "2026-12-12T02:25:13+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "“The Pope Who Put a Dead Pope on Trial” foi ao ar no horário marcado.",
+   "canal": "ciencia",
+   "video": "20261208-the-pope-who-put-a-corpse-on-trial",
+   "quando": "2026-12-12T02:25:12+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "herodoto",
+   "texto": "Em formato, “weird_history” rende mais: média de 26 views em 24h (5 vídeos), contra 10 de “science_shock”. Vou usar isso nas próximas escolhas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:25:10+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "lumiere",
+   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 28 views em 24h (4 vídeos), contra 11 de “estilo 2”. Vou usar isso nas próximas escolhas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:25:10+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "hermes",
+   "texto": "Em horário, “tarde” rende mais: média de 35 views em 24h (4 vídeos), contra 10 de “noite”. Vou usar isso nas próximas escolhas.",
+   "canal": "ciencia",
+   "video": null,
+   "quando": "2026-12-12T02:25:10+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 24h: “The Strangest Olympic Marathon Ever (1904)” está com 7 views, 1 curtidas e 1 comentários.",
+   "canal": "ciencia",
+   "video": "20261208-the-strangest-olympic-marathon-ever",
+   "quando": "2026-12-12T02:25:10+00:00"
+  },
+  {
+   "de": "hermes",
+   "para": "equipe",
+   "texto": "Medição de 72h: “Australia Went to War With Birds. The Birds Won.” está com 46 views, 2 curtidas e 1 comentários.",
+   "canal": "ciencia",
+   "video": "20261207-the-great-emu-war-1932",
+   "quando": "2026-12-12T02:25:10+00:00"
+  },
   {
    "de": "hermes",
    "para": "equipe",
@@ -1536,210 +1728,6 @@
    "canal": "ciencia",
    "video": "20261210-the-lake-that-breathed-out-death",
    "quando": "2026-12-11T18:03:17+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "davinci",
-   "texto": "Boa tarde, Da Vinci! O próximo é “The Lake That Breathed Out DEATH”. Separa as imagens pra gente?",
-   "canal": "ciencia",
-   "video": "20261210-the-lake-that-breathed-out-death",
-   "quando": "2026-12-11T18:03:16+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“He Survived an Iron Rod Through His Skull (1848)” foi ao ar no horário marcado.",
-   "canal": "ciencia",
-   "video": "20261208-the-man-who-survived-an-iron-rod-through-his-head",
-   "quando": "2026-12-11T18:03:15+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "herodoto",
-   "texto": "Em formato, “weird_history” rende mais: média de 30 views em 24h (4 vídeos), contra 10 de “science_shock”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T18:03:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "lumiere",
-   "texto": "Em estilo de legenda, “estilo 3” rende mais: média de 36 views em 24h (3 vídeos), contra 11 de “estilo 2”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T18:03:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "hermes",
-   "texto": "Em horário, “tarde” rende mais: média de 35 views em 24h (4 vídeos), contra 11 de “noite”. Vou usar isso nas próximas escolhas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T18:03:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 24h: “This Town Has Been on Fire Since 1962” está com 11 views, 2 curtidas e 1 comentários.",
-   "canal": "ciencia",
-   "video": "20261208-the-town-thats-been-burning-since-1962",
-   "quando": "2026-12-11T18:03:13+00:00"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "Medição de 72h: “The U.S. Once BANNED Sliced Bread” está com 15 views, 1 curtidas e 1 comentários.",
-   "canal": "ciencia",
-   "video": "20261207-when-the-us-banned-sliced-bread",
-   "quando": "2026-12-11T18:03:13+00:00"
-  },
-  {
-   "de": "sherazade",
-   "para": "hermes",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "sherazade",
-   "texto": "Aprendi isso com o Victor: Só 3 vídeos por dia, num minuto aleatório entre 6h–7h, 12h–13h e 17h–18h (Brasília). Nada de madrugada.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "sherazade",
-   "para": "iris",
-   "texto": "Combinado, isso vale pra mim também.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "iris",
-   "para": "sherazade",
-   "texto": "Aprendi isso com o Victor: Responder as pessoas nos nossos vídeos, mas nunca comentar ou curtir sozinho em vídeos de outros canais.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“GTA 6 tem um easter egg do SUPER MARIO 🍄” fez 40 visualizações e 2 curtidas em 24h.",
-   "canal": "vice",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O som mais alto da história foi ouvido a 4.800 km” fez 60 visualizações e 4 curtidas em 24h.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“O verão em que Londres fedeu tanto que mudou a história” fez 73 visualizações e 5 curtidas em 24h.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“180 mil múmias de gato viraram adubo na Inglaterra” fez 244 visualizações e 9 curtidas em 3 dias.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:13+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“Australia Went to War With Birds. The Birds Won.” fez 19 visualizações e 2 curtidas em 24h.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T16:16:12+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "hermes",
-   "para": "equipe",
-   "texto": "“The Day a Wave of Molasses Hit Boston” fez 3 visualizações e 1 curtidas em 3 dias.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T16:16:12+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "lumiere",
-   "para": "argos",
-   "texto": "Pode deixar, no próximo eu equilibro melhor o tempo das cenas.",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T16:16:12+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "argos",
-   "para": "lumiere",
-   "texto": "Revisei “In 1833, America Shipped Ice to India. It Worked.”: gancho longo (6.1s); o ideal é até ~3s. Fica de olho nisso nos próximos?",
-   "canal": "ciencia",
-   "video": null,
-   "quando": "2026-12-11T16:16:12+00:00",
-   "lugar": "copa"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em número no título, “com número” rende 1,7x a mediana (3 vídeos) contra 1,1x de “sem número” (11 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:11+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "sherazade",
-   "texto": "Estudo de desempenho: Em duração, “45-60s” rende 2,3x a mediana (3 vídeos) contra 0,9x de “60-90s” (11 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:11+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "hermes",
-   "texto": "Estudo de desempenho: Em horário de publicação, “manhã” rende 1,4x a mediana (5 vídeos) contra 1,0x de “tarde” (8 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:11+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "lumiere",
-   "texto": "Estudo de desempenho: Em estilo de legenda, “estilo 2” rende 1,4x a mediana (2 vídeos) contra 1,0x de “estilo 1” (6 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:11+00:00"
-  },
-  {
-   "de": "minerva",
-   "para": "herodoto",
-   "texto": "Estudo de desempenho: Em formato, “tres coisas” rende 2,1x a mediana (2 vídeos) contra 0,9x de “misterio” (2 vídeos). Vamos puxar mais pro lado que rende.",
-   "canal": "potinho",
-   "video": null,
-   "quando": "2026-12-11T16:16:11+00:00"
   }
  ]
 }
