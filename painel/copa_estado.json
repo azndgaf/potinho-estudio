@@ -1,13 +1,5 @@
 {
  "usados": [
-  "views:m24:20261208-the-town-thats-been-burning-since-1962",
-  "revisao:20261207-o-homem-que-vendeu-a-torre-eiffel",
-  "views:m24:20261206-a-epidemia-de-danca-de-estrasburgo-1518",
-  "views:m24:20261207-a-explosao-de-halifax-1917",
-  "chefe:fatos",
-  "chefe:duracao",
-  "chefe:erros",
-  "fila:1",
   "views:m72:20261207-when-the-us-banned-sliced-bread",
   "chefe:custo",
   "views:m72:20261206-o-ouro-dos-incas-e-o-caso-do-tesouro",
@@ -39,6 +31,14 @@
   "revisao:20261207-mansa-musa-o-rei-que-derrubou-o-ouro",
   "licao:2026-12-12T09:57:48+00:00",
   "chefe:comunidade",
-  "views:m24:20261209-gta6-easter-egg-do-super-mario"
+  "views:m24:20261209-gta6-easter-egg-do-super-mario",
+  "revisao:20261208-the-town-thats-been-burning-since-1962",
+  "views:m24:20261208-the-chicken-that-lived-without-a-head",
+  "chefe:janelas",
+  "revisao:20261207-a-explosao-de-halifax-1917",
+  "revisao:20261206-chiquinha-gonzaga-a-compositora-que-",
+  "views:m72:20261206-a-grande-inundacao-de-melaco-de-boston",
+  "chefe:duracao",
+  "chefe:fatos"
  ]
 }
