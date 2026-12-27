@@ -1,0 +1,1752 @@
+{
+"voz": {
+"nome": "Lax Whisper",
+"id": "EeTjZnu1OfgjhGKT6ywY"
+},
+"modelo": "eleven_v4",
+"falas": {
+"c001": {
+"arquivo": "jogador/c001.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "E aí, beleza?",
+"bytes": 20639
+},
+"c002": {
+"arquivo": "jogador/c002.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Opa, tudo certo por aí?",
+"bytes": 26799
+},
+"c003": {
+"arquivo": "jogador/c003.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Fala, meu, tudo em ordem?",
+"bytes": 23983
+},
+"c004": {
+"arquivo": "jogador/c004.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Bom dia, como é que tá?",
+"bytes": 24983
+},
+"c005": {
+"arquivo": "jogador/c005.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Boa tarde, tudo tranquilo?",
+"bytes": 28865
+},
+"c006": {
+"arquivo": "jogador/c006.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Boa noite, tudo bem?",
+"bytes": 22526
+},
+"c007": {
+"arquivo": "jogador/c007.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Opa, posso perguntar uma coisa?",
+"bytes": 35635
+},
+"c008": {
+"arquivo": "jogador/c008.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Com licença, cê tem um minuto?",
+"bytes": 32804
+},
+"c009": {
+"arquivo": "jogador/c009.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "E aí, firmeza?",
+"bytes": 20891
+},
+"c010": {
+"arquivo": "jogador/c010.opus",
+"ato": "C",
+"situacao": "geral",
+"texto": "Tudo suave por aqui?",
+"bytes": 22609
+},
+"c011": {
+"arquivo": "jogador/c011.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Essa chuva não dá trégua, né?",
+"bytes": 30751
+},
+"c012": {
+"arquivo": "jogador/c012.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Esqueci o guarda-chuva de novo, acredita?",
+"bytes": 41771
+},
+"c013": {
+"arquivo": "jogador/c013.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Garoa de São Paulo não perdoa, meu.",
+"bytes": 42451
+},
+"c014": {
+"arquivo": "jogador/c014.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Será que essa chuva para hoje?",
+"bytes": 30268
+},
+"c015": {
+"arquivo": "jogador/c015.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Vai alagar tudo de novo, quer ver?",
+"bytes": 35715
+},
+"c016": {
+"arquivo": "jogador/c016.opus",
+"ato": "C",
+"situacao": "chuva",
+"texto": "Tempo fechou do nada, né?",
+"bytes": 26810
+},
+"c017": {
+"arquivo": "jogador/c017.opus",
+"ato": "C",
+"situacao": "calor",
+"texto": "Que calor é esse, meu?",
+"bytes": 24805
+},
+"c018": {
+"arquivo": "jogador/c018.opus",
+"ato": "C",
+"situacao": "calor",
+"texto": "Tá um forno hoje, hein?",
+"bytes": 24251
+},
+"c019": {
+"arquivo": "jogador/c019.opus",
+"ato": "C",
+"situacao": "calor",
+"texto": "Sol de rachar, né?",
+"bytes": 23549
+},
+"c020": {
+"arquivo": "jogador/c020.opus",
+"ato": "C",
+"situacao": "calor",
+"texto": "Bom mesmo era uma água gelada agora.",
+"bytes": 43248
+},
+"c021": {
+"arquivo": "jogador/c021.opus",
+"ato": "C",
+"situacao": "frio",
+"texto": "Esfriou de repente, cê viu?",
+"bytes": 30892
+},
+"c022": {
+"arquivo": "jogador/c022.opus",
+"ato": "C",
+"situacao": "frio",
+"texto": "Que friaca, meu!",
+"bytes": 22670
+},
+"c023": {
+"arquivo": "jogador/c023.opus",
+"ato": "C",
+"situacao": "frio",
+"texto": "Hoje é dia de café quente, né?",
+"bytes": 28675
+},
+"c024": {
+"arquivo": "jogador/c024.opus",
+"ato": "C",
+"situacao": "frio",
+"texto": "Quatro estações num dia só, né?",
+"bytes": 31087
+},
+"c025": {
+"arquivo": "jogador/c025.opus",
+"ato": "C",
+"situacao": "manha",
+"texto": "Começando o dia cedo, hein?",
+"bytes": 24621
+},
+"c026": {
+"arquivo": "jogador/c026.opus",
+"ato": "C",
+"situacao": "manha",
+"texto": "Já tomou café hoje?",
+"bytes": 20797
+},
+"c027": {
+"arquivo": "jogador/c027.opus",
+"ato": "C",
+"situacao": "manha",
+"texto": "Segunda-feira já chega pesada, né?",
+"bytes": 36698
+},
+"c028": {
+"arquivo": "jogador/c028.opus",
+"ato": "C",
+"situacao": "manha",
+"texto": "O metrô tava lotado hoje também?",
+"bytes": 36465
+},
+"c029": {
+"arquivo": "jogador/c029.opus",
+"ato": "C",
+"situacao": "almoco",
+"texto": "Já almoçou?",
+"bytes": 12456
+},
+"c030": {
+"arquivo": "jogador/c030.opus",
+"ato": "C",
+"situacao": "almoco",
+"texto": "Conhece um quilo bom por aqui?",
+"bytes": 28658
+},
+"c031": {
+"arquivo": "jogador/c031.opus",
+"ato": "C",
+"situacao": "almoco",
+"texto": "Onde o pessoal almoça aqui perto?",
+"bytes": 33707
+},
+"c032": {
+"arquivo": "jogador/c032.opus",
+"ato": "C",
+"situacao": "almoco",
+"texto": "Essa fila do almoço não anda, né?",
+"bytes": 36717
+},
+"c033": {
+"arquivo": "jogador/c033.opus",
+"ato": "C",
+"situacao": "almoco",
+"texto": "Hoje eu mereço um prato feito caprichado.",
+"bytes": 47733
+},
+"c034": {
+"arquivo": "jogador/c034.opus",
+"ato": "C",
+"situacao": "tarde",
+"texto": "A tarde tá passando devagar hoje.",
+"bytes": 34510
+},
+"c035": {
+"arquivo": "jogador/c035.opus",
+"ato": "C",
+"situacao": "tarde",
+"texto": "Falta muito pro seu expediente acabar?",
+"bytes": 37947
+},
+"c036": {
+"arquivo": "jogador/c036.opus",
+"ato": "C",
+"situacao": "tarde",
+"texto": "Bateu aquele sono depois do almoço, né?",
+"bytes": 41590
+},
+"c037": {
+"arquivo": "jogador/c037.opus",
+"ato": "C",
+"situacao": "tarde",
+"texto": "Cafezinho agora caía bem, hein?",
+"bytes": 35262
+},
+"c038": {
+"arquivo": "jogador/c038.opus",
+"ato": "C",
+"situacao": "noite",
+"texto": "Saindo do trampo só agora?",
+"bytes": 29535
+},
+"c039": {
+"arquivo": "jogador/c039.opus",
+"ato": "C",
+"situacao": "noite",
+"texto": "A Paulista de noite é outra coisa.",
+"bytes": 45252
+},
+"c040": {
+"arquivo": "jogador/c040.opus",
+"ato": "C",
+"situacao": "noite",
+"texto": "Tá voltando pra casa já?",
+"bytes": 23629
+},
+"c041": {
+"arquivo": "jogador/c041.opus",
+"ato": "C",
+"situacao": "noite",
+"texto": "Dia puxado hoje, hein?",
+"bytes": 25776
+},
+"c042": {
+"arquivo": "jogador/c042.opus",
+"ato": "C",
+"situacao": "noite",
+"texto": "Essa hora o busão demora mais, né?",
+"bytes": 32817
+},
+"c043": {
+"arquivo": "jogador/c043.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "Faz tempo que cê tá esperando?",
+"bytes": 26155
+},
+"c044": {
+"arquivo": "jogador/c044.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "Esse ônibus demora sempre assim?",
+"bytes": 34432
+},
+"c045": {
+"arquivo": "jogador/c045.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "Sabe se o Terminal Aurora passa aqui?",
+"bytes": 41138
+},
+"c046": {
+"arquivo": "jogador/c046.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "O painel disse cinco minutos faz meia hora.",
+"bytes": 50431
+},
+"c047": {
+"arquivo": "jogador/c047.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "Cê pega qual linha aqui?",
+"bytes": 24951
+},
+"c048": {
+"arquivo": "jogador/c048.opus",
+"ato": "C",
+"situacao": "ponto",
+"texto": "Será que hoje ele vem vazio?",
+"bytes": 31491
+},
+"c049": {
+"arquivo": "jogador/c049.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "E aí, como tá o movimento hoje?",
+"bytes": 32900
+},
+"c050": {
+"arquivo": "jogador/c050.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "Quanto tá saindo esse aí?",
+"bytes": 23616
+},
+"c051": {
+"arquivo": "jogador/c051.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "Faz um preço camarada pra mim?",
+"bytes": 33875
+},
+"c052": {
+"arquivo": "jogador/c052.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "Isso aí é bom mesmo?",
+"bytes": 30635
+},
+"c053": {
+"arquivo": "jogador/c053.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "Vende bastante quando chove?",
+"bytes": 28408
+},
+"c054": {
+"arquivo": "jogador/c054.opus",
+"ato": "C",
+"situacao": "ambulante",
+"texto": "Há quanto tempo cê trabalha nesse ponto?",
+"bytes": 37723
+},
+"c055": {
+"arquivo": "jogador/c055.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "Dando um rolê pela avenida?",
+"bytes": 26702
+},
+"c056": {
+"arquivo": "jogador/c056.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "Domingo aqui é bom demais, né?",
+"bytes": 37477
+},
+"c057": {
+"arquivo": "jogador/c057.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "Já foi no museu hoje?",
+"bytes": 21518
+},
+"c058": {
+"arquivo": "jogador/c058.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "O parque tá cheio hoje?",
+"bytes": 23785
+},
+"c059": {
+"arquivo": "jogador/c059.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "Conhece algum lugar legal por aqui?",
+"bytes": 34445
+},
+"c060": {
+"arquivo": "jogador/c060.opus",
+"ato": "C",
+"situacao": "passeio",
+"texto": "Cê vem sempre pra esses lados?",
+"bytes": 30476
+},
+"c061": {
+"arquivo": "jogador/c061.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "Sabe onde fica o metrô mais perto?",
+"bytes": 35991
+},
+"c062": {
+"arquivo": "jogador/c062.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "A Augusta é pra lá, né?",
+"bytes": 28208
+},
+"c063": {
+"arquivo": "jogador/c063.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "Tô meio perdido, me ajuda?",
+"bytes": 31812
+},
+"c064": {
+"arquivo": "jogador/c064.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "Essa rua desce pro centro?",
+"bytes": 28859
+},
+"c065": {
+"arquivo": "jogador/c065.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "Sabe se tem banheiro por aqui?",
+"bytes": 29780
+},
+"c066": {
+"arquivo": "jogador/c066.opus",
+"ato": "C",
+"situacao": "lugar",
+"texto": "Qual a melhor saída pra Consolação?",
+"bytes": 37500
+},
+"c067": {
+"arquivo": "jogador/c067.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Sério? Não sabia disso.",
+"bytes": 27423
+},
+"c068": {
+"arquivo": "jogador/c068.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "É, faz sentido isso aí.",
+"bytes": 26353
+},
+"c069": {
+"arquivo": "jogador/c069.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Pois é, tá difícil pra todo mundo.",
+"bytes": 38227
+},
+"c070": {
+"arquivo": "jogador/c070.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Nossa, e aí, o que aconteceu?",
+"bytes": 31315
+},
+"c071": {
+"arquivo": "jogador/c071.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Eu também acho, viu.",
+"bytes": 22047
+},
+"c072": {
+"arquivo": "jogador/c072.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Ah, então cê é daqui mesmo?",
+"bytes": 33941
+},
+"c073": {
+"arquivo": "jogador/c073.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Boa, vou lembrar disso.",
+"bytes": 26785
+},
+"c074": {
+"arquivo": "jogador/c074.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Que história, meu.",
+"bytes": 21349
+},
+"c075": {
+"arquivo": "jogador/c075.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "E dá pra viver bem assim?",
+"bytes": 32785
+},
+"c076": {
+"arquivo": "jogador/c076.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Imagino, deve cansar bastante.",
+"bytes": 37541
+},
+"c077": {
+"arquivo": "jogador/c077.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Rapaz, nem me fala.",
+"bytes": 28234
+},
+"c078": {
+"arquivo": "jogador/c078.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "É por isso que eu gosto daqui.",
+"bytes": 28546
+},
+"i001": {
+"arquivo": "jogador/i001.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Olha por onde anda, meu!",
+"bytes": 25763
+},
+"i002": {
+"arquivo": "jogador/i002.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tá dormindo em pé, é?",
+"bytes": 21945
+},
+"i003": {
+"arquivo": "jogador/i003.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Sai da frente, vai!",
+"bytes": 21469
+},
+"i004": {
+"arquivo": "jogador/i004.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Que folga é essa, hein?",
+"bytes": 23186
+},
+"i005": {
+"arquivo": "jogador/i005.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cê é sem noção mesmo, né?",
+"bytes": 28381
+},
+"i006": {
+"arquivo": "jogador/i006.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Presta atenção, pô!",
+"bytes": 21150
+},
+"i007": {
+"arquivo": "jogador/i007.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Vai catar coquinho, vai!",
+"bytes": 29651
+},
+"i008": {
+"arquivo": "jogador/i008.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Babaca!",
+"bytes": 16879
+},
+"i009": {
+"arquivo": "jogador/i009.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Idiota!",
+"bytes": 14373
+},
+"i010": {
+"arquivo": "jogador/i010.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Trouxa!",
+"bytes": 11332
+},
+"i011": {
+"arquivo": "jogador/i011.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Que mala, meu!",
+"bytes": 18575
+},
+"i012": {
+"arquivo": "jogador/i012.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cara de pau!",
+"bytes": 17154
+},
+"i013": {
+"arquivo": "jogador/i013.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Não enche, vai!",
+"bytes": 22143
+},
+"i014": {
+"arquivo": "jogador/i014.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Perdeu alguma coisa aqui?",
+"bytes": 24288
+},
+"i015": {
+"arquivo": "jogador/i015.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tá me encarando por quê?",
+"bytes": 19859
+},
+"i016": {
+"arquivo": "jogador/i016.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Some da minha frente!",
+"bytes": 22283
+},
+"i017": {
+"arquivo": "jogador/i017.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cala essa boca!",
+"bytes": 18350
+},
+"i018": {
+"arquivo": "jogador/i018.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Que falta de educação, hein?",
+"bytes": 28788
+},
+"i019": {
+"arquivo": "jogador/i019.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cê acha que a calçada é sua?",
+"bytes": 25777
+},
+"i020": {
+"arquivo": "jogador/i020.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Vai procurar o que fazer!",
+"bytes": 23267
+},
+"i021": {
+"arquivo": "jogador/i021.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Ô, mané, acorda!",
+"bytes": 23471
+},
+"i022": {
+"arquivo": "jogador/i022.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Que papo furado é esse?",
+"bytes": 27342
+},
+"i023": {
+"arquivo": "jogador/i023.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Ninguém te perguntou nada.",
+"bytes": 28262
+},
+"i024": {
+"arquivo": "jogador/i024.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tá se achando demais, viu?",
+"bytes": 28578
+},
+"i025": {
+"arquivo": "jogador/i025.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cê é chato pra caramba, sabia?",
+"bytes": 36755
+},
+"i026": {
+"arquivo": "jogador/i026.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Vê se me erra!",
+"bytes": 15876
+},
+"i027": {
+"arquivo": "jogador/i027.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Fala baixo comigo!",
+"bytes": 21649
+},
+"i028": {
+"arquivo": "jogador/i028.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Quem cê pensa que é?",
+"bytes": 19988
+},
+"i029": {
+"arquivo": "jogador/i029.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tá querendo arrumar confusão, é?",
+"bytes": 29584
+},
+"i030": {
+"arquivo": "jogador/i030.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Dá licença, vai!",
+"bytes": 17957
+},
+"i031": {
+"arquivo": "jogador/i031.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Repete isso se tiver coragem!",
+"bytes": 32366
+},
+"i032": {
+"arquivo": "jogador/i032.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cê não vale o meu tempo.",
+"bytes": 24401
+},
+"i033": {
+"arquivo": "jogador/i033.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Vai encher o saco de outro!",
+"bytes": 27024
+},
+"i034": {
+"arquivo": "jogador/i034.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Que palhaçada é essa?",
+"bytes": 22234
+},
+"i035": {
+"arquivo": "jogador/i035.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cresce e aparece, vai!",
+"bytes": 31000
+},
+"i036": {
+"arquivo": "jogador/i036.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tô sem paciência pra gente besta.",
+"bytes": 35056
+},
+"i037": {
+"arquivo": "jogador/i037.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Cê fala demais, hein?",
+"bytes": 24584
+},
+"i038": {
+"arquivo": "jogador/i038.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Mete o pé daqui!",
+"bytes": 21317
+},
+"i039": {
+"arquivo": "jogador/i039.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Tá com problema comigo?",
+"bytes": 25011
+},
+"i040": {
+"arquivo": "jogador/i040.opus",
+"ato": "I",
+"situacao": "",
+"texto": "Ridículo isso aí que cê fez.",
+"bytes": 27821
+},
+"a001": {
+"arquivo": "jogador/a001.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Calma, calma, não foi por mal.",
+"bytes": 36288
+},
+"a002": {
+"arquivo": "jogador/a002.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Ô, relaxa, tá tudo certo.",
+"bytes": 35827
+},
+"a003": {
+"arquivo": "jogador/a003.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Vamos baixar a bola, vai.",
+"bytes": 25665
+},
+"a004": {
+"arquivo": "jogador/a004.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Não precisa disso, meu.",
+"bytes": 26291
+},
+"a005": {
+"arquivo": "jogador/a005.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Deixa quieto, esquece isso.",
+"bytes": 29938
+},
+"a006": {
+"arquivo": "jogador/a006.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Fica frio, eu exagerei.",
+"bytes": 33122
+},
+"a007": {
+"arquivo": "jogador/a007.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Tá bom, tá bom, paz.",
+"bytes": 32314
+},
+"a008": {
+"arquivo": "jogador/a008.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Ninguém quer briga aqui, beleza?",
+"bytes": 35680
+},
+"a009": {
+"arquivo": "jogador/a009.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Respira, vamos conversar direito.",
+"bytes": 32803
+},
+"a010": {
+"arquivo": "jogador/a010.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Eu tava de cabeça quente, só isso.",
+"bytes": 35352
+},
+"a011": {
+"arquivo": "jogador/a011.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Não leva pro pessoal, vai.",
+"bytes": 21864
+},
+"a012": {
+"arquivo": "jogador/a012.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Bora começar de novo?",
+"bytes": 19336
+},
+"a013": {
+"arquivo": "jogador/a013.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Sem estresse, cada um segue seu rumo.",
+"bytes": 41837
+},
+"a014": {
+"arquivo": "jogador/a014.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Cê tem razão, passei do ponto.",
+"bytes": 30789
+},
+"a015": {
+"arquivo": "jogador/a015.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Tô de boa, pode ficar tranquilo.",
+"bytes": 32142
+},
+"a016": {
+"arquivo": "jogador/a016.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Deixa pra lá, dia difícil.",
+"bytes": 28812
+},
+"a017": {
+"arquivo": "jogador/a017.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Não vale a pena brigar por isso.",
+"bytes": 29781
+},
+"a018": {
+"arquivo": "jogador/a018.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Eu falo demais às vezes, releva.",
+"bytes": 39651
+},
+"a019": {
+"arquivo": "jogador/a019.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Na moral, não queria te ofender.",
+"bytes": 32694
+},
+"a020": {
+"arquivo": "jogador/a020.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Abaixa o tom que eu abaixo também.",
+"bytes": 35762
+},
+"a021": {
+"arquivo": "jogador/a021.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Vamos resolver isso numa boa.",
+"bytes": 27571
+},
+"a022": {
+"arquivo": "jogador/a022.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Tá tudo em paz, pode ir.",
+"bytes": 26009
+},
+"a023": {
+"arquivo": "jogador/a023.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Olha, eu errei, vamos parar aqui.",
+"bytes": 35569
+},
+"a024": {
+"arquivo": "jogador/a024.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Sossega, ninguém vai te fazer mal.",
+"bytes": 34961
+},
+"a025": {
+"arquivo": "jogador/a025.opus",
+"ato": "A",
+"situacao": "",
+"texto": "Firmeza, sem treta.",
+"bytes": 26109
+},
+"s001": {
+"arquivo": "jogador/s001.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Foi mal, me desculpa aí.",
+"bytes": 26266
+},
+"s002": {
+"arquivo": "jogador/s002.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa, eu não te vi.",
+"bytes": 27631
+},
+"s003": {
+"arquivo": "jogador/s003.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Perdão, a culpa foi minha.",
+"bytes": 30448
+},
+"s004": {
+"arquivo": "jogador/s004.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Opa, desculpa o esbarrão.",
+"bytes": 29512
+},
+"s005": {
+"arquivo": "jogador/s005.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Me desculpa, falei besteira.",
+"bytes": 31210
+},
+"s006": {
+"arquivo": "jogador/s006.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Sinto muito, de verdade.",
+"bytes": 29404
+},
+"s007": {
+"arquivo": "jogador/s007.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa aí, tô com a cabeça longe.",
+"bytes": 33188
+},
+"s008": {
+"arquivo": "jogador/s008.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Eu não devia ter falado aquilo.",
+"bytes": 29216
+},
+"s009": {
+"arquivo": "jogador/s009.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Peço desculpa, tava nervoso.",
+"bytes": 31657
+},
+"s010": {
+"arquivo": "jogador/s010.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Foi sem querer, juro.",
+"bytes": 24179
+},
+"s011": {
+"arquivo": "jogador/s011.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa o mau jeito.",
+"bytes": 24571
+},
+"s012": {
+"arquivo": "jogador/s012.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Errei feio, desculpa.",
+"bytes": 28022
+},
+"s013": {
+"arquivo": "jogador/s013.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Me perdoa, não vai se repetir.",
+"bytes": 33557
+},
+"s014": {
+"arquivo": "jogador/s014.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa, descontei em você à toa.",
+"bytes": 37202
+},
+"s015": {
+"arquivo": "jogador/s015.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Falha minha, foi mal mesmo.",
+"bytes": 30768
+},
+"s016": {
+"arquivo": "jogador/s016.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa qualquer coisa, tá?",
+"bytes": 28191
+},
+"s017": {
+"arquivo": "jogador/s017.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Não foi a intenção, desculpa.",
+"bytes": 29260
+},
+"s018": {
+"arquivo": "jogador/s018.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Passei dos limites, me desculpa.",
+"bytes": 35386
+},
+"s019": {
+"arquivo": "jogador/s019.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Cê tem razão de se irritar, desculpa.",
+"bytes": 37162
+},
+"s020": {
+"arquivo": "jogador/s020.opus",
+"ato": "S",
+"situacao": "",
+"texto": "Desculpa atrapalhar seu caminho.",
+"bytes": 29935
+},
+"d001": {
+"arquivo": "jogador/d001.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Valeu, hein, bom trabalho aí.",
+"bytes": 30802
+},
+"d002": {
+"arquivo": "jogador/d002.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Falou, se cuida.",
+"bytes": 21710
+},
+"d003": {
+"arquivo": "jogador/d003.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Até mais, boa sorte.",
+"bytes": 25410
+},
+"d004": {
+"arquivo": "jogador/d004.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Obrigado pela conversa, viu?",
+"bytes": 26265
+},
+"d005": {
+"arquivo": "jogador/d005.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Vou nessa, bom descanso.",
+"bytes": 26461
+},
+"d006": {
+"arquivo": "jogador/d006.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Tchau, tchau, bom dia pra você.",
+"bytes": 34390
+},
+"d007": {
+"arquivo": "jogador/d007.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Valeu pela dica, ajudou muito.",
+"bytes": 33961
+},
+"d008": {
+"arquivo": "jogador/d008.opus",
+"ato": "D",
+"situacao": "",
+"texto": "A gente se vê por aí.",
+"bytes": 19122
+},
+"d009": {
+"arquivo": "jogador/d009.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Vai na paz, até mais.",
+"bytes": 29695
+},
+"d010": {
+"arquivo": "jogador/d010.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Boa tarde, e obrigado.",
+"bytes": 29429
+},
+"d011": {
+"arquivo": "jogador/d011.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Boa noite, vai com cuidado.",
+"bytes": 31507
+},
+"d012": {
+"arquivo": "jogador/d012.opus",
+"ato": "D",
+"situacao": "",
+"texto": "É isso, vou indo nessa.",
+"bytes": 26082
+},
+"d013": {
+"arquivo": "jogador/d013.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Tamo junto, falou.",
+"bytes": 22821
+},
+"d014": {
+"arquivo": "jogador/d014.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Bom almoço pra você.",
+"bytes": 21466
+},
+"d015": {
+"arquivo": "jogador/d015.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Boa volta pra casa.",
+"bytes": 20985
+},
+"d016": {
+"arquivo": "jogador/d016.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Valeu, qualquer hora a gente se fala.",
+"bytes": 29919
+},
+"d017": {
+"arquivo": "jogador/d017.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Brigadão, até a próxima.",
+"bytes": 29221
+},
+"d018": {
+"arquivo": "jogador/d018.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Se cuida nessa chuva, hein?",
+"bytes": 26315
+},
+"d019": {
+"arquivo": "jogador/d019.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Bom fim de semana, viu?",
+"bytes": 20300
+},
+"d020": {
+"arquivo": "jogador/d020.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Tenho que correr, valeu mesmo.",
+"bytes": 29276
+},
+"d021": {
+"arquivo": "jogador/d021.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Foi bom falar com você.",
+"bytes": 22156
+},
+"d022": {
+"arquivo": "jogador/d022.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Então tá, boa sorte aí.",
+"bytes": 29219
+},
+"d023": {
+"arquivo": "jogador/d023.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Abraço, fica bem.",
+"bytes": 23630
+},
+"d024": {
+"arquivo": "jogador/d024.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Beleza, não vou mais te atrapalhar.",
+"bytes": 35069
+},
+"d025": {
+"arquivo": "jogador/d025.opus",
+"ato": "D",
+"situacao": "",
+"texto": "Tchau, e desculpa qualquer coisa.",
+"bytes": 36457
+},
+"p001": {
+"arquivo": "jogador/p001.opus",
+"ato": "P",
+"situacao": "chuva",
+"texto": "Ótimo. Meu tênis já era.",
+"bytes": 33575
+},
+"p002": {
+"arquivo": "jogador/p002.opus",
+"ato": "P",
+"situacao": "chuva",
+"texto": "Só eu sem guarda-chuva nessa cidade?",
+"bytes": 38680
+},
+"p003": {
+"arquivo": "jogador/p003.opus",
+"ato": "P",
+"situacao": "chuva",
+"texto": "Essa água vai entrar na meia.",
+"bytes": 32533
+},
+"p004": {
+"arquivo": "jogador/p004.opus",
+"ato": "P",
+"situacao": "chuva",
+"texto": "Cheiro de asfalto molhado. Disso eu gosto.",
+"bytes": 45392
+},
+"p005": {
+"arquivo": "jogador/p005.opus",
+"ato": "P",
+"situacao": "fome",
+"texto": "Tô com uma fome que não é brincadeira.",
+"bytes": 39404
+},
+"p006": {
+"arquivo": "jogador/p006.opus",
+"ato": "P",
+"situacao": "fome",
+"texto": "Um pastel agora resolvia minha vida.",
+"bytes": 43286
+},
+"p007": {
+"arquivo": "jogador/p007.opus",
+"ato": "P",
+"situacao": "fome",
+"texto": "Esse cheiro de milho tá me matando.",
+"bytes": 37994
+},
+"p008": {
+"arquivo": "jogador/p008.opus",
+"ato": "P",
+"situacao": "fome",
+"texto": "Preciso comer antes de fazer besteira.",
+"bytes": 38137
+},
+"p009": {
+"arquivo": "jogador/p009.opus",
+"ato": "P",
+"situacao": "policia",
+"texto": "Viatura. Age normal, age normal.",
+"bytes": 43676
+},
+"p010": {
+"arquivo": "jogador/p010.opus",
+"ato": "P",
+"situacao": "policia",
+"texto": "Não fiz nada. Por que tô nervoso?",
+"bytes": 34940
+},
+"p011": {
+"arquivo": "jogador/p011.opus",
+"ato": "P",
+"situacao": "policia",
+"texto": "Olha pra frente e continua andando.",
+"bytes": 39260
+},
+"p012": {
+"arquivo": "jogador/p012.opus",
+"ato": "P",
+"situacao": "policia",
+"texto": "Hoje não é dia de dar bobeira.",
+"bytes": 33096
+},
+"p013": {
+"arquivo": "jogador/p013.opus",
+"ato": "P",
+"situacao": "batida",
+"texto": "Putz, isso vai sair caro.",
+"bytes": 34324
+},
+"p014": {
+"arquivo": "jogador/p014.opus",
+"ato": "P",
+"situacao": "batida",
+"texto": "Pronto, estragou o para-choque.",
+"bytes": 33270
+},
+"p015": {
+"arquivo": "jogador/p015.opus",
+"ato": "P",
+"situacao": "batida",
+"texto": "Calma, foi só lataria.",
+"bytes": 28632
+},
+"p016": {
+"arquivo": "jogador/p016.opus",
+"ato": "P",
+"situacao": "batida",
+"texto": "Quem foi que freou, eu ou ele?",
+"bytes": 33498
+},
+"p017": {
+"arquivo": "jogador/p017.opus",
+"ato": "P",
+"situacao": "atropelo",
+"texto": "Meu Deus, o que foi que eu fiz?",
+"bytes": 32901
+},
+"p018": {
+"arquivo": "jogador/p018.opus",
+"ato": "P",
+"situacao": "atropelo",
+"texto": "Levanta, por favor, levanta.",
+"bytes": 37882
+},
+"p019": {
+"arquivo": "jogador/p019.opus",
+"ato": "P",
+"situacao": "atropelo",
+"texto": "Isso não aconteceu. Aconteceu, sim.",
+"bytes": 44976
+},
+"p020": {
+"arquivo": "jogador/p020.opus",
+"ato": "P",
+"situacao": "atropelo",
+"texto": "Eu devia ter freado antes.",
+"bytes": 29727
+},
+"p021": {
+"arquivo": "jogador/p021.opus",
+"ato": "P",
+"situacao": "conhecido",
+"texto": "Eu conheço essa cara de algum lugar.",
+"bytes": 35533
+},
+"p022": {
+"arquivo": "jogador/p022.opus",
+"ato": "P",
+"situacao": "conhecido",
+"texto": "Finge que não viu. Já me viu.",
+"bytes": 32418
+},
+"p023": {
+"arquivo": "jogador/p023.opus",
+"ato": "P",
+"situacao": "conhecido",
+"texto": "Qual era mesmo o nome dessa pessoa?",
+"bytes": 34111
+},
+"p024": {
+"arquivo": "jogador/p024.opus",
+"ato": "P",
+"situacao": "conhecido",
+"texto": "Cumprimento ou atravesso a rua?",
+"bytes": 37482
+},
+"p025": {
+"arquivo": "jogador/p025.opus",
+"ato": "P",
+"situacao": "calor",
+"texto": "Sombra. Preciso de uma sombra.",
+"bytes": 33743
+},
+"p026": {
+"arquivo": "jogador/p026.opus",
+"ato": "P",
+"situacao": "calor",
+"texto": "Essa camisa já grudou nas costas.",
+"bytes": 36717
+},
+"p027": {
+"arquivo": "jogador/p027.opus",
+"ato": "P",
+"situacao": "calor",
+"texto": "Quem inventou dezembro nunca andou aqui.",
+"bytes": 43702
+},
+"p028": {
+"arquivo": "jogador/p028.opus",
+"ato": "P",
+"situacao": "frio",
+"texto": "Devia ter trazido o casaco.",
+"bytes": 28089
+},
+"p029": {
+"arquivo": "jogador/p029.opus",
+"ato": "P",
+"situacao": "frio",
+"texto": "Esse vento corta a orelha.",
+"bytes": 29165
+},
+"p030": {
+"arquivo": "jogador/p030.opus",
+"ato": "P",
+"situacao": "manha",
+"texto": "Todo mundo com pressa. Eu também, acho.",
+"bytes": 48602
+},
+"p031": {
+"arquivo": "jogador/p031.opus",
+"ato": "P",
+"situacao": "manha",
+"texto": "Sem café eu não respondo por mim.",
+"bytes": 35437
+},
+"p032": {
+"arquivo": "jogador/p032.opus",
+"ato": "P",
+"situacao": "manha",
+"texto": "Sete da manhã e já tem buzina.",
+"bytes": 39150
+},
+"p033": {
+"arquivo": "jogador/p033.opus",
+"ato": "P",
+"situacao": "noite",
+"texto": "A cidade fica bonita quando apaga.",
+"bytes": 36500
+},
+"p034": {
+"arquivo": "jogador/p034.opus",
+"ato": "P",
+"situacao": "noite",
+"texto": "Melhor não dar mole com o celular.",
+"bytes": 33126
+},
+"p035": {
+"arquivo": "jogador/p035.opus",
+"ato": "P",
+"situacao": "noite",
+"texto": "Essa hora só tem quem trabalha e quem foge.",
+"bytes": 46386
+},
+"p036": {
+"arquivo": "jogador/p036.opus",
+"ato": "P",
+"situacao": "noite",
+"texto": "As luzes dessa avenida nunca cansam.",
+"bytes": 43517
+},
+"p037": {
+"arquivo": "jogador/p037.opus",
+"ato": "P",
+"situacao": "volante",
+"texto": "Banco, espelho, cinto. Vamos.",
+"bytes": 42006
+},
+"p038": {
+"arquivo": "jogador/p038.opus",
+"ato": "P",
+"situacao": "volante",
+"texto": "Esse volante puxa pra esquerda ou é impressão?",
+"bytes": 51222
+},
+"p039": {
+"arquivo": "jogador/p039.opus",
+"ato": "P",
+"situacao": "volante",
+"texto": "Devagar que a rua não é minha.",
+"bytes": 32245
+},
+"p040": {
+"arquivo": "jogador/p040.opus",
+"ato": "P",
+"situacao": "volante",
+"texto": "Agora sim. Janela aberta e vamos.",
+"bytes": 44501
+},
+"p041": {
+"arquivo": "jogador/p041.opus",
+"ato": "P",
+"situacao": "velocidade",
+"texto": "Tá rápido. Tá rápido demais.",
+"bytes": 35711
+},
+"p042": {
+"arquivo": "jogador/p042.opus",
+"ato": "P",
+"situacao": "velocidade",
+"texto": "Se aparecer um radar, eu choro.",
+"bytes": 36807
+},
+"p043": {
+"arquivo": "jogador/p043.opus",
+"ato": "P",
+"situacao": "velocidade",
+"texto": "Segura firme, segura firme.",
+"bytes": 32662
+},
+"p044": {
+"arquivo": "jogador/p044.opus",
+"ato": "P",
+"situacao": "entalado",
+"texto": "Parabéns, gênio. Entalou.",
+"bytes": 35390
+},
+"p045": {
+"arquivo": "jogador/p045.opus",
+"ato": "P",
+"situacao": "entalado",
+"texto": "Vai, vai, sai daí.",
+"bytes": 28257
+},
+"p046": {
+"arquivo": "jogador/p046.opus",
+"ato": "P",
+"situacao": "transito",
+"texto": "Esse farol abre quando quer.",
+"bytes": 31277
+},
+"p047": {
+"arquivo": "jogador/p047.opus",
+"ato": "P",
+"situacao": "transito",
+"texto": "Anda, meu filho, tá verde.",
+"bytes": 32375
+},
+"p048": {
+"arquivo": "jogador/p048.opus",
+"ato": "P",
+"situacao": "transito",
+"texto": "A pé eu já tinha chegado.",
+"bytes": 29444
+},
+"p049": {
+"arquivo": "jogador/p049.opus",
+"ato": "P",
+"situacao": "parado",
+"texto": "O que é que eu vim fazer aqui mesmo?",
+"bytes": 30824
+},
+"p050": {
+"arquivo": "jogador/p050.opus",
+"ato": "P",
+"situacao": "parado",
+"texto": "Eu tinha um plano. Tinha.",
+"bytes": 28946
+},
+"p051": {
+"arquivo": "jogador/p051.opus",
+"ato": "P",
+"situacao": "parado",
+"texto": "Um minuto parado aqui é um luxo.",
+"bytes": 40073
+},
+"p052": {
+"arquivo": "jogador/p052.opus",
+"ato": "P",
+"situacao": "parado",
+"texto": "Ninguém olha pra ninguém nessa avenida.",
+"bytes": 36177
+},
+"p053": {
+"arquivo": "jogador/p053.opus",
+"ato": "P",
+"situacao": "museu",
+"texto": "Esse vão ainda me impressiona.",
+"bytes": 31568
+},
+"p054": {
+"arquivo": "jogador/p054.opus",
+"ato": "P",
+"situacao": "museu",
+"texto": "Um prédio pendurado. Que ideia.",
+"bytes": 41793
+},
+"p055": {
+"arquivo": "jogador/p055.opus",
+"ato": "P",
+"situacao": "parque",
+"texto": "Mata no meio do concreto. Milagre.",
+"bytes": 47120
+},
+"p056": {
+"arquivo": "jogador/p056.opus",
+"ato": "P",
+"situacao": "parque",
+"texto": "Aqui dentro nem parece São Paulo.",
+"bytes": 38094
+},
+"p057": {
+"arquivo": "jogador/p057.opus",
+"ato": "P",
+"situacao": "briga",
+"texto": "Não vale a pena. Respira.",
+"bytes": 31068
+},
+"p058": {
+"arquivo": "jogador/p058.opus",
+"ato": "P",
+"situacao": "briga",
+"texto": "Boca fechada, da próxima vez.",
+"bytes": 33132
+},
+"p059": {
+"arquivo": "jogador/p059.opus",
+"ato": "P",
+"situacao": "briga",
+"texto": "Falei demais de novo.",
+"bytes": 26578
+},
+"p060": {
+"arquivo": "jogador/p060.opus",
+"ato": "P",
+"situacao": "esbarrao",
+"texto": "Nem pediu desculpa.",
+"bytes": 23336
+},
+"p061": {
+"arquivo": "jogador/p061.opus",
+"ato": "P",
+"situacao": "esbarrao",
+"texto": "Todo mundo olhando pro celular.",
+"bytes": 31311
+}
+}
+}
