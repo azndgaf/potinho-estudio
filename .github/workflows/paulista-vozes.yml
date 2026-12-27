@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "amostras (10 vozes + 2 diálogos), extras (só as amostras novas) ou lote (conversas e falas com as vozes aprovadas)"
+        description: "amostras, extras (idosos), mais (20 vozes novas) ou lote (conversas e falas com as vozes aprovadas)"
         default: "amostras"
       confirmar:
         description: "gerar de verdade (gasta créditos do ElevenLabs)? sim / nao"
