@@ -1,19 +1,9 @@
 {
  "modelo": "eleven_v4",
  "frase": "Nossa, esse ônibus não vem nunca, meu. Já faz uns vinte minutos que eu tô aqui, ó.",
- "gerado": false,
+ "gerado": true,
  "creditos_livres": 89535,
  "vozes": [
-  {
-   "nome": "Vilaca - Energetic",
-   "sexo": "male",
-   "idade": "middle_aged",
-   "sotaque": "mineiro",
-   "origem": "biblioteca",
-   "id": "VTOydm0boYf1E4rUz1Qx",
-   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/67e2f9310d0a4e10aec5d8fbc06c652c/voices/VTOydm0boYf1E4rUz1Qx/smLCXFWqw5WDsNmokv5P.mp3",
-   "arquivo": null
-  },
   {
    "nome": "Victor Hugo - Warm & Casual",
    "sexo": "male",
@@ -22,7 +12,37 @@
    "origem": "biblioteca",
    "id": "paUfgHnvaBNQWKvXvvvD",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/b2d31eccf88d483390713cc68a0a22ce/voices/paUfgHnvaBNQWKvXvvvD/deb98aa7-aa94-4441-a590-6f42479e96b3.mp3",
-   "arquivo": null
+   "arquivo": "amostras/voz_m1.mp3"
+  },
+  {
+   "nome": "MarcusAlemao - Warm, Casual",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "paulistano",
+   "origem": "biblioteca",
+   "id": "5IjRROLPhTcQfWNFH7GD",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/70b91ba3bed64077b6a16d0eb935ba70/voices/5IjRROLPhTcQfWNFH7GD/dd1bb999-acde-4453-b5d3-2dccefb22364.mp3",
+   "arquivo": "amostras/voz_m2.mp3"
+  },
+  {
+   "nome": "Fabio - Confident",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "nordestino",
+   "origem": "biblioteca",
+   "id": "r8HSMCtN8enikEaw40jM",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/66abeef55e3646839449b0a7fdcc0905/voices/r8HSMCtN8enikEaw40jM/1c53a202-be0d-4bab-92ad-fd08bfe04e32.mp3",
+   "arquivo": "amostras/voz_m3.mp3"
+  },
+  {
+   "nome": "Vilaca - Energetic",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "mineiro",
+   "origem": "biblioteca",
+   "id": "VTOydm0boYf1E4rUz1Qx",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/67e2f9310d0a4e10aec5d8fbc06c652c/voices/VTOydm0boYf1E4rUz1Qx/smLCXFWqw5WDsNmokv5P.mp3",
+   "arquivo": "amostras/voz_m4.mp3"
   },
   {
    "nome": "Rafael - Carioca Accent",
@@ -32,37 +52,47 @@
    "origem": "biblioteca",
    "id": "OnbWuebEBkyajRrZM9LQ",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/076f6ee5c36548758c97ef695b645fe0/voices/OnbWuebEBkyajRrZM9LQ/86457112-3193-4fc6-bd8c-dad327ed450e.mp3",
-   "arquivo": null
+   "arquivo": "amostras/voz_m5.mp3"
   },
   {
-   "nome": "Isaias - Natural Podcast",
-   "sexo": "male",
-   "idade": "middle-aged",
-   "sotaque": "",
+   "nome": "Larissa Diniz",
+   "sexo": "female",
+   "idade": "young",
+   "sotaque": "paulistano",
    "origem": "biblioteca",
-   "id": "fjYrCoyeYNBCYTQF6ax2",
-   "previa": "https://api.us.elevenlabs.io/v1/voices/fjYrCoyeYNBCYTQF6ax2/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI0MWE2ZjcyZTY0ZDg0ZTEwOTgxM2EzODIyNjc4YzdiOCIsImZpbGVuYW1lIjoieURna1I4WWc2UEoza0xzRGVpbHIubXAzIiwidGltZXN0YW1wIjoxNzk4MzU0ODAwMDAwMDAwfQ%3D%3D",
-   "arquivo": null
+   "id": "4PNBmCCUBwRktp7B7R1y",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/6ebcdc490dc1410aa2b63043d5e22031/voices/4PNBmCCUBwRktp7B7R1y/e58201b4-6fc0-4c4a-8b4d-c9044ab34786.mp3",
+   "arquivo": "amostras/voz_f1.mp3"
   },
   {
-   "nome": "Raul - Serious",
-   "sexo": "male",
-   "idade": "old",
-   "sotaque": "",
+   "nome": "Lala B. - Upbeat",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "paulistano",
    "origem": "biblioteca",
-   "id": "HgkIge4RTFgkEuH0axAd",
-   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c84668dc1bff46898094f21f8e4edfc4/voices/HgkIge4RTFgkEuH0axAd/66c44b91-cad0-4068-bb6b-14d5241c3fba.mp3",
-   "arquivo": null
+   "id": "Jcktwk9Pl4yzm5vqSdT1",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7c25d1aa1dd34b87b4b783a56f1b6a2c/voices/Jcktwk9Pl4yzm5vqSdT1/JjDvq8OutN4faTjQTDPn.mp3",
+   "arquivo": "amostras/voz_f2.mp3"
+  },
+  {
+   "nome": "Buzunga - Calm",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "nordestino",
+   "origem": "biblioteca",
+   "id": "jZ1uFUCh5oVe0vvJzEif",
+   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/dbaf68d19a0b497aa574524f651a5a40/voices/jZ1uFUCh5oVe0vvJzEif/6731812f-a2cb-476f-a88f-deef08d6d2cf.mp3",
+   "arquivo": "amostras/voz_f3.mp3"
   },
   {
    "nome": "Jenifer",
    "sexo": "female",
    "idade": "young",
-   "sotaque": "paulistano",
+   "sotaque": "interior",
    "origem": "biblioteca",
    "id": "GOkMqfyKMLVUcYfO2WbB",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2df14998aae3469b884bde71c860576c/voices/GOkMqfyKMLVUcYfO2WbB/ufoI3jubdu5lI6iMW3Qp.mp3",
-   "arquivo": null
+   "arquivo": "amostras/voz_f4.mp3"
   },
   {
    "nome": "Dani - Warm Brazilian Social Media Voice",
@@ -72,37 +102,7 @@
    "origem": "biblioteca",
    "id": "PznTnBc8X6pvixs9UkQm",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7ece6a4e28474f75955035cc42c2a244/voices/PznTnBc8X6pvixs9UkQm/qFExXorjMtB7C8H933lf.mp3",
-   "arquivo": null
-  },
-  {
-   "nome": "Gaucha - Engaging & Trusting",
-   "sexo": "female",
-   "idade": "middle_aged",
-   "sotaque": "gaúcho",
-   "origem": "biblioteca",
-   "id": "EsbcEfYoTFrRNrRCVEHp",
-   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/76394b164f184bb58a828b7c6c8a1065/voices/EsbcEfYoTFrRNrRCVEHp/20f925a9-c690-4525-b7f6-5630904faaad.mp3",
-   "arquivo": null
-  },
-  {
-   "nome": "Marilita - Natural & Conversacional",
-   "sexo": "female",
-   "idade": "middle-aged",
-   "sotaque": "",
-   "origem": "biblioteca",
-   "id": "k5aKjuBz9NhUMZc7SDpl",
-   "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1767ba637f11475c8b7c3cb59a839011/voices/k5aKjuBz9NhUMZc7SDpl/t1x6itXDT423M7rEvGIU.mp3",
-   "arquivo": null
-  },
-  {
-   "nome": "Sara - Didactic & Reliable",
-   "sexo": "female",
-   "idade": "old",
-   "sotaque": "",
-   "origem": "biblioteca",
-   "id": "woJb39z6DzSDNXoKKEnJ",
-   "previa": "https://api.us.elevenlabs.io/v1/voices/woJb39z6DzSDNXoKKEnJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI4YTg0MDFjNjRiMmU0NThhOGI0OWY2ZGM4MzY2M2VmNCIsImZpbGVuYW1lIjoiNWI5ZmRiZmYtZDFlZi00MjljLWIxMWYtY2RhYWFjOGY4Zjk4Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODM1NDgwMDAwMDAwMH0%3D",
-   "arquivo": null
+   "arquivo": "amostras/voz_f5.mp3"
   }
  ],
  "dialogos": [
@@ -151,8 +151,93 @@
      "Bora. Mas hoje é por quilo, que o mês tá longo."
     ]
    ],
-   "arquivo": null,
-   "vozes": []
+   "arquivo": "amostras/dialogo_colegas_reuniao.mp3",
+   "vozes": [
+    "Victor Hugo - Warm & Casual",
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "trechos": [
+    {
+     "voice_id": "paUfgHnvaBNQWKvXvvvD",
+     "start_time_seconds": 0.0,
+     "end_time_seconds": 2.08,
+     "character_start_index": 0,
+     "character_end_index": 31,
+     "dialogue_input_index": 0
+    },
+    {
+     "voice_id": "5IjRROLPhTcQfWNFH7GD",
+     "start_time_seconds": 2.08,
+     "end_time_seconds": 3.7600000000000002,
+     "character_start_index": 31,
+     "character_end_index": 51,
+     "dialogue_input_index": 1
+    },
+    {
+     "voice_id": "paUfgHnvaBNQWKvXvvvD",
+     "start_time_seconds": 3.7600000000000002,
+     "end_time_seconds": 6.08,
+     "character_start_index": 51,
+     "character_end_index": 81,
+     "dialogue_input_index": 2
+    },
+    {
+     "voice_id": "5IjRROLPhTcQfWNFH7GD",
+     "start_time_seconds": 6.08,
+     "end_time_seconds": 9.52,
+     "character_start_index": 81,
+     "character_end_index": 120,
+     "dialogue_input_index": 3
+    },
+    {
+     "voice_id": "paUfgHnvaBNQWKvXvvvD",
+     "start_time_seconds": 9.52,
+     "end_time_seconds": 11.68,
+     "character_start_index": 120,
+     "character_end_index": 147,
+     "dialogue_input_index": 4
+    },
+    {
+     "voice_id": "5IjRROLPhTcQfWNFH7GD",
+     "start_time_seconds": 11.68,
+     "end_time_seconds": 14.080000000000002,
+     "character_start_index": 147,
+     "character_end_index": 183,
+     "dialogue_input_index": 5
+    },
+    {
+     "voice_id": "paUfgHnvaBNQWKvXvvvD",
+     "start_time_seconds": 14.080000000000002,
+     "end_time_seconds": 16.400000000000002,
+     "character_start_index": 183,
+     "character_end_index": 222,
+     "dialogue_input_index": 6
+    },
+    {
+     "voice_id": "5IjRROLPhTcQfWNFH7GD",
+     "start_time_seconds": 16.400000000000002,
+     "end_time_seconds": 19.92,
+     "character_start_index": 222,
+     "character_end_index": 265,
+     "dialogue_input_index": 7
+    },
+    {
+     "voice_id": "paUfgHnvaBNQWKvXvvvD",
+     "start_time_seconds": 19.92,
+     "end_time_seconds": 23.6,
+     "character_start_index": 265,
+     "character_end_index": 318,
+     "dialogue_input_index": 8
+    },
+    {
+     "voice_id": "5IjRROLPhTcQfWNFH7GD",
+     "start_time_seconds": 23.6,
+     "end_time_seconds": 26.64,
+     "character_start_index": 318,
+     "character_end_index": 365,
+     "dialogue_input_index": 9
+    }
+   ]
   },
   {
    "id": "amigas_audio",
@@ -199,8 +284,93 @@
      "[suspira] Tá. Então responde com um áudio de cinco."
     ]
    ],
-   "arquivo": null,
-   "vozes": []
+   "arquivo": "amostras/dialogo_amigas_audio.mp3",
+   "vozes": [
+    "Larissa Diniz",
+    "Lala B. - Upbeat"
+   ],
+   "trechos": [
+    {
+     "voice_id": "4PNBmCCUBwRktp7B7R1y",
+     "start_time_seconds": 0.0,
+     "end_time_seconds": 1.9200000000000002,
+     "character_start_index": 0,
+     "character_end_index": 26,
+     "dialogue_input_index": 0
+    },
+    {
+     "voice_id": "Jcktwk9Pl4yzm5vqSdT1",
+     "start_time_seconds": 1.9200000000000002,
+     "end_time_seconds": 2.7199999999999998,
+     "character_start_index": 26,
+     "character_end_index": 34,
+     "dialogue_input_index": 1
+    },
+    {
+     "voice_id": "4PNBmCCUBwRktp7B7R1y",
+     "start_time_seconds": 2.7199999999999998,
+     "end_time_seconds": 5.36,
+     "character_start_index": 34,
+     "character_end_index": 66,
+     "dialogue_input_index": 2
+    },
+    {
+     "voice_id": "Jcktwk9Pl4yzm5vqSdT1",
+     "start_time_seconds": 5.36,
+     "end_time_seconds": 7.84,
+     "character_start_index": 66,
+     "character_end_index": 94,
+     "dialogue_input_index": 3
+    },
+    {
+     "voice_id": "4PNBmCCUBwRktp7B7R1y",
+     "start_time_seconds": 7.84,
+     "end_time_seconds": 9.76,
+     "character_start_index": 94,
+     "character_end_index": 121,
+     "dialogue_input_index": 4
+    },
+    {
+     "voice_id": "Jcktwk9Pl4yzm5vqSdT1",
+     "start_time_seconds": 9.76,
+     "end_time_seconds": 11.84,
+     "character_start_index": 121,
+     "character_end_index": 144,
+     "dialogue_input_index": 5
+    },
+    {
+     "voice_id": "4PNBmCCUBwRktp7B7R1y",
+     "start_time_seconds": 11.84,
+     "end_time_seconds": 18.24,
+     "character_start_index": 144,
+     "character_end_index": 203,
+     "dialogue_input_index": 6
+    },
+    {
+     "voice_id": "Jcktwk9Pl4yzm5vqSdT1",
+     "start_time_seconds": 18.24,
+     "end_time_seconds": 20.4,
+     "character_start_index": 203,
+     "character_end_index": 223,
+     "dialogue_input_index": 7
+    },
+    {
+     "voice_id": "4PNBmCCUBwRktp7B7R1y",
+     "start_time_seconds": 20.4,
+     "end_time_seconds": 23.439999999999994,
+     "character_start_index": 223,
+     "character_end_index": 261,
+     "dialogue_input_index": 8
+    },
+    {
+     "voice_id": "Jcktwk9Pl4yzm5vqSdT1",
+     "start_time_seconds": 23.439999999999994,
+     "end_time_seconds": 26.959999999999994,
+     "character_start_index": 261,
+     "character_end_index": 312,
+     "dialogue_input_index": 9
+    }
+   ]
   }
  ],
  "candidatas": [
@@ -379,7 +549,7 @@
    "nome": "Jenifer",
    "sexo": "female",
    "idade": "young",
-   "sotaque": "paulistano",
+   "sotaque": "interior",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/2df14998aae3469b884bde71c860576c/voices/GOkMqfyKMLVUcYfO2WbB/ufoI3jubdu5lI6iMW3Qp.mp3",
    "descr": "A natural voice from the interior of São Paulo, with an accent and personality.\n",
    "id": "GOkMqfyKMLVUcYfO2WbB"
@@ -388,7 +558,7 @@
    "nome": "Carla - Rural, Dynamic and Articulate",
    "sexo": "female",
    "idade": "young",
-   "sotaque": "paulistano",
+   "sotaque": "interior",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/be7f0cfeb6894efdac1ff3a2d901181f/voices/x8FWrDHAK5xiFTJLpnHq/376XOgCqWdgTJmMbhJwW.mp3",
    "descr": "Brazilian woman with a countryside São Paulo accent, salesperson, great for VSL, dynamic speaker, articulate, also excellent for social media.",
    "id": "x8FWrDHAK5xiFTJLpnHq"
@@ -667,7 +837,7 @@
    "nome": "Raquel",
    "sexo": "female",
    "idade": "middle_aged",
-   "sotaque": "paulistano",
+   "sotaque": "interior",
    "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/4eccb400ffc9416ea82ab9c2fd7b8717/voices/CS2gH5fPqUCmkVNpHsy4/UD8TU2t9y8LXREDPEut4.mp3",
    "descr": "A balanced and distinctive female voice, aged 55 and originally from the interior of São Paulo. Excellent for lessons, videos, and narration.\n",
    "id": "CS2gH5fPqUCmkVNpHsy4"
