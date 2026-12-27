@@ -1,0 +1,3345 @@
+{
+ "arquivos": {
+  "conversa_colegas_reuniao.opus": {
+   "id": "colegas_reuniao",
+   "tipo": "conversa",
+   "titulo": "Dois colegas, reunião de sexta",
+   "contexto": [
+    "trabalho"
+   ],
+   "vozes": [
+    "Victor Hugo - Warm & Casual",
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Mano, cê viu o e-mail do chefe?"
+    ],
+    [
+     1,
+     "Vi não. Que que foi?"
+    ],
+    [
+     0,
+     "Reunião sexta. Cinco da tarde."
+    ],
+    [
+     1,
+     "[incrédulo] Sexta? Cinco? Ah, não, meu."
+    ],
+    [
+     0,
+     "Pois é. E é presencial, tá?"
+    ],
+    [
+     1,
+     "[suspira] Eu vou ficar doente sexta."
+    ],
+    [
+     0,
+     "[ri] Cê ficou doente na última, lembra?"
+    ],
+    [
+     1,
+     "Então, tipo... eu tenho a saúde frágil, né."
+    ],
+    [
+     0,
+     "Frágil. Sei. Bora almoçar que eu tô morrendo de fome."
+    ],
+    [
+     1,
+     "Bora. Mas hoje é por quilo, que o mês tá longo."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.0
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.0,
+     "fim": 3.68
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 3.68,
+     "fim": 6.08
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 6.08,
+     "fim": 9.52
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 9.52,
+     "fim": 11.68
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 11.68,
+     "fim": 14.08
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 14.08,
+     "fim": 16.72
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 16.72,
+     "fim": 20.24
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 20.24,
+     "fim": 23.92
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 23.92,
+     "fim": 26.96
+    }
+   ],
+   "hash": "d6dd46cd3ae61e01"
+  },
+  "conversa_amigas_audio.opus": {
+   "id": "amigas_audio",
+   "tipo": "conversa",
+   "titulo": "Duas amigas, o áudio de quatro minutos",
+   "contexto": [
+    "namoro"
+   ],
+   "vozes": [
+    "Larissa Diniz",
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f",
+    "f"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Aí ele falou que ia ligar."
+    ],
+    [
+     1,
+     "E ligou?"
+    ],
+    [
+     0,
+     "Mandou áudio. De quatro minutos."
+    ],
+    [
+     1,
+     "[espantada] Nossa. Cê ouviu?"
+    ],
+    [
+     0,
+     "No dobro da velocidade, né."
+    ],
+    [
+     1,
+     "[ri] E aí, falou o quê?"
+    ],
+    [
+     0,
+     "Então... nada. Quatro minutos de \"é que assim, sabe, tipo\"."
+    ],
+    [
+     1,
+     "Ai, amiga. Bloqueia."
+    ],
+    [
+     0,
+     "[hesitante] É... mas ele é legal, vai."
+    ],
+    [
+     1,
+     "[suspira] Tá. Então responde com um áudio de cinco."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.84
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.84,
+     "fim": 2.64
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.64,
+     "fim": 5.28
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 5.28,
+     "fim": 7.76
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 7.76,
+     "fim": 9.6
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 9.6,
+     "fim": 11.68
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 11.68,
+     "fim": 18.24
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 18.24,
+     "fim": 20.32
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 20.32,
+     "fim": 23.52
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 23.52,
+     "fim": 27.12
+    }
+   ],
+   "hash": "bd61cac7d91a22cd"
+  },
+  "conversa_casal_mapa.opus": {
+   "id": "casal_mapa",
+   "tipo": "conversa",
+   "titulo": "Casal perdido com o mapa",
+   "contexto": [
+    "turista",
+    "passeio"
+   ],
+   "vozes": [
+    "Fabio - Confident",
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "nordestino",
+    "carioca"
+   ],
+   "texto": [
+    [
+     1,
+     "É pra lá ou pra cá?"
+    ],
+    [
+     0,
+     "O mapa fala que é pra lá."
+    ],
+    [
+     1,
+     "O mapa falou isso faz vinte minutos."
+    ],
+    [
+     0,
+     "[irritado] Então pergunta pra alguém."
+    ],
+    [
+     1,
+     "Pergunta você."
+    ],
+    [
+     0,
+     "Eu não. Eu tenho o mapa."
+    ],
+    [
+     1,
+     "[ri] O mapa que tá de cabeça pra baixo?"
+    ],
+    [
+     0,
+     "[pausa] ...Tá de cabeça pra baixo."
+    ],
+    [
+     1,
+     "Ó, o museu é aquele vermelhão ali. Dá pra ver daqui."
+    ],
+    [
+     0,
+     "Eu sabia. Eu só tava conferindo."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 1,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.84
+    },
+    {
+     "quem": 0,
+     "fala": 1,
+     "ini": 1.84,
+     "fim": 3.52
+    },
+    {
+     "quem": 1,
+     "fala": 2,
+     "ini": 3.52,
+     "fim": 6.16
+    },
+    {
+     "quem": 0,
+     "fala": 3,
+     "ini": 6.16,
+     "fim": 7.68
+    },
+    {
+     "quem": 1,
+     "fala": 4,
+     "ini": 7.68,
+     "fim": 8.8
+    },
+    {
+     "quem": 0,
+     "fala": 5,
+     "ini": 8.8,
+     "fim": 10.64
+    },
+    {
+     "quem": 1,
+     "fala": 6,
+     "ini": 10.64,
+     "fim": 12.96
+    },
+    {
+     "quem": 0,
+     "fala": 7,
+     "ini": 12.96,
+     "fim": 16.32
+    },
+    {
+     "quem": 1,
+     "fala": 8,
+     "ini": 16.32,
+     "fim": 20.08
+    },
+    {
+     "quem": 0,
+     "fala": 9,
+     "ini": 20.08,
+     "fim": 22.48
+    }
+   ],
+   "hash": "255896e8b067286a"
+  },
+  "conversa_lanche_completo.opus": {
+   "id": "lanche_completo",
+   "tipo": "conversa",
+   "titulo": "No carrinho de lanche",
+   "contexto": [
+    "comida",
+    "almoco"
+   ],
+   "vozes": [
+    "Rafael - Carioca Accent",
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m",
+    "m"
+   ],
+   "sotaques": [
+    "carioca",
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Me vê um completo."
+    ],
+    [
+     1,
+     "Com tudo?"
+    ],
+    [
+     0,
+     "Com tudo. Sem ervilha."
+    ],
+    [
+     1,
+     "[ri] Então não é com tudo, né, chefe."
+    ],
+    [
+     0,
+     "Tá, com quase tudo. E sem milho também."
+    ],
+    [
+     1,
+     "Sem ervilha, sem milho... purê pode?"
+    ],
+    [
+     0,
+     "Purê pode. Capricha no purê."
+    ],
+    [
+     1,
+     "Ó, aqui o purê é à vontade, só não pode levar o pote."
+    ],
+    [
+     0,
+     "[ri] Quanto que é?"
+    ],
+    [
+     1,
+     "Doze. E o refri sai por mais cinco, geladinho."
+    ],
+    [
+     0,
+     "Fecha. Me vê os dois."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.36
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.36,
+     "fim": 2.32
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.32,
+     "fim": 4.08
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 4.08,
+     "fim": 6.72
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 6.72,
+     "fim": 10.08
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 10.08,
+     "fim": 13.44
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 13.44,
+     "fim": 15.68
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 15.68,
+     "fim": 19.52
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 19.52,
+     "fim": 21.2
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 21.2,
+     "fim": 24.56
+    },
+    {
+     "quem": 0,
+     "fala": 10,
+     "ini": 24.56,
+     "fim": 26.4
+    }
+   ],
+   "hash": "f512391cb62be990"
+  },
+  "conversa_onibus_nao_vem.opus": {
+   "id": "onibus_nao_vem",
+   "tipo": "conversa",
+   "titulo": "O ônibus que não vem",
+   "contexto": [
+    "onibus",
+    "ponto"
+   ],
+   "vozes": [
+    "Lala B. - Upbeat",
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Faz tempo que o senhor tá esperando?"
+    ],
+    [
+     1,
+     "Uai, uns vinte minutos já."
+    ],
+    [
+     0,
+     "Nossa. E o aplicativo fala que chega em dois."
+    ],
+    [
+     1,
+     "Ele fala em dois desde que eu cheguei, sô."
+    ],
+    [
+     0,
+     "[ri] Dois minutos de aplicativo é outra coisa, né."
+    ],
+    [
+     1,
+     "É igual \"tô chegando\" de parente."
+    ],
+    [
+     0,
+     "[suspira] Eu vou perder a consulta."
+    ],
+    [
+     1,
+     "Ó lá, ó lá, tá vindo um!"
+    ],
+    [
+     0,
+     "[pausa] ...É o outro."
+    ],
+    [
+     1,
+     "É sempre o outro."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.08
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.08,
+     "fim": 4.4
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 4.4,
+     "fim": 7.68
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 7.68,
+     "fim": 10.08
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 10.08,
+     "fim": 13.6
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 13.6,
+     "fim": 15.76
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 15.76,
+     "fim": 18.16
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 18.16,
+     "fim": 20.08
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 20.08,
+     "fim": 22.48
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 22.48,
+     "fim": 24.0
+    }
+   ],
+   "hash": "5ca02f77225a8b6e"
+  },
+  "conversa_preco_cafe.opus": {
+   "id": "preco_cafe",
+   "tipo": "conversa",
+   "titulo": "Duas amigas e o preço do café",
+   "contexto": [
+    "preco",
+    "comida"
+   ],
+   "vozes": [
+    "Jenifer",
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f",
+    "f"
+   ],
+   "sotaques": [
+    "interior",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Dezoito reais num café."
+    ],
+    [
+     1,
+     "Dezoito? Com o quê dentro?"
+    ],
+    [
+     0,
+     "Com espuma. E um desenhinho de folha."
+    ],
+    [
+     1,
+     "[ri] Lá em casa com dezoito cê toma café o mês inteiro."
+    ],
+    [
+     0,
+     "Mas não tem o desenhinho."
+    ],
+    [
+     1,
+     "Minha vó faz desenho com a colher, se pedir."
+    ],
+    [
+     0,
+     "[ri] Tá, mas o lugar é bonito, vai."
+    ],
+    [
+     1,
+     "É bonito. Cê pagou dezoito pra sentar num caixote."
+    ],
+    [
+     0,
+     "É estilo industrial."
+    ],
+    [
+     1,
+     "Na minha terra isso chama depósito."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.68
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.68,
+     "fim": 4.24
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 4.24,
+     "fim": 6.64
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 6.64,
+     "fim": 10.8
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 10.8,
+     "fim": 12.4
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 12.4,
+     "fim": 14.96
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 14.96,
+     "fim": 17.92
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 17.92,
+     "fim": 21.52
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 21.52,
+     "fim": 23.04
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 23.04,
+     "fim": 25.52
+    }
+   ],
+   "hash": "cbfb524a607cf82a"
+  },
+  "conversa_futebol_segunda.opus": {
+   "id": "futebol_segunda",
+   "tipo": "conversa",
+   "titulo": "Segunda-feira depois do jogo",
+   "contexto": [
+    "futebol",
+    "trabalho"
+   ],
+   "vozes": [
+    "Rafael - Carioca Accent",
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m",
+    "m"
+   ],
+   "sotaques": [
+    "carioca",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "E aí, viu o jogo ontem?"
+    ],
+    [
+     1,
+     "Não quero falar sobre isso."
+    ],
+    [
+     0,
+     "[ri] Três a zero, cara."
+    ],
+    [
+     1,
+     "Eu falei que não quero falar."
+    ],
+    [
+     0,
+     "O goleiro de vocês saiu pra tomar um café no segundo gol."
+    ],
+    [
+     1,
+     "[suspira] O juiz tava comprado."
+    ],
+    [
+     0,
+     "Em todos os três?"
+    ],
+    [
+     1,
+     "Em todos os três. E no gramado também."
+    ],
+    [
+     0,
+     "[ri] Semana que vem melhora."
+    ],
+    [
+     1,
+     "Semana que vem eu não vou nem ligar a televisão."
+    ],
+    [
+     0,
+     "Vai sim."
+    ],
+    [
+     1,
+     "[pausa] ...Vou."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.84
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.84,
+     "fim": 3.44
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 3.44,
+     "fim": 5.84
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 5.84,
+     "fim": 7.92
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 7.92,
+     "fim": 11.04
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 11.04,
+     "fim": 13.28
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 13.28,
+     "fim": 14.64
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 14.64,
+     "fim": 17.6
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 17.6,
+     "fim": 19.6
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 19.6,
+     "fim": 22.4
+    },
+    {
+     "quem": 0,
+     "fala": 10,
+     "ini": 22.4,
+     "fim": 23.6
+    },
+    {
+     "quem": 1,
+     "fala": 11,
+     "ini": 23.6,
+     "fim": 24.96
+    }
+   ],
+   "hash": "ece85a5d334eb671"
+  },
+  "conversa_mae_domingo.opus": {
+   "id": "mae_domingo",
+   "tipo": "conversa",
+   "titulo": "Mãe e filho, almoço de domingo",
+   "contexto": [
+    "familia"
+   ],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice",
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "carioca",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê vem domingo?"
+    ],
+    [
+     1,
+     "Vou, mãe."
+    ],
+    [
+     0,
+     "Vem que horas?"
+    ],
+    [
+     1,
+     "Meio-dia, uma hora."
+    ],
+    [
+     0,
+     "Meio-dia ou uma hora? Porque a lasanha não espera."
+    ],
+    [
+     1,
+     "[ri] Meio-dia, mãe."
+    ],
+    [
+     0,
+     "E vê se traz aquela menina."
+    ],
+    [
+     1,
+     "Que menina?"
+    ],
+    [
+     0,
+     "A que cê fala que é só amiga."
+    ],
+    [
+     1,
+     "[sem graça] Mãe... é só amiga."
+    ],
+    [
+     0,
+     "Então traz a amiga. Eu faço mais lasanha."
+    ],
+    [
+     1,
+     "[suspira] Tá bom. Meio-dia."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.2
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.2,
+     "fim": 2.0
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.0,
+     "fim": 3.12
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 3.12,
+     "fim": 5.04
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 5.04,
+     "fim": 8.72
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 8.72,
+     "fim": 10.8
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 10.8,
+     "fim": 12.4
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 12.4,
+     "fim": 13.2
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 13.2,
+     "fim": 15.04
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 15.04,
+     "fim": 17.2
+    },
+    {
+     "quem": 0,
+     "fala": 10,
+     "ini": 17.2,
+     "fim": 20.0
+    },
+    {
+     "quem": 1,
+     "fala": 11,
+     "ini": 20.0,
+     "fim": 22.4
+    }
+   ],
+   "hash": "75476bbf8d3c00ec"
+  },
+  "conversa_entrega_portaria.opus": {
+   "id": "entrega_portaria",
+   "tipo": "conversa",
+   "titulo": "Entregador e porteiro",
+   "contexto": [
+    "entrega",
+    "trabalho"
+   ],
+   "vozes": [
+    "Victor Hugo - Warm & Casual",
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Boa tarde, entrega pro oitavo andar."
+    ],
+    [
+     1,
+     "Qual o nome?"
+    ],
+    [
+     0,
+     "Aqui tá escrito... \"Ju\"."
+    ],
+    [
+     1,
+     "Ju de quê, meu filho? Aqui tem quatro Ju."
+    ],
+    [
+     0,
+     "[ri] Só Ju. E um coraçãozinho."
+    ],
+    [
+     1,
+     "Com coraçãozinho é a do oitocentos e dois. Deixa eu interfonar."
+    ],
+    [
+     0,
+     "Valeu. Posso deixar a moto aqui rapidinho?"
+    ],
+    [
+     1,
+     "Rapidinho pode. Rapidinho de dois minutos, não de entregador."
+    ],
+    [
+     0,
+     "[ri] Dois minutos, juro."
+    ],
+    [
+     1,
+     "Ó, ela tá descendo. E falou que é sem cebola."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.4
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.4,
+     "fim": 3.36
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 3.36,
+     "fim": 6.0
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 6.0,
+     "fim": 8.8
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 8.8,
+     "fim": 11.44
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 11.44,
+     "fim": 15.36
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 15.36,
+     "fim": 17.76
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 17.76,
+     "fim": 21.92
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 21.92,
+     "fim": 24.08
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 24.08,
+     "fim": 27.52
+    }
+   ],
+   "hash": "8900ebc8f5d5421f"
+  },
+  "conversa_chuva_guarda_chuva.opus": {
+   "id": "chuva_guarda_chuva",
+   "tipo": "conversa",
+   "titulo": "Começou a chover",
+   "contexto": [
+    "clima",
+    "chuva"
+   ],
+   "vozes": [
+    "Jenifer",
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "interior",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Começou a pingar."
+    ],
+    [
+     1,
+     "Imagina, isso aí é do ar-condicionado."
+    ],
+    [
+     0,
+     "Do ar-condicionado do céu?"
+    ],
+    [
+     1,
+     "[ri] Relaxa, não vai chover. Eu vi a previsão."
+    ],
+    [
+     0,
+     "Cê viu a previsão de onde?"
+    ],
+    [
+     1,
+     "[pausa] ...De Curitiba. Mas é perto."
+    ],
+    [
+     0,
+     "[ri] Eu trouxe guarda-chuva."
+    ],
+    [
+     1,
+     "Cabe dois?"
+    ],
+    [
+     0,
+     "Cabe um e meio."
+    ],
+    [
+     1,
+     "Eu sou o meio. Vai, abre isso."
+    ],
+    [
+     0,
+     "Agora cê acredita na chuva, né."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.28
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.28,
+     "fim": 4.0
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 4.0,
+     "fim": 5.76
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 5.76,
+     "fim": 9.28
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 9.28,
+     "fim": 11.04
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 11.04,
+     "fim": 13.76
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 13.76,
+     "fim": 15.92
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 15.92,
+     "fim": 16.8
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 16.8,
+     "fim": 18.08
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 18.08,
+     "fim": 20.4
+    },
+    {
+     "quem": 0,
+     "fala": 10,
+     "ini": 20.4,
+     "fim": 22.72
+    }
+   ],
+   "hash": "fcd1616748df8ee9"
+  },
+  "conversa_estudantes_trabalho.opus": {
+   "id": "estudantes_trabalho",
+   "tipo": "conversa",
+   "titulo": "Três estudantes e o trabalho em grupo",
+   "contexto": [
+    "estudo"
+   ],
+   "vozes": [
+    "Larissa Diniz",
+    "Victor Hugo - Warm & Casual",
+    "Jenifer"
+   ],
+   "sexos": [
+    "f",
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano",
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Gente, o trabalho é pra amanhã."
+    ],
+    [
+     1,
+     "Amanhã, amanhã?"
+    ],
+    [
+     0,
+     "Amanhã de amanhã. Oito da manhã."
+    ],
+    [
+     2,
+     "Eu fiz a minha parte."
+    ],
+    [
+     1,
+     "[surpreso] Cê fez?"
+    ],
+    [
+     2,
+     "Fiz a capa."
+    ],
+    [
+     0,
+     "[ri] A capa não é parte, amiga."
+    ],
+    [
+     2,
+     "Tem o nome de todo mundo e tá em negrito."
+    ],
+    [
+     1,
+     "Tá, eu faço a conclusão."
+    ],
+    [
+     0,
+     "Conclusão de quê, se não tem o meio?"
+    ],
+    [
+     1,
+     "Eu concluo que precisava de mais prazo."
+    ],
+    [
+     2,
+     "[ri] Bora pra biblioteca. Eu levo a capa."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.24
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.24,
+     "fim": 3.84
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 3.84,
+     "fim": 6.32
+    },
+    {
+     "quem": 2,
+     "fala": 3,
+     "ini": 6.32,
+     "fim": 7.68
+    },
+    {
+     "quem": 1,
+     "fala": 4,
+     "ini": 7.68,
+     "fim": 9.12
+    },
+    {
+     "quem": 2,
+     "fala": 5,
+     "ini": 9.12,
+     "fim": 10.08
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 10.08,
+     "fim": 12.56
+    },
+    {
+     "quem": 2,
+     "fala": 7,
+     "ini": 12.56,
+     "fim": 15.28
+    },
+    {
+     "quem": 1,
+     "fala": 8,
+     "ini": 15.28,
+     "fim": 17.04
+    },
+    {
+     "quem": 0,
+     "fala": 9,
+     "ini": 17.04,
+     "fim": 19.2
+    },
+    {
+     "quem": 1,
+     "fala": 10,
+     "ini": 19.2,
+     "fim": 21.68
+    },
+    {
+     "quem": 2,
+     "fala": 11,
+     "ini": 21.68,
+     "fim": 24.96
+    }
+   ],
+   "hash": "39bfb262dca4f9fa"
+  },
+  "conversa_transito_atraso.opus": {
+   "id": "transito_atraso",
+   "tipo": "conversa",
+   "titulo": "Carona atrasada",
+   "contexto": [
+    "transito"
+   ],
+   "vozes": [
+    "Vilaca - Energetic",
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "mineiro",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê tá onde?"
+    ],
+    [
+     1,
+     "Tô saindo."
+    ],
+    [
+     0,
+     "Saindo de casa ou saindo do banho?"
+    ],
+    [
+     1,
+     "[ri] Saindo. De um modo geral."
+    ],
+    [
+     0,
+     "A gente combinou sete horas."
+    ],
+    [
+     1,
+     "E são sete e pouco."
+    ],
+    [
+     0,
+     "São sete e quarenta."
+    ],
+    [
+     1,
+     "Então, pouco. Ó, o trânsito tá horrível, tá?"
+    ],
+    [
+     0,
+     "Cê ainda nem entrou no carro."
+    ],
+    [
+     1,
+     "Mas eu tô vendo pela janela. Tá horrível."
+    ],
+    [
+     0,
+     "[suspira] Eu vou pedindo a entrada."
+    ],
+    [
+     1,
+     "Pede pra mim também. Sem cebola."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 0.96
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 0.96,
+     "fim": 2.08
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.08,
+     "fim": 4.4
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 4.4,
+     "fim": 7.12
+    },
+    {
+     "quem": 0,
+     "fala": 4,
+     "ini": 7.12,
+     "fim": 8.88
+    },
+    {
+     "quem": 1,
+     "fala": 5,
+     "ini": 8.88,
+     "fim": 10.56
+    },
+    {
+     "quem": 0,
+     "fala": 6,
+     "ini": 10.56,
+     "fim": 12.08
+    },
+    {
+     "quem": 1,
+     "fala": 7,
+     "ini": 12.08,
+     "fim": 16.0
+    },
+    {
+     "quem": 0,
+     "fala": 8,
+     "ini": 16.0,
+     "fim": 17.68
+    },
+    {
+     "quem": 1,
+     "fala": 9,
+     "ini": 17.68,
+     "fim": 20.48
+    },
+    {
+     "quem": 0,
+     "fala": 10,
+     "ini": 20.48,
+     "fim": 22.56
+    },
+    {
+     "quem": 1,
+     "fala": 11,
+     "ini": 22.56,
+     "fim": 24.96
+    }
+   ],
+   "hash": "65a2be31c6b067ff"
+  },
+  "tel_chegando_m.opus": {
+   "id": "tel_chegando",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Alô? Oi, tô chegando, tô aqui na Paulista já... não, o metrô tava parado... cinco minutinhos."
+    ]
+   ],
+   "trechos": null,
+   "hash": "489152575e44c95c"
+  },
+  "tel_chegando_f.opus": {
+   "id": "tel_chegando",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Alô? Oi, tô chegando, tô aqui na Paulista já... não, o metrô tava parado... cinco minutinhos."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b2ec8dbcbac34af5"
+  },
+  "tel_mae_almoco_m.opus": {
+   "id": "tel_mae_almoco",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Mãe, eu já almocei... já, mãe... arroz, feijão e bife... tá bom, eu levo o casaco."
+    ]
+   ],
+   "trechos": null,
+   "hash": "87150b5cf23535a8"
+  },
+  "tel_mae_almoco_f.opus": {
+   "id": "tel_mae_almoco",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Mãe, eu já almocei... já, mãe... arroz, feijão e bife... tá bom, eu levo o casaco."
+    ]
+   ],
+   "trechos": null,
+   "hash": "e3e09d948853796a"
+  },
+  "tel_reuniao_m.opus": {
+   "id": "tel_reuniao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Não, a reunião é às três... três, não duas... então remarca, ué."
+    ]
+   ],
+   "trechos": null,
+   "hash": "bf17b1ff5add3192"
+  },
+  "tel_reuniao_f.opus": {
+   "id": "tel_reuniao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Não, a reunião é às três... três, não duas... então remarca, ué."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0bcc4af9369cf436"
+  },
+  "tel_museu_m.opus": {
+   "id": "tel_museu",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê tá onde?... Em frente ao museu?... Eu também tô em frente ao museu!... De que lado?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "46fd2167b1d41e40"
+  },
+  "tel_museu_f.opus": {
+   "id": "tel_museu",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê tá onde?... Em frente ao museu?... Eu também tô em frente ao museu!... De que lado?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "f3d39d53d583def3"
+  },
+  "tel_boleto_m.opus": {
+   "id": "tel_boleto",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "O boleto vence hoje, cara... hoje... eu sei que é sexta."
+    ]
+   ],
+   "trechos": null,
+   "hash": "6ce4c9742a7a1ca3"
+  },
+  "tel_boleto_f.opus": {
+   "id": "tel_boleto",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "O boleto vence hoje, cara... hoje... eu sei que é sexta."
+    ]
+   ],
+   "trechos": null,
+   "hash": "7e6c282f73c934ee"
+  },
+  "tel_motoboy_m.opus": {
+   "id": "tel_motoboy",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "O motoboy disse que já saiu... faz quarenta minutos que ele já saiu."
+    ]
+   ],
+   "trechos": null,
+   "hash": "347f1a32b49ecdb8"
+  },
+  "tel_motoboy_f.opus": {
+   "id": "tel_motoboy",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "O motoboy disse que já saiu... faz quarenta minutos que ele já saiu."
+    ]
+   ],
+   "trechos": null,
+   "hash": "fa2fffea9773bfa7"
+  },
+  "tel_pao_m.opus": {
+   "id": "tel_pao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Amor, quer que eu leve pão?... Francês ou de forma?... Os dois não, né."
+    ]
+   ],
+   "trechos": null,
+   "hash": "30c0fb93612a14c5"
+  },
+  "tel_pao_f.opus": {
+   "id": "tel_pao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Amor, quer que eu leve pão?... Francês ou de forma?... Os dois não, né."
+    ]
+   ],
+   "trechos": null,
+   "hash": "9d976e93cb69105f"
+  },
+  "tel_pix_m.opus": {
+   "id": "tel_pix",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Passa o Pix que eu te mando agora... não, a chave é o celular."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a70512743c2f25ce"
+  },
+  "tel_pix_f.opus": {
+   "id": "tel_pix",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Passa o Pix que eu te mando agora... não, a chave é o celular."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a201c18843c69c30"
+  },
+  "tel_jogo_m.opus": {
+   "id": "tel_jogo",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Meu, cê viu o jogo ontem?... Que gol perdido foi aquele... não dá."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cfefad05967385b3"
+  },
+  "tel_jogo_f.opus": {
+   "id": "tel_jogo",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Meu, cê viu o jogo ontem?... Que gol perdido foi aquele... não dá."
+    ]
+   ],
+   "trechos": null,
+   "hash": "27f654cdee499353"
+  },
+  "tel_internet_m.opus": {
+   "id": "tel_internet",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala pro chefe que caiu a internet... caiu aqui também... pois é, coincidência."
+    ]
+   ],
+   "trechos": null,
+   "hash": "d10eb6b110449059"
+  },
+  "tel_internet_f.opus": {
+   "id": "tel_internet",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala pro chefe que caiu a internet... caiu aqui também... pois é, coincidência."
+    ]
+   ],
+   "trechos": null,
+   "hash": "aaf19c3ce616ddfa"
+  },
+  "tel_estacao_m.opus": {
+   "id": "tel_estacao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu falei pra descer na Trianon, não na Consolação... agora anda, ué."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f472ed6d99496a38"
+  },
+  "tel_estacao_f.opus": {
+   "id": "tel_estacao",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu falei pra descer na Trianon, não na Consolação... agora anda, ué."
+    ]
+   ],
+   "trechos": null,
+   "hash": "29a8bf577c106abc"
+  },
+  "tel_vo_m.opus": {
+   "id": "tel_vo",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Vó, aperta o botão verde... o verde, vó... isso, agora eu tô te vendo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "825a91906c7db1c5"
+  },
+  "tel_vo_f.opus": {
+   "id": "tel_vo",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Vó, aperta o botão verde... o verde, vó... isso, agora eu tô te vendo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0a3d5d2275a5a0c3"
+  },
+  "tel_chuva_m.opus": {
+   "id": "tel_chuva",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Não vou conseguir, tá um dilúvio... tô debaixo da marquise esperando passar."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5bdfc0d595322043"
+  },
+  "tel_chuva_f.opus": {
+   "id": "tel_chuva",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Não vou conseguir, tá um dilúvio... tô debaixo da marquise esperando passar."
+    ]
+   ],
+   "trechos": null,
+   "hash": "ff841a85774015d0"
+  },
+  "tel_calor_m.opus": {
+   "id": "tel_calor",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [
+    "calor"
+   ],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Trinta graus e eu de blusa de frio, saí de casa era inverno."
+    ]
+   ],
+   "trechos": null,
+   "hash": "2c742e2bc6f83c9c"
+  },
+  "tel_calor_f.opus": {
+   "id": "tel_calor",
+   "tipo": "telefone",
+   "titulo": null,
+   "contexto": [
+    "calor"
+   ],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Trinta graus e eu de blusa de frio, saí de casa era inverno."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a2087c6f8fdcf94d"
+  },
+  "dup_almoco_0.opus": {
+   "id": "dup_almoco",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "almoco"
+   ],
+   "vozes": [
+    "Vilaca - Energetic",
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "mineiro",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Vamo almoçar onde?"
+    ],
+    [
+     1,
+     "No quilo de sempre."
+    ],
+    [
+     0,
+     "De novo?"
+    ],
+    [
+     1,
+     "É bom e é perto."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.28
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.28,
+     "fim": 2.56
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.56,
+     "fim": 3.52
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 3.52,
+     "fim": 5.12
+    }
+   ],
+   "hash": "9ef9daeb04b6cbca"
+  },
+  "dup_almoco_1.opus": {
+   "id": "dup_almoco",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "almoco"
+   ],
+   "vozes": [
+    "Jenifer",
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "interior",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Vamo almoçar onde?"
+    ],
+    [
+     1,
+     "No quilo de sempre."
+    ],
+    [
+     0,
+     "De novo?"
+    ],
+    [
+     1,
+     "É bom e é perto."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.36
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.36,
+     "fim": 2.72
+    },
+    {
+     "quem": 0,
+     "fala": 2,
+     "ini": 2.72,
+     "fim": 3.76
+    },
+    {
+     "quem": 1,
+     "fala": 3,
+     "ini": 3.76,
+     "fim": 5.44
+    }
+   ],
+   "hash": "5e467729f6078637"
+  },
+  "dup_fila_0.opus": {
+   "id": "dup_fila",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident",
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "nordestino",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Essa fila é pra quê?"
+    ],
+    [
+     1,
+     "Não sei, mas se tem fila deve ser bom."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.92
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.92,
+     "fim": 5.04
+    }
+   ],
+   "hash": "6a77de6aaed6bd64"
+  },
+  "dup_fila_1.opus": {
+   "id": "dup_fila",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz",
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Essa fila é pra quê?"
+    ],
+    [
+     1,
+     "Não sei, mas se tem fila deve ser bom."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.92
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.92,
+     "fim": 4.96
+    }
+   ],
+   "hash": "31093f865c790195"
+  },
+  "dup_guarda_chuva_0.opus": {
+   "id": "dup_guarda_chuva",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual",
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê trouxe guarda-chuva?"
+    ],
+    [
+     1,
+     "Trouxe. Tá em casa."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.6
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.6,
+     "fim": 3.36
+    }
+   ],
+   "hash": "08b7779c04936b92"
+  },
+  "dup_guarda_chuva_1.opus": {
+   "id": "dup_guarda_chuva",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "Jenifer",
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "interior",
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Cê trouxe guarda-chuva?"
+    ],
+    [
+     1,
+     "Trouxe. Tá em casa."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.68
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.68,
+     "fim": 3.36
+    }
+   ],
+   "hash": "9622941d97e79356"
+  },
+  "dup_bike_0.opus": {
+   "id": "dup_bike",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic",
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "mineiro",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Domingo fecha a avenida, vamo de bike?"
+    ],
+    [
+     1,
+     "Se não chover. Vai chover."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.48
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.48,
+     "fim": 4.88
+    }
+   ],
+   "hash": "b9886366b7d5da34"
+  },
+  "dup_bike_1.opus": {
+   "id": "dup_bike",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz",
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Domingo fecha a avenida, vamo de bike?"
+    ],
+    [
+     1,
+     "Se não chover. Vai chover."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 2.8
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 2.8,
+     "fim": 5.04
+    }
+   ],
+   "hash": "3e38ec186dcf7ea7"
+  },
+  "dup_cafe_0.opus": {
+   "id": "dup_cafe",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual",
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "paulistano",
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Quanto tá o café ali?"
+    ],
+    [
+     1,
+     "Mais caro que o almoço."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.6
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.6,
+     "fim": 3.36
+    }
+   ],
+   "hash": "907621dc8205f298"
+  },
+  "dup_cafe_1.opus": {
+   "id": "dup_cafe",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer",
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "interior",
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Quanto tá o café ali?"
+    ],
+    [
+     1,
+     "Mais caro que o almoço."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.52
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.52,
+     "fim": 3.2
+    }
+   ],
+   "hash": "5b24c6311db6ef46"
+  },
+  "dup_onibus_0.opus": {
+   "id": "dup_onibus",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "ponto_onibus"
+   ],
+   "vozes": [
+    "Vilaca - Energetic",
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "m",
+    "f"
+   ],
+   "sotaques": [
+    "mineiro",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "O ônibus passou?"
+    ],
+    [
+     1,
+     "Passaram três. Nenhum era o nosso."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.2
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.2,
+     "fim": 4.08
+    }
+   ],
+   "hash": "d1b1eedda12c6e17"
+  },
+  "dup_onibus_1.opus": {
+   "id": "dup_onibus",
+   "tipo": "dupla",
+   "titulo": null,
+   "contexto": [
+    "ponto_onibus"
+   ],
+   "vozes": [
+    "Larissa Diniz",
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "f",
+    "m"
+   ],
+   "sotaques": [
+    "paulistano",
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "O ônibus passou?"
+    ],
+    [
+     1,
+     "Passaram três. Nenhum era o nosso."
+    ]
+   ],
+   "trechos": [
+    {
+     "quem": 0,
+     "fala": 0,
+     "ini": 0.0,
+     "fim": 1.28
+    },
+    {
+     "quem": 1,
+     "fala": 1,
+     "ini": 1.28,
+     "fim": 4.16
+    }
+   ],
+   "hash": "060fde7a85213c36"
+  },
+  "amb_agua_m.opus": {
+   "id": "amb_agua",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha a água, água gelada!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "8f40015ce3715374"
+  },
+  "amb_agua_f.opus": {
+   "id": "amb_agua",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha a água, água gelada!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "04518a8eedef8a7a"
+  },
+  "amb_chuva_m.opus": {
+   "id": "amb_chuva",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Guarda-chuva, capa de chuva, olha a chuva aí!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "5db3f6f752b50f04"
+  },
+  "amb_chuva_f.opus": {
+   "id": "amb_chuva",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [
+    "chuva"
+   ],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Guarda-chuva, capa de chuva, olha a chuva aí!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "b80a4cf78acf9b0e"
+  },
+  "amb_milho_m.opus": {
+   "id": "amb_milho",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Milho verde, pamonha, tá quentinho!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "cc9b8ade07cc94ff"
+  },
+  "amb_milho_f.opus": {
+   "id": "amb_milho",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Milho verde, pamonha, tá quentinho!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "c2bced3761729b40"
+  },
+  "amb_capinha_m.opus": {
+   "id": "amb_capinha",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Capinha, película, carregador!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "c0dca158182f0fe1"
+  },
+  "amb_capinha_f.opus": {
+   "id": "amb_capinha",
+   "tipo": "ambulante",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Capinha, película, carregador!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "30828e72e7778a32"
+  },
+  "ent_endereco_m.opus": {
+   "id": "ent_endereco",
+   "tipo": "entregador",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Paulista mil quatrocentos e noventa e nove... é do outro lado, claro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "7c3aa86e1eace289"
+  },
+  "ent_endereco_f.opus": {
+   "id": "ent_endereco",
+   "tipo": "entregador",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Paulista mil quatrocentos e noventa e nove... é do outro lado, claro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "3656b93c8b8f6015"
+  },
+  "tur_museu_m.opus": {
+   "id": "tur_museu",
+   "tipo": "turista",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Com licença, o museu é esse prédio vermelho?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "8299adaeb5869ec4"
+  },
+  "tur_museu_f.opus": {
+   "id": "tur_museu",
+   "tipo": "turista",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Com licença, o museu é esse prédio vermelho?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "65a9b47057f99cfb"
+  },
+  "esb_reclama_m.opus": {
+   "id": "esb_reclama",
+   "tipo": "esbarrao",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, olha por onde anda!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "a2e9208c25bed0f2"
+  },
+  "esb_reclama_f.opus": {
+   "id": "esb_reclama",
+   "tipo": "esbarrao",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, olha por onde anda!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "f0bfe401d56fff0f"
+  },
+  "esb_desculpa_m.opus": {
+   "id": "esb_desculpa",
+   "tipo": "esbarrao",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa, foi mal."
+    ]
+   ],
+   "trechos": null,
+   "hash": "acc2d5c258604f4b"
+  },
+  "esb_desculpa_f.opus": {
+   "id": "esb_desculpa",
+   "tipo": "esbarrao",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa, foi mal."
+    ]
+   ],
+   "trechos": null,
+   "hash": "585666e5ae1178df"
+  },
+  "rua_trocado_m.opus": {
+   "id": "rua_trocado",
+   "tipo": "pedido",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Moço, tem um trocado pra um café?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "5002517c8de188eb"
+  },
+  "rua_trocado_f.opus": {
+   "id": "rua_trocado",
+   "tipo": "pedido",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Moço, tem um trocado pra um café?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "dd2a5edccafe95fb"
+  },
+  "rua_bencao_m.opus": {
+   "id": "rua_bencao",
+   "tipo": "pedido",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Deus abençoe, bom dia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "68cff43de514cbeb"
+  },
+  "rua_bencao_f.opus": {
+   "id": "rua_bencao",
+   "tipo": "pedido",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Deus abençoe, bom dia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "ce8907552e75b229"
+  },
+  "roubo_vitima_m.opus": {
+   "id": "roubo_vitima",
+   "tipo": "roubo",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Ei, meu celular! Pega ladrão!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "379c1177a59c1106"
+  },
+  "roubo_vitima_f.opus": {
+   "id": "roubo_vitima",
+   "tipo": "roubo",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Ei, meu celular! Pega ladrão!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "38b0db92e10d2fec"
+  }
+ },
+ "modelo": "eleven_v4"
+}
