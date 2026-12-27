@@ -1,0 +1,3590 @@
+{
+"modelo": "eleven_v4",
+"falas": {
+"g01_m_cq1": {
+"texto": "Opa, tudo certo. E com você?",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 21157
+},
+"g01_m_cq2": {
+"texto": "Tudo na paz, meu. Obrigado por perguntar.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 25242
+},
+"g01_m_cn": {
+"texto": "Tudo indo. E aí?",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 14599
+},
+"g01_m_cf": {
+"texto": "Agora não dá, tô atrasando.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 20907
+},
+"g01_m_ch": {
+"texto": "Pois é, saí de casa com sol. Vai entender.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 31288
+},
+"g01_m_ca": {
+"texto": "Tá demais. Tô andando só pela sombra.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 27315
+},
+"g01_m_cg": {
+"texto": "Esfriou mesmo. Ainda bem que eu trouxe blusa.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 29790
+},
+"g01_m_cl": {
+"texto": "Segue a avenida que tem placa, não tem erro.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 26847
+},
+"g01_m_cd": {
+"texto": "Vai no parque. É de graça e tem sombra.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 27662
+},
+"g01_m_cp": {
+"texto": "Já faz uns vinte minutos. A gente acostuma.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 27284
+},
+"g01_m_cv": {
+"texto": "Passo aqui quase todo dia, virou caminho.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 28870
+},
+"g01_m_ct": {
+"texto": "Nem fala. Hoje o dia rendeu pouco e cansou muito.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 38433
+},
+"g01_m_cb": {
+"texto": "Cedo demais pro meu gosto. Mas vamos lá.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 28582
+},
+"g01_m_cm": {
+"texto": "Ainda não. Tô indo agora, aliás.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 22327
+},
+"g01_m_ck": {
+"texto": "Café eu não recuso nunca.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 16184
+},
+"g01_m_cr": {
+"texto": "Na travessa de baixo tem um quilo bem honesto.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 27602
+},
+"g01_m_cs1": {
+"texto": "É isso aí. Deixa eu ir, tô em cima da hora.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 25974
+},
+"g01_m_cs2": {
+"texto": "Pois é. Foi bom trocar uma ideia.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24165
+},
+"g01_m_ia1": {
+"texto": "Oi? Falou comigo?",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 13321
+},
+"g01_m_ia2": {
+"texto": "Que é isso, meu? Eu nem te conheço.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 22915
+},
+"g01_m_ia3": {
+"texto": "Tá. Vou fingir que não ouvi.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 21760
+},
+"g01_m_ib1": {
+"texto": "De novo? Procura outro pra descontar.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24191
+},
+"g01_m_ib2": {
+"texto": "Olha, já deu. Para com isso.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 22655
+},
+"g01_m_ic": {
+"texto": "Chega. Tô indo embora.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 15630
+},
+"g01_m_ap": {
+"texto": "Tá bom. Deixa pra lá.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 14250
+},
+"g01_m_ar": {
+"texto": "Agora quer calma? Pensasse antes.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24907
+},
+"g01_m_ss1": {
+"texto": "Tranquilo. Acontece com todo mundo.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24837
+},
+"g01_m_ss2": {
+"texto": "Beleza, desculpa aceita. Dia ruim é fogo.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 33132
+},
+"g01_m_sr": {
+"texto": "Desculpa não apaga o que cê falou.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 21908
+},
+"g01_m_dq1": {
+"texto": "Valeu, bom dia pra você também.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 21104
+},
+"g01_m_dq2": {
+"texto": "Falou. Se cuida por aí.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 16624
+},
+"g01_m_df": {
+"texto": "Tá. Tchau.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 9216
+},
+"g01_m_va": {
+"texto": "Fraco de manhã, melhora no fim da tarde.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 26016
+},
+"g01_m_vp": {
+"texto": "Tá baratinho. Escolhe que a gente conversa.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24524
+},
+"g01_m_vd": {
+"texto": "Pra levar dois eu faço um preço bom.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 23008
+},
+"g01_m_vb": {
+"texto": "Pode confiar. Quem compra volta.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 21980
+},
+"g01_m_vt": {
+"texto": "Já vai pra oito anos nessa calçada.",
+"voz": "5IjRROLPhTcQfWNFH7GD",
+"bytes": 24494
+},
+"g01_f_cq1": {
+"texto": "Opa, tudo certo. E com você?",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 22500
+},
+"g01_f_cq2": {
+"texto": "Tudo na paz, meu. Obrigada por perguntar.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 26590
+},
+"g01_f_cn": {
+"texto": "Tudo indo. E aí?",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 16022
+},
+"g01_f_cf": {
+"texto": "Agora não dá, tô atrasando.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 20250
+},
+"g01_f_ch": {
+"texto": "Pois é, saí de casa com sol. Vai entender.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 31601
+},
+"g01_f_ca": {
+"texto": "Tá demais. Tô andando só pela sombra.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28679
+},
+"g01_f_cg": {
+"texto": "Esfriou mesmo. Ainda bem que eu trouxe blusa.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 29519
+},
+"g01_f_cl": {
+"texto": "Segue a avenida que tem placa, não tem erro.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 26993
+},
+"g01_f_cd": {
+"texto": "Vai no parque. É de graça e tem sombra.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28725
+},
+"g01_f_cp": {
+"texto": "Já faz uns vinte minutos. A gente acostuma.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28741
+},
+"g01_f_cv": {
+"texto": "Passo aqui quase todo dia, virou caminho.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28407
+},
+"g01_f_ct": {
+"texto": "Nem fala. Hoje o dia rendeu pouco e cansou muito.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 39560
+},
+"g01_f_cb": {
+"texto": "Cedo demais pro meu gosto. Mas vamos lá.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28029
+},
+"g01_f_cm": {
+"texto": "Ainda não. Tô indo agora, aliás.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24840
+},
+"g01_f_ck": {
+"texto": "Café eu não recuso nunca.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 21467
+},
+"g01_f_cr": {
+"texto": "Na travessa de baixo tem um quilo bem honesto.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 28944
+},
+"g01_f_cs1": {
+"texto": "É isso aí. Deixa eu ir, tô em cima da hora.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 25795
+},
+"g01_f_cs2": {
+"texto": "Pois é. Foi bom trocar uma ideia.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 23003
+},
+"g01_f_ia1": {
+"texto": "Oi? Falou comigo?",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 14613
+},
+"g01_f_ia2": {
+"texto": "Que é isso, meu? Eu nem te conheço.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24344
+},
+"g01_f_ia3": {
+"texto": "Tá. Vou fingir que não ouvi.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 19718
+},
+"g01_f_ib1": {
+"texto": "De novo? Procura outro pra descontar.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 26211
+},
+"g01_f_ib2": {
+"texto": "Olha, já deu. Para com isso.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 22166
+},
+"g01_f_ic": {
+"texto": "Chega. Tô indo embora.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 15072
+},
+"g01_f_ap": {
+"texto": "Tá bom. Deixa pra lá.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 14355
+},
+"g01_f_ar": {
+"texto": "Agora quer calma? Pensasse antes.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24734
+},
+"g01_f_ss1": {
+"texto": "Tranquilo. Acontece com todo mundo.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24129
+},
+"g01_f_ss2": {
+"texto": "Beleza, desculpa aceita. Dia ruim é fogo.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 34065
+},
+"g01_f_sr": {
+"texto": "Desculpa não apaga o que cê falou.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 22690
+},
+"g01_f_dq1": {
+"texto": "Valeu, bom dia pra você também.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 20593
+},
+"g01_f_dq2": {
+"texto": "Falou. Se cuida por aí.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 16710
+},
+"g01_f_df": {
+"texto": "Tá. Tchau.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 10500
+},
+"g01_f_va": {
+"texto": "Fraco de manhã, melhora no fim da tarde.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 26251
+},
+"g01_f_vp": {
+"texto": "Tá baratinho. Escolhe que a gente conversa.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 26457
+},
+"g01_f_vd": {
+"texto": "Pra levar dois eu faço um preço bom.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24626
+},
+"g01_f_vb": {
+"texto": "Pode confiar. Quem compra volta.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 23118
+},
+"g01_f_vt": {
+"texto": "Já vai pra oito anos nessa calçada.",
+"voz": "4PNBmCCUBwRktp7B7R1y",
+"bytes": 24789
+},
+"g02_m_cq1": {
+"texto": "Tudo bom, graças a Deus. E contigo?",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 23037
+},
+"g02_m_cq2": {
+"texto": "Oxe, tudo ótimo. Que bom que perguntou.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 23248
+},
+"g02_m_cn": {
+"texto": "Vou bem. Diga lá.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 12674
+},
+"g02_m_cf": {
+"texto": "Agora eu não posso, viu? Com licença.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 20034
+},
+"g02_m_ch": {
+"texto": "É bom que refresca. Ruim é o sapato molhado.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 29806
+},
+"g02_m_ca": {
+"texto": "Calor desse e eu de calça comprida.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 21972
+},
+"g02_m_cg": {
+"texto": "Esse frio não é pra mim, não.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 15158
+},
+"g02_m_cl": {
+"texto": "É só seguir em frente e olhar as placas.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 21175
+},
+"g02_m_cd": {
+"texto": "O museu é bonito. Só aquele vão já vale.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26782
+},
+"g02_m_cp": {
+"texto": "Tô esperando faz é tempo. Um dia ele chega.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 27744
+},
+"g02_m_cv": {
+"texto": "Venho sempre. Aqui passa o mundo inteiro.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 24455
+},
+"g02_m_ct": {
+"texto": "Hoje foi pesado, viu? Mas tá acabando.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26093
+},
+"g02_m_cb": {
+"texto": "Acordei antes do galo hoje.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 16337
+},
+"g02_m_cm": {
+"texto": "Tô varado de fome. Vou agora mesmo.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 22244
+},
+"g02_m_ck": {
+"texto": "Um cafezinho sempre ajeita as coisas.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 19417
+},
+"g02_m_cr": {
+"texto": "Tem um lugar bom na rua de trás. Comida de casa.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26774
+},
+"g02_m_cs1": {
+"texto": "É desse jeito mesmo. Vou chegando, viu?",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 20791
+},
+"g02_m_cs2": {
+"texto": "Conversa boa, mas o relógio não espera.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 23543
+},
+"g02_m_ia1": {
+"texto": "Oxente, que agonia é essa?",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 16273
+},
+"g02_m_ia2": {
+"texto": "Me respeite, que eu não lhe fiz nada.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 20338
+},
+"g02_m_ia3": {
+"texto": "Tá falando isso por quê?",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 14573
+},
+"g02_m_ib1": {
+"texto": "Você tá procurando problema, e aqui não tem.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 25101
+},
+"g02_m_ib2": {
+"texto": "Baixe esse tom comigo.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 12359
+},
+"g02_m_ic": {
+"texto": "Pronto, acabou a conversa.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 15775
+},
+"g02_m_ap": {
+"texto": "Tá certo. Vamos deixar por isso mesmo.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 18921
+},
+"g02_m_ar": {
+"texto": "Calma tenho eu. Quem gritou foi você.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 22868
+},
+"g02_m_ss1": {
+"texto": "Tá desculpado. Vamos em frente.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 17462
+},
+"g02_m_ss2": {
+"texto": "Tudo bem. Reconhecer já é muita coisa.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26029
+},
+"g02_m_sr": {
+"texto": "Guarde sua desculpa. Hoje eu não quero.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 22776
+},
+"g02_m_dq1": {
+"texto": "Vá com Deus. Bom dia pra você.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 17885
+},
+"g02_m_dq2": {
+"texto": "Até mais. Foi um prazer.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 15737
+},
+"g02_m_df": {
+"texto": "Vá, vá. Já foi tarde.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 18344
+},
+"g02_m_va": {
+"texto": "Graças a Deus, hoje tá saindo bem.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 23817
+},
+"g02_m_vp": {
+"texto": "É barato, viu? Pode olhar sem compromisso.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 22902
+},
+"g02_m_vd": {
+"texto": "Já tá no osso, mas pra você eu ajeito.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26259
+},
+"g02_m_vb": {
+"texto": "É coisa boa. Eu mesmo uso.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 17905
+},
+"g02_m_vt": {
+"texto": "Faz tempo. Cheguei aqui com uma sacola só.",
+"voz": "r8HSMCtN8enikEaw40jM",
+"bytes": 26413
+},
+"g02_f_cq1": {
+"texto": "Tudo bom, graças a Deus. E contigo?",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 27234
+},
+"g02_f_cq2": {
+"texto": "Oxe, tudo ótimo. Que bom que perguntou.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 27376
+},
+"g02_f_cn": {
+"texto": "Vou bem. Diga lá.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 14333
+},
+"g02_f_cf": {
+"texto": "Agora eu não posso, viu? Com licença.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 24430
+},
+"g02_f_ch": {
+"texto": "É bom que refresca. Ruim é o sapato molhado.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 33512
+},
+"g02_f_ca": {
+"texto": "Calor desse e eu de calça comprida.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25635
+},
+"g02_f_cg": {
+"texto": "Esse frio não é pra mim, não.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 17393
+},
+"g02_f_cl": {
+"texto": "É só seguir em frente e olhar as placas.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25535
+},
+"g02_f_cd": {
+"texto": "O museu é bonito. Só aquele vão já vale.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 30418
+},
+"g02_f_cp": {
+"texto": "Tô esperando faz é tempo. Um dia ele chega.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 30679
+},
+"g02_f_cv": {
+"texto": "Venho sempre. Aqui passa o mundo inteiro.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 29431
+},
+"g02_f_ct": {
+"texto": "Hoje foi pesado, viu? Mas tá acabando.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25622
+},
+"g02_f_cb": {
+"texto": "Acordei antes do galo hoje.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 19254
+},
+"g02_f_cm": {
+"texto": "Tô varada de fome. Vou agora mesmo.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 28526
+},
+"g02_f_ck": {
+"texto": "Um cafezinho sempre ajeita as coisas.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 24660
+},
+"g02_f_cr": {
+"texto": "Tem um lugar bom na rua de trás. Comida de casa.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 31048
+},
+"g02_f_cs1": {
+"texto": "É desse jeito mesmo. Vou chegando, viu?",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 24623
+},
+"g02_f_cs2": {
+"texto": "Conversa boa, mas o relógio não espera.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25805
+},
+"g02_f_ia1": {
+"texto": "Oxente, que agonia é essa?",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 19617
+},
+"g02_f_ia2": {
+"texto": "Me respeite, que eu não lhe fiz nada.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 22511
+},
+"g02_f_ia3": {
+"texto": "Tá falando isso por quê?",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 16987
+},
+"g02_f_ib1": {
+"texto": "Você tá procurando problema, e aqui não tem.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 27001
+},
+"g02_f_ib2": {
+"texto": "Baixe esse tom comigo.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 13680
+},
+"g02_f_ic": {
+"texto": "Pronto, acabou a conversa.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 17922
+},
+"g02_f_ap": {
+"texto": "Tá certo. Vamos deixar por isso mesmo.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 21672
+},
+"g02_f_ar": {
+"texto": "Calma tenho eu. Quem gritou foi você.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 26287
+},
+"g02_f_ss1": {
+"texto": "Tá desculpado. Vamos em frente.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 19750
+},
+"g02_f_ss2": {
+"texto": "Tudo bem. Reconhecer já é muita coisa.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 29330
+},
+"g02_f_sr": {
+"texto": "Guarde sua desculpa. Hoje eu não quero.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 22931
+},
+"g02_f_dq1": {
+"texto": "Vá com Deus. Bom dia pra você.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 22744
+},
+"g02_f_dq2": {
+"texto": "Até mais. Foi um prazer.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 17297
+},
+"g02_f_df": {
+"texto": "Vá, vá. Já foi tarde.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 21256
+},
+"g02_f_va": {
+"texto": "Graças a Deus, hoje tá saindo bem.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25242
+},
+"g02_f_vp": {
+"texto": "É barato, viu? Pode olhar sem compromisso.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 25583
+},
+"g02_f_vd": {
+"texto": "Já tá no osso, mas pra você eu ajeito.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 27219
+},
+"g02_f_vb": {
+"texto": "É coisa boa. Eu mesma uso.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 21496
+},
+"g02_f_vt": {
+"texto": "Faz tempo. Cheguei aqui com uma sacola só.",
+"voz": "YLbVGkIB1qwI47brsSiF",
+"bytes": 29694
+},
+"g03_m_cq1": {
+"texto": "Tudo ótimo! E com você, tudo bem?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 22688
+},
+"g03_m_cq2": {
+"texto": "Opa! Melhor agora. Tudo joia?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 22208
+},
+"g03_m_cn": {
+"texto": "Tudo certinho. Pode falar.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 16194
+},
+"g03_m_cf": {
+"texto": "Ai, agora eu tô correndo muito. Desculpa!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 26489
+},
+"g03_m_ch": {
+"texto": "Eu nem trouxe guarda-chuva, acredita?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 23087
+},
+"g03_m_ca": {
+"texto": "Quente demais! Tô sonhando com uma piscina.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 29320
+},
+"g03_m_cg": {
+"texto": "Tá frio e eu nem sinto mais a mão!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 23681
+},
+"g03_m_cl": {
+"texto": "É pertinho! Segue reto e vai olhando as placas.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 30754
+},
+"g03_m_cd": {
+"texto": "Sobe num mirante. A vista daqui é linda!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 30051
+},
+"g03_m_cp": {
+"texto": "Nossa, já perdi a conta dos minutos!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 25974
+},
+"g03_m_cv": {
+"texto": "Adoro vir aqui. Sempre tem coisa nova!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 26909
+},
+"g03_m_ct": {
+"texto": "Correria total! Mas tô terminando, viu?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 28618
+},
+"g03_m_cb": {
+"texto": "Já tô no segundo café, acredita?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 23488
+},
+"g03_m_cm": {
+"texto": "Ainda não! E já passou da hora.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 24187
+},
+"g03_m_ck": {
+"texto": "Nossa, bora! Um café agora salvava meu dia.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 35116
+},
+"g03_m_cr": {
+"texto": "Tem um quilo ótimo ali na paralela. Vai cedo!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 31068
+},
+"g03_m_cs1": {
+"texto": "Né? É o que eu sempre falo!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 19949
+},
+"g03_m_cs2": {
+"texto": "Adorei a conversa. Tenho que correr!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 21589
+},
+"g03_m_ia1": {
+"texto": "Nossa! De onde veio isso?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 18005
+},
+"g03_m_ia2": {
+"texto": "Que grosseria! Eu tava aqui na minha.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 23522
+},
+"g03_m_ia3": {
+"texto": "Ah, tá. Alguém acordou mal hoje.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 27983
+},
+"g03_m_ib1": {
+"texto": "De novo? Você não cansa, não?",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 19259
+},
+"g03_m_ib2": {
+"texto": "Olha, mais uma e eu chamo alguém.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 24206
+},
+"g03_m_ic": {
+"texto": "Quer saber? Tchau!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 13065
+},
+"g03_m_ap": {
+"texto": "Tá, tudo bem. Já passou.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 19245
+},
+"g03_m_ar": {
+"texto": "Paz? Depois de tudo isso? Sei.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 26651
+},
+"g03_m_ss1": {
+"texto": "Imagina! Já esqueci.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 16760
+},
+"g03_m_ss2": {
+"texto": "Ah, que bom. Fico até mais leve.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 23483
+},
+"g03_m_sr": {
+"texto": "Não, não. Falou, agora aguenta.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 24821
+},
+"g03_m_dq1": {
+"texto": "Tchau! Tudo de bom pra você!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 21738
+},
+"g03_m_dq2": {
+"texto": "Valeu! Aproveita o dia!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 16570
+},
+"g03_m_df": {
+"texto": "Tá, tchau. Nem precisava.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 22803
+},
+"g03_m_va": {
+"texto": "Hoje tá uma beleza! Não parei ainda.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 28935
+},
+"g03_m_vp": {
+"texto": "Pertinho de nada! Leva um.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 20433
+},
+"g03_m_vd": {
+"texto": "Leva dois que eu capricho no preço!",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 21374
+},
+"g03_m_vb": {
+"texto": "É ótimo! Se não gostar, volta aqui.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 22873
+},
+"g03_m_vt": {
+"texto": "Cinco anos! Conheço todo mundo.",
+"voz": "VTOydm0boYf1E4rUz1Qx",
+"bytes": 25992
+},
+"g03_f_cq1": {
+"texto": "Tudo ótimo! E com você, tudo bem?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 24902
+},
+"g03_f_cq2": {
+"texto": "Opa! Melhor agora. Tudo joia?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 23486
+},
+"g03_f_cn": {
+"texto": "Tudo certinho. Pode falar.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 17780
+},
+"g03_f_cf": {
+"texto": "Ai, agora eu tô correndo muito. Desculpa!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 28149
+},
+"g03_f_ch": {
+"texto": "Eu nem trouxe guarda-chuva, acredita?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 27925
+},
+"g03_f_ca": {
+"texto": "Quente demais! Tô sonhando com uma piscina.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 30636
+},
+"g03_f_cg": {
+"texto": "Tá frio e eu nem sinto mais a mão!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 23919
+},
+"g03_f_cl": {
+"texto": "É pertinho! Segue reto e vai olhando as placas.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 33026
+},
+"g03_f_cd": {
+"texto": "Sobe num mirante. A vista daqui é linda!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 30157
+},
+"g03_f_cp": {
+"texto": "Nossa, já perdi a conta dos minutos!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 27109
+},
+"g03_f_cv": {
+"texto": "Adoro vir aqui. Sempre tem coisa nova!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 27989
+},
+"g03_f_ct": {
+"texto": "Correria total! Mas tô terminando, viu?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 29263
+},
+"g03_f_cb": {
+"texto": "Já tô no segundo café, acredita?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 24606
+},
+"g03_f_cm": {
+"texto": "Ainda não! E já passou da hora.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 25930
+},
+"g03_f_ck": {
+"texto": "Nossa, bora! Um café agora salvava meu dia.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 37667
+},
+"g03_f_cr": {
+"texto": "Tem um quilo ótimo ali na paralela. Vai cedo!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 30602
+},
+"g03_f_cs1": {
+"texto": "Né? É o que eu sempre falo!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 21518
+},
+"g03_f_cs2": {
+"texto": "Adorei a conversa. Tenho que correr!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 24477
+},
+"g03_f_ia1": {
+"texto": "Nossa! De onde veio isso?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 20184
+},
+"g03_f_ia2": {
+"texto": "Que grosseria! Eu tava aqui na minha.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 25124
+},
+"g03_f_ia3": {
+"texto": "Ah, tá. Alguém acordou mal hoje.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 28071
+},
+"g03_f_ib1": {
+"texto": "De novo? Você não cansa, não?",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 22389
+},
+"g03_f_ib2": {
+"texto": "Olha, mais uma e eu chamo alguém.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 23403
+},
+"g03_f_ic": {
+"texto": "Quer saber? Tchau!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 15051
+},
+"g03_f_ap": {
+"texto": "Tá, tudo bem. Já passou.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 19893
+},
+"g03_f_ar": {
+"texto": "Paz? Depois de tudo isso? Sei.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 28120
+},
+"g03_f_ss1": {
+"texto": "Imagina! Já esqueci.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 19162
+},
+"g03_f_ss2": {
+"texto": "Ah, que bom. Fico até mais leve.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 24544
+},
+"g03_f_sr": {
+"texto": "Não, não. Falou, agora aguenta.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 30010
+},
+"g03_f_dq1": {
+"texto": "Tchau! Tudo de bom pra você!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 22144
+},
+"g03_f_dq2": {
+"texto": "Valeu! Aproveita o dia!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 17959
+},
+"g03_f_df": {
+"texto": "Tá, tchau. Nem precisava.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 24168
+},
+"g03_f_va": {
+"texto": "Hoje tá uma beleza! Não parei ainda.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 29300
+},
+"g03_f_vp": {
+"texto": "Pertinho de nada! Leva um.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 20903
+},
+"g03_f_vd": {
+"texto": "Leva dois que eu capricho no preço!",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 23038
+},
+"g03_f_vb": {
+"texto": "É ótimo! Se não gostar, volta aqui.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 25263
+},
+"g03_f_vt": {
+"texto": "Cinco anos! Conheço todo mundo.",
+"voz": "Jcktwk9Pl4yzm5vqSdT1",
+"bytes": 27341
+},
+"g04_m_cq1": {
+"texto": "Fala! Tudo tranquilo. E você?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 23085
+},
+"g04_m_cq2": {
+"texto": "Suave demais. E aí, como é que tá?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 25136
+},
+"g04_m_cn": {
+"texto": "De boa. Qual foi?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 13590
+},
+"g04_m_cf": {
+"texto": "Cara, agora não dá. Fica pra outra.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 23917
+},
+"g04_m_ch": {
+"texto": "Chove assim e a cidade para, né?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 21469
+},
+"g04_m_ca": {
+"texto": "Calor eu tiro de letra. Falta é praia.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 26508
+},
+"g04_m_cg": {
+"texto": "Frio desse, só debaixo da coberta.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 23584
+},
+"g04_m_cl": {
+"texto": "Vai direto nessa que cê acha fácil.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 20558
+},
+"g04_m_cd": {
+"texto": "Passa ali no parque. É outra vibe.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 22450
+},
+"g04_m_cp": {
+"texto": "Já era pra ter vindo uns três.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 17841
+},
+"g04_m_cv": {
+"texto": "Vim conhecer e acabei ficando.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 21407
+},
+"g04_m_ct": {
+"texto": "Cansei só de lembrar do dia.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 19305
+},
+"g04_m_cb": {
+"texto": "Acordar cedo assim devia ser proibido.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 24497
+},
+"g04_m_cm": {
+"texto": "Nada ainda. Tô só o buraco.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 21574
+},
+"g04_m_ck": {
+"texto": "Café gelado, então, nem se fala.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 24062
+},
+"g04_m_cr": {
+"texto": "Tem um lugar simples na esquina. Come bem e barato.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 31055
+},
+"g04_m_cs1": {
+"texto": "É isso, cara. A gente vai levando.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 19514
+},
+"g04_m_cs2": {
+"texto": "Papo bom. Mas tenho que meter o pé.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 25389
+},
+"g04_m_ia1": {
+"texto": "Ih, qual foi? Tá maluco?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 18985
+},
+"g04_m_ia2": {
+"texto": "Cara, eu nem te conheço.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 17874
+},
+"g04_m_ia3": {
+"texto": "Relaxa aí, que eu tô quieto.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 16840
+},
+"g04_m_ib1": {
+"texto": "Vai continuar mesmo? Sério?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 18273
+},
+"g04_m_ib2": {
+"texto": "Tu tá passando do limite, hein?",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 16517
+},
+"g04_m_ic": {
+"texto": "Na moral, fui.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 12457
+},
+"g04_m_ap": {
+"texto": "Já é. Morreu aqui.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 15042
+},
+"g04_m_ar": {
+"texto": "Agora vem com calma? Ah, para.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 25237
+},
+"g04_m_ss1": {
+"texto": "Tranquilo, cara. Sem problema.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 19703
+},
+"g04_m_ss2": {
+"texto": "Já é. Todo mundo erra.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 17701
+},
+"g04_m_sr": {
+"texto": "Desculpa nada. Segue teu caminho.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 19768
+},
+"g04_m_dq1": {
+"texto": "Valeu, fica na paz!",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 15574
+},
+"g04_m_dq2": {
+"texto": "Falou! Até a próxima.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 14882
+},
+"g04_m_df": {
+"texto": "Vai lá, vai.",
+"voz": "OnbWuebEBkyajRrZM9LQ",
+"bytes": 10167
+},
+"g04_f_cq1": {
+"texto": "Fala! Tudo tranquilo. E você?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 22732
+},
+"g04_f_cq2": {
+"texto": "Suave demais. E aí, como é que tá?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 26671
+},
+"g04_f_cn": {
+"texto": "De boa. Qual foi?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 13767
+},
+"g04_f_cf": {
+"texto": "Cara, agora não dá. Fica pra outra.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 24750
+},
+"g04_f_ch": {
+"texto": "Chove assim e a cidade para, né?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 23731
+},
+"g04_f_ca": {
+"texto": "Calor eu tiro de letra. Falta é praia.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 29147
+},
+"g04_f_cg": {
+"texto": "Frio desse, só debaixo da coberta.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 24091
+},
+"g04_f_cl": {
+"texto": "Vai direto nessa que cê acha fácil.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 19867
+},
+"g04_f_cd": {
+"texto": "Passa ali no parque. É outra vibe.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 23227
+},
+"g04_f_cp": {
+"texto": "Já era pra ter vindo uns três.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 18897
+},
+"g04_f_cv": {
+"texto": "Vim conhecer e acabei ficando.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 23293
+},
+"g04_f_ct": {
+"texto": "Cansei só de lembrar do dia.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 21007
+},
+"g04_f_cb": {
+"texto": "Acordar cedo assim devia ser proibido.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 26026
+},
+"g04_f_cm": {
+"texto": "Nada ainda. Tô só o buraco.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 21654
+},
+"g04_f_ck": {
+"texto": "Café gelado, então, nem se fala.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 24354
+},
+"g04_f_cr": {
+"texto": "Tem um lugar simples na esquina. Come bem e barato.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 31630
+},
+"g04_f_cs1": {
+"texto": "É isso, cara. A gente vai levando.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 20481
+},
+"g04_f_cs2": {
+"texto": "Papo bom. Mas tenho que meter o pé.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 24461
+},
+"g04_f_ia1": {
+"texto": "Ih, qual foi? Tá maluco?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 19684
+},
+"g04_f_ia2": {
+"texto": "Cara, eu nem te conheço.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 19242
+},
+"g04_f_ia3": {
+"texto": "Relaxa aí, que eu tô quieto.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 17221
+},
+"g04_f_ib1": {
+"texto": "Vai continuar mesmo? Sério?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 21057
+},
+"g04_f_ib2": {
+"texto": "Tu tá passando do limite, hein?",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 17531
+},
+"g04_f_ic": {
+"texto": "Na moral, fui.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 13220
+},
+"g04_f_ap": {
+"texto": "Já é. Morreu aqui.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 15004
+},
+"g04_f_ar": {
+"texto": "Agora vem com calma? Ah, para.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 27625
+},
+"g04_f_ss1": {
+"texto": "Tranquilo, cara. Sem problema.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 18595
+},
+"g04_f_ss2": {
+"texto": "Já é. Todo mundo erra.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 17790
+},
+"g04_f_sr": {
+"texto": "Desculpa nada. Segue teu caminho.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 21065
+},
+"g04_f_dq1": {
+"texto": "Valeu, fica na paz!",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 14869
+},
+"g04_f_dq2": {
+"texto": "Falou! Até a próxima.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 16400
+},
+"g04_f_df": {
+"texto": "Vai lá, vai.",
+"voz": "PznTnBc8X6pvixs9UkQm",
+"bytes": 10632
+},
+"g05_m_cq1": {
+"texto": "Tudo bem, graças a Deus. E você, como vai?",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 30032
+},
+"g05_m_cq2": {
+"texto": "Vou bem. Que gentileza a sua perguntar.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 26158
+},
+"g05_m_cn": {
+"texto": "Vou indo, devagar e sempre.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 23016
+},
+"g05_m_cf": {
+"texto": "Agora não posso, meu bem. Tenho consulta.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 24764
+},
+"g05_m_ch": {
+"texto": "Antigamente essa garoa durava a semana inteira.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 31080
+},
+"g05_m_ca": {
+"texto": "Com esse calor, tem que beber bastante água.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 27642
+},
+"g05_m_cg": {
+"texto": "No frio o joelho avisa antes do jornal.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 27114
+},
+"g05_m_cl": {
+"texto": "É só seguir em frente. Vá com calma.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 25959
+},
+"g05_m_cd": {
+"texto": "O parque é uma beleza. Vou lá toda semana.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 30428
+},
+"g05_m_cp": {
+"texto": "Já esperei bonde que demorava menos.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 22094
+},
+"g05_m_cv": {
+"texto": "Ando por aqui há mais de quarenta anos.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 25222
+},
+"g05_m_ct": {
+"texto": "O dia cansa mais quando a gente é velho.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 26276
+},
+"g05_m_cb": {
+"texto": "Acordo cedo desde menino. É costume.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 26075
+},
+"g05_m_cm": {
+"texto": "Já almocei. Na minha idade, onze e meia.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 26997
+},
+"g05_m_ck": {
+"texto": "Passado na hora, com pouco açúcar. Ah, que bom.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 32706
+},
+"g05_m_cr": {
+"texto": "Tem um restaurante antigo na travessa. Continua bom.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 30290
+},
+"g05_m_cs1": {
+"texto": "É assim mesmo. Fica com Deus.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 19803
+},
+"g05_m_cs2": {
+"texto": "Gostei da conversa. Hoje ninguém para mais.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 30476
+},
+"g05_m_ia1": {
+"texto": "Mas que modos são esses?",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 16987
+},
+"g05_m_ia2": {
+"texto": "Isso é jeito de falar com os outros?",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 20290
+},
+"g05_m_ia3": {
+"texto": "Eu não mereço ouvir isso.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 17531
+},
+"g05_m_ib1": {
+"texto": "Você tem mãe? Ela ia gostar de ouvir?",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 26255
+},
+"g05_m_ib2": {
+"texto": "Tenha respeito pelos meus cabelos brancos.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 25815
+},
+"g05_m_ic": {
+"texto": "Vou embora. Isso me faz mal.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 18867
+},
+"g05_m_ap": {
+"texto": "Está bem. Todos temos dias ruins.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 24911
+},
+"g05_m_ar": {
+"texto": "A calma vinha antes, não depois.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 25359
+},
+"g05_m_ss1": {
+"texto": "Está perdoado. Vá em paz.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 20731
+},
+"g05_m_ss2": {
+"texto": "Desculpa bonita é a que muda a gente.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 25870
+},
+"g05_m_sr": {
+"texto": "Hoje não. Você me magoou.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 18928
+},
+"g05_m_dq1": {
+"texto": "Vá com Deus. E leve um agasalho.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 21360
+},
+"g05_m_dq2": {
+"texto": "Até logo. Bom passeio.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 16945
+},
+"g05_m_df": {
+"texto": "Passe bem.",
+"voz": "lsVACC2oLz8DkxKi13l5",
+"bytes": 7660
+},
+"g05_f_cq1": {
+"texto": "Tudo bem, graças a Deus. E você, como vai?",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 30588
+},
+"g05_f_cq2": {
+"texto": "Vou bem. Que gentileza a sua perguntar.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 27386
+},
+"g05_f_cn": {
+"texto": "Vou indo, devagar e sempre.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 25127
+},
+"g05_f_cf": {
+"texto": "Agora não posso, meu bem. Tenho consulta.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 24457
+},
+"g05_f_ch": {
+"texto": "Antigamente essa garoa durava a semana inteira.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 29969
+},
+"g05_f_ca": {
+"texto": "Com esse calor, tem que beber bastante água.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 28667
+},
+"g05_f_cg": {
+"texto": "No frio o joelho avisa antes do jornal.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 28484
+},
+"g05_f_cl": {
+"texto": "É só seguir em frente. Vá com calma.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 23536
+},
+"g05_f_cd": {
+"texto": "O parque é uma beleza. Vou lá toda semana.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 32176
+},
+"g05_f_cp": {
+"texto": "Já esperei bonde que demorava menos.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 22561
+},
+"g05_f_cv": {
+"texto": "Ando por aqui há mais de quarenta anos.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 27423
+},
+"g05_f_ct": {
+"texto": "O dia cansa mais quando a gente é velha.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 24933
+},
+"g05_f_cb": {
+"texto": "Acordo cedo desde menina. É costume.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 27966
+},
+"g05_f_cm": {
+"texto": "Já almocei. Na minha idade, onze e meia.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 27441
+},
+"g05_f_ck": {
+"texto": "Passado na hora, com pouco açúcar. Ah, que bom.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 32383
+},
+"g05_f_cr": {
+"texto": "Tem um restaurante antigo na travessa. Continua bom.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 29409
+},
+"g05_f_cs1": {
+"texto": "É assim mesmo. Fica com Deus.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 18863
+},
+"g05_f_cs2": {
+"texto": "Gostei da conversa. Hoje ninguém para mais.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 29838
+},
+"g05_f_ia1": {
+"texto": "Mas que modos são esses?",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 16681
+},
+"g05_f_ia2": {
+"texto": "Isso é jeito de falar com os outros?",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 21536
+},
+"g05_f_ia3": {
+"texto": "Eu não mereço ouvir isso.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 16867
+},
+"g05_f_ib1": {
+"texto": "Você tem mãe? Ela ia gostar de ouvir?",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 23356
+},
+"g05_f_ib2": {
+"texto": "Tenha respeito pelos meus cabelos brancos.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 24674
+},
+"g05_f_ic": {
+"texto": "Vou embora. Isso me faz mal.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 19676
+},
+"g05_f_ap": {
+"texto": "Está bem. Todos temos dias ruins.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 24525
+},
+"g05_f_ar": {
+"texto": "A calma vinha antes, não depois.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 25674
+},
+"g05_f_ss1": {
+"texto": "Está perdoado. Vá em paz.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 21218
+},
+"g05_f_ss2": {
+"texto": "Desculpa bonita é a que muda a gente.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 26773
+},
+"g05_f_sr": {
+"texto": "Hoje não. Você me magoou.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 20844
+},
+"g05_f_dq1": {
+"texto": "Vá com Deus. E leve um agasalho.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 23078
+},
+"g05_f_dq2": {
+"texto": "Até logo. Bom passeio.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 17837
+},
+"g05_f_df": {
+"texto": "Passe bem.",
+"voz": "FrCDCQwye0euHmliGxP9",
+"bytes": 7186
+},
+"g06_m_cq1": {
+"texto": "Tudo em ordem, obrigado. E com você?",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 28519
+},
+"g06_m_cq2": {
+"texto": "Muito bem. Agradeço a pergunta.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 24728
+},
+"g06_m_cn": {
+"texto": "Pois não?",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 6790
+},
+"g06_m_cf": {
+"texto": "Peço licença, tenho um compromisso agora.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 28009
+},
+"g06_m_ch": {
+"texto": "A previsão avisou. Eu é que não acreditei.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 30421
+},
+"g06_m_ca": {
+"texto": "Está realmente abafado hoje.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 23914
+},
+"g06_m_cg": {
+"texto": "O tempo virou depressa. Convém se agasalhar.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 32378
+},
+"g06_m_cl": {
+"texto": "Siga em frente. A sinalização é clara.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 30778
+},
+"g06_m_cd": {
+"texto": "Recomendo o museu. Vale a visita com calma.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 29392
+},
+"g06_m_cp": {
+"texto": "O horário na placa é só uma sugestão.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 25572
+},
+"g06_m_cv": {
+"texto": "Venho com frequência. Resolvo tudo por aqui.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 30116
+},
+"g06_m_ct": {
+"texto": "Foi um dia longo. Falta pouco.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 24095
+},
+"g06_m_cb": {
+"texto": "Gosto da avenida cedo, antes do barulho.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 29105
+},
+"g06_m_cm": {
+"texto": "Ainda não. Costumo almoçar mais tarde.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 27722
+},
+"g06_m_ck": {
+"texto": "Aceito sempre. Sem açúcar, por favor.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 27572
+},
+"g06_m_cr": {
+"texto": "Há um bom restaurante na rua de baixo.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 22574
+},
+"g06_m_cs1": {
+"texto": "Exatamente. Bem, preciso seguir.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 27608
+},
+"g06_m_cs2": {
+"texto": "Foi agradável conversar. Tenha um bom dia.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 31026
+},
+"g06_m_ia1": {
+"texto": "Como disse?",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 9784
+},
+"g06_m_ia2": {
+"texto": "Não lhe dei essa liberdade.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 19391
+},
+"g06_m_ia3": {
+"texto": "Dispenso o comentário.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 15869
+},
+"g06_m_ib1": {
+"texto": "Insistir só piora a sua situação.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 26786
+},
+"g06_m_ib2": {
+"texto": "Mantenha a compostura, por favor.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 22200
+},
+"g06_m_ic": {
+"texto": "Esta conversa terminou.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 17981
+},
+"g06_m_ap": {
+"texto": "Muito bem. Consideremos encerrado.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 23536
+},
+"g06_m_ar": {
+"texto": "Pedir calma depois da ofensa é curioso.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 33536
+},
+"g06_m_ss1": {
+"texto": "Desculpas aceitas.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 17044
+},
+"g06_m_ss2": {
+"texto": "Reconhecer o erro é raro. Obrigado.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 30443
+},
+"g06_m_sr": {
+"texto": "Não aceito. Pense antes de falar.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 25614
+},
+"g06_m_dq1": {
+"texto": "Igualmente. Tenha um bom dia.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 22173
+},
+"g06_m_dq2": {
+"texto": "Até logo. Passe bem.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 17263
+},
+"g06_m_df": {
+"texto": "Certo. Adeus.",
+"voz": "YTrpcDXt3fIRTDzyUzZM",
+"bytes": 14076
+},
+"g06_f_cq1": {
+"texto": "Tudo em ordem, obrigada. E com você?",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 29420
+},
+"g06_f_cq2": {
+"texto": "Muito bem. Agradeço a pergunta.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 23624
+},
+"g06_f_cn": {
+"texto": "Pois não?",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 6695
+},
+"g06_f_cf": {
+"texto": "Peço licença, tenho um compromisso agora.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 23935
+},
+"g06_f_ch": {
+"texto": "A previsão avisou. Eu é que não acreditei.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 30088
+},
+"g06_f_ca": {
+"texto": "Está realmente abafado hoje.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 24115
+},
+"g06_f_cg": {
+"texto": "O tempo virou depressa. Convém se agasalhar.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 30573
+},
+"g06_f_cl": {
+"texto": "Siga em frente. A sinalização é clara.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 27643
+},
+"g06_f_cd": {
+"texto": "Recomendo o museu. Vale a visita com calma.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 29348
+},
+"g06_f_cp": {
+"texto": "O horário na placa é só uma sugestão.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 26686
+},
+"g06_f_cv": {
+"texto": "Venho com frequência. Resolvo tudo por aqui.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 28900
+},
+"g06_f_ct": {
+"texto": "Foi um dia longo. Falta pouco.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 24278
+},
+"g06_f_cb": {
+"texto": "Gosto da avenida cedo, antes do barulho.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 29691
+},
+"g06_f_cm": {
+"texto": "Ainda não. Costumo almoçar mais tarde.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 26456
+},
+"g06_f_ck": {
+"texto": "Aceito sempre. Sem açúcar, por favor.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 27666
+},
+"g06_f_cr": {
+"texto": "Há um bom restaurante na rua de baixo.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 22334
+},
+"g06_f_cs1": {
+"texto": "Exatamente. Bem, preciso seguir.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 26871
+},
+"g06_f_cs2": {
+"texto": "Foi agradável conversar. Tenha um bom dia.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 26787
+},
+"g06_f_ia1": {
+"texto": "Como disse?",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 8802
+},
+"g06_f_ia2": {
+"texto": "Não lhe dei essa liberdade.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 18620
+},
+"g06_f_ia3": {
+"texto": "Dispenso o comentário.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 16341
+},
+"g06_f_ib1": {
+"texto": "Insistir só piora a sua situação.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 25820
+},
+"g06_f_ib2": {
+"texto": "Mantenha a compostura, por favor.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 21998
+},
+"g06_f_ic": {
+"texto": "Esta conversa terminou.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 16054
+},
+"g06_f_ap": {
+"texto": "Muito bem. Consideremos encerrado.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 25056
+},
+"g06_f_ar": {
+"texto": "Pedir calma depois da ofensa é curioso.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 30400
+},
+"g06_f_ss1": {
+"texto": "Desculpas aceitas.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 17071
+},
+"g06_f_ss2": {
+"texto": "Reconhecer o erro é raro. Obrigada.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 28716
+},
+"g06_f_sr": {
+"texto": "Não aceito. Pense antes de falar.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 24258
+},
+"g06_f_dq1": {
+"texto": "Igualmente. Tenha um bom dia.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 19026
+},
+"g06_f_dq2": {
+"texto": "Até logo. Passe bem.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 16244
+},
+"g06_f_df": {
+"texto": "Certo. Adeus.",
+"voz": "fs3nd19KF2GO2hLTzkBm",
+"bytes": 14983
+},
+"g07_m_cq1": {
+"texto": "Tudo certo. E você?",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14738
+},
+"g07_m_cq2": {
+"texto": "Tudo tranquilo por aqui.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14636
+},
+"g07_m_cn": {
+"texto": "Opa. Fala.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 11811
+},
+"g07_m_cf": {
+"texto": "Foi mal, tô sem tempo.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14584
+},
+"g07_m_ch": {
+"texto": "Gosto de chuva. Só não gosto de molhar o tênis.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 29967
+},
+"g07_m_ca": {
+"texto": "Tá derretendo tudo hoje.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 18238
+},
+"g07_m_cg": {
+"texto": "Eu até prefiro frio.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14159
+},
+"g07_m_cl": {
+"texto": "Vai reto. Tem placa ali na frente.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 21741
+},
+"g07_m_cd": {
+"texto": "O vão do museu, no fim da tarde.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 23146
+},
+"g07_m_cp": {
+"texto": "Um tempão. Já ouvi umas dez músicas.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 29205
+},
+"g07_m_cv": {
+"texto": "Venho mais pra andar e pensar.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 24602
+},
+"g07_m_ct": {
+"texto": "Tô só o pó. Mas acabou.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 22091
+},
+"g07_m_cb": {
+"texto": "Funciono só depois das dez.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 21124
+},
+"g07_m_cm": {
+"texto": "Ainda não. Nem percebi a hora.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 23581
+},
+"g07_m_ck": {
+"texto": "Sempre. Café resolve quase tudo.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 26642
+},
+"g07_m_cr": {
+"texto": "Tem um na paralela. Pequeno, mas bom.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 25730
+},
+"g07_m_cs1": {
+"texto": "É por aí mesmo. Bom, vou nessa.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 22930
+},
+"g07_m_cs2": {
+"texto": "Bom papo. Falou.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 13064
+},
+"g07_m_ia1": {
+"texto": "Quê?",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 4481
+},
+"g07_m_ia2": {
+"texto": "Não entendi a graça.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14761
+},
+"g07_m_ia3": {
+"texto": "Tá falando com a pessoa errada.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 17333
+},
+"g07_m_ib1": {
+"texto": "Melhor parar por aí.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 14850
+},
+"g07_m_ib2": {
+"texto": "Eu ouvi da primeira vez.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 17567
+},
+"g07_m_ic": {
+"texto": "Deu. Fui.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 10269
+},
+"g07_m_ap": {
+"texto": "Tá. Esquece.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 12257
+},
+"g07_m_ar": {
+"texto": "Não tô nervoso. Quem tá é você.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 24707
+},
+"g07_m_ss1": {
+"texto": "De boa.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 7030
+},
+"g07_m_ss2": {
+"texto": "Tá certo. Página virada.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 19884
+},
+"g07_m_sr": {
+"texto": "Não cola, não.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 11023
+},
+"g07_m_dq1": {
+"texto": "Falou. Boa sorte aí.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 16106
+},
+"g07_m_dq2": {
+"texto": "Valeu. Até.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 12506
+},
+"g07_m_df": {
+"texto": "Uhum.",
+"voz": "hlq7K86mwNAjLpvQ9uMz",
+"bytes": 6260
+},
+"g07_f_cq1": {
+"texto": "Tudo certo. E você?",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 16032
+},
+"g07_f_cq2": {
+"texto": "Tudo tranquilo por aqui.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 15321
+},
+"g07_f_cn": {
+"texto": "Opa. Fala.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 12278
+},
+"g07_f_cf": {
+"texto": "Foi mal, tô sem tempo.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 16492
+},
+"g07_f_ch": {
+"texto": "Gosto de chuva. Só não gosto de molhar o tênis.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 29382
+},
+"g07_f_ca": {
+"texto": "Tá derretendo tudo hoje.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 19270
+},
+"g07_f_cg": {
+"texto": "Eu até prefiro frio.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 16093
+},
+"g07_f_cl": {
+"texto": "Vai reto. Tem placa ali na frente.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 23108
+},
+"g07_f_cd": {
+"texto": "O vão do museu, no fim da tarde.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 22515
+},
+"g07_f_cp": {
+"texto": "Um tempão. Já ouvi umas dez músicas.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 30941
+},
+"g07_f_cv": {
+"texto": "Venho mais pra andar e pensar.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 23827
+},
+"g07_f_ct": {
+"texto": "Tô só o pó. Mas acabou.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 25778
+},
+"g07_f_cb": {
+"texto": "Funciono só depois das dez.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 20351
+},
+"g07_f_cm": {
+"texto": "Ainda não. Nem percebi a hora.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 22165
+},
+"g07_f_ck": {
+"texto": "Sempre. Café resolve quase tudo.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 28617
+},
+"g07_f_cr": {
+"texto": "Tem um na paralela. Pequeno, mas bom.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 28378
+},
+"g07_f_cs1": {
+"texto": "É por aí mesmo. Bom, vou nessa.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 24763
+},
+"g07_f_cs2": {
+"texto": "Bom papo. Falou.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 15664
+},
+"g07_f_ia1": {
+"texto": "Quê?",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 5304
+},
+"g07_f_ia2": {
+"texto": "Não entendi a graça.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 14673
+},
+"g07_f_ia3": {
+"texto": "Tá falando com a pessoa errada.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 18983
+},
+"g07_f_ib1": {
+"texto": "Melhor parar por aí.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 13903
+},
+"g07_f_ib2": {
+"texto": "Eu ouvi da primeira vez.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 16621
+},
+"g07_f_ic": {
+"texto": "Deu. Fui.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 10360
+},
+"g07_f_ap": {
+"texto": "Tá. Esquece.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 12842
+},
+"g07_f_ar": {
+"texto": "Não tô nervoso. Quem tá é você.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 25432
+},
+"g07_f_ss1": {
+"texto": "De boa.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 9341
+},
+"g07_f_ss2": {
+"texto": "Tá certo. Página virada.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 20010
+},
+"g07_f_sr": {
+"texto": "Não cola, não.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 12587
+},
+"g07_f_dq1": {
+"texto": "Falou. Boa sorte aí.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 17658
+},
+"g07_f_dq2": {
+"texto": "Valeu. Até.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 12315
+},
+"g07_f_df": {
+"texto": "Uhum.",
+"voz": "l5wTjEH1vxiX3OmxRV3i",
+"bytes": 8283
+},
+"g08_m_cq1": {
+"texto": "E aí! Tudo bem, e você?",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 17362
+},
+"g08_m_cq2": {
+"texto": "Tudo ótimo. Gostei do bom humor.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 20723
+},
+"g08_m_cn": {
+"texto": "Tudo. Precisa de alguma coisa?",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 18154
+},
+"g08_m_cf": {
+"texto": "Poxa, agora não consigo parar. Desculpa.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 28192
+},
+"g08_m_ch": {
+"texto": "Eu tava de roupa clara, olha que sorte.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 25869
+},
+"g08_m_ca": {
+"texto": "Tô procurando ar-condicionado até em banco.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24996
+},
+"g08_m_cg": {
+"texto": "Tirei o casaco do armário depois de meses.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 27554
+},
+"g08_m_cl": {
+"texto": "Só seguir reto. Se tiver dúvida, olha a placa.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 30024
+},
+"g08_m_cd": {
+"texto": "Vai ver a avenida à noite. Fica linda.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24353
+},
+"g08_m_cp": {
+"texto": "O aplicativo jura que chega em dois minutos.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 27178
+},
+"g08_m_cv": {
+"texto": "Venho pra encontrar os amigos, geralmente.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24737
+},
+"g08_m_ct": {
+"texto": "Hoje foi reunião atrás de reunião.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 23448
+},
+"g08_m_cb": {
+"texto": "Tô no automático ainda. Acordei agora há pouco.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 26101
+},
+"g08_m_cm": {
+"texto": "Tô esperando o pessoal pra ir junto.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 18317
+},
+"g08_m_ck": {
+"texto": "Conheço três bons. Escolher é que é difícil.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 29579
+},
+"g08_m_cr": {
+"texto": "Tem um de comida caseira ali na travessa.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24076
+},
+"g08_m_cs1": {
+"texto": "Total. Me identifiquei demais.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 26425
+},
+"g08_m_cs2": {
+"texto": "Que conversa boa. Mas preciso ir.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24811
+},
+"g08_m_ia1": {
+"texto": "Oi? Que foi que eu fiz?",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 14874
+},
+"g08_m_ia2": {
+"texto": "Uau. Que jeito de falar com alguém.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 25422
+},
+"g08_m_ia3": {
+"texto": "Não vou nem responder isso.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 16507
+},
+"g08_m_ib1": {
+"texto": "Você tá bem? Porque isso não é normal.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 28583
+},
+"g08_m_ib2": {
+"texto": "Continua que eu tô gravando.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 14465
+},
+"g08_m_ic": {
+"texto": "Não preciso disso. Tchau.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 16028
+},
+"g08_m_ap": {
+"texto": "Tudo bem. Vamos respirar e seguir.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 26111
+},
+"g08_m_ar": {
+"texto": "Engraçado pedir calma agora.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 21103
+},
+"g08_m_ss1": {
+"texto": "Tá tudo bem, sério.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 15132
+},
+"g08_m_ss2": {
+"texto": "Obrigado por falar. Desculpa aceita.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 24841
+},
+"g08_m_sr": {
+"texto": "Hum. Não senti firmeza nessa desculpa.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 27445
+},
+"g08_m_dq1": {
+"texto": "Tchau, tchau! Bom resto de dia.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 19842
+},
+"g08_m_dq2": {
+"texto": "A gente se cruza por aí!",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 13863
+},
+"g08_m_df": {
+"texto": "Tá bom. Tchau.",
+"voz": "R2wd0DF39XU6eENe9jkF",
+"bytes": 11034
+},
+"g08_f_cq1": {
+"texto": "E aí! Tudo bem, e você?",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 19915
+},
+"g08_f_cq2": {
+"texto": "Tudo ótimo. Gostei do bom humor.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 24833
+},
+"g08_f_cn": {
+"texto": "Tudo. Precisa de alguma coisa?",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 18885
+},
+"g08_f_cf": {
+"texto": "Poxa, agora não consigo parar. Desculpa.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 31137
+},
+"g08_f_ch": {
+"texto": "Eu tava de roupa clara, olha que sorte.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 25770
+},
+"g08_f_ca": {
+"texto": "Tô procurando ar-condicionado até em banco.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 25722
+},
+"g08_f_cg": {
+"texto": "Tirei o casaco do armário depois de meses.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 27995
+},
+"g08_f_cl": {
+"texto": "Só seguir reto. Se tiver dúvida, olha a placa.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 30905
+},
+"g08_f_cd": {
+"texto": "Vai ver a avenida à noite. Fica linda.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 27091
+},
+"g08_f_cp": {
+"texto": "O aplicativo jura que chega em dois minutos.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 28161
+},
+"g08_f_cv": {
+"texto": "Venho pra encontrar os amigos, geralmente.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 25812
+},
+"g08_f_ct": {
+"texto": "Hoje foi reunião atrás de reunião.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 24432
+},
+"g08_f_cb": {
+"texto": "Tô no automático ainda. Acordei agora há pouco.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 29240
+},
+"g08_f_cm": {
+"texto": "Tô esperando o pessoal pra ir junto.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 19258
+},
+"g08_f_ck": {
+"texto": "Conheço três bons. Escolher é que é difícil.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 31171
+},
+"g08_f_cr": {
+"texto": "Tem um de comida caseira ali na travessa.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 24638
+},
+"g08_f_cs1": {
+"texto": "Total. Me identifiquei demais.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 26774
+},
+"g08_f_cs2": {
+"texto": "Que conversa boa. Mas preciso ir.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 25313
+},
+"g08_f_ia1": {
+"texto": "Oi? Que foi que eu fiz?",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 15227
+},
+"g08_f_ia2": {
+"texto": "Uau. Que jeito de falar com alguém.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 23845
+},
+"g08_f_ia3": {
+"texto": "Não vou nem responder isso.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 17103
+},
+"g08_f_ib1": {
+"texto": "Você tá bem? Porque isso não é normal.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 25244
+},
+"g08_f_ib2": {
+"texto": "Continua que eu tô gravando.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 16205
+},
+"g08_f_ic": {
+"texto": "Não preciso disso. Tchau.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 18695
+},
+"g08_f_ap": {
+"texto": "Tudo bem. Vamos respirar e seguir.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 24862
+},
+"g08_f_ar": {
+"texto": "Engraçado pedir calma agora.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 21139
+},
+"g08_f_ss1": {
+"texto": "Tá tudo bem, sério.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 17296
+},
+"g08_f_ss2": {
+"texto": "Obrigada por falar. Desculpa aceita.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 31637
+},
+"g08_f_sr": {
+"texto": "Hum. Não senti firmeza nessa desculpa.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 28436
+},
+"g08_f_dq1": {
+"texto": "Tchau, tchau! Bom resto de dia.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 19923
+},
+"g08_f_dq2": {
+"texto": "A gente se cruza por aí!",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 14468
+},
+"g08_f_df": {
+"texto": "Tá bom. Tchau.",
+"voz": "RGymW84CSmfVugnA5tvA",
+"bytes": 11677
+},
+"g09_m_cq1": {
+"texto": "Opa! Tudo certo, e contigo?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 22113
+},
+"g09_m_cq2": {
+"texto": "Tudo na boa! E aí, firme?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 19251
+},
+"g09_m_cn": {
+"texto": "Beleza! Manda aí.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 13044
+},
+"g09_m_cf": {
+"texto": "Tô voando aqui, foi mal!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 17828
+},
+"g09_m_ch": {
+"texto": "Corri dois quarteirões e molhei tudo igual.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 28745
+},
+"g09_m_ca": {
+"texto": "Calor bom é na praia. Aqui é castigo.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 31988
+},
+"g09_m_cg": {
+"texto": "Frio desse pede um caldo, hein?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20590
+},
+"g09_m_cl": {
+"texto": "Vai embora reto! Não tem como errar.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 24673
+},
+"g09_m_cd": {
+"texto": "Domingo, sem carro. É o melhor dia.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 28270
+},
+"g09_m_cp": {
+"texto": "Se eu fosse a pé, já tinha chegado!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 21700
+},
+"g09_m_cv": {
+"texto": "Tô sempre por aqui. É meu quintal!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 21775
+},
+"g09_m_ct": {
+"texto": "Hoje eu mereço um sofá, viu?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20426
+},
+"g09_m_cb": {
+"texto": "Já corri cinco quilômetros. Mentira, foi um.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 31718
+},
+"g09_m_cm": {
+"texto": "Tô indo e tô com pressa! Barriga roncando.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 29238
+},
+"g09_m_ck": {
+"texto": "Café? Tô dentro sempre.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20091
+},
+"g09_m_cr": {
+"texto": "Tem um na esquina. Peça o feijão.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20853
+},
+"g09_m_cs1": {
+"texto": "Falou tudo! Deixa eu correr aqui.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20380
+},
+"g09_m_cs2": {
+"texto": "Boa! Gostei de você. Até mais!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 24917
+},
+"g09_m_ia1": {
+"texto": "Ei, ei! Que isso?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 18003
+},
+"g09_m_ia2": {
+"texto": "Ô, tá me estranhando?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 16836
+},
+"g09_m_ia3": {
+"texto": "Rapaz, que mau humor!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 19375
+},
+"g09_m_ib1": {
+"texto": "Vai pegar mal pra você, hein?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 19510
+},
+"g09_m_ib2": {
+"texto": "Tá todo mundo olhando, sabia?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 19951
+},
+"g09_m_ic": {
+"texto": "Ah, vou embora que eu ganho mais.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 21018
+},
+"g09_m_ap": {
+"texto": "Fechou! Sem ressentimento.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 18929
+},
+"g09_m_ar": {
+"texto": "Agora a voz baixou, né?",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 17509
+},
+"g09_m_ss1": {
+"texto": "Que nada! Tá tudo certo.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 20454
+},
+"g09_m_ss2": {
+"texto": "Boa! Gente que assume, eu respeito.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 27516
+},
+"g09_m_sr": {
+"texto": "Desculpa? Guarda pra próxima vítima.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 23045
+},
+"g09_m_dq1": {
+"texto": "Valeu! Vai com tudo!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 16305
+},
+"g09_m_dq2": {
+"texto": "Tamo junto! Falou!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 15253
+},
+"g09_m_df": {
+"texto": "Tá, vai. Vai.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 17141
+},
+"g09_m_va": {
+"texto": "Tá pegando fogo hoje!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 17236
+},
+"g09_m_vp": {
+"texto": "Preço de amigo! Pode chegar.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 19436
+},
+"g09_m_vd": {
+"texto": "Desconto? Só com sorriso. Fechou!",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 26541
+},
+"g09_m_vb": {
+"texto": "Bom é pouco! Leva que eu garanto.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 26272
+},
+"g09_m_vt": {
+"texto": "Desde moleque! Aprendi com meu tio.",
+"voz": "wTABSOIKENuRDeLiHYDF",
+"bytes": 24885
+},
+"g10_m_cq1": {
+"texto": "Tudo bem, e você?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 13977
+},
+"g10_m_cq2": {
+"texto": "Tudo certo. Dia bonito, né?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 21096
+},
+"g10_m_cn": {
+"texto": "Oi. Tudo.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 13806
+},
+"g10_m_cf": {
+"texto": "Desculpa, tô no meio de uma coisa.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 23366
+},
+"g10_m_ch": {
+"texto": "Já tô olhando onde tem marquise.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 20984
+},
+"g10_m_ca": {
+"texto": "Nem de noite refresca mais.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 22729
+},
+"g10_m_cg": {
+"texto": "Eu tremi só de sair do metrô.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 23773
+},
+"g10_m_cl": {
+"texto": "Vai em frente. Uns cinco minutos a pé.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 24868
+},
+"g10_m_cd": {
+"texto": "Tem centro cultural de graça aqui perto.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 25286
+},
+"g10_m_cp": {
+"texto": "Uns quinze minutos. Hoje até tá rápido.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 28649
+},
+"g10_m_cv": {
+"texto": "Trabalho aqui perto. Desço pra respirar.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 27807
+},
+"g10_m_ct": {
+"texto": "Tô saindo agora. Só quero minha cama.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 27969
+},
+"g10_m_cb": {
+"texto": "Segunda ou não, a cara é a mesma.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 26819
+},
+"g10_m_cm": {
+"texto": "Esqueci de almoçar. Acredita?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 24102
+},
+"g10_m_ck": {
+"texto": "Eu ia buscar um agora mesmo.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 20091
+},
+"g10_m_cr": {
+"texto": "Na rua de trás tem marmita boa.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 23571
+},
+"g10_m_cs1": {
+"texto": "É, a vida tem dessas. Vou lá, tá?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 27658
+},
+"g10_m_cs2": {
+"texto": "Legal falar com alguém diferente. Até.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 28018
+},
+"g10_m_ia1": {
+"texto": "Desculpa, isso foi comigo?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 23787
+},
+"g10_m_ia2": {
+"texto": "Tá. E por que você tá falando isso?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 28021
+},
+"g10_m_ia3": {
+"texto": "Não vou discutir na rua.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 16499
+},
+"g10_m_ib1": {
+"texto": "Você não me conhece pra falar assim.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 22282
+},
+"g10_m_ib2": {
+"texto": "Isso já virou perseguição.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 18092
+},
+"g10_m_ic": {
+"texto": "Vou chamar alguém se você continuar.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 21857
+},
+"g10_m_ap": {
+"texto": "Certo. Cada um no seu canto.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 19899
+},
+"g10_m_ar": {
+"texto": "Você começou. Lembra?",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 17552
+},
+"g10_m_ss1": {
+"texto": "Sem problema. Obrigado por dizer.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 22895
+},
+"g10_m_ss2": {
+"texto": "Aceito. Só não faz com outra pessoa.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 24533
+},
+"g10_m_sr": {
+"texto": "Hoje eu não tô a fim de desculpa.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 23327
+},
+"g10_m_dq1": {
+"texto": "Tchau. Bom trabalho aí.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 16266
+},
+"g10_m_dq2": {
+"texto": "Até mais. Cuidado na rua.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 20505
+},
+"g10_m_df": {
+"texto": "Ok.",
+"voz": "BECjFqjKpX1jVslC0trK",
+"bytes": 7062
+},
+"g10_f_cq1": {
+"texto": "Tudo bem, e você?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 15304
+},
+"g10_f_cq2": {
+"texto": "Tudo certo. Dia bonito, né?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 21432
+},
+"g10_f_cn": {
+"texto": "Oi. Tudo.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 13167
+},
+"g10_f_cf": {
+"texto": "Desculpa, tô no meio de uma coisa.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 20852
+},
+"g10_f_ch": {
+"texto": "Já tô olhando onde tem marquise.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 21294
+},
+"g10_f_ca": {
+"texto": "Nem de noite refresca mais.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 20001
+},
+"g10_f_cg": {
+"texto": "Eu tremi só de sair do metrô.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 21768
+},
+"g10_f_cl": {
+"texto": "Vai em frente. Uns cinco minutos a pé.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 25075
+},
+"g10_f_cd": {
+"texto": "Tem centro cultural de graça aqui perto.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 25146
+},
+"g10_f_cp": {
+"texto": "Uns quinze minutos. Hoje até tá rápido.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 29193
+},
+"g10_f_cv": {
+"texto": "Trabalho aqui perto. Desço pra respirar.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 29156
+},
+"g10_f_ct": {
+"texto": "Tô saindo agora. Só quero minha cama.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 26139
+},
+"g10_f_cb": {
+"texto": "Segunda ou não, a cara é a mesma.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 26377
+},
+"g10_f_cm": {
+"texto": "Esqueci de almoçar. Acredita?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 24253
+},
+"g10_f_ck": {
+"texto": "Eu ia buscar um agora mesmo.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 18644
+},
+"g10_f_cr": {
+"texto": "Na rua de trás tem marmita boa.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 25732
+},
+"g10_f_cs1": {
+"texto": "É, a vida tem dessas. Vou lá, tá?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 28584
+},
+"g10_f_cs2": {
+"texto": "Legal falar com alguém diferente. Até.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 28250
+},
+"g10_f_ia1": {
+"texto": "Desculpa, isso foi comigo?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 23483
+},
+"g10_f_ia2": {
+"texto": "Tá. E por que você tá falando isso?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 26068
+},
+"g10_f_ia3": {
+"texto": "Não vou discutir na rua.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 16415
+},
+"g10_f_ib1": {
+"texto": "Você não me conhece pra falar assim.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 22384
+},
+"g10_f_ib2": {
+"texto": "Isso já virou perseguição.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 17170
+},
+"g10_f_ic": {
+"texto": "Vou chamar alguém se você continuar.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 20718
+},
+"g10_f_ap": {
+"texto": "Certo. Cada um no seu canto.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 21836
+},
+"g10_f_ar": {
+"texto": "Você começou. Lembra?",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 17740
+},
+"g10_f_ss1": {
+"texto": "Sem problema. Obrigada por dizer.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 24658
+},
+"g10_f_ss2": {
+"texto": "Aceito. Só não faz com outra pessoa.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 25211
+},
+"g10_f_sr": {
+"texto": "Hoje eu não tô a fim de desculpa.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 22286
+},
+"g10_f_dq1": {
+"texto": "Tchau. Bom trabalho aí.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 16526
+},
+"g10_f_dq2": {
+"texto": "Até mais. Cuidado na rua.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 19692
+},
+"g10_f_df": {
+"texto": "Ok.",
+"voz": "J7YJHN3HA03m6jg4lzBk",
+"bytes": 7084
+},
+"g11_m_cq1": {
+"texto": "Tudo indo bem. E contigo?",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 18946
+},
+"g11_m_cq2": {
+"texto": "Tudo firme! Um dia de cada vez.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 24326
+},
+"g11_m_cn": {
+"texto": "Fala aí.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 8033
+},
+"g11_m_cf": {
+"texto": "Agora não, que eu já perdi a hora.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 23746
+},
+"g11_m_ch": {
+"texto": "Essa água lava até pensamento ruim.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 30175
+},
+"g11_m_ca": {
+"texto": "Dá pra fritar ovo nesse asfalto.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 21584
+},
+"g11_m_cg": {
+"texto": "Frio e vento encanado. Combinação boa pra gripe.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 40500
+},
+"g11_m_cl": {
+"texto": "Toca reto. Na dúvida, pergunta na banca.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 31234
+},
+"g11_m_cd": {
+"texto": "Senta num banco e olha o povo. Melhor programa.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 37015
+},
+"g11_m_cp": {
+"texto": "Esse ônibus já devia pagar aluguel no ponto.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 32955
+},
+"g11_m_cv": {
+"texto": "Conheço cada buraco dessa calçada.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27822
+},
+"g11_m_ct": {
+"texto": "Trabalhei por dois hoje. Recebi por um.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27765
+},
+"g11_m_cb": {
+"texto": "Madruguei. E o mundo não ajudou.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 30664
+},
+"g11_m_cm": {
+"texto": "Só depois que resolver um problema aqui.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27112
+},
+"g11_m_ck": {
+"texto": "Forte, sem açúcar e sem conversa fiada.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 34201
+},
+"g11_m_cr": {
+"texto": "Vai no que tem fila. Fila não mente.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27665
+},
+"g11_m_cs1": {
+"texto": "E não é? Bom, a vida chama.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 25782
+},
+"g11_m_cs2": {
+"texto": "Gostei. Hoje em dia ninguém escuta ninguém.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 32654
+},
+"g11_m_ia1": {
+"texto": "Epa. Repete, que eu não ouvi direito.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 29575
+},
+"g11_m_ia2": {
+"texto": "Bom dia pra você também, viu?",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 18171
+},
+"g11_m_ia3": {
+"texto": "Quem te ensinou a falar assim?",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 17195
+},
+"g11_m_ib1": {
+"texto": "Já ouvi pior de gente melhor.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 23141
+},
+"g11_m_ib2": {
+"texto": "Tá gastando saliva à toa.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 20974
+},
+"g11_m_ic": {
+"texto": "Cansei. Conversa com o poste aí.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 24139
+},
+"g11_m_ap": {
+"texto": "Tá. Eu também já tive dia assim.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27040
+},
+"g11_m_ar": {
+"texto": "Calma eu tenho. Paciência é que acabou.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 33339
+},
+"g11_m_ss1": {
+"texto": "Passou. Nem vou contar em casa.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 23902
+},
+"g11_m_ss2": {
+"texto": "Isso. Falar direito não custa nada.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 32932
+},
+"g11_m_sr": {
+"texto": "Desculpa de rua dura um quarteirão.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27681
+},
+"g11_m_dq1": {
+"texto": "Vai lá. E olha antes de atravessar.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 27346
+},
+"g11_m_dq2": {
+"texto": "Até! O mundo é pequeno.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 19288
+},
+"g11_m_df": {
+"texto": "Já vai tarde.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 12535
+},
+"g11_m_va": {
+"texto": "Movimento tem. Dinheiro é que anda sumido.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 31051
+},
+"g11_m_vp": {
+"texto": "Menos que na loja. E sem fila.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 24509
+},
+"g11_m_vd": {
+"texto": "Pechinchar pode. Milagre é mais caro.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 32385
+},
+"g11_m_vb": {
+"texto": "Se fosse ruim, eu já tinha mudado de ponto.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 28134
+},
+"g11_m_vt": {
+"texto": "Tempo demais. Essa calçada já me conhece.",
+"voz": "6TTixGON25Rq6y6JrW7V",
+"bytes": 31909
+},
+"g11_f_cq1": {
+"texto": "Tudo indo bem. E contigo?",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 20644
+},
+"g11_f_cq2": {
+"texto": "Tudo firme! Um dia de cada vez.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 24696
+},
+"g11_f_cn": {
+"texto": "Fala aí.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 7174
+},
+"g11_f_cf": {
+"texto": "Agora não, que eu já perdi a hora.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 23893
+},
+"g11_f_ch": {
+"texto": "Essa água lava até pensamento ruim.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 27861
+},
+"g11_f_ca": {
+"texto": "Dá pra fritar ovo nesse asfalto.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 21581
+},
+"g11_f_cg": {
+"texto": "Frio e vento encanado. Combinação boa pra gripe.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 37925
+},
+"g11_f_cl": {
+"texto": "Toca reto. Na dúvida, pergunta na banca.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 31681
+},
+"g11_f_cd": {
+"texto": "Senta num banco e olha o povo. Melhor programa.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 36972
+},
+"g11_f_cp": {
+"texto": "Esse ônibus já devia pagar aluguel no ponto.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 29379
+},
+"g11_f_cv": {
+"texto": "Conheço cada buraco dessa calçada.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 28674
+},
+"g11_f_ct": {
+"texto": "Trabalhei por dois hoje. Recebi por um.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 29245
+},
+"g11_f_cb": {
+"texto": "Madruguei. E o mundo não ajudou.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 29062
+},
+"g11_f_cm": {
+"texto": "Só depois que resolver um problema aqui.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 27290
+},
+"g11_f_ck": {
+"texto": "Forte, sem açúcar e sem conversa fiada.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 33299
+},
+"g11_f_cr": {
+"texto": "Vai no que tem fila. Fila não mente.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 25984
+},
+"g11_f_cs1": {
+"texto": "E não é? Bom, a vida chama.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 25458
+},
+"g11_f_cs2": {
+"texto": "Gostei. Hoje em dia ninguém escuta ninguém.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 30541
+},
+"g11_f_ia1": {
+"texto": "Epa. Repete, que eu não ouvi direito.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 30829
+},
+"g11_f_ia2": {
+"texto": "Bom dia pra você também, viu?",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 18256
+},
+"g11_f_ia3": {
+"texto": "Quem te ensinou a falar assim?",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 17773
+},
+"g11_f_ib1": {
+"texto": "Já ouvi pior de gente melhor.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 21704
+},
+"g11_f_ib2": {
+"texto": "Tá gastando saliva à toa.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 20045
+},
+"g11_f_ic": {
+"texto": "Cansei. Conversa com o poste aí.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 22149
+},
+"g11_f_ap": {
+"texto": "Tá. Eu também já tive dia assim.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 25454
+},
+"g11_f_ar": {
+"texto": "Calma eu tenho. Paciência é que acabou.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 34522
+},
+"g11_f_ss1": {
+"texto": "Passou. Nem vou contar em casa.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 25126
+},
+"g11_f_ss2": {
+"texto": "Isso. Falar direito não custa nada.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 28757
+},
+"g11_f_sr": {
+"texto": "Desculpa de rua dura um quarteirão.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 27355
+},
+"g11_f_dq1": {
+"texto": "Vai lá. E olha antes de atravessar.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 26857
+},
+"g11_f_dq2": {
+"texto": "Até! O mundo é pequeno.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 19418
+},
+"g11_f_df": {
+"texto": "Já vai tarde.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 12963
+},
+"g11_f_va": {
+"texto": "Movimento tem. Dinheiro é que anda sumido.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 31646
+},
+"g11_f_vp": {
+"texto": "Menos que na loja. E sem fila.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 24684
+},
+"g11_f_vd": {
+"texto": "Pechinchar pode. Milagre é mais caro.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 33693
+},
+"g11_f_vb": {
+"texto": "Se fosse ruim, eu já tinha mudado de ponto.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 28774
+},
+"g11_f_vt": {
+"texto": "Tempo demais. Essa calçada já me conhece.",
+"voz": "HReOQZPV9tH5iTEnSbGo",
+"bytes": 31856
+}
+}
+}
