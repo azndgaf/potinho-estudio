@@ -17,7 +17,7 @@
      "id": "HgkIge4RTFgkEuH0axAd",
      "descr": "A deep, composed, and authoritative speaking style with a professional, articulate, and confident delivery. Clear, measured, and persuasive, ideal for legal pre",
      "previa": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c84668dc1bff46898094f21f8e4edfc4/voices/HgkIge4RTFgkEuH0axAd/66c44b91-cad0-4068-bb6b-14d5241c3fba.mp3",
-     "arquivo": null
+     "arquivo": "amostras/extra_1_0.mp3"
     },
     {
      "nome": "Francisco Goulart - Warm, Clear",
@@ -27,7 +27,7 @@
      "id": "lsVACC2oLz8DkxKi13l5",
      "descr": "Warm, clear Brazilian Portuguese male voice with a natural, mid-range tone and expressive delivery. Moves comfortably between calm narration and livelier, anima",
      "previa": "https://api.us.elevenlabs.io/v1/voices/lsVACC2oLz8DkxKi13l5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxMGUzYTg3ZTk4ZDQ0NjMyYTBlMjFkNGM3OTc0MjVlOCIsImZpbGVuYW1lIjoiNmEwNjcyOTMtMDA5ZS00YmEyLTgxOGItYTk1N2RlZTYyNDllLm1wMyIsInRpbWVzdGFtcCI6MTc5ODM1ODQwMDAwMDAwMH0%3D",
-     "arquivo": null
+     "arquivo": "amostras/extra_1_1.mp3"
     }
    ]
   },
@@ -42,7 +42,7 @@
      "id": "woJb39z6DzSDNXoKKEnJ",
      "descr": "A mature voice, ideal for transforming complex topics into simple, engaging explanations. Light, fluid, and 100% natural, it is perfect for educational videos, ",
      "previa": "https://api.us.elevenlabs.io/v1/voices/woJb39z6DzSDNXoKKEnJ/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI4YTg0MDFjNjRiMmU0NThhOGI0OWY2ZGM4MzY2M2VmNCIsImZpbGVuYW1lIjoiNWI5ZmRiZmYtZDFlZi00MjljLWIxMWYtY2RhYWFjOGY4Zjk4Lm1wMyIsInRpbWVzdGFtcCI6MTc5ODM1ODQwMDAwMDAwMH0%3D",
-     "arquivo": null
+     "arquivo": "amostras/extra_2_0.mp3"
     },
     {
      "nome": "Edna - Warm, Motherly and Calm",
@@ -52,7 +52,7 @@
      "id": "FrCDCQwye0euHmliGxP9",
      "descr": "A senior lady speaking Brazilian Portuguese with a warm and friendly voice. ",
      "previa": "https://storage.googleapis.com/eleven-public-prod/pMx8FXxeIRcGFKQt1by2ZlF1Vnu2/voices/FrCDCQwye0euHmliGxP9/f63a78f5-3a52-4716-98af-bcb5c03b20f8.mp3",
-     "arquivo": null
+     "arquivo": "amostras/extra_2_1.mp3"
     }
    ]
   },
