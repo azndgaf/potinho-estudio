@@ -1,0 +1,206 @@
+{
+ "frase": "Nossa, esse ônibus não vem nunca, meu. Já faz uns vinte minutos que eu tô aqui, ó.",
+ "modelo": "eleven_v4",
+ "vozes": [
+  {
+   "nome": "Davi - Deep timbre, Natural speech",
+   "sexo": "male",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "grave",
+   "id": "hlq7K86mwNAjLpvQ9uMz",
+   "descr": "A male voice in Brazilian Portuguese with a rich, full-bodied tone and a natural speaking style. It features a brisk pace and highlights key narrative turns wit",
+   "arquivo": "amostras/mais_m1.mp3"
+  },
+  {
+   "nome": "Eduardo - Streamer, Brazilian",
+   "sexo": "male",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "suave",
+   "id": "R2wd0DF39XU6eENe9jkF",
+   "descr": "Young Brazilian male voice with a native accent. The tone is calm, friendly, and conversational—much like a techie explaining something to a friend. Features cl",
+   "arquivo": "amostras/mais_m2.mp3"
+  },
+  {
+   "nome": "Carlitos - Upbeat & Friendly Explainer",
+   "sexo": "male",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "agudo",
+   "id": "8lHuEkQGoGlksWKGxlja",
+   "descr": "Perfect for educational content, explainers, and social media where facts need to land with energy. A youthful Brazilian male voice, bright and animated, with a",
+   "arquivo": "amostras/mais_m3.mp3"
+  },
+  {
+   "nome": "Jonas - Dynamic, Lively, Friendly",
+   "sexo": "male",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "energico",
+   "id": "wTABSOIKENuRDeLiHYDF",
+   "descr": "A versatile, natural-sounding voice perfect for social media commercials, audiobooks, and long-form narration. Clear, engaging, and suitable for almost any proj",
+   "arquivo": "amostras/mais_m4.mp3"
+  },
+  {
+   "nome": "Will Brian - Conversational & Expressive",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "grave",
+   "id": "6TTixGON25Rq6y6JrW7V",
+   "descr": "A warm, natural, and expressive Brazilian male voice with a rich, medium-deep tone and authentic conversational delivery. Confident, friendly, and emotionally v",
+   "arquivo": "amostras/mais_m5.mp3"
+  },
+  {
+   "nome": "Marcelo Paulista - Calm & Friendly",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "paulistano",
+   "timbre": "rouco",
+   "id": "8i5yN8T4ARKzHPMD7vc0",
+   "descr": "A mature adult male voice with a medium-low pitch, warm and rich tone, and a slightly husky, velvety texture. Clear Brazilian Portuguese accent, natural pronunc",
+   "arquivo": "amostras/mais_m6.mp3"
+  },
+  {
+   "nome": "Caio - Professor, Clear, Warm",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "suave",
+   "id": "Syyu1vmlwMvReaY0sRnN",
+   "descr": "Professor brasileiro, claro e didático. A clear, calm, and warm Brazilian Portuguese (PT-BR) teacher and educational narrator. Best use cases: videoaulas, e-lea",
+   "arquivo": "amostras/mais_m7.mp3"
+  },
+  {
+   "nome": "Clayton - Friendly Brazilian Creator",
+   "sexo": "male",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "energico",
+   "id": "s7EZmcmeY0PaadjMDC6H",
+   "descr": "Brazilian Portuguese male voice, adult in his 30s, medium-low pitch, warm and friendly tone. Speaks at a moderately fast, energetic pace with expressive intonat",
+   "arquivo": "amostras/mais_m8.mp3"
+  },
+  {
+   "nome": "Betinho - Formal",
+   "sexo": "male",
+   "idade": "old",
+   "sotaque": "",
+   "timbre": "neutro",
+   "id": "YTrpcDXt3fIRTDzyUzZM",
+   "descr": "Journalism news information.\n",
+   "arquivo": "amostras/mais_m9.mp3"
+  },
+  {
+   "nome": "Gabriel - Casual",
+   "sexo": "male",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "neutro",
+   "id": "BECjFqjKpX1jVslC0trK",
+   "descr": "The voice of an everyday guy. It sounds like a friend telling you a story, not a robot reading text. Great for narration, social media, explainer videos—pretty ",
+   "arquivo": "amostras/mais_m10.mp3"
+  },
+  {
+   "nome": "Tatiana - Velvet Deep & Long-Form",
+   "sexo": "female",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "grave",
+   "id": "l5wTjEH1vxiX3OmxRV3i",
+   "descr": "Velvety, deep, and effortlessly smooth, Tatiana offers a warm, soothing female voice—perfect for hours of comfortable, fatigue-free listening. It is an ideal ch",
+   "arquivo": "amostras/mais_f1.mp3"
+  },
+  {
+   "nome": "Roberta - Smooth and Confident",
+   "sexo": "female",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "suave",
+   "id": "RGymW84CSmfVugnA5tvA",
+   "descr": "A young and friendly Brazilian Portuguese female voice, ideal for your conversation AI, social media, and podcasts, story narration, bringing warmth, a relaxed ",
+   "arquivo": "amostras/mais_f2.mp3"
+  },
+  {
+   "nome": "Isabel - Informative",
+   "sexo": "female",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "agudo",
+   "id": "6hkkfs8V3kXPsN2SsF3W",
+   "descr": "A young Brazilian Portuguese speaker with a bright, engaging quality and a relaxed delivery. She brings everyday relatability to tech reviews, product compariso",
+   "arquivo": "amostras/mais_f3.mp3"
+  },
+  {
+   "nome": "Raquel - Expressive and Energetic",
+   "sexo": "female",
+   "idade": "young",
+   "sotaque": "",
+   "timbre": "energico",
+   "id": "GDzHdQOi6jjf8zaXhCYD",
+   "descr": "A strong, youthful, and friendly Brazilian Portuguese female voice, ideal for conversational AI, social media, podcasts, and story narration, conveying warmth a",
+   "arquivo": "amostras/mais_f4.mp3"
+  },
+  {
+   "nome": "Rafaella - Deep & Natural AI Assistant",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "grave",
+   "id": "J7YJHN3HA03m6jg4lzBk",
+   "descr": "Deep, smooth, and effortlessly natural, Rafaella delivers a captivating female voice crafted for AI agents, personal assistants, customer support, and high-conv",
+   "arquivo": "amostras/mais_f5.mp3"
+  },
+  {
+   "nome": "Rivs",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "rouco",
+   "id": "rAFvBumcIzoQhGK1A4HZ",
+   "descr": "A feminine voice with a subtle husky texture.",
+   "arquivo": "amostras/mais_f6.mp3"
+  },
+  {
+   "nome": "Scheila - Serious and Direct",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "suave",
+   "id": "cyD08lEy76q03ER1jZ7y",
+   "descr": "Middle aged Brazilian female. Crisp, carefully articulated, flowing with a smooth, engaging cadence that envelops listeners in its enchanting melody.",
+   "arquivo": "amostras/mais_f7.mp3"
+  },
+  {
+   "nome": "Monica - Bright, Clear",
+   "sexo": "female",
+   "idade": "middle_aged",
+   "sotaque": "",
+   "timbre": "agudo",
+   "id": "YLbVGkIB1qwI47brsSiF",
+   "descr": "A Brazilian female voice with a bright timbre and an intimate, conversational quality. Mônica combines clear diction, a moderate pace, and well-placed pauses th",
+   "arquivo": "amostras/mais_f8.mp3"
+  },
+  {
+   "nome": "Lucinda - Earthy and Wise",
+   "sexo": "female",
+   "idade": "old",
+   "sotaque": "",
+   "timbre": "grave",
+   "id": "fs3nd19KF2GO2hLTzkBm",
+   "descr": "A textured, mature female voice with a grounded and slightly husky quality. It feels deeply rooted and authentic, carrying the weight of experience without bein",
+   "arquivo": "amostras/mais_f9.mp3"
+  },
+  {
+   "nome": "Bianca - Raspy and Animated",
+   "sexo": "female",
+   "idade": "old",
+   "sotaque": "",
+   "timbre": "rouco",
+   "id": "HReOQZPV9tH5iTEnSbGo",
+   "descr": "Older Brazilian female voice with a bright, flexible tone and a mischievous sparkle. Her wide dynamic range and playful character make her perfect for animated ",
+   "arquivo": "amostras/mais_f10.mp3"
+  }
+ ]
+}
