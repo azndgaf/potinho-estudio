@@ -1747,6 +1747,167 @@
 "situacao": "esbarrao",
 "texto": "Todo mundo olhando pro celular.",
 "bytes": 26605
+},
+"c079": {
+"arquivo": "jogadora/c079.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Tudo certo também, obrigada.",
+"bytes": 31207
+},
+"c080": {
+"arquivo": "jogadora/c080.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Vou levando, um dia de cada vez.",
+"bytes": 33972
+},
+"c081": {
+"arquivo": "jogadora/c081.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Tudo em paz por aqui também.",
+"bytes": 23645
+},
+"c082": {
+"arquivo": "jogadora/c082.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Na correria, mas tudo bem.",
+"bytes": 31053
+},
+"c083": {
+"arquivo": "jogadora/c083.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "E dizem que amanhã chove de novo.",
+"bytes": 32105
+},
+"c084": {
+"arquivo": "jogadora/c084.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Da próxima eu trago o guarda-chuva.",
+"bytes": 31637
+},
+"c085": {
+"arquivo": "jogadora/c085.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "E ainda falta muito verão pela frente.",
+"bytes": 37649
+},
+"c086": {
+"arquivo": "jogadora/c086.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Vou procurar uma sombra também.",
+"bytes": 26889
+},
+"c087": {
+"arquivo": "jogadora/c087.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Eu devia ter trazido mais uma blusa.",
+"bytes": 32560
+},
+"c088": {
+"arquivo": "jogadora/c088.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Tomara que ele apareça logo.",
+"bytes": 26706
+},
+"c089": {
+"arquivo": "jogadora/c089.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Aí quando vem, vêm três de uma vez.",
+"bytes": 36349
+},
+"c090": {
+"arquivo": "jogadora/c090.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Eu também tô sempre por aqui.",
+"bytes": 26916
+},
+"c091": {
+"arquivo": "jogadora/c091.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Essa avenida pega a gente mesmo.",
+"bytes": 32546
+},
+"c092": {
+"arquivo": "jogadora/c092.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Então bom descanso mais tarde.",
+"bytes": 28848
+},
+"c093": {
+"arquivo": "jogadora/c093.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Depois do café melhora.",
+"bytes": 26535
+},
+"c094": {
+"arquivo": "jogadora/c094.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Cedo assim a cidade é outra.",
+"bytes": 30801
+},
+"c095": {
+"arquivo": "jogadora/c095.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Então vai lá antes que encha.",
+"bytes": 29272
+},
+"c096": {
+"arquivo": "jogadora/c096.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Come bem, que a tarde é longa.",
+"bytes": 31389
+},
+"c097": {
+"arquivo": "jogadora/c097.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Café é o que move essa cidade.",
+"bytes": 34049
+},
+"c098": {
+"arquivo": "jogadora/c098.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Nada não, só queria dar um oi.",
+"bytes": 29611
+},
+"c100": {
+"arquivo": "jogadora/c100.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Boa sorte aí nas vendas.",
+"bytes": 24306
+},
+"c101": {
+"arquivo": "jogadora/c101.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Vou dar uma olhada, então.",
+"bytes": 20209
+},
+"c102": {
+"arquivo": "jogadora/c102.opus",
+"ato": "C",
+"situacao": "seguir",
+"texto": "Foi bom falar com alguém hoje.",
+"bytes": 26083
 }
 }
 }
