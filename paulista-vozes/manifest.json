@@ -3339,6 +3339,2950 @@
    ],
    "trechos": null,
    "hash": "38b0db92e10d2fec"
+  },
+  "resp_conversar_00_m.opus": {
+   "id": "resp_conversar_00",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Clayton - Friendly Brazilian Creator"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa, tudo certo? Tô meio na correria, mas fala."
+    ]
+   ],
+   "trechos": null,
+   "hash": "960484160c6bde2d"
+  },
+  "resp_conversar_00_f.opus": {
+   "id": "resp_conversar_00",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Monica - Bright, Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa, tudo certo? Tô meio na correria, mas fala."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0d8416a4f55c38e0"
+  },
+  "resp_conversar_01_m.opus": {
+   "id": "resp_conversar_01",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Bom dia! Tá procurando algum lugar?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "8acee618063a4ebe"
+  },
+  "resp_conversar_01_f.opus": {
+   "id": "resp_conversar_01",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Bom dia! Tá procurando algum lugar?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "6a9e44ff42f9bde2"
+  },
+  "resp_conversar_02_m.opus": {
+   "id": "resp_conversar_02",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian – Clear, Natural & Educational"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "O museu? É ali na frente, o prédio suspenso de vão livre. Não tem erro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b29e3393c43d56f8"
+  },
+  "resp_conversar_02_f.opus": {
+   "id": "resp_conversar_02",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Amandoca - Fun, Breathy and Vibrant"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "O museu? É ali na frente, o prédio suspenso de vão livre. Não tem erro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "ded1cb69b19e1e8c"
+  },
+  "resp_conversar_03_m.opus": {
+   "id": "resp_conversar_03",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "O metrô mais perto fica a uns dois quarteirões, seguindo reto."
+    ]
+   ],
+   "trechos": null,
+   "hash": "1b8751c01317c448"
+  },
+  "resp_conversar_03_f.opus": {
+   "id": "resp_conversar_03",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Tatiana - Velvet Deep & Long-Form"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "O metrô mais perto fica a uns dois quarteirões, seguindo reto."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cca142662d78e134"
+  },
+  "resp_conversar_04_m.opus": {
+   "id": "resp_conversar_04",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian - Natural, Engaging & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Rapaz, hoje o trânsito tá de matar. Vim a pé e cheguei antes do ônibus."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cea267a32cb26563"
+  },
+  "resp_conversar_04_f.opus": {
+   "id": "resp_conversar_04",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal, Polite and Direct"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Rapaz, hoje o trânsito tá de matar. Vim a pé e cheguei antes do ônibus."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f5281db1e3769a7a"
+  },
+  "resp_conversar_05_m.opus": {
+   "id": "resp_conversar_05",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Davi - Deep timbre, Natural speech"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá calor, né? E dizem que à tarde cai aquela chuva."
+    ]
+   ],
+   "trechos": null,
+   "hash": "57397d6ba4b93868"
+  },
+  "resp_conversar_05_f.opus": {
+   "id": "resp_conversar_05",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Roberta - Smooth and Confident"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá calor, né? E dizem que à tarde cai aquela chuva."
+    ]
+   ],
+   "trechos": null,
+   "hash": "1e25f8785cb4f9d3"
+  },
+  "resp_conversar_06_m.opus": {
+   "id": "resp_conversar_06",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Desculpa, tô atrasada pra reunião. Mas boa sorte aí!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "3d88d6f3cdd54636"
+  },
+  "resp_conversar_06_f.opus": {
+   "id": "resp_conversar_06",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal and Neutral"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Desculpa, tô atrasada pra reunião. Mas boa sorte aí!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "aebe1bec40a5d487"
+  },
+  "resp_conversar_07_m.opus": {
+   "id": "resp_conversar_07",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Eduardo - Streamer, Brazilian"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Você não é daqui, né? Dá pra ver pelo jeito de olhar pros prédios."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f03a8c0574f63b3e"
+  },
+  "resp_conversar_07_f.opus": {
+   "id": "resp_conversar_07",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Isabel - Informative"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Você não é daqui, né? Dá pra ver pelo jeito de olhar pros prédios."
+    ]
+   ],
+   "trechos": null,
+   "hash": "250de690e8c698e9"
+  },
+  "resp_conversar_08_m.opus": {
+   "id": "resp_conversar_08",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "O parque é do outro lado da avenida. Bom pra dar uma respirada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cd3b5977dc2ff521"
+  },
+  "resp_conversar_08_f.opus": {
+   "id": "resp_conversar_08",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carla - Clear, Confident and Firm"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "O parque é do outro lado da avenida. Bom pra dar uma respirada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b57438552b54f352"
+  },
+  "resp_conversar_09_m.opus": {
+   "id": "resp_conversar_09",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carlitos - Upbeat & Friendly Explainer"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha, eu trabalho aqui há dez anos e ainda me perco nas galerias."
+    ]
+   ],
+   "trechos": null,
+   "hash": "e0133dd251d1d8d0"
+  },
+  "resp_conversar_09_f.opus": {
+   "id": "resp_conversar_09",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Raquel - Expressive and Energetic"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha, eu trabalho aqui há dez anos e ainda me perco nas galerias."
+    ]
+   ],
+   "trechos": null,
+   "hash": "3356d258f1a8b373"
+  },
+  "resp_conversar_10_m.opus": {
+   "id": "resp_conversar_10",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Se quiser um café bom, tem um na esquina que não decepciona."
+    ]
+   ],
+   "trechos": null,
+   "hash": "81a110be16e7c995"
+  },
+  "resp_conversar_10_f.opus": {
+   "id": "resp_conversar_10",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carla - Energetic and Confident"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Se quiser um café bom, tem um na esquina que não decepciona."
+    ]
+   ],
+   "trechos": null,
+   "hash": "614084b3b16da6b2"
+  },
+  "resp_conversar_11_m.opus": {
+   "id": "resp_conversar_11",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jonas - Dynamic, Lively, Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô esperando um amigo que nunca chega na hora. Clássico."
+    ]
+   ],
+   "trechos": null,
+   "hash": "1903140f2bf56fa6"
+  },
+  "resp_conversar_11_f.opus": {
+   "id": "resp_conversar_11",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Keren - Sweet, Vibrant and Rhythmic"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô esperando um amigo que nunca chega na hora. Clássico."
+    ]
+   ],
+   "trechos": null,
+   "hash": "c440431c8db12cfe"
+  },
+  "resp_conversar_12_m.opus": {
+   "id": "resp_conversar_12",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Will Brian - Conversational & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Hoje é dia de pagamento, a avenida fica assim, cheia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "59abce32c209585f"
+  },
+  "resp_conversar_12_f.opus": {
+   "id": "resp_conversar_12",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Elena Vinter - Sofisticada e Confiável"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Hoje é dia de pagamento, a avenida fica assim, cheia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "d933e075419731e3"
+  },
+  "resp_conversar_13_m.opus": {
+   "id": "resp_conversar_13",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Gabriel - Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Cuidado com o celular na mão, viu? Guarda no bolso da frente."
+    ]
+   ],
+   "trechos": null,
+   "hash": "bad37dff86000fec"
+  },
+  "resp_conversar_13_f.opus": {
+   "id": "resp_conversar_13",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Roberta - Casual, Engaging and Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Cuidado com o celular na mão, viu? Guarda no bolso da frente."
+    ]
+   ],
+   "trechos": null,
+   "hash": "6b1d60c39296fe57"
+  },
+  "resp_conversar_14_m.opus": {
+   "id": "resp_conversar_14",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Marcelo Paulista - Calm & Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Adoro essa avenida no fim da tarde, quando as luzes acendem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b6e71520589b408f"
+  },
+  "resp_conversar_14_f.opus": {
+   "id": "resp_conversar_14",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Bia - Direct and Assertive"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Adoro essa avenida no fim da tarde, quando as luzes acendem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "32040e1cd5f368c1"
+  },
+  "resp_conversar_15_m.opus": {
+   "id": "resp_conversar_15",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Não sei te informar, não. Pergunta pro pessoal da banca, eles sabem tudo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "88ca943bfaebbd76"
+  },
+  "resp_conversar_15_f.opus": {
+   "id": "resp_conversar_15",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Ana Dias - Engaging, Smooth and Forceful"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Não sei te informar, não. Pergunta pro pessoal da banca, eles sabem tudo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0e8050f4723a85af"
+  },
+  "resp_conversar_16_m.opus": {
+   "id": "resp_conversar_16",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Caio - Professor, Clear, Warm"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Que horas são? Perdi a noção, saí correndo de casa."
+    ]
+   ],
+   "trechos": null,
+   "hash": "7069005e71e745e5"
+  },
+  "resp_conversar_16_f.opus": {
+   "id": "resp_conversar_16",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Raquel"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Que horas são? Perdi a noção, saí correndo de casa."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b74b017fd474d302"
+  },
+  "resp_conversar_17_m.opus": {
+   "id": "resp_conversar_17",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Se for pegar ônibus, o ponto é logo ali, depois do semáforo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b327beda64af67aa"
+  },
+  "resp_conversar_17_f.opus": {
+   "id": "resp_conversar_17",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Ana Alice - Friendly & Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Se for pegar ônibus, o ponto é logo ali, depois do semáforo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5b6f6e64556e5661"
+  },
+  "resp_conversar_18_m.opus": {
+   "id": "resp_conversar_18",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Clayton - Friendly Brazilian Creator"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Aos domingos fecham pra carro e vira uma festa. Vale a pena vir."
+    ]
+   ],
+   "trechos": null,
+   "hash": "adbbb8e712fabd8b"
+  },
+  "resp_conversar_18_f.opus": {
+   "id": "resp_conversar_18",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Mariana M"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Aos domingos fecham pra carro e vira uma festa. Vale a pena vir."
+    ]
+   ],
+   "trechos": null,
+   "hash": "586262e19913cde1"
+  },
+  "resp_conversar_19_m.opus": {
+   "id": "resp_conversar_19",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Davi - Deep timbre, Natural speech"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô indo almoçar. A fila do quilo já deve estar dobrando a esquina."
+    ]
+   ],
+   "trechos": null,
+   "hash": "d4d96ecba627a116"
+  },
+  "resp_conversar_19_f.opus": {
+   "id": "resp_conversar_19",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Nina M."
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô indo almoçar. A fila do quilo já deve estar dobrando a esquina."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f19f29c61068edb1"
+  },
+  "resp_conversar_20_m.opus": {
+   "id": "resp_conversar_20",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian – Clear, Natural & Educational"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Bonito dia pra andar, né? Pena que eu tô indo é pro escritório."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b76a7dffd5e6f43f"
+  },
+  "resp_conversar_20_f.opus": {
+   "id": "resp_conversar_20",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Bonito dia pra andar, né? Pena que eu tô indo é pro escritório."
+    ]
+   ],
+   "trechos": null,
+   "hash": "4c30219cda56dae2"
+  },
+  "resp_conversar_21_m.opus": {
+   "id": "resp_conversar_21",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Eduardo - Streamer, Brazilian"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, licença, mas você deixou o cadarço desamarrado."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cab1103a3ee57ea4"
+  },
+  "resp_conversar_21_f.opus": {
+   "id": "resp_conversar_21",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Amanda Kelly - Sweet, Warm and Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, licença, mas você deixou o cadarço desamarrado."
+    ]
+   ],
+   "trechos": null,
+   "hash": "707870b3e50852c5"
+  },
+  "resp_conversar_22_m.opus": {
+   "id": "resp_conversar_22",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian - Natural, Engaging & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Trabalho naquele prédio de vidro ali. Vista linda, ar-condicionado gelado demais."
+    ]
+   ],
+   "trechos": null,
+   "hash": "78b4c5524df07642"
+  },
+  "resp_conversar_22_f.opus": {
+   "id": "resp_conversar_22",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Trabalho naquele prédio de vidro ali. Vista linda, ar-condicionado gelado demais."
+    ]
+   ],
+   "trechos": null,
+   "hash": "4b4c2e9b57daf85c"
+  },
+  "resp_conversar_23_m.opus": {
+   "id": "resp_conversar_23",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carlitos - Upbeat & Friendly Explainer"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Vim resolver um documento e já tô na terceira fila do dia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "e6d2ddac50cdd499"
+  },
+  "resp_conversar_23_f.opus": {
+   "id": "resp_conversar_23",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Yasmin Alves - Light, Clear and Musical"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Vim resolver um documento e já tô na terceira fila do dia."
+    ]
+   ],
+   "trechos": null,
+   "hash": "67da857b03e8ad9c"
+  },
+  "resp_conversar_24_m.opus": {
+   "id": "resp_conversar_24",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Se chover, corre pra debaixo da marquise. Aqui molha em dois minutos."
+    ]
+   ],
+   "trechos": null,
+   "hash": "772c0623ee353ccf"
+  },
+  "resp_conversar_24_f.opus": {
+   "id": "resp_conversar_24",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafaella - Deep & Natural AI Assistant"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Se chover, corre pra debaixo da marquise. Aqui molha em dois minutos."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a3c845b7c8101df5"
+  },
+  "resp_conversar_25_m.opus": {
+   "id": "resp_conversar_25",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jonas - Dynamic, Lively, Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa! Achei que era um conhecido. Mas tudo bem, prazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "793913838c5c2ddd"
+  },
+  "resp_conversar_25_f.opus": {
+   "id": "resp_conversar_25",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Alcione - Soft, Energetic and Tender"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Opa! Achei que era um conhecido. Mas tudo bem, prazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "68b419bf3beb9ae6"
+  },
+  "resp_conversar_26_m.opus": {
+   "id": "resp_conversar_26",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Essa hora o melhor é ir andando mesmo. De carro você não sai do lugar."
+    ]
+   ],
+   "trechos": null,
+   "hash": "7640b203b5544c40"
+  },
+  "resp_conversar_26_f.opus": {
+   "id": "resp_conversar_26",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rivs"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Essa hora o melhor é ir andando mesmo. De carro você não sai do lugar."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5221f4a62365c789"
+  },
+  "resp_conversar_27_m.opus": {
+   "id": "resp_conversar_27",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Gabriel - Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tem um músico tocando lá na frente que é bom demais. Passa lá."
+    ]
+   ],
+   "trechos": null,
+   "hash": "305c49ad69f9b816"
+  },
+  "resp_conversar_27_f.opus": {
+   "id": "resp_conversar_27",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Evelin Perdomo - Smooth and Expressive"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tem um músico tocando lá na frente que é bom demais. Passa lá."
+    ]
+   ],
+   "trechos": null,
+   "hash": "750457734136907d"
+  },
+  "resp_conversar_28_m.opus": {
+   "id": "resp_conversar_28",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala rápido que o meu horário de almoço tá acabando."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5442afddaff0196a"
+  },
+  "resp_conversar_28_f.opus": {
+   "id": "resp_conversar_28",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Monica - Bright, Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala rápido que o meu horário de almoço tá acabando."
+    ]
+   ],
+   "trechos": null,
+   "hash": "bfe13be62882f7b9"
+  },
+  "resp_conversar_29_m.opus": {
+   "id": "resp_conversar_29",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Valeu por perguntar, tô bem sim. Bom trabalho pra você!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "c5ac8ac3109b8e12"
+  },
+  "resp_conversar_29_f.opus": {
+   "id": "resp_conversar_29",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carla - Inviting, Warm and Helpful"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Valeu por perguntar, tô bem sim. Bom trabalho pra você!"
+    ]
+   ],
+   "trechos": null,
+   "hash": "265b10993ac4abeb"
+  },
+  "resp_conversar_30_m.opus": {
+   "id": "resp_conversar_30",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Will Brian - Conversational & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu, hein, que susto. Achei que ia pedir pra eu assinar alguma coisa."
+    ]
+   ],
+   "trechos": null,
+   "hash": "99622c4925fdb2a4"
+  },
+  "resp_conversar_30_f.opus": {
+   "id": "resp_conversar_30",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Amandoca - Fun, Breathy and Vibrant"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu, hein, que susto. Achei que ia pedir pra eu assinar alguma coisa."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cfa49b37f484c666"
+  },
+  "resp_conversar_31_m.opus": {
+   "id": "resp_conversar_31",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Segue reto, passa duas transversais e você já vê. É pertinho."
+    ]
+   ],
+   "trechos": null,
+   "hash": "09efa5631a0e3de7"
+  },
+  "resp_conversar_31_f.opus": {
+   "id": "resp_conversar_31",
+   "tipo": "resposta_conversar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Marianne - Customer service"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Segue reto, passa duas transversais e você já vê. É pertinho."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f56d49ecc96ab02a"
+  },
+  "resp_insultar_00_m.opus": {
+   "id": "resp_insultar_00",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Marcelo Paulista - Calm & Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu, hein! Te fiz alguma coisa?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "3cbc10954338c2f8"
+  },
+  "resp_insultar_00_f.opus": {
+   "id": "resp_insultar_00",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal, Polite and Direct"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Eu, hein! Te fiz alguma coisa?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "c15e03aae79fb059"
+  },
+  "resp_insultar_01_m.opus": {
+   "id": "resp_insultar_01",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Davi - Deep timbre, Natural speech"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Que falta de educação. Vai procurar o que fazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "124386af6706b41a"
+  },
+  "resp_insultar_01_f.opus": {
+   "id": "resp_insultar_01",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Geni e o Zefelin"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Que falta de educação. Vai procurar o que fazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "8eaefb978ac0390e"
+  },
+  "resp_insultar_02_m.opus": {
+   "id": "resp_insultar_02",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Caio - Professor, Clear, Warm"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá maluco? Nem te conheço."
+    ]
+   ],
+   "trechos": null,
+   "hash": "fe700f0fa3bc2c8b"
+  },
+  "resp_insultar_02_f.opus": {
+   "id": "resp_insultar_02",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal and Neutral"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá maluco? Nem te conheço."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cc373ad927d1b253"
+  },
+  "resp_insultar_03_m.opus": {
+   "id": "resp_insultar_03",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Eduardo - Streamer, Brazilian"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha o respeito, rapaz. Tem gente trabalhando aqui."
+    ]
+   ],
+   "trechos": null,
+   "hash": "8e851c3f22a6d6d3"
+  },
+  "resp_insultar_03_f.opus": {
+   "id": "resp_insultar_03",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Ana - Relaxed, Clear and Calming"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha o respeito, rapaz. Tem gente trabalhando aqui."
+    ]
+   ],
+   "trechos": null,
+   "hash": "14bf14ea29eab6a5"
+  },
+  "resp_insultar_04_m.opus": {
+   "id": "resp_insultar_04",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Clayton - Friendly Brazilian Creator"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Acordou com o pé esquerdo, foi? Desconta em outro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "01fda6900c7c2280"
+  },
+  "resp_insultar_04_f.opus": {
+   "id": "resp_insultar_04",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carla - Clear, Confident and Firm"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Acordou com o pé esquerdo, foi? Desconta em outro."
+    ]
+   ],
+   "trechos": null,
+   "hash": "6bb0433605764ccb"
+  },
+  "resp_insultar_05_m.opus": {
+   "id": "resp_insultar_05",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carlitos - Upbeat & Friendly Explainer"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Sai pra lá. Não tô com paciência hoje."
+    ]
+   ],
+   "trechos": null,
+   "hash": "21d4dca48920d86e"
+  },
+  "resp_insultar_05_f.opus": {
+   "id": "resp_insultar_05",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Luana - Stoic, Witty and Confident"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Sai pra lá. Não tô com paciência hoje."
+    ]
+   ],
+   "trechos": null,
+   "hash": "ab67d36bb56b4fa9"
+  },
+  "resp_insultar_06_m.opus": {
+   "id": "resp_insultar_06",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian – Clear, Natural & Educational"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala isso de novo, fala. Quero ver."
+    ]
+   ],
+   "trechos": null,
+   "hash": "afe49040ac1a9d0d"
+  },
+  "resp_insultar_06_f.opus": {
+   "id": "resp_insultar_06",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carla - Energetic and Confident"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala isso de novo, fala. Quero ver."
+    ]
+   ],
+   "trechos": null,
+   "hash": "271d0cd59809851b"
+  },
+  "resp_insultar_07_m.opus": {
+   "id": "resp_insultar_07",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jonas - Dynamic, Lively, Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá nervosinho? Toma uma água e senta."
+    ]
+   ],
+   "trechos": null,
+   "hash": "977270cf32a0ed9d"
+  },
+  "resp_insultar_07_f.opus": {
+   "id": "resp_insultar_07",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Livia - Warm, Expressive and Calm"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá nervosinho? Toma uma água e senta."
+    ]
+   ],
+   "trechos": null,
+   "hash": "94fe667334a29802"
+  },
+  "resp_insultar_08_m.opus": {
+   "id": "resp_insultar_08",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian - Natural, Engaging & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Meu filho, eu tenho idade pra ser sua mãe. Respeita."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5959ab3cf3e2082a"
+  },
+  "resp_insultar_08_f.opus": {
+   "id": "resp_insultar_08",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Elena Vinter - Sofisticada e Confiável"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Meu filho, eu tenho idade pra ser sua mãe. Respeita."
+    ]
+   ],
+   "trechos": null,
+   "hash": "4d33bc346426710f"
+  },
+  "resp_insultar_09_m.opus": {
+   "id": "resp_insultar_09",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Gabriel - Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Deve estar me confundindo com alguém. Segue teu rumo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "79b97785e8babb4c"
+  },
+  "resp_insultar_09_f.opus": {
+   "id": "resp_insultar_09",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Giselli"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Deve estar me confundindo com alguém. Segue teu rumo."
+    ]
+   ],
+   "trechos": null,
+   "hash": "13ad07387b432207"
+  },
+  "resp_insultar_10_m.opus": {
+   "id": "resp_insultar_10",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Nossa, que pessoa agradável. Parabéns pela criação."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0109fb028112fb18"
+  },
+  "resp_insultar_10_f.opus": {
+   "id": "resp_insultar_10",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Bia - Direct and Assertive"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Nossa, que pessoa agradável. Parabéns pela criação."
+    ]
+   ],
+   "trechos": null,
+   "hash": "604482b7b57518fe"
+  },
+  "resp_insultar_11_m.opus": {
+   "id": "resp_insultar_11",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Ih, mais um. Essa avenida tá cada dia pior."
+    ]
+   ],
+   "trechos": null,
+   "hash": "618c53555d22a242"
+  },
+  "resp_insultar_11_f.opus": {
+   "id": "resp_insultar_11",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Nayara Técia "
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Ih, mais um. Essa avenida tá cada dia pior."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b804493a1ee6dd7c"
+  },
+  "resp_insultar_12_m.opus": {
+   "id": "resp_insultar_12",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Vou fingir que não ouvi, pro seu bem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "98ae3e052bbe0bb5"
+  },
+  "resp_insultar_12_f.opus": {
+   "id": "resp_insultar_12",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Raquel"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Vou fingir que não ouvi, pro seu bem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "fd6b3f27a8e07af9"
+  },
+  "resp_insultar_13_m.opus": {
+   "id": "resp_insultar_13",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Você fala assim com todo mundo ou hoje eu fui sorteado?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "6b2e2f345420c667"
+  },
+  "resp_insultar_13_f.opus": {
+   "id": "resp_insultar_13",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Thais - Youthful and Feminine"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Você fala assim com todo mundo ou hoje eu fui sorteado?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "676d3beabe45b1f9"
+  },
+  "resp_insultar_14_m.opus": {
+   "id": "resp_insultar_14",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Vilaca - Energetic"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "mineiro"
+   ],
+   "texto": [
+    [
+     0,
+     "Cresce e aparece. Tenho mais o que fazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a0473e4a9ac66bd6"
+  },
+  "resp_insultar_14_f.opus": {
+   "id": "resp_insultar_14",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Mariana M"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Cresce e aparece. Tenho mais o que fazer."
+    ]
+   ],
+   "trechos": null,
+   "hash": "141d7cf3c962d324"
+  },
+  "resp_insultar_15_m.opus": {
+   "id": "resp_insultar_15",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Davi - Deep timbre, Natural speech"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Grita mais alto que eu não escutei direito."
+    ]
+   ],
+   "trechos": null,
+   "hash": "1d6c8def2882b7e3"
+  },
+  "resp_insultar_15_f.opus": {
+   "id": "resp_insultar_15",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Michele - Calm, Moderate and Warm"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Grita mais alto que eu não escutei direito."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a031136c27de6802"
+  },
+  "resp_insultar_16_m.opus": {
+   "id": "resp_insultar_16",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Will Brian - Conversational & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Qual é o seu problema? Sério, qual é?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "248639a788327343"
+  },
+  "resp_insultar_16_f.opus": {
+   "id": "resp_insultar_16",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Lala B. - Upbeat"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Qual é o seu problema? Sério, qual é?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "4fb8574834cfa583"
+  },
+  "resp_insultar_17_m.opus": {
+   "id": "resp_insultar_17",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Eduardo - Streamer, Brazilian"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá querendo arrumar confusão, é? Aqui não."
+    ]
+   ],
+   "trechos": null,
+   "hash": "85909769064c70df"
+  },
+  "resp_insultar_17_f.opus": {
+   "id": "resp_insultar_17",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Larissa Diniz"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá querendo arrumar confusão, é? Aqui não."
+    ]
+   ],
+   "trechos": null,
+   "hash": "90533ff2cbddaf05"
+  },
+  "resp_insultar_18_m.opus": {
+   "id": "resp_insultar_18",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Marcelo Paulista - Calm & Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Educação mandou lembrança. Passar bem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "18f972253a75724e"
+  },
+  "resp_insultar_18_f.opus": {
+   "id": "resp_insultar_18",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Dani - Warm Brazilian Social Media Voice"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Educação mandou lembrança. Passar bem."
+    ]
+   ],
+   "trechos": null,
+   "hash": "165862ba061aa01a"
+  },
+  "resp_insultar_19_m.opus": {
+   "id": "resp_insultar_19",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Carlitos - Upbeat & Friendly Explainer"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha, eu não vou descer no seu nível. Tchau."
+    ]
+   ],
+   "trechos": null,
+   "hash": "de7afa2812206334"
+  },
+  "resp_insultar_19_f.opus": {
+   "id": "resp_insultar_19",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jenifer"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "interior"
+   ],
+   "texto": [
+    [
+     0,
+     "Olha, eu não vou descer no seu nível. Tchau."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cc38464a26705b2f"
+  },
+  "resp_insultar_20_m.opus": {
+   "id": "resp_insultar_20",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Caio - Professor, Clear, Warm"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Repete na minha cara, vai. Com calma."
+    ]
+   ],
+   "trechos": null,
+   "hash": "f690ae9a281e8da1"
+  },
+  "resp_insultar_20_f.opus": {
+   "id": "resp_insultar_20",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafaella - Deep & Natural AI Assistant"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Repete na minha cara, vai. Com calma."
+    ]
+   ],
+   "trechos": null,
+   "hash": "a25c6412d2dbdf63"
+  },
+  "resp_insultar_21_m.opus": {
+   "id": "resp_insultar_21",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Jonas - Dynamic, Lively, Friendly"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Que papelão, hein. No meio da rua."
+    ]
+   ],
+   "trechos": null,
+   "hash": "466002f0100aee1f"
+  },
+  "resp_insultar_21_f.opus": {
+   "id": "resp_insultar_21",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Tatiana - Velvet Deep & Long-Form"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Que papelão, hein. No meio da rua."
+    ]
+   ],
+   "trechos": null,
+   "hash": "3edc72266abbd740"
+  },
+  "resp_insultar_22_m.opus": {
+   "id": "resp_insultar_22",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Clayton - Friendly Brazilian Creator"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Vai catar coquinho, vai."
+    ]
+   ],
+   "trechos": null,
+   "hash": "469526c224dc35c3"
+  },
+  "resp_insultar_22_f.opus": {
+   "id": "resp_insultar_22",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rivs"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Vai catar coquinho, vai."
+    ]
+   ],
+   "trechos": null,
+   "hash": "5b7be3f0ef605bc4"
+  },
+  "resp_insultar_23_m.opus": {
+   "id": "resp_insultar_23",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Gabriel - Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Não tenho tempo pra gente mal-educada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "3ffe0eb70ccffec0"
+  },
+  "resp_insultar_23_f.opus": {
+   "id": "resp_insultar_23",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Roberta - Smooth and Confident"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Não tenho tempo pra gente mal-educada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "2c5c085917ebda74"
+  },
+  "resp_insultar_24_m.opus": {
+   "id": "resp_insultar_24",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian – Clear, Natural & Educational"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "É cada uma que me aparece. Deus me livre."
+    ]
+   ],
+   "trechos": null,
+   "hash": "d94e23003dabd6d4"
+  },
+  "resp_insultar_24_f.opus": {
+   "id": "resp_insultar_24",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Monica - Bright, Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "É cada uma que me aparece. Deus me livre."
+    ]
+   ],
+   "trechos": null,
+   "hash": "681f884898b10a4c"
+  },
+  "resp_insultar_25_m.opus": {
+   "id": "resp_insultar_25",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Victor Hugo - Warm & Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá de brincadeira comigo? Hoje não."
+    ]
+   ],
+   "trechos": null,
+   "hash": "b5f5f6009ab22632"
+  },
+  "resp_insultar_25_f.opus": {
+   "id": "resp_insultar_25",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Isabel - Informative"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tá de brincadeira comigo? Hoje não."
+    ]
+   ],
+   "trechos": null,
+   "hash": "51dcfa77adfc0961"
+  },
+  "resp_insultar_26_m.opus": {
+   "id": "resp_insultar_26",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Brian - Natural, Engaging & Expressive"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, baixa a bola. Ninguém te deve nada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "9bf1499e8009d456"
+  },
+  "resp_insultar_26_f.opus": {
+   "id": "resp_insultar_26",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Amandoca - Fun, Breathy and Vibrant"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Ô, baixa a bola. Ninguém te deve nada."
+    ]
+   ],
+   "trechos": null,
+   "hash": "80ceefe90874d39c"
+  },
+  "resp_insultar_27_m.opus": {
+   "id": "resp_insultar_27",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Rafael - Carioca Accent"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "carioca"
+   ],
+   "texto": [
+    [
+     0,
+     "Se eu fosse você, pedia desculpa e ia embora."
+    ]
+   ],
+   "trechos": null,
+   "hash": "03f2b21effaff7dd"
+  },
+  "resp_insultar_27_f.opus": {
+   "id": "resp_insultar_27",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Raquel - Expressive and Energetic"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Se eu fosse você, pedia desculpa e ia embora."
+    ]
+   ],
+   "trechos": null,
+   "hash": "cb2e3080c75ed4d4"
+  },
+  "resp_insultar_28_m.opus": {
+   "id": "resp_insultar_28",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "MarcusAlemao - Warm, Casual"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "paulistano"
+   ],
+   "texto": [
+    [
+     0,
+     "Engraçadinho. Quer que eu chame o segurança?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "68bd1395b4f039c5"
+  },
+  "resp_insultar_28_f.opus": {
+   "id": "resp_insultar_28",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal, Polite and Direct"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Engraçadinho. Quer que eu chame o segurança?"
+    ]
+   ],
+   "trechos": null,
+   "hash": "b78cc069f5058e95"
+  },
+  "resp_insultar_29_m.opus": {
+   "id": "resp_insultar_29",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Davi - Deep timbre, Natural speech"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala com a minha mão. Fui."
+    ]
+   ],
+   "trechos": null,
+   "hash": "514a9ba44138481d"
+  },
+  "resp_insultar_29_f.opus": {
+   "id": "resp_insultar_29",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Keren - Sweet, Vibrant and Rhythmic"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Fala com a minha mão. Fui."
+    ]
+   ],
+   "trechos": null,
+   "hash": "78cde30c93e9f870"
+  },
+  "resp_insultar_30_m.opus": {
+   "id": "resp_insultar_30",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fabio - Confident"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "nordestino"
+   ],
+   "texto": [
+    [
+     0,
+     "Você deve ser muito feliz em casa, pra tratar os outros assim."
+    ]
+   ],
+   "trechos": null,
+   "hash": "1e269d0a83cc4e1c"
+  },
+  "resp_insultar_30_f.opus": {
+   "id": "resp_insultar_30",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Fernanda - Formal and Neutral"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Você deve ser muito feliz em casa, pra tratar os outros assim."
+    ]
+   ],
+   "trechos": null,
+   "hash": "781dc08b3b123e7f"
+  },
+  "resp_insultar_31_m.opus": {
+   "id": "resp_insultar_31",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Eduardo - Streamer, Brazilian"
+   ],
+   "sexos": [
+    "m"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô gravando, tá? Continua que eu quero ver."
+    ]
+   ],
+   "trechos": null,
+   "hash": "0e428a2d5a38f02b"
+  },
+  "resp_insultar_31_f.opus": {
+   "id": "resp_insultar_31",
+   "tipo": "resposta_insultar",
+   "titulo": null,
+   "contexto": [],
+   "vozes": [
+    "Roberta - Casual, Engaging and Clear"
+   ],
+   "sexos": [
+    "f"
+   ],
+   "sotaques": [
+    "brasileiro (sem região no rótulo)"
+   ],
+   "texto": [
+    [
+     0,
+     "Tô gravando, tá? Continua que eu quero ver."
+    ]
+   ],
+   "trechos": null,
+   "hash": "73f1f1b4985f28f8"
   }
  },
  "modelo": "eleven_v4"
