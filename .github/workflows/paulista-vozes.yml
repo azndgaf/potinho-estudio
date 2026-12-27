@@ -1,0 +1,66 @@
+name: "Paulista: gerar vozes"
+
+# Vozes dos pedestres do jogo da Paulista (repositório azndgaf/azndgaf.github.io, pasta paulista/).
+# NÃO mexe em nada do escritório: só lê o segredo ELEVENLABS_API_KEY e só escreve na pasta paulista-vozes/.
+# O texto das falas e o programa vêm do repositório do jogo (paulista/data/falas.json e paulista/tools/gerar_vozes.py).
+# modo = amostras: 5 vozes masculinas + 5 femininas e 2 diálogos, para o Victor aprovar de ouvido. modo = lote: as falas do falas.json.
+# Com confirmar = nao: só confere a chave, mostra os créditos livres, as vozes e o total de caracteres. Não gasta nada.
+# Com confirmar = sim: gera. "falas" = quantas falas do começo da lista (3 = teste; 0 = todas).
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "amostras (10 vozes + 2 diálogos para aprovar de ouvido) ou lote (todas as falas)"
+        default: "amostras"
+      confirmar:
+        description: "gerar de verdade (gasta créditos do ElevenLabs)? sim / nao"
+        default: "nao"
+      falas:
+        description: "quantas falas (3 = teste da chave; 0 = todas)"
+        default: "3"
+      limite:
+        description: "limite de segurança, em caracteres, para uma rodada"
+        default: "60000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paulista-vozes
+  cancel-in-progress: false
+
+jobs:
+  vozes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: paulista-vozes
+      - uses: actions/checkout@v4
+        with:
+          repository: azndgaf/azndgaf.github.io
+          path: _jogo
+          sparse-checkout: |
+            paulista/data
+            paulista/tools
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Gerar
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CONFIRMAR: ${{ inputs.confirmar }}
+          MAX_FALAS: ${{ inputs.falas }}
+          LIMITE_CARACTERES: ${{ inputs.limite }}
+          SAIDA: ${{ github.workspace }}/paulista-vozes
+        run: |
+          if [ "${{ inputs.modo }}" = "lote" ]; then python3 _jogo/paulista/tools/gerar_vozes.py; else python3 _jogo/paulista/tools/amostras_vozes.py; fi
+      - name: Guardar só a pasta paulista-vozes
+        run: |
+          rm -rf _jogo
+          [ -d paulista-vozes ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add paulista-vozes
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Paulista: vozes dos pedestres (pasta paulista-vozes, usada só pelo jogo)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
