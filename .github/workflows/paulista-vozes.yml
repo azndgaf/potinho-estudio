@@ -10,14 +10,14 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "amostras (10 vozes + 2 diálogos para aprovar de ouvido) ou lote (todas as falas)"
+        description: "amostras (10 vozes + 2 diálogos), extras (só as amostras novas) ou lote (conversas e falas com as vozes aprovadas)"
         default: "amostras"
       confirmar:
         description: "gerar de verdade (gasta créditos do ElevenLabs)? sim / nao"
         default: "nao"
       falas:
-        description: "quantas falas (3 = teste da chave; 0 = todas)"
-        default: "3"
+        description: "quantos itens de cada tipo no lote (0 = todos)"
+        default: "0"
       limite:
         description: "limite de segurança, em caracteres, para uma rodada"
         default: "60000"
@@ -52,6 +52,7 @@ jobs:
           MAX_FALAS: ${{ inputs.falas }}
           LIMITE_CARACTERES: ${{ inputs.limite }}
           SAIDA: ${{ github.workspace }}/paulista-vozes
+          MODO: ${{ inputs.modo }}
         run: |
           if [ "${{ inputs.modo }}" = "lote" ]; then python3 _jogo/paulista/tools/gerar_vozes.py; else python3 _jogo/paulista/tools/amostras_vozes.py; fi
       - name: Guardar só a pasta paulista-vozes
