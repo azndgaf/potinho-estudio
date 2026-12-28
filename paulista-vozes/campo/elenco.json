@@ -1,0 +1,551 @@
+{
+ "sobre": "Elenco da rua. As 21 primeiras foram escolhidas pelo Victor e ficam. As novas entram com estado aprovada depois da amostra e das medidas. Lax Whisper e Bah nunca entram aqui.",
+ "vozes": [
+  {
+   "nome": "MarcusAlemao - Warm, Casual",
+   "id": "5IjRROLPhTcQfWNFH7GD",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "paulistano",
+   "timbre": "suave",
+   "energia": "baixa",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 37,
+    "texto_certo": 37,
+    "altura_hz": 110,
+    "brilho_hz": 408,
+    "parecidas": [
+     [
+      "Francisco Goulart - Warm, Clear",
+      0.792
+     ],
+     [
+      "Jonas - Dynamic, Lively, Friendly",
+      0.742
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Fabio - Confident",
+   "id": "r8HSMCtN8enikEaw40jM",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "nordestino",
+   "timbre": "neutro",
+   "energia": "firme",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 80,
+    "texto_certo": 79,
+    "altura_hz": 140,
+    "brilho_hz": 324,
+    "parecidas": [
+     [
+      "Vilaca - Energetic",
+      0.782
+     ],
+     [
+      "Edna - Warm, Motherly and Calm",
+      0.779
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Vilaca - Energetic",
+   "id": "VTOydm0boYf1E4rUz1Qx",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "mineiro",
+   "timbre": "enérgico",
+   "energia": "alta",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 76,
+    "texto_certo": 76,
+    "altura_hz": 162,
+    "brilho_hz": 571,
+    "parecidas": [
+     [
+      "Davi - Deep timbre, Natural speech",
+      0.808
+     ],
+     [
+      "Fabio - Confident",
+      0.782
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Rafael - Carioca Accent",
+   "id": "OnbWuebEBkyajRrZM9LQ",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "carioca",
+   "timbre": "neutro",
+   "energia": "media",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 32,
+    "texto_certo": 32,
+    "altura_hz": 144,
+    "brilho_hz": 486,
+    "parecidas": [
+     [
+      "Will Brian - Conversational & Expressive",
+      0.858
+     ],
+     [
+      "Francisco Goulart - Warm, Clear",
+      0.807
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Larissa Diniz",
+   "id": "4PNBmCCUBwRktp7B7R1y",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "paulistano",
+   "timbre": "neutro",
+   "energia": "media",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 96,
+    "texto_certo": 96,
+    "altura_hz": 240,
+    "brilho_hz": 632,
+    "parecidas": [
+     [
+      "Dani - Warm Brazilian Social Media Voice",
+      0.851
+     ],
+     [
+      "Roberta - Smooth and Confident",
+      0.787
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Lala B. - Upbeat",
+   "id": "Jcktwk9Pl4yzm5vqSdT1",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paulistano",
+   "timbre": "enérgico",
+   "energia": "alta",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 80,
+    "texto_certo": 80,
+    "altura_hz": 234,
+    "brilho_hz": 950,
+    "parecidas": [
+     [
+      "Tatiana - Velvet Deep & Long-Form",
+      0.924
+     ],
+     [
+      "Roberta - Smooth and Confident",
+      0.867
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Dani - Warm Brazilian Social Media Voice",
+   "id": "PznTnBc8X6pvixs9UkQm",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "carioca",
+   "timbre": "suave",
+   "energia": "media",
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 75,
+    "texto_certo": 75,
+    "altura_hz": 213,
+    "brilho_hz": 851,
+    "parecidas": [
+     [
+      "Larissa Diniz",
+      0.851
+     ],
+     [
+      "Roberta - Smooth and Confident",
+      0.845
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Francisco Goulart - Warm, Clear",
+   "id": "lsVACC2oLz8DkxKi13l5",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "suave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 75,
+    "texto_certo": 75,
+    "altura_hz": 140,
+    "brilho_hz": 774,
+    "parecidas": [
+     [
+      "Rafael - Carioca Accent",
+      0.807
+     ],
+     [
+      "MarcusAlemao - Warm, Casual",
+      0.792
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Edna - Warm, Motherly and Calm",
+   "id": "FrCDCQwye0euHmliGxP9",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "suave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 73,
+    "texto_certo": 73,
+    "altura_hz": 200,
+    "brilho_hz": 441,
+    "parecidas": [
+     [
+      "Fabio - Confident",
+      0.779
+     ],
+     [
+      "Bianca - Raspy and Animated",
+      0.749
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Davi - Deep timbre, Natural speech",
+   "id": "hlq7K86mwNAjLpvQ9uMz",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "grave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 74,
+    "texto_certo": 74,
+    "altura_hz": 128,
+    "brilho_hz": 512,
+    "parecidas": [
+     [
+      "Vilaca - Energetic",
+      0.808
+     ],
+     [
+      "Jonas - Dynamic, Lively, Friendly",
+      0.758
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Eduardo - Streamer, Brazilian",
+   "id": "R2wd0DF39XU6eENe9jkF",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "suave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 77,
+    "texto_certo": 76,
+    "altura_hz": 168,
+    "brilho_hz": 566,
+    "parecidas": [
+     [
+      "Tatiana - Velvet Deep & Long-Form",
+      0.762
+     ],
+     [
+      "Rafael - Carioca Accent",
+      0.754
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Jonas - Dynamic, Lively, Friendly",
+   "id": "wTABSOIKENuRDeLiHYDF",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "energico",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 80,
+    "texto_certo": 80,
+    "altura_hz": 148,
+    "brilho_hz": 581,
+    "parecidas": [
+     [
+      "Francisco Goulart - Warm, Clear",
+      0.76
+     ],
+     [
+      "Davi - Deep timbre, Natural speech",
+      0.758
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Will Brian - Conversational & Expressive",
+   "id": "6TTixGON25Rq6y6JrW7V",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "grave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 80,
+    "texto_certo": 80,
+    "altura_hz": 124,
+    "brilho_hz": 454,
+    "parecidas": [
+     [
+      "Rafael - Carioca Accent",
+      0.858
+     ],
+     [
+      "Betinho - Formal",
+      0.853
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Betinho - Formal",
+   "id": "YTrpcDXt3fIRTDzyUzZM",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "neutro",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 72,
+    "texto_certo": 72,
+    "altura_hz": 120,
+    "brilho_hz": 575,
+    "parecidas": [
+     [
+      "Will Brian - Conversational & Expressive",
+      0.853
+     ],
+     [
+      "Rafael - Carioca Accent",
+      0.779
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Gabriel - Casual",
+   "id": "BECjFqjKpX1jVslC0trK",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "neutro",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 91,
+    "texto_certo": 91,
+    "altura_hz": 178,
+    "brilho_hz": 436,
+    "parecidas": [
+     [
+      "Eduardo - Streamer, Brazilian",
+      0.736
+     ],
+     [
+      "Jonas - Dynamic, Lively, Friendly",
+      0.736
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Tatiana - Velvet Deep & Long-Form",
+   "id": "l5wTjEH1vxiX3OmxRV3i",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "grave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 74,
+    "texto_certo": 73,
+    "altura_hz": 218,
+    "brilho_hz": 735,
+    "parecidas": [
+     [
+      "Lala B. - Upbeat",
+      0.924
+     ],
+     [
+      "Roberta - Smooth and Confident",
+      0.907
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Roberta - Smooth and Confident",
+   "id": "RGymW84CSmfVugnA5tvA",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "suave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 75,
+    "texto_certo": 75,
+    "altura_hz": 234,
+    "brilho_hz": 693,
+    "parecidas": [
+     [
+      "Tatiana - Velvet Deep & Long-Form",
+      0.907
+     ],
+     [
+      "Lala B. - Upbeat",
+      0.867
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Rafaella - Deep & Natural AI Assistant",
+   "id": "J7YJHN3HA03m6jg4lzBk",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "grave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 32,
+    "texto_certo": 32,
+    "altura_hz": 184,
+    "brilho_hz": 610,
+    "parecidas": [
+     [
+      "Tatiana - Velvet Deep & Long-Form",
+      0.826
+     ],
+     [
+      "Lala B. - Upbeat",
+      0.785
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Monica - Bright, Clear",
+   "id": "YLbVGkIB1qwI47brsSiF",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "agudo",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 77,
+    "texto_certo": 77,
+    "altura_hz": 246,
+    "brilho_hz": 777,
+    "parecidas": [
+     [
+      "Larissa Diniz",
+      0.728
+     ],
+     [
+      "Dani - Warm Brazilian Social Media Voice",
+      0.714
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Lucinda - Earthy and Wise",
+   "id": "fs3nd19KF2GO2hLTzkBm",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "grave",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 71,
+    "texto_certo": 71,
+    "altura_hz": 242,
+    "brilho_hz": 683,
+    "parecidas": [
+     [
+      "Bianca - Raspy and Animated",
+      0.828
+     ],
+     [
+      "Roberta - Smooth and Confident",
+      0.762
+     ]
+    ]
+   }
+  },
+  {
+   "nome": "Bianca - Raspy and Animated",
+   "id": "HReOQZPV9tH5iTEnSbGo",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "brasileiro (sem região no rótulo)",
+   "timbre": "rouco",
+   "energia": null,
+   "estado": "aprovada pelo Victor",
+   "medidas": {
+    "falas_conferidas": 37,
+    "texto_certo": 37,
+    "altura_hz": 181,
+    "brilho_hz": 682,
+    "parecidas": [
+     [
+      "Lucinda - Earthy and Wise",
+      0.828
+     ],
+     [
+      "Tatiana - Velvet Deep & Long-Form",
+      0.784
+     ]
+    ]
+   }
+  }
+ ]
+}

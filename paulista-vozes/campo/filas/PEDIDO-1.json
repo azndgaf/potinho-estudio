@@ -1,0 +1,10 @@
+{
+ "rodada": 5,
+ "modo": "grava",
+ "conferir_antes": true,
+ "fila": "filas/1-policia.json",
+ "confirmar": "sim",
+ "teto": 5600,
+ "reserva": 6200,
+ "juntos": 3
+}

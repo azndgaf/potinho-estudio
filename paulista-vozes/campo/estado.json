@@ -1,0 +1,68 @@
+{
+ "lido": 1798443558,
+ "livre": 45717,
+ "assinatura": {
+  "tier": "creator",
+  "status": "active",
+  "character_limit": 123649,
+  "character_count": 77932,
+  "next_character_count_reset_unix": 1799091627,
+  "can_extend_character_limit": false,
+  "allowed_to_extend_character_limit": false,
+  "max_character_limit_extension": 0
+ },
+ "modelos": [
+  {
+   "model_id": "eleven_v4",
+   "name": "Eleven v4",
+   "description": "Our fastest and most emotive model. Supports 90+ languages.",
+   "requires_alpha_access": false,
+   "model_rates": {
+    "character_cost_multiplier": 1.0,
+    "cost_discount_multiplier": 1.0
+   },
+   "token_cost_factor": 1.0,
+   "concurrency_group": "standard_eleven_v4",
+   "maximum_text_length_per_request": 100000
+  },
+  {
+   "model_id": "eleven_v4_turbo",
+   "name": "Eleven v4 Turbo",
+   "description": "Our fastest and most emotive model, optimized for low latency. Supports 90+ languages.",
+   "requires_alpha_access": false,
+   "model_rates": {
+    "character_cost_multiplier": 0.5,
+    "cost_discount_multiplier": 1.0
+   },
+   "token_cost_factor": 1.0,
+   "concurrency_group": "standard_eleven_v4",
+   "maximum_text_length_per_request": 100000
+  },
+  {
+   "model_id": "eleven_v3",
+   "name": "Eleven v3",
+   "description": "Our highly expressive model. Supports 70+ languages. Requires more prompt engineering than our previous models.",
+   "requires_alpha_access": false,
+   "model_rates": {
+    "character_cost_multiplier": 1.0,
+    "cost_discount_multiplier": 1.0
+   },
+   "token_cost_factor": 1.0,
+   "concurrency_group": "standard",
+   "maximum_text_length_per_request": 5000
+  },
+  {
+   "model_id": "eleven_v3_conversational",
+   "name": "Eleven v3 Conversational",
+   "description": "Our highly expressive model, optimized for natural dialogue in conversational agents. Supports 70+ languages. Requires more prompt engineering than our previous models.",
+   "requires_alpha_access": false,
+   "model_rates": {
+    "character_cost_multiplier": 0.5,
+    "cost_discount_multiplier": 1.0
+   },
+   "token_cost_factor": 1.0,
+   "concurrency_group": "standard_eleven_v3",
+   "maximum_text_length_per_request": 5000
+  }
+ ]
+}
