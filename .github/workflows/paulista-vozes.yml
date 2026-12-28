@@ -36,6 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.ref_name }}   # a rodada que esperou na fila parte do que a anterior salvou
           sparse-checkout: paulista-vozes
       - uses: actions/checkout@v4
         with:
@@ -55,7 +56,12 @@ jobs:
           MODO: ${{ inputs.modo }}
         run: |
           if [ "${{ inputs.modo }}" = "lote" ]; then python3 _jogo/paulista/tools/gerar_vozes.py; else python3 _jogo/paulista/tools/amostras_vozes.py; fi
+      - name: Copia de seguranca do que foi pago
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: 'vozes-${{ github.run_id }}', path: paulista-vozes/campo, retention-days: 30, if-no-files-found: ignore }
       - name: Guardar só a pasta paulista-vozes
+        if: always()
         run: |
           rm -rf _jogo
           [ -d paulista-vozes ] || exit 0
@@ -64,4 +70,5 @@ jobs:
           git add paulista-vozes
           git diff --cached --quiet && exit 0
           git commit -q -m "Paulista: vozes dos pedestres (pasta paulista-vozes, usada só pelo jogo)"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 5; done
+          echo 'NAO SALVOU. O audio esta na copia de seguranca desta rodada.'; exit 1
