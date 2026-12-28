@@ -91,11 +91,37 @@ def git_salva():
     subprocess.run(['bash', P('salva.sh'), 'vozes: gravando'], check=False)
 
 
+HIST = {}; achou = [0]
+chave = lambda v, ls: json.dumps([v, [x.strip() for x in ls]], ensure_ascii=False)
+
+
+def le_historico(desde):
+    """O servico guarda o que ja gerou. Baixar de la nao gasta credito: se uma rodada foi paga e o arquivo se perdeu, volta de graca. So entra o que bate em texto e voz com a nossa fila."""
+    depois = None; n = 0
+    for _ in range(12):
+        q = {'page_size': 1000, 'date_after_unix': int(desde), **({'start_after_history_item_id': depois} if depois else {})}; d = req('/v1/history?' + urllib.parse.urlencode(q))
+        for h in d.get('history', []):
+            n += 1
+            if h.get('model_id') not in (None, MODELO): continue
+            k = chave([x['voice_id'] for x in h['dialogue']], [x['text'] for x in h['dialogue']]) if h.get('dialogue') else chave([h.get('voice_id')], [h.get('text') or ''])
+            HIST.setdefault(k, h['history_item_id'])
+        depois = d.get('last_history_item_id')
+        if not d.get('has_more') or not depois: break
+    print('historico:', n, 'itens lidos', flush=True)
+
+
+def do_historico(t):
+    i = None if t.get('toma') else HIST.get(chave([t['vozes'][q] for q, _ in t['linhas']], [x for _, x in t['linhas']]))
+    return req(f'/v1/history/{i}/audio', None, True) if i else None
+
+
 def faz(t):
     if para.is_set() or time.time() > min(FIM, PRAZO): conta['fora'] += 1; return
     try:
-        fmt = os.environ.get('FORMATO', 'mp3_44100_192'); tr = None
-        if len(t['vozes']) == 1: mp3 = req(f"/v1/text-to-speech/{t['vozes'][0]}?output_format={fmt}", {'text': t['linhas'][0][1], 'model_id': MODELO, 'language_code': 'pt'}, True)
+        fmt = os.environ.get('FORMATO', 'mp3_44100_192'); tr = None; velho = do_historico(t)
+        if velho: mp3 = velho
+        elif so_historico: conta['fora'] += 1; return
+        elif len(t['vozes']) == 1: mp3 = req(f"/v1/text-to-speech/{t['vozes'][0]}?output_format={fmt}", {'text': t['linhas'][0][1], 'model_id': MODELO, 'language_code': 'pt'}, True)
         else:
             r = req(f'/v1/text-to-dialogue/with-timestamps?output_format={fmt}', {'inputs': [{'text': x, 'voice_id': t['vozes'][q]} for q, x in t['linhas']], 'model_id': MODELO, 'language_code': 'pt'}); mp3 = base64.b64decode(r['audio_base64'])
             tr = [[s['dialogue_input_index'], round(s['start_time_seconds'], 3), round(s['end_time_seconds'], 3)] for s in (r.get('voice_segments') or []) if s.get('dialogue_input_index') is not None]
@@ -105,9 +131,10 @@ def faz(t):
         ex = {}
         try:
             y, tirou = M.apara(M.abre(o)); lu, pk = M.volume(y); ex = {'g': M.ganho(lu, pk), 'd': round(len(y) / M.SR, 2)}; tr = tr and [[q, round(max(0, i - tirou), 2), round(f - tirou, 2)] for q, i, f in tr]; M.grava_opus(y, d)
+            if velho and len(t['linhas']) > 1: tr = M.turnos(y, [len(x) for _, x in t['linhas']]); ex['tr_calculado'] = True
         except Exception as e: print('  tratamento falhou, vai o arquivo cru', t['arq'], str(e)[:120]); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', o, '-ac', '1', '-c:a', 'libopus', '-b:a', '96k', d], check=True); ex = {'cru': True}      # noqa: BLE001
         with trava:
-            man[base + '.opus'] = {'h': marca(t), **{k: v for k, v in t.items() if k != 'arq'}, **ex, **({'tr': tr} if tr else {})}; conta['ok'] += 1; conta['letras'] += sum(len(x) for _, x in t['linhas']); n = conta['ok']
+            man[base + '.opus'] = {'h': marca(t), **{k: v for k, v in t.items() if k != 'arq'}, **ex, **({'tr': tr} if tr else {})}; conta['ok'] += 1; achou[0] += bool(velho); conta['letras'] += 0 if velho else sum(len(x) for _, x in t['linhas']); n = conta['ok']
             if n % 40 == 0:
                 salva(MAN, man); pl = plano(); s = livre(pl); gasto = antes - s; print(f'{n} prontos, gasto {gasto}, restam {s}, vagas de voz {pl["voice_slots_used"]} de {pl["voice_limit"]}', flush=True)
                 if (pl['voice_slots_used'] or 0) > vagas and pl['voice_slots_used'] >= (pl['voice_limit'] or 0): print('PAROU: acabaram as vagas de voz.'); para.set()
@@ -135,7 +162,12 @@ if __name__ == '__main__':
     fila = le(P(ped['fila'])); ruins = {v for t in fila for v in t['vozes'] if v not in pode or v in nunca}
     if ruins: print('Voz fora do elenco, nada foi gerado:', ruins); sys.exit(1)
     fila = [t for t in fila if not (man.get(t['arq'], {}).get('h') == marca(t) and os.path.exists(os.path.join(ARQ, t['arq'])))]
-    total = sum(len(x) for t in fila for _, x in t['linhas']); s = plano(); antes = livre(s); vagas = s['voice_slots_used'] or 0; teto = int(ped['teto']); reserva = max(500, int(ped['reserva'])); est = int(total * CUSTO)
+    so_historico = bool(ped.get('so_historico'))
+    try: le_historico(ped.get('historico_desde', 1798426800))      # 28/12/2026 00h de Brasilia
+    except Exception as e: print('o historico nao abriu:', str(e)[:200])      # noqa: BLE001
+    tem = lambda t: not t.get('toma') and chave([t['vozes'][q] for q, _ in t['linhas']], [x for _, x in t['linhas']]) in HIST
+    print('ja pagos e guardados no historico:', sum(map(tem, fila)), 'de', len(fila), flush=True)
+    total = 0 if so_historico else sum(len(x) for t in fila if not tem(t) for _, x in t['linhas']); s = plano(); antes = livre(s); vagas = s['voice_slots_used'] or 0; teto = int(ped['teto']); reserva = max(500, int(ped['reserva'])); est = int(total * CUSTO)
     print(f"Arquivos: {len(fila)}. Letras: {total}. Custo previsto, com folga: {est}. Restam {antes}. Reserva {reserva}. Teto {teto}.", flush=True)
     if s['allowed_to_extend_character_limit']: print('AVISO: a conta aceita passar do limite pagando. Esta rodada nunca chega la: a reserva nao e tocada.')
     motivo = 'passou do prazo' if time.time() > PRAZO else 'não cabe com a reserva' if est > antes - reserva else 'passa do teto da rodada' if est > teto else 'falta confirmar' if ped.get('confirmar') != 'sim' else 'nada novo na fila' if not fila else ''
@@ -144,5 +176,5 @@ if __name__ == '__main__':
         with ThreadPoolExecutor(int(ped.get('juntos', 3))) as ex: list(ex.map(faz, fila))
     finally:
         salva(MAN, man); time.sleep(5); pl = plano(); dep = livre(pl); g = antes - dep
-        anota(f"gravação: {ped['fila']}", [f"{conta['ok']} arquivos, {conta['letras']} letras, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**.", f"Vagas de voz na conta: {vagas} antes, {pl['voice_slots_used']} depois, limite {pl['voice_limit']}."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
+        anota(f"gravação: {ped['fila']}", [f"{conta['ok']} arquivos ({achou[0]} vieram do histórico, sem gastar), {conta['letras']} letras pagas, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**.", f"Vagas de voz na conta: {vagas} antes, {pl['voice_slots_used']} depois, limite {pl['voice_limit']}."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
         print(conta, 'gasto', g, 'restam', dep)

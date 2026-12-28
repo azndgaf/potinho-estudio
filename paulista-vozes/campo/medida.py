@@ -39,7 +39,7 @@ def volume(x):
 def ganho(lu, pk): return round(min(10 ** ((-20 - max(lu, -45)) / 20), 10 ** ((3 - pk) / 20), 4), 2)      # a mesma conta do vozes_jeito.py da main
 
 
-def grava_opus(x, c, taxa='96k'):
+def grava_opus(x, c, taxa='64k'):
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'libopus', '-b:a', taxa, c], input=x.astype(np.float32).tobytes(), check=True)
 
 
@@ -66,3 +66,21 @@ def mede(x):
     m['centro'] = round(float((fr * S).sum() / t)); m['fundo'] = round(float(np.percentile(q, 5) - top), 1)      # fundo: quanto o trecho mais quieto fica abaixo da fala
     m['estoura'] = int((np.abs(x) > .999).sum())
     return m
+
+
+def turnos(x, letras):
+    """Quando cada linha de uma conversa comeca e acaba, so pelo som: divide pelo tamanho do texto e puxa cada troca para a pausa mais funda por perto. Para audio que veio do historico, sem os tempos do servico."""
+    q = quadros(x, 10); q = np.convolve(np.maximum(q, q.max() - 50), np.ones(9) / 9, 'same'); a, b = pontas(x); n = len(letras); peso = np.array([l + 6. for l in letras]); fim = a + np.cumsum(peso) / peso.sum() * (b - a)
+    # escolhe as n-1 trocas juntas: pausa funda vale, longe do esperado custa
+    S = [int(s * 100) for s in np.arange(a + .15, b - .15, .02)]; custo = lambda k, s: (q[s] - q.max()) / 50 + 1 + 1.1 * ((s / 100 - fim[k]) / (.35 + .06 * (b - a))) ** 2
+    m = [custo(0, s) for s in S]; volta = []
+    for k in range(1, n - 1):
+        melhor, ant, novo = (1e9, -1), [], []; j = 0
+        for i, s in enumerate(S):
+            while j < i and s - S[j] >= 30: melhor = min(melhor, (m[j], j)); j += 1
+            novo.append(melhor[0] + custo(k, s)); ant.append(melhor[1])
+        volta.append(ant); m = novo
+    i = int(np.argmin(m)); c = [i]
+    for ant in reversed(volta): i = ant[i]; c.append(i)
+    c = [S[i] / 100 for i in reversed(c)]; L = [a] + c + [b]
+    return [[k, round(L[k], 2), round(L[k + 1], 2)] for k in range(n)]

@@ -1,0 +1,8354 @@
+[
+{
+"arq": "ciclo/mauricio-b/policial_m_parado_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Parado aí! Mão onde eu veja!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 0,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_parado_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Ô, para! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 1,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_parado_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Polícia! Encosta na parede!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 2,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_parado_3.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Não corre não, que é pior."
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 3,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_sai_do_carro_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Desliga o carro e desce devagar."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_sai_do_carro_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"A mão pra fora da janela! Agora!"
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_sai_do_carro_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Desce do veículo, cidadão."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_larga_a_arma_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga a arma! Larga!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 0,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_larga_a_arma_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Põe no chão! Devagar!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 1,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_larga_a_arma_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta isso e deita no chão!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 2,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_revista_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Documento, por favor."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_revista_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Vira de costas. De onde o senhor tá vindo?"
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_revista_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Fica tranquilo que é rapidinho."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_liberado_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Tá liberado. A descrição batia, desculpa o incômodo."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_liberado_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Não é ele, não. Pode ir, bom dia."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_liberado_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Foi engano. Obrigado pela paciência."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_preso_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Acabou. Você tá preso."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_preso_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Tem direito de ficar calado. Aproveita."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_preso_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Põe na viatura. Cuidado com a cabeça."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perdeu_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Perdi de vista! Perdi!"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 0,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perdeu_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Sumiu na esquina. Alguém viu?"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 1,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perdeu_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Fecha a quadra, ele tá por aqui."
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 2,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_avistado_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_avistado_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_avistado_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_avistado_3.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perseguindo_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perseguindo_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perseguindo_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perseguindo_3.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_perseguindo_4.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_cerco_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Fecha por ali que eu vou por aqui."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_cerco_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Ele não passou por mim. Tá na quadra."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_cerco_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Olha entre os carros. Devagar."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_prende_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_prende_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_prende_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_prende_3.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_rendeu_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_rendeu_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_rendeu_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_averigua_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Alguém viu pra onde ele foi?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_averigua_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"A senhora consegue descrever a pessoa?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_averigua_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Fica todo mundo atrás, por favor."
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_achou_carro_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"É esse. A placa confere."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 0,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_achou_carro_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Motor tá quente. Ele tá por perto."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 1,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/mauricio-b/policial_m_achou_carro_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Carro localizado. Sem ninguém dentro."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "ciclo/solange-a/policial_f_parado_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Parado aí! Mão onde eu veja!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 0,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_parado_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Ô, para! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 1,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_parado_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Polícia! Encosta na parede!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 2,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_parado_3.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Não corre não, que é pior."
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 3,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_sai_do_carro_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Desliga o carro e desce devagar."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_sai_do_carro_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"A mão pra fora da janela! Agora!"
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_sai_do_carro_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Desce do veículo, cidadão."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_larga_a_arma_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga a arma! Larga!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 0,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_larga_a_arma_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Põe no chão! Devagar!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 1,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_larga_a_arma_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta isso e deita no chão!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 2,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_revista_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Documento, por favor."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_revista_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Vira de costas. De onde o senhor tá vindo?"
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_revista_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Fica tranquilo que é rapidinho."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_liberado_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Tá liberado. A descrição batia, desculpa o incômodo."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_liberado_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Não é ele, não. Pode ir, bom dia."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_liberado_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Foi engano. Obrigada pela paciência."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_preso_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Acabou. Você tá preso."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_preso_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Tem direito de ficar calado. Aproveita."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_preso_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Põe na viatura. Cuidado com a cabeça."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perdeu_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Perdi de vista! Perdi!"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 0,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perdeu_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Sumiu na esquina. Alguém viu?"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 1,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perdeu_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Fecha a quadra, ele tá por aqui."
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 2,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_avistado_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_avistado_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_avistado_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_avistado_3.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perseguindo_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perseguindo_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perseguindo_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perseguindo_3.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_perseguindo_4.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_cerco_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Fecha por ali que eu vou por aqui."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_cerco_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Ele não passou por mim. Tá na quadra."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_cerco_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Olha entre os carros. Devagar."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_prende_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_prende_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_prende_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_prende_3.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_rendeu_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_rendeu_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_rendeu_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_averigua_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Alguém viu pra onde ele foi?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_averigua_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"A senhora consegue descrever a pessoa?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_averigua_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Fica todo mundo atrás, por favor."
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_achou_carro_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"É esse. A placa confere."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 0,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_achou_carro_1.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Motor tá quente. Ele tá por perto."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 1,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/solange-a/policial_f_achou_carro_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Carro localizado. Sem ninguém dentro."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 2,
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_parado_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Parado aí! Mão onde eu veja!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 0,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_parado_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Ô, para! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 1,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_parado_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Polícia! Encosta na parede!"
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 2,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_parado_3.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Não corre não, que é pior."
+]
+],
+"ev": "policial",
+"sit": "parado",
+"n": 3,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_sai_do_carro_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Desliga o carro e desce devagar."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_sai_do_carro_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"A mão pra fora da janela! Agora!"
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_sai_do_carro_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Desce do veículo, cidadão."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_larga_a_arma_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga a arma! Larga!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 0,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_larga_a_arma_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Põe no chão! Devagar!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 1,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_larga_a_arma_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta isso e deita no chão!"
+]
+],
+"ev": "policial",
+"sit": "larga_a_arma",
+"n": 2,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_revista_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Documento, por favor."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_revista_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Vira de costas. De onde o senhor tá vindo?"
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_revista_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Fica tranquilo que é rapidinho."
+]
+],
+"ev": "policial",
+"sit": "revista",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_liberado_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Tá liberado. A descrição batia, desculpa o incômodo."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_liberado_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Não é ele, não. Pode ir, bom dia."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_liberado_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Foi engano. Obrigada pela paciência."
+]
+],
+"ev": "policial",
+"sit": "liberado",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_preso_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Acabou. Você tá preso."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_preso_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Tem direito de ficar calado. Aproveita."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_preso_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Põe na viatura. Cuidado com a cabeça."
+]
+],
+"ev": "policial",
+"sit": "preso",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perdeu_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Perdi de vista! Perdi!"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 0,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perdeu_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Sumiu na esquina. Alguém viu?"
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 1,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perdeu_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Fecha a quadra, ele tá por aqui."
+]
+],
+"ev": "policial",
+"sit": "perdeu",
+"n": 2,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_avistado_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_avistado_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_avistado_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_avistado_3.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perseguindo_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perseguindo_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perseguindo_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perseguindo_3.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_perseguindo_4.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_cerco_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Fecha por ali que eu vou por aqui."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_cerco_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Ele não passou por mim. Tá na quadra."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_cerco_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Olha entre os carros. Devagar."
+]
+],
+"ev": "policial",
+"sit": "cerco",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_prende_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_prende_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_prende_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_prende_3.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_rendeu_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_rendeu_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_rendeu_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_averigua_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Alguém viu pra onde ele foi?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_averigua_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"A senhora consegue descrever a pessoa?"
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_averigua_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Fica todo mundo atrás, por favor."
+]
+],
+"ev": "policial",
+"sit": "averigua",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_achou_carro_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"É esse. A placa confere."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 0,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_achou_carro_1.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Motor tá quente. Ele tá por perto."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 1,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/lourdes-b/policial_f_achou_carro_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Carro localizado. Sem ninguém dentro."
+]
+],
+"ev": "policial",
+"sit": "achou_carro",
+"n": 2,
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "ciclo/will/policial_m_avistado_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_avistado_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_avistado_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_avistado_3.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_perseguindo_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_perseguindo_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_perseguindo_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_perseguindo_3.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_perseguindo_4.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_prende_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_prende_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_prende_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_prende_3.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_rendeu_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_rendeu_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/will/policial_m_rendeu_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "will"
+},
+{
+"arq": "ciclo/fabio/policial_m_avistado_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_avistado_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_avistado_2.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_avistado_3.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_perseguindo_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_perseguindo_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_perseguindo_2.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_perseguindo_3.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_perseguindo_4.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_prende_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_prende_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_prende_2.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_prende_3.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_rendeu_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_rendeu_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/fabio/policial_m_rendeu_2.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "fabio"
+},
+{
+"arq": "ciclo/rafaella/policial_f_avistado_0.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] É ele! É aquele carro!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 0,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_avistado_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] Ali! Ali na frente!"
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 1,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_avistado_2.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Achei. Tô atrás dele."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 2,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_avistado_3.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Visual no suspeito, a pé."
+]
+],
+"ev": "policial",
+"sit": "avistado",
+"n": 3,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_perseguindo_0.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] Encosta o veículo!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 0,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_perseguindo_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] Para o carro! Para agora!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 1,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_perseguindo_2.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] Acabou! Encosta!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 2,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_perseguindo_3.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Ele não vai parar. Pede apoio."
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 3,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_perseguindo_4.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai da rua! Sai da rua, gente!"
+]
+],
+"ev": "policial",
+"sit": "perseguindo",
+"n": 4,
+"forca": 3,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_prende_0.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Mãos pra trás. Devagar."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 0,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_prende_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Não resiste. Não resiste."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 1,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_prende_2.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Fica de joelho. Isso. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 2,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_prende_3.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Detido. Pode avisar a central."
+]
+],
+"ev": "policial",
+"sit": "prende",
+"n": 3,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_rendeu_0.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Isso. Fica assim. Não se mexe."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 0,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_rendeu_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Boa decisão. Mãos na cabeça."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 1,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/rafaella/policial_f_rendeu_2.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Calma. Ninguém vai se machucar."
+]
+],
+"ev": "policial",
+"sit": "rendeu",
+"n": 2,
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "ciclo/jussara-a/central_f_despacho_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Atenção, viaturas. Roubo de veículo na avenida Paulista."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_despacho_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Viatura mais próxima, desloque pro local da ocorrência."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_despacho_2.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Solicitante informa veículo levado agora, com violência."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 2,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_despacho_3.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Atenção. Possível disparo na região, verificar."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 3,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_descricao_melhor_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Atualizando a descrição do suspeito. Confiram na tela."
+]
+],
+"ev": "central",
+"sit": "descricao_melhor",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_descricao_melhor_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Temos imagem de câmera. Descrição atualizada."
+]
+],
+"ev": "central",
+"sit": "descricao_melhor",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_placa_no_radar_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Câmera leu a placa do veículo. Posição na tela."
+]
+],
+"ev": "central",
+"sit": "placa_no_radar",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_placa_no_radar_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Placa confirmada agora há pouco, mesma região."
+]
+],
+"ev": "central",
+"sit": "placa_no_radar",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_perdido_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Sem contato visual. Mantenham o cerco."
+]
+],
+"ev": "central",
+"sit": "perdido",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_perdido_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Ampliem a busca pras paralelas."
+]
+],
+"ev": "central",
+"sit": "perdido",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_bloqueio_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Bloqueio montado. Aguardem na posição."
+]
+],
+"ev": "central",
+"sit": "bloqueio",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_bloqueio_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Fechem a saída da avenida."
+]
+],
+"ev": "central",
+"sit": "bloqueio",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_preso_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Copiado. Suspeito detido, encaminhar pro distrito."
+]
+],
+"ev": "central",
+"sit": "preso",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_preso_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Recebido. Boa ocorrência."
+]
+],
+"ev": "central",
+"sit": "preso",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_esfriou_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Encerrar as buscas. Retornem ao patrulhamento."
+]
+],
+"ev": "central",
+"sit": "esfriou",
+"n": 0,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/jussara-a/central_f_esfriou_1.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Nada mais na região. Podem voltar."
+]
+],
+"ev": "central",
+"sit": "esfriou",
+"n": 1,
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "ciclo/severino-b/central_m_despacho_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Atenção, viaturas. Roubo de veículo na avenida Paulista."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_despacho_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Viatura mais próxima, desloque pro local da ocorrência."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_despacho_2.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Solicitante informa veículo levado agora, com violência."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 2,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_despacho_3.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Atenção. Possível disparo na região, verificar."
+]
+],
+"ev": "central",
+"sit": "despacho",
+"n": 3,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_descricao_melhor_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Atualizando a descrição do suspeito. Confiram na tela."
+]
+],
+"ev": "central",
+"sit": "descricao_melhor",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_descricao_melhor_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Temos imagem de câmera. Descrição atualizada."
+]
+],
+"ev": "central",
+"sit": "descricao_melhor",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_placa_no_radar_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Câmera leu a placa do veículo. Posição na tela."
+]
+],
+"ev": "central",
+"sit": "placa_no_radar",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_placa_no_radar_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Placa confirmada agora há pouco, mesma região."
+]
+],
+"ev": "central",
+"sit": "placa_no_radar",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_perdido_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Sem contato visual. Mantenham o cerco."
+]
+],
+"ev": "central",
+"sit": "perdido",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_perdido_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Ampliem a busca pras paralelas."
+]
+],
+"ev": "central",
+"sit": "perdido",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_bloqueio_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Bloqueio montado. Aguardem na posição."
+]
+],
+"ev": "central",
+"sit": "bloqueio",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_bloqueio_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Fechem a saída da avenida."
+]
+],
+"ev": "central",
+"sit": "bloqueio",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_preso_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Copiado. Suspeito detido, encaminhar pro distrito."
+]
+],
+"ev": "central",
+"sit": "preso",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_preso_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Recebido. Boa ocorrência."
+]
+],
+"ev": "central",
+"sit": "preso",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_esfriou_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Encerrar as buscas. Retornem ao patrulhamento."
+]
+],
+"ev": "central",
+"sit": "esfriou",
+"n": 0,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/severino-b/central_m_esfriou_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"Nada mais na região. Podem voltar."
+]
+],
+"ev": "central",
+"sit": "esfriou",
+"n": 1,
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_entrega_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Tá, tá, pega! A chave tá aí!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 0,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_entrega_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Não faz nada comigo. Leva."
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 3,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_congela_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Não... não..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 0,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_congela_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Eu não... eu não consigo soltar o cinto."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 3,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_foge_a_pe_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro! Socorro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 0,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_foge_a_pe_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Polícia! Polícia!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 3,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_implora_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Por favor, não. Eu trabalho com esse carro."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 0,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_implora_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Moço, me escuta, eu preciso desse carro."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 3,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_xinga_e_sai_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[irritada] Covarde! Você é um covarde!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 0,
+"forca": 2,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_xinga_e_sai_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[irritada] Desgraçado! Eu vi a sua cara!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 3,
+"forca": 2,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_arranca_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai da frente!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 0,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_arranca_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta a porta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 3,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_tranca_a_porta_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Trava! Trava a porta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 0,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_tranca_a_porta_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Fecha o vidro! Fecha o vidro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 3,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_luta_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Me solta! Me solta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 0,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_luta_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Tira a mão de mim!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 3,
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_depois_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Levou meu carro... levou tudo."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 0,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/ana-b/vitima_carro_f_depois_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Alguém viu pra onde foi?"
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 3,
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_entrega_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Pode levar, pode levar!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 2,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_entrega_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Leva o carro, só deixa eu sair!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 5,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_congela_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Espera... espera..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 2,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_congela_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"O quê? O que foi?"
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 5,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_foge_a_pe_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Ele tá roubando meu carro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 2,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_foge_a_pe_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Ajuda aqui, gente!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 5,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_implora_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Deixa eu pegar meu remédio, só isso."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 2,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_implora_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"É do meu pai. Por favor, é do meu pai."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 5,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_xinga_e_sai_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[irritado] Leva essa porcaria! Leva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 2,
+"forca": 2,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_xinga_e_sai_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[irritado] Que raiva! Que raiva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 5,
+"forca": 2,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_arranca_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai, vai, vai!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 2,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_arranca_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Me larga!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 5,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_tranca_a_porta_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Sai daqui! Eu vou ligar pra polícia!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 2,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_tranca_a_porta_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Vai embora! Vai embora!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 5,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_luta_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga! Larga!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 2,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_luta_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Não! Não vou sair!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 5,
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_depois_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Eu tô tremendo. Olha a minha mão."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 2,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/iago-b/vitima_carro_m_depois_5.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Me empresta um telefone, por favor?"
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 5,
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_entrega_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Tá, tá, pega! A chave tá aí!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 0,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_entrega_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Tá bom, tá bom, eu já desci!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 4,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_congela_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Não... não..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 0,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_congela_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Calma... calma..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 4,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_foge_a_pe_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro! Socorro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 0,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_foge_a_pe_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Corre! Corre!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 4,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_implora_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Por favor, não. Eu trabalho com esse carro."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 0,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_implora_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Pega o dinheiro, mas o carro não."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 4,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_xinga_e_sai_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[irritada] Covarde! Você é um covarde!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 0,
+"forca": 2,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_xinga_e_sai_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[irritada] Tira a mão, eu saio sozinha!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 4,
+"forca": 2,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_arranca_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai da frente!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 0,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_arranca_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai do meu carro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 4,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_tranca_a_porta_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Trava! Trava a porta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 0,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_tranca_a_porta_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Não, não, não! Sai daí!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 4,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_luta_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Me solta! Me solta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 0,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_luta_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 4,
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_depois_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Levou meu carro... levou tudo."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 0,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/manu-a/vitima_carro_f_depois_4.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Foi muito rápido. Eu nem vi direito."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 4,
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_entrega_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Pode levar, pode levar!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 2,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_entrega_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Pronto, tá aberto, leva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 6,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_congela_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Espera... espera..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 2,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_congela_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Meu Deus do céu..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 6,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_foge_a_pe_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Ele tá roubando meu carro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 2,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_foge_a_pe_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro, pelo amor de Deus!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 6,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_implora_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Deixa eu pegar meu remédio, só isso."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 2,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_implora_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Eu tô indo buscar minha mãe no hospital, por favor."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 6,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_xinga_e_sai_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[irritado] Leva essa porcaria! Leva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 2,
+"forca": 2,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_xinga_e_sai_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[irritado] Isso não vai ficar assim!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 6,
+"forca": 2,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_arranca_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai, vai, vai!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 2,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_arranca_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Não encosta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 6,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_tranca_a_porta_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Sai daqui! Eu vou ligar pra polícia!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 2,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_tranca_a_porta_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Tô ligando! Tô ligando agora!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 6,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_luta_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga! Larga!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 2,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_luta_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta meu braço!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 6,
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_depois_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Eu tô tremendo. Olha a minha mão."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 2,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/caue-b/vitima_carro_m_depois_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Eu só parei no farol. Eu só parei no farol."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 6,
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_entrega_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Calma, eu tô saindo, eu tô saindo!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_entrega_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Tá bom, tá bom, eu já desci!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 4,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_congela_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Ai, meu Deus... ai, meu Deus..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_congela_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Calma... calma..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 4,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_foge_a_pe_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Alguém me ajuda!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 1,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_foge_a_pe_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Corre! Corre!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 4,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_implora_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Não faz isso, por favor. Por favor."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_implora_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Pega o dinheiro, mas o carro não."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 4,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_xinga_e_sai_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[irritada] Vai se arrepender disso, viu?"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 1,
+"forca": 2,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_xinga_e_sai_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[irritada] Tira a mão, eu saio sozinha!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 4,
+"forca": 2,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_arranca_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Nem vem!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 1,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_arranca_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai do meu carro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 4,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_tranca_a_porta_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Não abre! Não vou abrir!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_tranca_a_porta_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Não, não, não! Sai daí!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 4,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_luta_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Aqui você não entra!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 1,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_luta_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 4,
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_depois_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Minha bolsa tava lá dentro. Meu documento."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/yuli-b/vitima_carro_f_depois_4.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Foi muito rápido. Eu nem vi direito."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 4,
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_entrega_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Não faz nada comigo. Leva."
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 3,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_entrega_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Pronto, tá aberto, leva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 6,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_congela_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Eu não... eu não consigo soltar o cinto."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 3,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_congela_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Meu Deus do céu..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 6,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_foge_a_pe_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Polícia! Polícia!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 3,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_foge_a_pe_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro, pelo amor de Deus!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 6,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_implora_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Moço, me escuta, eu preciso desse carro."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 3,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_implora_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Eu tô indo buscar minha mãe no hospital, por favor."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 6,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_xinga_e_sai_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[irritado] Desgraçado! Eu vi a sua cara!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 3,
+"forca": 2,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_xinga_e_sai_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[irritado] Isso não vai ficar assim!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 6,
+"forca": 2,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_arranca_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta a porta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 3,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_arranca_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Não encosta!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 6,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_tranca_a_porta_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Fecha o vidro! Fecha o vidro!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 3,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_tranca_a_porta_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Tô ligando! Tô ligando agora!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 6,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_luta_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Tira a mão de mim!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 3,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_luta_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Solta meu braço!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 6,
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_depois_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Alguém viu pra onde foi?"
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 3,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/osvaldo-b/vitima_carro_m_depois_6.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Eu só parei no farol. Eu só parei no farol."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 6,
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_entrega_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Calma, eu tô saindo, eu tô saindo!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 1,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_entrega_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Leva o carro, só deixa eu sair!"
+]
+],
+"ev": "vitima_carro",
+"sit": "entrega",
+"n": 5,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_congela_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Ai, meu Deus... ai, meu Deus..."
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 1,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_congela_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"O quê? O que foi?"
+]
+],
+"ev": "vitima_carro",
+"sit": "congela",
+"n": 5,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_foge_a_pe_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Alguém me ajuda!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 1,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_foge_a_pe_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Ajuda aqui, gente!"
+]
+],
+"ev": "vitima_carro",
+"sit": "foge_a_pe",
+"n": 5,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_implora_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Não faz isso, por favor. Por favor."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 1,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_implora_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"É do meu pai. Por favor, é do meu pai."
+]
+],
+"ev": "vitima_carro",
+"sit": "implora",
+"n": 5,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_xinga_e_sai_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[irritada] Vai se arrepender disso, viu?"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 1,
+"forca": 2,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_xinga_e_sai_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[irritada] Que raiva! Que raiva!"
+]
+],
+"ev": "vitima_carro",
+"sit": "xinga_e_sai",
+"n": 5,
+"forca": 2,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_arranca_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Nem vem!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 1,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_arranca_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Me larga!"
+]
+],
+"ev": "vitima_carro",
+"sit": "arranca",
+"n": 5,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_tranca_a_porta_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Não abre! Não vou abrir!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 1,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_tranca_a_porta_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Vai embora! Vai embora!"
+]
+],
+"ev": "vitima_carro",
+"sit": "tranca_a_porta",
+"n": 5,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_luta_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Aqui você não entra!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 1,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_luta_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Não! Não vou sair!"
+]
+],
+"ev": "vitima_carro",
+"sit": "luta",
+"n": 5,
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_depois_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Minha bolsa tava lá dentro. Meu documento."
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 1,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/zefa-a/vitima_carro_f_depois_5.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Me empresta um telefone, por favor?"
+]
+],
+"ev": "vitima_carro",
+"sit": "depois",
+"n": 5,
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_viu_roubo_0.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[gritando] Tão levando o carro!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 0,
+"forca": 3,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_viu_roubo_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[gritando] Foi pra lá! Pegou a contramão!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 3,
+"forca": 3,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_liga_0.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Acabaram de roubar um carro aqui na Paulista... agora, agora mesmo."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 0,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_liga_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"A dona do carro tá aqui... tá bem, só tá assustada."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 3,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_ajuda_vitima_0.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Senta aqui. Já passou. Já passou."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 0,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_ajuda_vitima_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Respira. A polícia já tá vindo."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 3,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_aparta_0.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Para, gente! Para com isso!"
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 0,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/emeka-b/testemunha_m_aparta_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Deixa ele ir embora, deixa."
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 3,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_viu_roubo_2.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[gritando] Anota a placa! Anota a placa!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 2,
+"forca": 3,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_viu_roubo_5.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[gritando] Cuidado! Sai da rua!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 5,
+"forca": 3,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_liga_2.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Saiu sentido Consolação... foi muito rápido, moça."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 2,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_liga_5.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Tão brigando aqui na frente do museu... manda alguém."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 5,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_ajuda_vitima_2.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Quer ligar pra alguém? Usa o meu."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 2,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_ajuda_vitima_5.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Eu vi tudo. Eu fico de testemunha."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 5,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_aparta_2.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Calma! Não vale a pena, cara."
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 2,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/jean-b/testemunha_m_aparta_5.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Vai cada um pro seu lado."
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 5,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_viu_roubo_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Para! Para esse carro!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 1,
+"forca": 3,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_viu_roubo_4.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[gritando] Alguém liga pra polícia!"
+]
+],
+"ev": "testemunha",
+"sit": "viu_roubo",
+"n": 4,
+"forca": 3,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_liga_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Ele tirou a pessoa de dentro do carro... não, não sei se tá armado."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_liga_4.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Tem uma pessoa caída aqui na calçada... tá respirando, tá."
+]
+],
+"ev": "testemunha",
+"sit": "liga",
+"n": 4,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_ajuda_vitima_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Você se machucou? Deixa eu ver."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_ajuda_vitima_4.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Fica comigo aqui até eles chegarem."
+]
+],
+"ev": "testemunha",
+"sit": "ajuda_vitima",
+"n": 4,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_aparta_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Separa, separa!"
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/cleide-a/testemunha_f_aparta_4.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Chega! Acabou, acabou!"
+]
+],
+"ev": "testemunha",
+"sit": "aparta",
+"n": 4,
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_chega_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Desliga o farol e entra."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_chega_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Quem te mandou aqui? Tá, entra."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_chega_2.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Fala baixo. Encosta ali no fundo."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 2,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_olha_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Deixa eu ver o motor."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_olha_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Bateu onde? Tô vendo que bateu."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_olha_2.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Tá inteiro. Vamos conversar."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 2,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_oferta_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"É isso que eu pago. Não tem choro."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_oferta_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Hoje eu faço esse valor. Amanhã, não sei."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_oferta_2.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Esse eu tava querendo. Pago um pouco mais."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 2,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_compra_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Fechado. Some daqui."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_compra_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Conta aí. Tá certo? Então vai."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_compra_2.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"A gente nunca se viu."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 2,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_rastreado_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Tem rastreador nisso. Tira daqui, agora!"
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_rastreado_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Você trouxe isso pra minha porta? Leva embora."
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_policia_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Tem polícia atrás de você. Hoje não."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_policia_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Volta quando esfriar."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_volta_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"De novo por aqui. Trouxe o quê?"
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 0,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/tiao-a/desmanche-galpao_m_volta_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"Você é rápido. Entra."
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 1,
+"dono": "galpao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_chega_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Bom dia. É pra peça ou pra sucata?"
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_chega_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Pode encostar na balança."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_chega_2.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Entra. Cuidado com o cachorro."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 2,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_olha_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Esse eu vendo só a lataria."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_olha_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Os bancos tão bons. O resto, vamos ver."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_olha_2.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Quanto rodou esse aqui?"
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 2,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_oferta_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Te dou isso, e já tô ajudando."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_oferta_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Mais que isso eu não consigo."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_oferta_2.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Caminhonete eu pago melhor."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 2,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_compra_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Combinado. Deixa a chave comigo."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_compra_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Tá pago. Sai pelo portão de trás."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_compra_2.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Não preciso saber o seu nome."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 2,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_rastreado_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Isso aí tá com rastreador. Aqui não entra."
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_rastreado_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Leva pra outro lugar. Rápido."
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_policia_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Não quero problema. Vai embora."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_policia_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Com sirene na rua eu não abro."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_volta_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Oi. Já tava te esperando."
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 0,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/bianca/desmanche-ferro_velho_f_volta_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"Mais um? Encosta aí."
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 1,
+"dono": "ferro_velho",
+"forca": 1,
+"quem": "bianca"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_chega_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Sobe na rampa. Devagar."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_chega_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Fecha o portão aí atrás de você."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_chega_2.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Desliga. Deixa eu escutar."
+]
+],
+"ev": "desmanche",
+"sit": "chega",
+"n": 2,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_olha_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Suspensão tá boa. Gostei."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_olha_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Quem dirigia isso cuidava."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_olha_2.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Moto eu desmonto em uma noite."
+]
+],
+"ev": "desmanche",
+"sit": "olha",
+"n": 2,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_oferta_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Vale isso. Pega ou leva."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_oferta_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Já descontei a batida."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_oferta_2.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Pra essa eu tenho comprador."
+]
+],
+"ev": "desmanche",
+"sit": "oferta",
+"n": 2,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_compra_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Feito. Dinheiro na gaveta."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_compra_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Beleza. Até a próxima."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_compra_2.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Vai a pé e não corre."
+]
+],
+"ev": "desmanche",
+"sit": "compra",
+"n": 2,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_rastreado_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Apitou aqui. Tem rastreador."
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_rastreado_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Eu tiro isso, mas custa. E demora."
+]
+],
+"ev": "desmanche",
+"sit": "rastreado",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_policia_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Tão te procurando. Aqui não."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_policia_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Apaga a luz e vai embora."
+]
+],
+"ev": "desmanche",
+"sit": "policia",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_volta_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"E aí. O que é hoje?"
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_volta_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Você não dorme, não?"
+]
+],
+"ev": "desmanche",
+"sit": "volta",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_limpou_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Pronto. Esse não fala mais."
+]
+],
+"ev": "desmanche",
+"sit": "limpou",
+"n": 0,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_limpou_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Tirei. Agora dá pra conversar."
+]
+],
+"ev": "desmanche",
+"sit": "limpou",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_pede_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Bom dia. Quatro pãezinhos, por favor."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 0,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_pede_3.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Seis, bem moreninhos."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 3,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_pede_6.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Um misto e um suco de laranja."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 6,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_pede_9.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Só um cafezinho mesmo."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 9,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_fila_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Você tá na fila?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 0,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_fila_1.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Pode passar, eu ainda tô escolhendo."
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 1,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_fila_2.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Já saiu a fornada?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 2,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_fila_3.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Quem é o próximo?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 3,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_conversa_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Hoje atrasei tudo."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 0,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_conversa_3.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Obrigado, bom trabalho."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 3,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_pede_2.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Um pão na chapa e um pingado."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 2,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_pede_5.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Duzentos de mortadela, bem fininha."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 5,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_pede_8.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Me dá uma fatia desse."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 8,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_pede_11.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Embrulha pra viagem."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 11,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_fila_0.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Você tá na fila?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 0,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_fila_1.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Pode passar, eu ainda tô escolhendo."
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 1,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_fila_2.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Já saiu a fornada?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 2,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_fila_3.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Quem é o próximo?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 3,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_conversa_2.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"O de sempre, por favor."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 2,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/renata-b/fregues_f_conversa_5.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Amanhã eu passo mais cedo."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 5,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_pede_1.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Me vê um café com leite."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 1,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_pede_4.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Tem pão de queijo quente?"
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 4,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_pede_7.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Esse bolo é de quê?"
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 7,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_pede_10.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Pode ser mais tostado?"
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 10,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_fila_0.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Você tá na fila?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 0,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_fila_1.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Pode passar, eu ainda tô escolhendo."
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 1,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_fila_2.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Já saiu a fornada?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 2,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_fila_3.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Quem é o próximo?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 3,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_conversa_1.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Trouxe chuva, viu?"
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 1,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/sunhee-b/fregues_f_conversa_4.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Fica com Deus."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 4,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_pede_0.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Bom dia. Quatro pãezinhos, por favor."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 0,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_pede_3.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Seis, bem moreninhos."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 3,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_pede_6.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Um misto e um suco de laranja."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 6,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_pede_9.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Só um cafezinho mesmo."
+]
+],
+"ev": "fregues",
+"sit": "pede",
+"n": 9,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_fila_0.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Você tá na fila?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 0,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_fila_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Pode passar, eu ainda tô escolhendo."
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 1,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_fila_2.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Já saiu a fornada?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 2,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_fila_3.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Quem é o próximo?"
+]
+],
+"ev": "fregues",
+"sit": "fila",
+"n": 3,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_conversa_0.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Hoje atrasei tudo."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 0,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/geraldo-b/fregues_m_conversa_3.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Obrigado, bom trabalho."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 3,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_fornada_0.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Saiu pão! Pão quente!"
+]
+],
+"ev": "padeiro",
+"sit": "fornada",
+"n": 0,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_fornada_1.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Olha a fornada! Cuidado que tá quente!"
+]
+],
+"ev": "padeiro",
+"sit": "fornada",
+"n": 1,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_fornada_2.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Mais uma bandeja saindo!"
+]
+],
+"ev": "padeiro",
+"sit": "fornada",
+"n": 2,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_chapa_0.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Pão na chapa, sai agora!"
+]
+],
+"ev": "padeiro",
+"sit": "chapa",
+"n": 0,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_chapa_1.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Dois mistos, um pingado!"
+]
+],
+"ev": "padeiro",
+"sit": "chapa",
+"n": 1,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_chapa_2.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Quem pediu o de queijo?"
+]
+],
+"ev": "padeiro",
+"sit": "chapa",
+"n": 2,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/jonas/padeiro_m_chapa_3.opus",
+"vozes": [
+"wTABSOIKENuRDeLiHYDF"
+],
+"linhas": [
+[
+0,
+"Tá saindo, tá saindo."
+]
+],
+"ev": "padeiro",
+"sit": "chapa",
+"n": 3,
+"forca": 1,
+"quem": "jonas"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_detido_0.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Senta aí. Vai demorar."
+]
+],
+"ev": "delegado",
+"sit": "detido",
+"n": 0,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_detido_1.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Nome completo e documento."
+]
+],
+"ev": "delegado",
+"sit": "detido",
+"n": 1,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_detido_2.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"O carro volta pro dono. Você fica."
+]
+],
+"ev": "delegado",
+"sit": "detido",
+"n": 2,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_solto_0.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Pode ir. A multa vence em dez dias."
+]
+],
+"ev": "delegado",
+"sit": "solto",
+"n": 0,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_solto_1.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Assina aqui. Tá liberado."
+]
+],
+"ev": "delegado",
+"sit": "solto",
+"n": 1,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_solto_2.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Da próxima vez não vai ser tão rápido."
+]
+],
+"ev": "delegado",
+"sit": "solto",
+"n": 2,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_reincidente_0.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Você de novo."
+]
+],
+"ev": "delegado",
+"sit": "reincidente",
+"n": 0,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/nilton-a/delegado_m_reincidente_1.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Já conheço essa ficha."
+]
+],
+"ev": "delegado",
+"sit": "reincidente",
+"n": 1,
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_acorda_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Calma. Você tá no hospital."
+]
+],
+"ev": "hospital",
+"sit": "acorda",
+"n": 0,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_acorda_1.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Consegue me ouvir? Não levanta ainda."
+]
+],
+"ev": "hospital",
+"sit": "acorda",
+"n": 1,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_acorda_2.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Você teve sorte. Fica quieto."
+]
+],
+"ev": "hospital",
+"sit": "acorda",
+"n": 2,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_alta_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Pode ir. Mas volta se sentir tontura."
+]
+],
+"ev": "hospital",
+"sit": "alta",
+"n": 0,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_alta_1.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Já te deram alta. Se cuida."
+]
+],
+"ev": "hospital",
+"sit": "alta",
+"n": 1,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "ciclo/jussara-b/hospital_f_guarda_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Tem um policial na porta. Não tenta levantar."
+]
+],
+"ev": "hospital",
+"sit": "guarda",
+"n": 0,
+"forca": 1,
+"quem": "jussara-b"
+}
+]

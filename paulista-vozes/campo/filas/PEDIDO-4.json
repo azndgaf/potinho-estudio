@@ -1,0 +1,9 @@
+{
+ "rodada": 11,
+ "modo": "grava",
+ "fila": "filas/4-ciclo.json",
+ "confirmar": "sim",
+ "teto": 7683,
+ "reserva": 13140,
+ "juntos": 3
+}

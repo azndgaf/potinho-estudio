@@ -552,34 +552,78 @@
    "id": "LN9HWLkjLbIiKmQp8liz",
    "sexo": "f",
    "idade": "jovem",
-   "sotaque": "paulistano, zona leste",
+   "sotaque": "paulistano, zona leste (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "ana",
    "rotulo": "A great Brazilian voice.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 276,
-    "brilho_hz": 699
-   }
+    "altura_hz": 262,
+    "altura_no_grito_hz": 320,
+    "brilho_hz": 617,
+    "grito_sobe_lufs": 6.0,
+    "fundo_db": -38.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "socorro-a",
+      0.844
+     ],
+     [
+      "zefa-b",
+      0.818
+     ],
+     [
+      "manu-a",
+      0.814
+     ]
+    ]
+   },
+   "pasta": "ana-a",
+   "serve": "ana",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Alice - Brazilian Creator",
    "id": "xMGbstDe7gGBMg3DqxOc",
    "sexo": "f",
    "idade": "jovem",
-   "sotaque": "paulistano, zona leste",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "upbeat",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "ana",
    "rotulo": "Energetic and approachable with a youthful warmth that feels natural and engaging.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 229,
-    "brilho_hz": 1321
-   }
+    "altura_hz": 254,
+    "altura_no_grito_hz": 291,
+    "brilho_hz": 819,
+    "grito_sobe_lufs": 1.6,
+    "fundo_db": -39.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "socorro-a",
+      0.838
+     ],
+     [
+      "cleide-a",
+      0.831
+     ],
+     [
+      "renata-a",
+      0.82
+     ]
+    ]
+   },
+   "pasta": "ana-b",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Jairo Moraes",
@@ -589,99 +633,231 @@
    "sotaque": "interior de São Paulo",
    "timbre": "",
    "energia": "chill",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "osvaldo",
    "rotulo": "A 60-year-old man with a voice that is not particularly deep and a native accent from the interior of São Paulo state.",
    "lingua": "pt-BR",
    "medidas": {
     "altura_hz": 154,
-    "brilho_hz": 1315
-   }
+    "altura_no_grito_hz": 356,
+    "brilho_hz": 693,
+    "grito_sobe_lufs": 8.0,
+    "fundo_db": -38.9,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "edvan-b",
+      0.786
+     ],
+     [
+      "geraldo-b",
+      0.78
+     ],
+     [
+      "Francisco Goulart",
+      0.745
+     ]
+    ]
+   },
+   "pasta": "osvaldo-a",
+   "serve": "osvaldo",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "interior de São Paulo"
   },
   {
    "nome": "Manoel Lopes",
    "id": "zoe2cQFqDDW4DteHDEWI",
    "sexo": "m",
    "idade": "idoso",
-   "sotaque": "interior de São Paulo",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "osvaldo",
    "rotulo": "An elderly Brazilian male voice with a mature, warm, and natural delivery.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 188,
-    "brilho_hz": 435
-   }
+    "altura_hz": 186,
+    "altura_no_grito_hz": 356,
+    "brilho_hz": 376,
+    "grito_sobe_lufs": 1.4,
+    "fundo_db": -78.3,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Edna",
+      0.78
+     ],
+     [
+      "dirceu-b",
+      0.778
+     ],
+     [
+      "geraldo-a",
+      0.771
+     ]
+    ]
+   },
+   "pasta": "osvaldo-b",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Ester - Natural & engaging",
    "id": "tafm7ExcoJRarAhYvRDv",
    "sexo": "f",
    "idade": "idoso",
-   "sotaque": "pernambucano",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "professional",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "zefa",
    "rotulo": "An extremely natural, serene, and engaging voice. Perfect for audiobooks, podcasts, storytelling videos, e-learning, and testimonials. With a warm and expressiv",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 194,
-    "brilho_hz": 548
-   }
+    "altura_hz": 239,
+    "altura_no_grito_hz": 327,
+    "brilho_hz": 651,
+    "grito_sobe_lufs": 7.5,
+    "fundo_db": -51.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Lala B.",
+      0.856
+     ],
+     [
+      "Tatiana",
+      0.848
+     ],
+     [
+      "Roberta",
+      0.801
+     ]
+    ]
+   },
+   "pasta": "zefa-a",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Monica",
    "id": "9K5K6kEHsM7u8gMJHU9C",
    "sexo": "f",
    "idade": "idoso",
-   "sotaque": "pernambucano",
+   "sotaque": "pernambucano (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "zefa",
    "rotulo": "Female voice with an accent.\n.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 232,
-    "brilho_hz": 1494
-   }
+    "altura_hz": 248,
+    "altura_no_grito_hz": 333,
+    "brilho_hz": 1445,
+    "grito_sobe_lufs": 7.0,
+    "fundo_db": -36.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "lourdes-a",
+      0.82
+     ],
+     [
+      "ana-a",
+      0.818
+     ],
+     [
+      "ana-b",
+      0.798
+     ]
+    ]
+   },
+   "pasta": "zefa-b",
+   "serve": "zefa",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Sirlene Correa - Clear, Natural",
    "id": "eabgQyq9no9rW5ZiGiaZ",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "baiano, de Salvador",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "deep",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "jussara",
    "rotulo": "A natural, clear, and approachable voice with an everyday conversational delivery.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 205,
-    "brilho_hz": 782
-   }
+    "altura_hz": 198,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 674,
+    "grito_sobe_lufs": 10.1,
+    "fundo_db": -33.3,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "manu-b",
+      0.766
+     ],
+     [
+      "lourdes-a",
+      0.763
+     ],
+     [
+      "zefa-b",
+      0.756
+     ]
+    ]
+   },
+   "pasta": "jussara-a",
+   "serve": "central",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Ana Lu",
    "id": "VNaz9wbhLsh3lLuHzAVP",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "baiano, de Salvador",
+   "sotaque": "baiano, de Salvador (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "gentle",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "jussara",
    "rotulo": "A great natural brazilian voice.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 176,
-    "brilho_hz": 557
-   }
+    "altura_hz": 160,
+    "altura_no_grito_hz": 314,
+    "brilho_hz": 744,
+    "grito_sobe_lufs": 8.1,
+    "fundo_db": -46.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "helena-a",
+      0.793
+     ],
+     [
+      "lourdes-b",
+      0.782
+     ],
+     [
+      "ana-b",
+      0.78
+     ]
+    ]
+   },
+   "pasta": "jussara-b",
+   "serve": "jussara",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Luciano - Chill",
@@ -691,31 +867,75 @@
    "sotaque": "cearense",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "edvan",
    "rotulo": "Deep, Northeastern accent.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 138,
-    "brilho_hz": 911
-   }
+    "altura_hz": 118,
+    "altura_no_grito_hz": 271,
+    "brilho_hz": 690,
+    "grito_sobe_lufs": 3.3,
+    "fundo_db": -46.9,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "severino-b",
+      0.821
+     ],
+     [
+      "severino-a",
+      0.801
+     ],
+     [
+      "nilton-b",
+      0.794
+     ]
+    ]
+   },
+   "pasta": "edvan-a",
+   "serve": "edvan",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "nordestino"
   },
   {
    "nome": "Anderson Carlos - Pleasant and Animated",
    "id": "SAA76GSoxwYgqvFLpT5j",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "cearense",
+   "sotaque": "nordestino",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "edvan",
    "rotulo": "Middle-aged Brazilian male, northeastern accent, pleasant voice. Great for narration, YouTube, commercials, audiobooks and more.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 130,
-    "brilho_hz": 524
-   }
+    "altura_hz": 145,
+    "altura_no_grito_hz": 286,
+    "brilho_hz": 608,
+    "grito_sobe_lufs": 1.6,
+    "fundo_db": -45.4,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "caue-a",
+      0.815
+     ],
+     [
+      "Jonas",
+      0.803
+     ],
+     [
+      "osvaldo-a",
+      0.786
+     ]
+    ]
+   },
+   "pasta": "edvan-b",
+   "serve": "fregues",
+   "uso": "papel",
+   "sotaque_no_rotulo": "nordestino"
   },
   {
    "nome": "Lucas Farias - Deep & Calm Narrator",
@@ -725,65 +945,153 @@
    "sotaque": "paraibano",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "severino",
    "rotulo": "A deep, calm, masculine voice—an adult man (aged 30–40)—speaking Brazilian Portuguese with a subtle Northeastern accent. The tone is warm and dark, with a measu",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 105,
-    "brilho_hz": 444
-   }
+    "altura_hz": 116,
+    "altura_no_grito_hz": 302,
+    "brilho_hz": 447,
+    "grito_sobe_lufs": 1.3,
+    "fundo_db": -40.8,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "tiao-b",
+      0.815
+     ],
+     [
+      "Betinho",
+      0.808
+     ],
+     [
+      "nilton-b",
+      0.803
+     ]
+    ]
+   },
+   "pasta": "severino-a",
+   "serve": "severino",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "nordestino"
   },
   {
    "nome": "Wesley Pinheiro - BR",
    "id": "QSVsrNX0l9F1lo09N6DO",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "paraibano",
+   "sotaque": "nordestino",
    "timbre": "",
    "energia": "mature",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "severino",
    "rotulo": "Voice in Brazilian Portuguese with a Northeastern accent.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 134,
-    "brilho_hz": 844
-   }
+    "altura_hz": 150,
+    "altura_no_grito_hz": 314,
+    "brilho_hz": 656,
+    "grito_sobe_lufs": 3.6,
+    "fundo_db": -53.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "edvan-a",
+      0.821
+     ],
+     [
+      "nilton-a",
+      0.813
+     ],
+     [
+      "Vilaca",
+      0.797
+     ]
+    ]
+   },
+   "pasta": "severino-b",
+   "serve": "central",
+   "uso": "papel",
+   "sotaque_no_rotulo": "nordestino"
   },
   {
    "nome": "Andréa ",
    "id": "f9bIZ86icwYeMIwU7aND",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "mineiro",
+   "sotaque": "mineiro (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "modulated",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "lourdes",
    "rotulo": "Didactic voice. 50-year-old female teacher.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 281,
-    "brilho_hz": 845
-   }
+    "altura_hz": 222,
+    "altura_no_grito_hz": 283,
+    "brilho_hz": 801,
+    "grito_sobe_lufs": 12.2,
+    "fundo_db": -46.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "zefa-b",
+      0.82
+     ],
+     [
+      "socorro-a",
+      0.819
+     ],
+     [
+      "ana-a",
+      0.801
+     ]
+    ]
+   },
+   "pasta": "lourdes-a",
+   "serve": "lourdes",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Adriane - Warm, Friendly",
    "id": "mmTLZX6tO1YdiYVoUVN5",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "mineiro",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "lourdes",
    "rotulo": "Warm, natural, friendly and authentic female voice. Conversational, expressive and clear, with a calm and genuine tone.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 267,
-    "brilho_hz": 1290
-   }
+    "altura_hz": 222,
+    "altura_no_grito_hz": 327,
+    "brilho_hz": 1027,
+    "grito_sobe_lufs": 10.9,
+    "fundo_db": -51.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "helena-a",
+      0.823
+     ],
+     [
+      "sunhee-b",
+      0.817
+     ],
+     [
+      "yuli-b",
+      0.807
+     ]
+    ]
+   },
+   "pasta": "lourdes-b",
+   "serve": "policial",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Anderson - Minas Gerais accent",
@@ -793,31 +1101,75 @@
    "sotaque": "mineiro, do norte de Minas",
    "timbre": "",
    "energia": "serious",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "geraldo",
    "rotulo": "Male voice, 45 years old, Southern Minas Gerais accent.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 162,
-    "brilho_hz": 482
-   }
+    "altura_hz": 170,
+    "altura_no_grito_hz": 314,
+    "brilho_hz": 493,
+    "grito_sobe_lufs": 0.8,
+    "fundo_db": -58.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "caue-a",
+      0.82
+     ],
+     [
+      "caue-b",
+      0.808
+     ],
+     [
+      "severino-a",
+      0.794
+     ]
+    ]
+   },
+   "pasta": "geraldo-a",
+   "serve": "geraldo",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "mineiro"
   },
   {
    "nome": "Francis - Brazil ",
    "id": "75FhDGLofkNSQ8G4Htts",
    "sexo": "m",
    "idade": "idoso",
-   "sotaque": "mineiro, do norte de Minas",
+   "sotaque": "mineiro",
    "timbre": "",
    "energia": "chill",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "geraldo",
    "rotulo": "Voice of a Brazilian from Minas Gerais.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 106,
-    "brilho_hz": 1229
-   }
+    "altura_hz": 127,
+    "altura_no_grito_hz": 320,
+    "brilho_hz": 1026,
+    "grito_sobe_lufs": 11.7,
+    "fundo_db": -31.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Francisco Goulart",
+      0.787
+     ],
+     [
+      "osvaldo-a",
+      0.78
+     ],
+     [
+      "wesley-a",
+      0.775
+     ]
+    ]
+   },
+   "pasta": "geraldo-b",
+   "serve": "fregues",
+   "uso": "papel",
+   "sotaque_no_rotulo": "mineiro"
   },
   {
    "nome": "Rebeca - Expressive and Engaging",
@@ -827,14 +1179,36 @@
    "sotaque": "carioca",
    "timbre": "",
    "energia": "classy",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "renata",
    "rotulo": "Carioca, feminine, expressive, with a medium pitch and a warm timbre. The intonation is natural, featuring a conversational rhythm that sounds approachable and ",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 184,
-    "brilho_hz": 773
-   }
+    "altura_hz": 222,
+    "altura_no_grito_hz": 340,
+    "brilho_hz": 695,
+    "grito_sobe_lufs": 4.9,
+    "fundo_db": -51.7,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "yuli-a",
+      0.836
+     ],
+     [
+      "ana-b",
+      0.82
+     ],
+     [
+      "cleide-a",
+      0.819
+     ]
+    ]
+   },
+   "pasta": "renata-a",
+   "serve": "renata",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "carioca"
   },
   {
    "nome": "Ara- BR",
@@ -844,14 +1218,36 @@
    "sotaque": "carioca",
    "timbre": "",
    "energia": "classy",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "renata",
    "rotulo": "Brazilian female voice in her 30s+ from Rio de Janeiro, with a natural, warm, and engaging delivery.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 222,
-    "brilho_hz": 3511
-   }
+    "altura_hz": 232,
+    "altura_no_grito_hz": 276,
+    "brilho_hz": 795,
+    "grito_sobe_lufs": 6.1,
+    "fundo_db": -37.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "ana-a",
+      0.806
+     ],
+     [
+      "Lala B.",
+      0.783
+     ],
+     [
+      "helena-a",
+      0.773
+     ]
+    ]
+   },
+   "pasta": "renata-b",
+   "serve": "fregues",
+   "uso": "papel",
+   "sotaque_no_rotulo": "carioca"
   },
   {
    "nome": "Lecio - Narration, Podcast",
@@ -861,31 +1257,75 @@
    "sotaque": "carioca",
    "timbre": "",
    "energia": "deep",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "nilton",
    "rotulo": "A natural Brazilian Portuguese-speaking style with an authentic Rio de Janeiro accent.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 131,
-    "brilho_hz": 367
-   }
+    "altura_hz": 186,
+    "altura_no_grito_hz": 320,
+    "brilho_hz": 429,
+    "grito_sobe_lufs": 4.1,
+    "fundo_db": -42.8,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "severino-b",
+      0.813
+     ],
+     [
+      "Rafael",
+      0.809
+     ],
+     [
+      "dirceu-b",
+      0.809
+     ]
+    ]
+   },
+   "pasta": "nilton-a",
+   "serve": "delegado",
+   "uso": "papel",
+   "sotaque_no_rotulo": "carioca"
   },
   {
    "nome": "Gabriel - Calm and Direct",
    "id": "ybT9EL9NMy8gLjKo6TCr",
    "sexo": "m",
    "idade": "idoso",
-   "sotaque": "carioca",
+   "sotaque": "carioca (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "nilton",
    "rotulo": "A clear, articulate, male voice with a deep timbre and touch. He alternates between a calm, empathetic tone on sensitive topics and a quick, enthusiastic pace i",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 90,
-    "brilho_hz": 389
-   }
+    "altura_hz": 120,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 489,
+    "grito_sobe_lufs": 2.4,
+    "fundo_db": -40.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Betinho",
+      0.83
+     ],
+     [
+      "tiao-b",
+      0.817
+     ],
+     [
+      "severino-a",
+      0.803
+     ]
+    ]
+   },
+   "pasta": "nilton-b",
+   "serve": "nilton",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Eduardo J.",
@@ -895,48 +1335,114 @@
    "sotaque": "gaúcho",
    "timbre": "",
    "energia": "professional",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "mauricio",
    "rotulo": "Brazilian voice from Rio Grande do Sul with clear diction, authentic regional character, and a natural, articulate delivery.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 111,
-    "brilho_hz": 436
-   }
+    "altura_hz": 113,
+    "altura_no_grito_hz": 278,
+    "brilho_hz": 527,
+    "grito_sobe_lufs": 3.5,
+    "fundo_db": -48.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "mauricio-b",
+      0.798
+     ],
+     [
+      "iago-a",
+      0.795
+     ],
+     [
+      "Will Brian",
+      0.766
+     ]
+    ]
+   },
+   "pasta": "mauricio-a",
+   "serve": "mauricio",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "gaúcho"
   },
   {
    "nome": "Eliéser",
    "id": "aTj4VBfbinmNWWCoROJZ",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "gaúcho",
+   "sotaque": "sulista",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "mauricio",
    "rotulo": "Southern Brazil Standard.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 90,
-    "brilho_hz": 1084
-   }
+    "altura_hz": 111,
+    "altura_no_grito_hz": 302,
+    "brilho_hz": 976,
+    "grito_sobe_lufs": -0.1,
+    "fundo_db": -45.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Betinho",
+      0.831
+     ],
+     [
+      "mauricio-a",
+      0.798
+     ],
+     [
+      "Will Brian",
+      0.788
+     ]
+    ]
+   },
+   "pasta": "mauricio-b",
+   "serve": "policial",
+   "uso": "papel",
+   "sotaque_no_rotulo": "sulista"
   },
   {
    "nome": "Helen Mariane - Sweet & Clear",
    "id": "MLAEAegxkMReslK34j8T",
    "sexo": "f",
    "idade": "jovem",
-   "sotaque": "gaúcho",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "chill",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "manu",
    "rotulo": "Adult Brazilian female voice with a warm, soft, and natural tone. Medium pitch with a smooth, slightly velvety timbre. Clear articulation, calm pacing, and expr",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 188,
-    "brilho_hz": 696
-   }
+    "altura_hz": 211,
+    "altura_no_grito_hz": 296,
+    "brilho_hz": 649,
+    "grito_sobe_lufs": 8.5,
+    "fundo_db": -38.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "ana-a",
+      0.814
+     ],
+     [
+      "lourdes-b",
+      0.793
+     ],
+     [
+      "manu-b",
+      0.789
+     ]
+    ]
+   },
+   "pasta": "manu-a",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Gaucha - Engaging & Trusting",
@@ -946,14 +1452,36 @@
    "sotaque": "gaúcho",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "manu",
    "rotulo": "Female voice with a 'Gaúcho' accent. Ideal for narrations, persuasive VSLs, podcasts, and voice agents, creating an emotional impact and an immediate connection",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 190,
-    "brilho_hz": 581
-   }
+    "altura_hz": 213,
+    "altura_no_grito_hz": 344,
+    "brilho_hz": 527,
+    "grito_sobe_lufs": 12.9,
+    "fundo_db": -38.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Roberta",
+      0.83
+     ],
+     [
+      "socorro-a",
+      0.81
+     ],
+     [
+      "cleide-a",
+      0.802
+     ]
+    ]
+   },
+   "pasta": "manu-b",
+   "serve": "manu",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "gaúcho"
   },
   {
    "nome": "Thayane - Northern Brazilian accent",
@@ -963,48 +1491,114 @@
    "sotaque": "paraense",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "socorro",
    "rotulo": "Great conversational female voice.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 216,
-    "brilho_hz": 693
-   }
+    "altura_hz": 244,
+    "altura_no_grito_hz": 262,
+    "brilho_hz": 739,
+    "grito_sobe_lufs": 5.9,
+    "fundo_db": -31.3,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "ana-a",
+      0.844
+     ],
+     [
+      "ana-b",
+      0.838
+     ],
+     [
+      "cleide-a",
+      0.827
+     ]
+    ]
+   },
+   "pasta": "socorro-a",
+   "serve": "socorro",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "nortista"
   },
   {
    "nome": "Vinicius Santos - Conversational",
    "id": "EssZfj8lCAGMndC5qRKO",
    "sexo": "m",
    "idade": "jovem",
-   "sotaque": "amazonense",
+   "sotaque": "amazonense (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "iago",
    "rotulo": "An ordinary male voice for everyday use.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 123,
-    "brilho_hz": 737
-   }
+    "altura_hz": 128,
+    "altura_no_grito_hz": 320,
+    "brilho_hz": 885,
+    "grito_sobe_lufs": 8.3,
+    "fundo_db": -44.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "mauricio-a",
+      0.795
+     ],
+     [
+      "Lala B.",
+      0.752
+     ],
+     [
+      "Tatiana",
+      0.75
+     ]
+    ]
+   },
+   "pasta": "iago-a",
+   "serve": "iago",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Rener - Friendly, Polite and Inviting",
    "id": "JNI7HKGyqNaHqfihNoCi",
    "sexo": "m",
    "idade": "jovem",
-   "sotaque": "amazonense",
+   "sotaque": "paulista",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "iago",
    "rotulo": "Young Brazilian adult with a  Sao Paulo Accent. Works well for casual conversations.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 213,
-    "brilho_hz": 597
-   }
+    "altura_hz": 139,
+    "altura_no_grito_hz": 327,
+    "brilho_hz": 493,
+    "grito_sobe_lufs": 13.7,
+    "fundo_db": -40.0,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "jean-b",
+      0.782
+     ],
+     [
+      "edvan-b",
+      0.777
+     ],
+     [
+      "ruben-a",
+      0.765
+     ]
+    ]
+   },
+   "pasta": "iago-b",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": "paulista"
   },
   {
    "nome": "Cristian Mamani",
@@ -1014,14 +1608,36 @@
    "sotaque": "boliviano, falando português",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "ruben",
    "rotulo": "Quiet Bolivian voice speaking English with a soft, natural, and gentle delivery.",
    "lingua": "en-US",
    "medidas": {
-    "altura_hz": 121,
-    "brilho_hz": 357
-   }
+    "altura_hz": 140,
+    "altura_no_grito_hz": 291,
+    "brilho_hz": 449,
+    "grito_sobe_lufs": 3.9,
+    "fundo_db": -50.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Francisco Goulart",
+      0.82
+     ],
+     [
+      "emeka-b",
+      0.785
+     ],
+     [
+      "jean-a",
+      0.776
+     ]
+    ]
+   },
+   "pasta": "ruben-a",
+   "serve": "ruben",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "boliviano"
   },
   {
    "nome": "Dickens Kreyòl - Haitian Creole",
@@ -1031,31 +1647,75 @@
    "sotaque": "haitiano, falando português",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "jean",
    "rotulo": "Native Haitian Creole male voice — clear, warm narration. Narasyon klè an kreyòl ayisyen natirèl. Ideal for audiobooks, videos, announcements, education and sto",
    "lingua": "en-GB",
    "medidas": {
-    "altura_hz": 88,
-    "brilho_hz": 755
-   }
+    "altura_hz": 196,
+    "altura_no_grito_hz": 281,
+    "brilho_hz": 581,
+    "grito_sobe_lufs": 3.1,
+    "fundo_db": -37.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Rafael",
+      0.828
+     ],
+     [
+      "Francisco Goulart",
+      0.802
+     ],
+     [
+      "geraldo-a",
+      0.778
+     ]
+    ]
+   },
+   "pasta": "jean-a",
+   "serve": "jean",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "haitiano"
   },
   {
    "nome": "Jerry - Poetic, Deep and Inquisitive",
    "id": "uOTaQ3KfK7rOT2MpeNyr",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "haitiano, falando português",
+   "sotaque": "haitiano",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "jean",
    "rotulo": " Middle aged Haitian American with a calm tone. Suitable for Conversation,",
    "lingua": "en-GB",
    "medidas": {
-    "altura_hz": 115,
-    "brilho_hz": 377
-   }
+    "altura_hz": 176,
+    "altura_no_grito_hz": 278,
+    "brilho_hz": 419,
+    "grito_sobe_lufs": 4.2,
+    "fundo_db": -49.0,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "iago-b",
+      0.782
+     ],
+     [
+      "jean-a",
+      0.745
+     ],
+     [
+      "ruben-a",
+      0.744
+     ]
+    ]
+   },
+   "pasta": "jean-b",
+   "serve": "testemunha",
+   "uso": "papel",
+   "sotaque_no_rotulo": "haitiano"
   },
   {
    "nome": "Mrs. Kim - Warm",
@@ -1065,31 +1725,75 @@
    "sotaque": "coreano, falando português",
    "timbre": "",
    "energia": "relaxed",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "sunhee",
    "rotulo": "Warm, friendly voice of a Korean mom (\"Mrs. Kim\"). Natural, conversational, and comforting — great for everyday stories, audiobooks, cozy narration, commercials",
    "lingua": "ko-KR",
    "medidas": {
-    "altura_hz": 205,
-    "brilho_hz": 608
-   }
+    "altura_hz": 222,
+    "altura_no_grito_hz": 239,
+    "brilho_hz": 579,
+    "grito_sobe_lufs": 2.6,
+    "fundo_db": -53.7,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "cleide-a",
+      0.823
+     ],
+     [
+      "ana-b",
+      0.802
+     ],
+     [
+      "sunhee-b",
+      0.796
+     ]
+    ]
+   },
+   "pasta": "sunhee-a",
+   "serve": "sunhee",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "coreano"
   },
   {
    "nome": "Haemi",
    "id": "ZjAPD4f11zlnEnZpKDgo",
    "sexo": "f",
    "idade": "idoso",
-   "sotaque": "coreano, falando português",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "sunhee",
    "rotulo": "A gentle, calm, and clear middle-aged woman’s voice, like one used in a spoken fairy tale.",
    "lingua": "ko-KR",
    "medidas": {
-    "altura_hz": 198,
-    "brilho_hz": 662
-   }
+    "altura_hz": 216,
+    "altura_no_grito_hz": 364,
+    "brilho_hz": 569,
+    "grito_sobe_lufs": 5.7,
+    "fundo_db": -64.4,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "cleide-b",
+      0.849
+     ],
+     [
+      "lourdes-b",
+      0.817
+     ],
+     [
+      "Dani",
+      0.809
+     ]
+    ]
+   },
+   "pasta": "sunhee-b",
+   "serve": "fregues",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Obinna - Clear, Conversational Nigerian",
@@ -1099,31 +1803,75 @@
    "sotaque": "nigeriano, falando português",
    "timbre": "",
    "energia": "professional",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "emeka",
    "rotulo": "Obinna is a friendly, clear Nigerian male voice with a natural Nigerian English accent, made for conversational AI agents, customer support and explainers. Warm",
    "lingua": "en-NG",
    "medidas": {
-    "altura_hz": 130,
-    "brilho_hz": 642
-   }
+    "altura_hz": 160,
+    "altura_no_grito_hz": 291,
+    "brilho_hz": 1141,
+    "grito_sobe_lufs": 2.9,
+    "fundo_db": -46.0,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "emeka-b",
+      0.822
+     ],
+     [
+      "Vilaca",
+      0.783
+     ],
+     [
+      "dirceu-a",
+      0.766
+     ]
+    ]
+   },
+   "pasta": "emeka-a",
+   "serve": "emeka",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "nigeriano"
   },
   {
    "nome": "Olatunji - Engaging",
    "id": "t5u10n1XaSOPUv2E0CJ5",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "nigeriano, falando português",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "emeka",
    "rotulo": "An energetic, engaging, and inspiring voice with a lively, expressive delivery and a clear, informative tone. ",
    "lingua": "en-NG",
    "medidas": {
-    "altura_hz": 130,
-    "brilho_hz": 395
-   }
+    "altura_hz": 136,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 375,
+    "grito_sobe_lufs": 3.5,
+    "fundo_db": -44.9,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "emeka-a",
+      0.822
+     ],
+     [
+      "Fabio",
+      0.788
+     ],
+     [
+      "ruben-a",
+      0.785
+     ]
+    ]
+   },
+   "pasta": "emeka-b",
+   "serve": "testemunha",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Daniela Valentina - Youthful and Upbeat",
@@ -1133,116 +1881,270 @@
    "sotaque": "venezuelano, falando português",
    "timbre": "",
    "energia": "excited",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "yuli",
    "rotulo": "Youthful, anime-inspired voice with a vibrant Venezuelan accent, fluent in Latin American Spanish.",
    "lingua": "es-AR",
    "medidas": {
-    "altura_hz": 239,
-    "brilho_hz": 687
-   }
+    "altura_hz": 258,
+    "altura_no_grito_hz": 254,
+    "brilho_hz": 775,
+    "grito_sobe_lufs": 5.0,
+    "fundo_db": -79.8,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "renata-a",
+      0.836
+     ],
+     [
+      "cleide-a",
+      0.823
+     ],
+     [
+      "Roberta",
+      0.811
+     ]
+    ]
+   },
+   "pasta": "yuli-a",
+   "serve": "yuli",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "venezuelano"
   },
   {
    "nome": "Maggie - Warm, Friendly",
    "id": "bfzeMrk4OVi07v1gHaGo",
    "sexo": "f",
    "idade": "jovem",
-   "sotaque": "venezuelano, falando português",
+   "sotaque": "venezuelano",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "yuli",
    "rotulo": "​Voice with a Venezuelan accent. The tone is warm, friendly, and professional. Diction is clear and persuasive, ideal for advising and guiding the listener. It ",
    "lingua": "es-VE",
    "medidas": {
-    "altura_hz": 239,
-    "brilho_hz": 597
-   }
+    "altura_hz": 254,
+    "altura_no_grito_hz": 267,
+    "brilho_hz": 614,
+    "grito_sobe_lufs": 2.6,
+    "fundo_db": -80.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "lourdes-b",
+      0.807
+     ],
+     [
+      "helena-b",
+      0.792
+     ],
+     [
+      "ana-a",
+      0.787
+     ]
+    ]
+   },
+   "pasta": "yuli-b",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": "venezuelano"
   },
   {
    "nome": "Milton Berger - Mature",
    "id": "tgNw6tiDA4uX31lHaLu8",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "paulistano, morador de rua",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "mature",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "tiao",
    "rotulo": "A mature Brazilian male voice with a warm, medium-low baritone and a slightly raspy, textured timbre. Measured, unhurried delivery with deliberate pauses and ex",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 103,
-    "brilho_hz": 394
-   }
+    "altura_hz": 119,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 481,
+    "grito_sobe_lufs": 9.5,
+    "fundo_db": -37.7,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "severino-a",
+      0.768
+     ],
+     [
+      "nilton-a",
+      0.768
+     ],
+     [
+      "wesley-a",
+      0.767
+     ]
+    ]
+   },
+   "pasta": "tiao-a",
+   "serve": "desmanche",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Dantas - Deep, Warm & Slightly Raspy",
    "id": "sNOgqySaECh2Vh5sDQNY",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "paulistano, morador de rua",
+   "sotaque": "paulistano, morador de rua (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "tiao",
    "rotulo": "A warm, medium-deep Brazilian male voice in his 30s, with a naturally slightly raspy texture. Reflective, philosophical and emotionally expressive, with a groun",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 101,
-    "brilho_hz": 758
-   }
+    "altura_hz": 139,
+    "altura_no_grito_hz": 340,
+    "brilho_hz": 1007,
+    "grito_sobe_lufs": 2.5,
+    "fundo_db": -51.4,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "nilton-b",
+      0.817
+     ],
+     [
+      "severino-a",
+      0.815
+     ],
+     [
+      "edvan-a",
+      0.787
+     ]
+    ]
+   },
+   "pasta": "tiao-b",
+   "serve": "tiao",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Clarice Rodrigues - Deep female announcer",
    "id": "B2J9b1PGBDt65GMZeYtU",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "paulistano, zona sul",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "solange",
    "rotulo": "A deep female voice—like that of a 40-year-old woman or a professional announcer—but tailored for social media videos.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 193,
-    "brilho_hz": 638
-   }
+    "altura_hz": 225,
+    "altura_no_grito_hz": 364,
+    "brilho_hz": 508,
+    "grito_sobe_lufs": 2.3,
+    "fundo_db": -66.8,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Edna",
+      0.779
+     ],
+     [
+      "Tatiana",
+      0.773
+     ],
+     [
+      "Bianca",
+      0.76
+     ]
+    ]
+   },
+   "pasta": "solange-a",
+   "serve": "policial",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Aline Mota - Urgent and Firm",
    "id": "4RyYr3owp1gnOgHKTs6D",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "paulistano, zona sul",
+   "sotaque": "paulistano, zona sul (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "classy",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "solange",
    "rotulo": "44-year-old woman, announcer and presenter. Strong voice.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 193,
-    "brilho_hz": 1070
-   }
+    "altura_hz": 222,
+    "altura_no_grito_hz": 356,
+    "brilho_hz": 743,
+    "grito_sobe_lufs": 0.4,
+    "fundo_db": -38.9,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Rafaella",
+      0.763
+     ],
+     [
+      "mauricio-b",
+      0.754
+     ],
+     [
+      "Tatiana",
+      0.748
+     ]
+    ]
+   },
+   "pasta": "solange-b",
+   "serve": "solange",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Vanessa - Confident",
    "id": "BQzELs93jJsUOf5rCb9p",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "paulistano, zona oeste",
+   "sotaque": "paulistano, zona oeste (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "helena",
    "rotulo": "A lawyer’s voice. Extremely realistic. Calm, detail-oriented.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 262,
-    "brilho_hz": 729
-   }
+    "altura_hz": 250,
+    "altura_no_grito_hz": 258,
+    "brilho_hz": 691,
+    "grito_sobe_lufs": 0.4,
+    "fundo_db": -48.1,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "lourdes-b",
+      0.823
+     ],
+     [
+      "socorro-a",
+      0.82
+     ],
+     [
+      "jussara-b",
+      0.793
+     ]
+    ]
+   },
+   "pasta": "helena-a",
+   "serve": "helena",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Bianca - Smooth and Sophisticated",
@@ -1252,116 +2154,267 @@
    "sotaque": "paulistano, zona oeste",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "reprovada: parecida demais com a Lucinda (0,89)",
    "para": "helena",
    "rotulo": "A velvety, mid-to-low register female voice. It carries a sense of elegance and calm, ideal for luxury brand advertising or atmospheric storytelling.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 186,
-    "brilho_hz": 940
-   }
+    "altura_hz": 225,
+    "altura_no_grito_hz": 242,
+    "brilho_hz": 840,
+    "grito_sobe_lufs": 5.6,
+    "fundo_db": -54.8,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Lucinda",
+      0.892
+     ],
+     [
+      "Roberta",
+      0.809
+     ],
+     [
+      "cleide-b",
+      0.797
+     ]
+    ]
+   },
+   "pasta": "helena-b"
   },
   {
    "nome": "Dhieider - Young & Friendly",
    "id": "8KoOqokYEtaOaWYjC7vp",
    "sexo": "m",
    "idade": "jovem",
-   "sotaque": "paulistano, zona norte",
+   "sotaque": "paulistano, zona norte (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "caue",
    "rotulo": "An average young person from Brazil, using informal, laid-back language for everyday life and casual conversations.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 155,
-    "brilho_hz": 610
-   }
+    "altura_hz": 167,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 567,
+    "grito_sobe_lufs": 5.1,
+    "fundo_db": -46.7,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "geraldo-a",
+      0.82
+     ],
+     [
+      "edvan-b",
+      0.815
+     ],
+     [
+      "Francisco Goulart",
+      0.813
+     ]
+    ]
+   },
+   "pasta": "caue-a",
+   "serve": "caue",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Talis - Natural, Relaxed, Real",
    "id": "E9a8LlXPNWtyvvSoZzrb",
    "sexo": "m",
    "idade": "jovem",
-   "sotaque": "paulistano, zona norte",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "caue",
    "rotulo": "Young male voice, Brazilian Portuguese, medium-low pitch, natural and slightly raspy. He speaks casually, with a fast, spontaneous pace, expressive intonation, ",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 127,
-    "brilho_hz": 444
-   }
+    "altura_hz": 144,
+    "altura_no_grito_hz": 308,
+    "brilho_hz": 461,
+    "grito_sobe_lufs": 4.3,
+    "fundo_db": -46.9,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "geraldo-a",
+      0.808
+     ],
+     [
+      "dirceu-b",
+      0.804
+     ],
+     [
+      "caue-a",
+      0.789
+     ]
+    ]
+   },
+   "pasta": "caue-b",
+   "serve": "vitima",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Adriano - Deep, Gravelly and Rugged",
    "id": "hwnuNyWkl9DjdTFykrN6",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "interior do Paraná",
+   "sotaque": "interior do Paraná (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "dirceu",
    "rotulo": "Middle age Brazilian male with a deep, masculine voice. Perfect for storytelling or solemn narrations and film trailers.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 69,
-    "brilho_hz": 721
-   }
+    "altura_hz": 93,
+    "altura_no_grito_hz": 291,
+    "brilho_hz": 484,
+    "grito_sobe_lufs": 5.5,
+    "fundo_db": -47.2,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "severino-b",
+      0.795
+     ],
+     [
+      "Will Brian",
+      0.767
+     ],
+     [
+      "emeka-a",
+      0.766
+     ]
+    ]
+   },
+   "pasta": "dirceu-a",
+   "serve": "dirceu",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Heros - Gravely & Cinematic",
    "id": "khDw9lXS12bb00ZnFRac",
    "sexo": "m",
    "idade": "adulto",
-   "sotaque": "interior do Paraná",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "calm",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "dirceu",
    "rotulo": "Calm, serene, and grave.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 160,
-    "brilho_hz": 480
-   }
+    "altura_hz": 157,
+    "altura_no_grito_hz": 314,
+    "brilho_hz": 499,
+    "grito_sobe_lufs": 3.7,
+    "fundo_db": -41.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "nilton-a",
+      0.809
+     ],
+     [
+      "caue-b",
+      0.804
+     ],
+     [
+      "severino-b",
+      0.78
+     ]
+    ]
+   },
+   "pasta": "dirceu-b",
+   "serve": "desmanche",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Jessie - Social Lives",
    "id": "qzHwNMyj54EyR0Wl0DiD",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "maranhense",
+   "sotaque": "brasileiro (sem região no rótulo)",
    "timbre": "",
    "energia": "casual",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "cleide",
    "rotulo": "A great voice for social media lives",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 203,
-    "brilho_hz": 1046
-   }
+    "altura_hz": 225,
+    "altura_no_grito_hz": 246,
+    "brilho_hz": 918,
+    "grito_sobe_lufs": 6.5,
+    "fundo_db": -34.5,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "ana-b",
+      0.831
+     ],
+     [
+      "socorro-a",
+      0.827
+     ],
+     [
+      "sunhee-a",
+      0.823
+     ]
+    ]
+   },
+   "pasta": "cleide-a",
+   "serve": "testemunha",
+   "uso": "papel",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Bruna - Energetic and Vibrant",
    "id": "ltwuRv7ECcYttSkIv4p8",
    "sexo": "f",
    "idade": "adulto",
-   "sotaque": "maranhense",
+   "sotaque": "maranhense (só no texto; o rótulo da voz não diz região)",
    "timbre": "",
    "energia": "raspy",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "cleide",
    "rotulo": "A bright, energetic female voice with a natural Brazilian Portuguese accent.",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 188,
-    "brilho_hz": 1098
-   }
+    "altura_hz": 203,
+    "altura_no_grito_hz": 239,
+    "brilho_hz": 1282,
+    "grito_sobe_lufs": 6.3,
+    "fundo_db": -52.6,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "sunhee-b",
+      0.849
+     ],
+     [
+      "Lucinda",
+      0.836
+     ],
+     [
+      "ana-b",
+      0.799
+     ]
+    ]
+   },
+   "pasta": "cleide-b",
+   "serve": "cleide",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": null
   },
   {
    "nome": "Erick",
@@ -1371,14 +2424,36 @@
    "sotaque": "goiano",
    "timbre": "",
    "energia": "confident",
-   "estado": "em teste",
+   "estado": "aprovada",
    "para": "wesley",
    "rotulo": "Voice of a Brazilian with a Goiano accent.\n",
    "lingua": "pt-BR",
    "medidas": {
-    "altura_hz": 127,
-    "brilho_hz": 1041
-   }
+    "altura_hz": 128,
+    "altura_no_grito_hz": 314,
+    "brilho_hz": 873,
+    "grito_sobe_lufs": 9.4,
+    "fundo_db": -30.4,
+    "texto_certo": true,
+    "parecidas": [
+     [
+      "Francisco Goulart",
+      0.778
+     ],
+     [
+      "geraldo-b",
+      0.775
+     ],
+     [
+      "severino-a",
+      0.772
+     ]
+    ]
+   },
+   "pasta": "wesley-a",
+   "serve": "wesley",
+   "uso": "pessoa",
+   "sotaque_no_rotulo": "goiano"
   }
  ]
 }
