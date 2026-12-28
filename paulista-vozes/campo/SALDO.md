@@ -1,6 +1,11 @@
 # Saldo do ElevenLabs
 Mais novo em cima. Horario de Brasilia.
 
+## 28/12/2026 12h28 · gravação: filas/5-pessoas.json
+- 580 arquivos (0 vieram do histórico, sem gastar), 21322 letras pagas, 0 falhas, 0 ficaram para outra rodada.
+- Gasto: **7617** créditos (0.36 por letra). **Restam 17061**.
+- Vagas de voz na conta: 0 antes, 0 depois, limite 30.
+
 ## 28/12/2026 12h04 · gravação: filas/4-ciclo.json
 - 488 arquivos (0 vieram do histórico, sem gastar), 15167 letras pagas, 0 falhas, 0 ficaram para outra rodada.
 - Gasto: **6034** créditos (0.40 por letra). **Restam 25330**.
