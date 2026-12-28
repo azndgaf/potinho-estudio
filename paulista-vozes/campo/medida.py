@@ -24,7 +24,8 @@ def apara(x, antes=.04, depois=.08):
     """Deixa no maximo 40 ms antes e 80 ms depois, com entrada e saida suaves para nao estalar. Devolve o som e quanto saiu do comeco."""
     a, b = pontas(x); i = max(0, int((a - antes) * SR)); f = min(len(x), int((b + depois) * SR)); y = x[i:f].copy()
     e, s = min(len(y), int(.004 * SR)), min(len(y), int(.025 * SR)); y[:e] *= np.linspace(0, 1, e); y[-s:] *= np.linspace(1, 0, s)
-    return y, i / SR
+    p = float(np.abs(y).max()) if len(y) else 0
+    return (y * (.89 / p) if p > .89 else y), i / SR      # folga de 1 dB: o Opus passa um pouco do pico e estourava
 
 
 def volume(x):

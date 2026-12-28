@@ -1,6 +1,13 @@
 # Saldo do ElevenLabs
 Mais novo em cima. Horario de Brasilia.
 
+## 28/12/2026 06h47 · gravação: filas/2-amostras.json
+- 356 arquivos, 12102 letras, 2 falhas, 0 ficaram para outra rodada.
+- Gasto: **5625** créditos (0.46 por letra). **Restam 35244**.
+- Vagas de voz na conta: 0 antes, 0 depois, limite 30.
+- Falhou `reacao/will/choro_m_7.opus`: 400 {"detail":{"type":"validation_error","code":"invalid_parameters","message":"Input at position 0 has empty text. All 
+- Falhou `reacao/larissa/choro_f_7.opus`: 400 {"detail":{"type":"validation_error","code":"invalid_parameters","message":"Input at position 0 has empty text. All 
+
 ## 28/12/2026 04h43 · gravação: filas/1-policia.json
 - 338 arquivos, 11032 letras, 0 falhas, 0 ficaram para outra rodada.
 - Gasto: **4462** créditos (0.40 por letra). **Restam 41255**.

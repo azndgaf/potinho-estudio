@@ -1,0 +1,9 @@
+{
+ "rodada": 9,
+ "modo": "grava",
+ "fila": "filas/3-conversas.json",
+ "confirmar": "sim",
+ "teto": 4300,
+ "reserva": 16200,
+ "juntos": 3
+}

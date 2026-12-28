@@ -546,6 +546,839 @@
      ]
     ]
    }
+  },
+  {
+   "nome": "Maria Fernanda",
+   "id": "LN9HWLkjLbIiKmQp8liz",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "paulistano, zona leste",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "ana",
+   "rotulo": "A great Brazilian voice.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 276,
+    "brilho_hz": 699
+   }
+  },
+  {
+   "nome": "Alice - Brazilian Creator",
+   "id": "xMGbstDe7gGBMg3DqxOc",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "paulistano, zona leste",
+   "timbre": "",
+   "energia": "upbeat",
+   "estado": "em teste",
+   "para": "ana",
+   "rotulo": "Energetic and approachable with a youthful warmth that feels natural and engaging.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 229,
+    "brilho_hz": 1321
+   }
+  },
+  {
+   "nome": "Jairo Moraes",
+   "id": "362PVGN0qz9gh4Hb4qdA",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "interior de São Paulo",
+   "timbre": "",
+   "energia": "chill",
+   "estado": "em teste",
+   "para": "osvaldo",
+   "rotulo": "A 60-year-old man with a voice that is not particularly deep and a native accent from the interior of São Paulo state.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 154,
+    "brilho_hz": 1315
+   }
+  },
+  {
+   "nome": "Manoel Lopes",
+   "id": "zoe2cQFqDDW4DteHDEWI",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "interior de São Paulo",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "osvaldo",
+   "rotulo": "An elderly Brazilian male voice with a mature, warm, and natural delivery.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 188,
+    "brilho_hz": 435
+   }
+  },
+  {
+   "nome": "Ester - Natural & engaging",
+   "id": "tafm7ExcoJRarAhYvRDv",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "pernambucano",
+   "timbre": "",
+   "energia": "professional",
+   "estado": "em teste",
+   "para": "zefa",
+   "rotulo": "An extremely natural, serene, and engaging voice. Perfect for audiobooks, podcasts, storytelling videos, e-learning, and testimonials. With a warm and expressiv",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 194,
+    "brilho_hz": 548
+   }
+  },
+  {
+   "nome": "Monica",
+   "id": "9K5K6kEHsM7u8gMJHU9C",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "pernambucano",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "zefa",
+   "rotulo": "Female voice with an accent.\n.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 232,
+    "brilho_hz": 1494
+   }
+  },
+  {
+   "nome": "Sirlene Correa - Clear, Natural",
+   "id": "eabgQyq9no9rW5ZiGiaZ",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "baiano, de Salvador",
+   "timbre": "",
+   "energia": "deep",
+   "estado": "em teste",
+   "para": "jussara",
+   "rotulo": "A natural, clear, and approachable voice with an everyday conversational delivery.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 205,
+    "brilho_hz": 782
+   }
+  },
+  {
+   "nome": "Ana Lu",
+   "id": "VNaz9wbhLsh3lLuHzAVP",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "baiano, de Salvador",
+   "timbre": "",
+   "energia": "gentle",
+   "estado": "em teste",
+   "para": "jussara",
+   "rotulo": "A great natural brazilian voice.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 176,
+    "brilho_hz": 557
+   }
+  },
+  {
+   "nome": "Luciano - Chill",
+   "id": "BbljysVaBxL76YAmLikO",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "cearense",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "edvan",
+   "rotulo": "Deep, Northeastern accent.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 138,
+    "brilho_hz": 911
+   }
+  },
+  {
+   "nome": "Anderson Carlos - Pleasant and Animated",
+   "id": "SAA76GSoxwYgqvFLpT5j",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "cearense",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "edvan",
+   "rotulo": "Middle-aged Brazilian male, northeastern accent, pleasant voice. Great for narration, YouTube, commercials, audiobooks and more.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 130,
+    "brilho_hz": 524
+   }
+  },
+  {
+   "nome": "Lucas Farias - Deep & Calm Narrator",
+   "id": "cbaZLMqOjXT0XcuvXw4T",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "paraibano",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "severino",
+   "rotulo": "A deep, calm, masculine voice—an adult man (aged 30–40)—speaking Brazilian Portuguese with a subtle Northeastern accent. The tone is warm and dark, with a measu",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 105,
+    "brilho_hz": 444
+   }
+  },
+  {
+   "nome": "Wesley Pinheiro - BR",
+   "id": "QSVsrNX0l9F1lo09N6DO",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "paraibano",
+   "timbre": "",
+   "energia": "mature",
+   "estado": "em teste",
+   "para": "severino",
+   "rotulo": "Voice in Brazilian Portuguese with a Northeastern accent.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 134,
+    "brilho_hz": 844
+   }
+  },
+  {
+   "nome": "Andréa ",
+   "id": "f9bIZ86icwYeMIwU7aND",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "mineiro",
+   "timbre": "",
+   "energia": "modulated",
+   "estado": "em teste",
+   "para": "lourdes",
+   "rotulo": "Didactic voice. 50-year-old female teacher.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 281,
+    "brilho_hz": 845
+   }
+  },
+  {
+   "nome": "Adriane - Warm, Friendly",
+   "id": "mmTLZX6tO1YdiYVoUVN5",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "mineiro",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "lourdes",
+   "rotulo": "Warm, natural, friendly and authentic female voice. Conversational, expressive and clear, with a calm and genuine tone.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 267,
+    "brilho_hz": 1290
+   }
+  },
+  {
+   "nome": "Anderson - Minas Gerais accent",
+   "id": "NgMOW3xwiErtFOiAovrE",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "mineiro, do norte de Minas",
+   "timbre": "",
+   "energia": "serious",
+   "estado": "em teste",
+   "para": "geraldo",
+   "rotulo": "Male voice, 45 years old, Southern Minas Gerais accent.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 162,
+    "brilho_hz": 482
+   }
+  },
+  {
+   "nome": "Francis - Brazil ",
+   "id": "75FhDGLofkNSQ8G4Htts",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "mineiro, do norte de Minas",
+   "timbre": "",
+   "energia": "chill",
+   "estado": "em teste",
+   "para": "geraldo",
+   "rotulo": "Voice of a Brazilian from Minas Gerais.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 106,
+    "brilho_hz": 1229
+   }
+  },
+  {
+   "nome": "Rebeca - Expressive and Engaging",
+   "id": "0cbJtWrvYRsXFL9VQf9b",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "carioca",
+   "timbre": "",
+   "energia": "classy",
+   "estado": "em teste",
+   "para": "renata",
+   "rotulo": "Carioca, feminine, expressive, with a medium pitch and a warm timbre. The intonation is natural, featuring a conversational rhythm that sounds approachable and ",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 184,
+    "brilho_hz": 773
+   }
+  },
+  {
+   "nome": "Ara- BR",
+   "id": "F29zjlh5Wug425uW3MAD",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "carioca",
+   "timbre": "",
+   "energia": "classy",
+   "estado": "em teste",
+   "para": "renata",
+   "rotulo": "Brazilian female voice in her 30s+ from Rio de Janeiro, with a natural, warm, and engaging delivery.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 222,
+    "brilho_hz": 3511
+   }
+  },
+  {
+   "nome": "Lecio - Narration, Podcast",
+   "id": "hhrmk2WJxNWyi9iMaMFt",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "carioca",
+   "timbre": "",
+   "energia": "deep",
+   "estado": "em teste",
+   "para": "nilton",
+   "rotulo": "A natural Brazilian Portuguese-speaking style with an authentic Rio de Janeiro accent.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 131,
+    "brilho_hz": 367
+   }
+  },
+  {
+   "nome": "Gabriel - Calm and Direct",
+   "id": "ybT9EL9NMy8gLjKo6TCr",
+   "sexo": "m",
+   "idade": "idoso",
+   "sotaque": "carioca",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "nilton",
+   "rotulo": "A clear, articulate, male voice with a deep timbre and touch. He alternates between a calm, empathetic tone on sensitive topics and a quick, enthusiastic pace i",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 90,
+    "brilho_hz": 389
+   }
+  },
+  {
+   "nome": "Eduardo J.",
+   "id": "S6JRAR6bdDn0imFzAhjA",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "gaúcho",
+   "timbre": "",
+   "energia": "professional",
+   "estado": "em teste",
+   "para": "mauricio",
+   "rotulo": "Brazilian voice from Rio Grande do Sul with clear diction, authentic regional character, and a natural, articulate delivery.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 111,
+    "brilho_hz": 436
+   }
+  },
+  {
+   "nome": "Eliéser",
+   "id": "aTj4VBfbinmNWWCoROJZ",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "gaúcho",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "mauricio",
+   "rotulo": "Southern Brazil Standard.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 90,
+    "brilho_hz": 1084
+   }
+  },
+  {
+   "nome": "Helen Mariane - Sweet & Clear",
+   "id": "MLAEAegxkMReslK34j8T",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "gaúcho",
+   "timbre": "",
+   "energia": "chill",
+   "estado": "em teste",
+   "para": "manu",
+   "rotulo": "Adult Brazilian female voice with a warm, soft, and natural tone. Medium pitch with a smooth, slightly velvety timbre. Clear articulation, calm pacing, and expr",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 188,
+    "brilho_hz": 696
+   }
+  },
+  {
+   "nome": "Gaucha - Engaging & Trusting",
+   "id": "EsbcEfYoTFrRNrRCVEHp",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "gaúcho",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "manu",
+   "rotulo": "Female voice with a 'Gaúcho' accent. Ideal for narrations, persuasive VSLs, podcasts, and voice agents, creating an emotional impact and an immediate connection",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 190,
+    "brilho_hz": 581
+   }
+  },
+  {
+   "nome": "Thayane - Northern Brazilian accent",
+   "id": "Fy0y2P2qP6NrsDcvbxmJ",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paraense",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "socorro",
+   "rotulo": "Great conversational female voice.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 216,
+    "brilho_hz": 693
+   }
+  },
+  {
+   "nome": "Vinicius Santos - Conversational",
+   "id": "EssZfj8lCAGMndC5qRKO",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "amazonense",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "iago",
+   "rotulo": "An ordinary male voice for everyday use.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 123,
+    "brilho_hz": 737
+   }
+  },
+  {
+   "nome": "Rener - Friendly, Polite and Inviting",
+   "id": "JNI7HKGyqNaHqfihNoCi",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "amazonense",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "iago",
+   "rotulo": "Young Brazilian adult with a  Sao Paulo Accent. Works well for casual conversations.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 213,
+    "brilho_hz": 597
+   }
+  },
+  {
+   "nome": "Cristian Mamani",
+   "id": "3wMlqziAdnfHfuk4XY9k",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "boliviano, falando português",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "ruben",
+   "rotulo": "Quiet Bolivian voice speaking English with a soft, natural, and gentle delivery.",
+   "lingua": "en-US",
+   "medidas": {
+    "altura_hz": 121,
+    "brilho_hz": 357
+   }
+  },
+  {
+   "nome": "Dickens Kreyòl - Haitian Creole",
+   "id": "o7g0i2WCUnyMgGVcALaE",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "haitiano, falando português",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "jean",
+   "rotulo": "Native Haitian Creole male voice — clear, warm narration. Narasyon klè an kreyòl ayisyen natirèl. Ideal for audiobooks, videos, announcements, education and sto",
+   "lingua": "en-GB",
+   "medidas": {
+    "altura_hz": 88,
+    "brilho_hz": 755
+   }
+  },
+  {
+   "nome": "Jerry - Poetic, Deep and Inquisitive",
+   "id": "uOTaQ3KfK7rOT2MpeNyr",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "haitiano, falando português",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "jean",
+   "rotulo": " Middle aged Haitian American with a calm tone. Suitable for Conversation,",
+   "lingua": "en-GB",
+   "medidas": {
+    "altura_hz": 115,
+    "brilho_hz": 377
+   }
+  },
+  {
+   "nome": "Mrs. Kim - Warm",
+   "id": "qNaZx6wRiQJf4VSKTneI",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "coreano, falando português",
+   "timbre": "",
+   "energia": "relaxed",
+   "estado": "em teste",
+   "para": "sunhee",
+   "rotulo": "Warm, friendly voice of a Korean mom (\"Mrs. Kim\"). Natural, conversational, and comforting — great for everyday stories, audiobooks, cozy narration, commercials",
+   "lingua": "ko-KR",
+   "medidas": {
+    "altura_hz": 205,
+    "brilho_hz": 608
+   }
+  },
+  {
+   "nome": "Haemi",
+   "id": "ZjAPD4f11zlnEnZpKDgo",
+   "sexo": "f",
+   "idade": "idoso",
+   "sotaque": "coreano, falando português",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "sunhee",
+   "rotulo": "A gentle, calm, and clear middle-aged woman’s voice, like one used in a spoken fairy tale.",
+   "lingua": "ko-KR",
+   "medidas": {
+    "altura_hz": 198,
+    "brilho_hz": 662
+   }
+  },
+  {
+   "nome": "Obinna - Clear, Conversational Nigerian",
+   "id": "ideEOMYLgcyF9rr94ycz",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "nigeriano, falando português",
+   "timbre": "",
+   "energia": "professional",
+   "estado": "em teste",
+   "para": "emeka",
+   "rotulo": "Obinna is a friendly, clear Nigerian male voice with a natural Nigerian English accent, made for conversational AI agents, customer support and explainers. Warm",
+   "lingua": "en-NG",
+   "medidas": {
+    "altura_hz": 130,
+    "brilho_hz": 642
+   }
+  },
+  {
+   "nome": "Olatunji - Engaging",
+   "id": "t5u10n1XaSOPUv2E0CJ5",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "nigeriano, falando português",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "emeka",
+   "rotulo": "An energetic, engaging, and inspiring voice with a lively, expressive delivery and a clear, informative tone. ",
+   "lingua": "en-NG",
+   "medidas": {
+    "altura_hz": 130,
+    "brilho_hz": 395
+   }
+  },
+  {
+   "nome": "Daniela Valentina - Youthful and Upbeat",
+   "id": "fqf2iY1NwgXWQDrrPZjv",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "venezuelano, falando português",
+   "timbre": "",
+   "energia": "excited",
+   "estado": "em teste",
+   "para": "yuli",
+   "rotulo": "Youthful, anime-inspired voice with a vibrant Venezuelan accent, fluent in Latin American Spanish.",
+   "lingua": "es-AR",
+   "medidas": {
+    "altura_hz": 239,
+    "brilho_hz": 687
+   }
+  },
+  {
+   "nome": "Maggie - Warm, Friendly",
+   "id": "bfzeMrk4OVi07v1gHaGo",
+   "sexo": "f",
+   "idade": "jovem",
+   "sotaque": "venezuelano, falando português",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "yuli",
+   "rotulo": "​Voice with a Venezuelan accent. The tone is warm, friendly, and professional. Diction is clear and persuasive, ideal for advising and guiding the listener. It ",
+   "lingua": "es-VE",
+   "medidas": {
+    "altura_hz": 239,
+    "brilho_hz": 597
+   }
+  },
+  {
+   "nome": "Milton Berger - Mature",
+   "id": "tgNw6tiDA4uX31lHaLu8",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "paulistano, morador de rua",
+   "timbre": "",
+   "energia": "mature",
+   "estado": "em teste",
+   "para": "tiao",
+   "rotulo": "A mature Brazilian male voice with a warm, medium-low baritone and a slightly raspy, textured timbre. Measured, unhurried delivery with deliberate pauses and ex",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 103,
+    "brilho_hz": 394
+   }
+  },
+  {
+   "nome": "Dantas - Deep, Warm & Slightly Raspy",
+   "id": "sNOgqySaECh2Vh5sDQNY",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "paulistano, morador de rua",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "tiao",
+   "rotulo": "A warm, medium-deep Brazilian male voice in his 30s, with a naturally slightly raspy texture. Reflective, philosophical and emotionally expressive, with a groun",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 101,
+    "brilho_hz": 758
+   }
+  },
+  {
+   "nome": "Clarice Rodrigues - Deep female announcer",
+   "id": "B2J9b1PGBDt65GMZeYtU",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paulistano, zona sul",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "solange",
+   "rotulo": "A deep female voice—like that of a 40-year-old woman or a professional announcer—but tailored for social media videos.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 193,
+    "brilho_hz": 638
+   }
+  },
+  {
+   "nome": "Aline Mota - Urgent and Firm",
+   "id": "4RyYr3owp1gnOgHKTs6D",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paulistano, zona sul",
+   "timbre": "",
+   "energia": "classy",
+   "estado": "em teste",
+   "para": "solange",
+   "rotulo": "44-year-old woman, announcer and presenter. Strong voice.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 193,
+    "brilho_hz": 1070
+   }
+  },
+  {
+   "nome": "Vanessa - Confident",
+   "id": "BQzELs93jJsUOf5rCb9p",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paulistano, zona oeste",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "helena",
+   "rotulo": "A lawyer’s voice. Extremely realistic. Calm, detail-oriented.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 262,
+    "brilho_hz": 729
+   }
+  },
+  {
+   "nome": "Bianca - Smooth and Sophisticated",
+   "id": "9LwXyqQB0mUwtLRsS227",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "paulistano, zona oeste",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "helena",
+   "rotulo": "A velvety, mid-to-low register female voice. It carries a sense of elegance and calm, ideal for luxury brand advertising or atmospheric storytelling.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 186,
+    "brilho_hz": 940
+   }
+  },
+  {
+   "nome": "Dhieider - Young & Friendly",
+   "id": "8KoOqokYEtaOaWYjC7vp",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "paulistano, zona norte",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "caue",
+   "rotulo": "An average young person from Brazil, using informal, laid-back language for everyday life and casual conversations.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 155,
+    "brilho_hz": 610
+   }
+  },
+  {
+   "nome": "Talis - Natural, Relaxed, Real",
+   "id": "E9a8LlXPNWtyvvSoZzrb",
+   "sexo": "m",
+   "idade": "jovem",
+   "sotaque": "paulistano, zona norte",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "caue",
+   "rotulo": "Young male voice, Brazilian Portuguese, medium-low pitch, natural and slightly raspy. He speaks casually, with a fast, spontaneous pace, expressive intonation, ",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 127,
+    "brilho_hz": 444
+   }
+  },
+  {
+   "nome": "Adriano - Deep, Gravelly and Rugged",
+   "id": "hwnuNyWkl9DjdTFykrN6",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "interior do Paraná",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "dirceu",
+   "rotulo": "Middle age Brazilian male with a deep, masculine voice. Perfect for storytelling or solemn narrations and film trailers.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 69,
+    "brilho_hz": 721
+   }
+  },
+  {
+   "nome": "Heros - Gravely & Cinematic",
+   "id": "khDw9lXS12bb00ZnFRac",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "interior do Paraná",
+   "timbre": "",
+   "energia": "calm",
+   "estado": "em teste",
+   "para": "dirceu",
+   "rotulo": "Calm, serene, and grave.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 160,
+    "brilho_hz": 480
+   }
+  },
+  {
+   "nome": "Jessie - Social Lives",
+   "id": "qzHwNMyj54EyR0Wl0DiD",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "maranhense",
+   "timbre": "",
+   "energia": "casual",
+   "estado": "em teste",
+   "para": "cleide",
+   "rotulo": "A great voice for social media lives",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 203,
+    "brilho_hz": 1046
+   }
+  },
+  {
+   "nome": "Bruna - Energetic and Vibrant",
+   "id": "ltwuRv7ECcYttSkIv4p8",
+   "sexo": "f",
+   "idade": "adulto",
+   "sotaque": "maranhense",
+   "timbre": "",
+   "energia": "raspy",
+   "estado": "em teste",
+   "para": "cleide",
+   "rotulo": "A bright, energetic female voice with a natural Brazilian Portuguese accent.",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 188,
+    "brilho_hz": 1098
+   }
+  },
+  {
+   "nome": "Erick",
+   "id": "M6aJV5tF670ePQwE8Afi",
+   "sexo": "m",
+   "idade": "adulto",
+   "sotaque": "goiano",
+   "timbre": "",
+   "energia": "confident",
+   "estado": "em teste",
+   "para": "wesley",
+   "rotulo": "Voice of a Brazilian with a Goiano accent.\n",
+   "lingua": "pt-BR",
+   "medidas": {
+    "altura_hz": 127,
+    "brilho_hz": 1041
+   }
   }
  ]
 }

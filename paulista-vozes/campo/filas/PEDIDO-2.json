@@ -1,0 +1,9 @@
+{
+ "rodada": 8,
+ "modo": "grava",
+ "fila": "filas/2-amostras.json",
+ "confirmar": "sim",
+ "teto": 6161,
+ "reserva": 16200,
+ "juntos": 3
+}

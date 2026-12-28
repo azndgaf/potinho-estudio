@@ -1,0 +1,6190 @@
+[
+{
+"arq": "policia/betinho/atendente_190_m_fecha_0.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Viatura a caminho. Fica num lugar seguro."
+]
+],
+"ev": "atendente_190",
+"sit": "fecha",
+"n": 0,
+"forca": 1,
+"quem": "betinho",
+"toma": 1
+},
+{
+"arq": "policia/betinho/atendente_190_m_pergunta_2.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Viu a placa do carro?"
+]
+],
+"ev": "atendente_190",
+"sit": "pergunta",
+"n": 2,
+"forca": 1,
+"quem": "betinho",
+"toma": 1
+},
+{
+"arq": "policia/will/policial_m_sai_do_carro_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Desce do veículo, cidadão."
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 2,
+"forca": 2,
+"quem": "will",
+"toma": 1
+},
+{
+"arq": "policia/fabio/policial_m_sai_do_carro_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"A mão pra fora da janela! Agora!"
+]
+],
+"ev": "policial",
+"sit": "sai_do_carro",
+"n": 1,
+"forca": 2,
+"quem": "fabio",
+"toma": 1
+},
+{
+"arq": "balcao/dani/bom_dia_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Bom dia, bom dia! Fala comigo."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/bom_dia_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Bom dia. Próximo."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/bom_dia_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Bom dia, meu bem. Dormiu direito?"
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/bom_dia_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Bom dia! Já te atendo, só um minutinho."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/boa_tarde_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Boa tarde! O que vai ser hoje?"
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/boa_tarde_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tarde. Pode falar."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/boa_tarde_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Boa tarde, meu bem."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/boa_tarde_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Boa tarde! Pode pedir comigo mesmo."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/boa_noite_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Boa noite! Chegou na hora boa."
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/boa_noite_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Boa noite. Tá quase fechando."
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/boa_noite_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Boa noite, meu bem. Tá frio lá fora?"
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/boa_noite_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Boa noite! Ainda tem bastante coisa, viu?"
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/o_de_sempre_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Olha quem chegou! O de sempre?"
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/o_de_sempre_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"O de sempre, né."
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/o_de_sempre_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Já sei, já sei. O de sempre."
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/o_de_sempre_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Você vem sempre, né? O mesmo de ontem?"
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/saiu_agora_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Pega esse que acabou de sair, tá pelando!"
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/saiu_agora_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tá quente. Cuidado a mão."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/saiu_agora_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Saiu do forno agorinha, sente o cheiro."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/saiu_agora_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Ai, tá muito quente! Vou pôr dois saquinhos."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/pesando_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Deixa eu pesar pra você."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/pesando_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Vou pesar."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/pesando_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Escolhi os mais moreninhos."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/pesando_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Peraí que eu ainda tô pegando o jeito da balança."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/mais_alguma_coisa_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Que mais, chefe?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/mais_alguma_coisa_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Só isso?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/mais_alguma_coisa_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Mais alguma coisinha, meu bem?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/mais_alguma_coisa_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Vai querer mais alguma coisa?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/acabou_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Ih, esse acabou agora há pouco!"
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/acabou_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Acabou."
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/acabou_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Esse já foi todo, meu bem. Amanhã tem."
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/acabou_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Acho que acabou... é, acabou mesmo. Desculpa!"
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/caixa_total_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Deu esse valor aí no visor. Vai pagar como?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/caixa_total_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tá no visor. Pix, cartão ou dinheiro?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/caixa_total_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Tá aí o total, meu bem. Como vai ser?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/caixa_total_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Prontinho, tá no visor! É Pix ou cartão?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/nao_tem_menor_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Eita, não tem uma menor, não? Tô sem troco."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/nao_tem_menor_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Não tenho troco pra essa."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/nao_tem_menor_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Ai, você me quebra com essa nota."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/nao_tem_menor_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Hum, acho que não vai ter troco. Tem trocado?"
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/falta_dinheiro_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Tá faltando um pouquinho aí, chefe."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/falta_dinheiro_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Falta."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/falta_dinheiro_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Conta de novo, meu bem, que tá faltando."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/falta_dinheiro_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Desculpa, acho que não deu o valor."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/conta_troco_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Aqui, confere comigo que é pra não ter erro."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/conta_troco_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Seu troco."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/conta_troco_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Conta aí, que eu já enxergo mal."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/conta_troco_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Deixa eu contar de novo... isso. Tá certo."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/arredonda_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Faltou moedinha, arredondei pra você."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/arredonda_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tô sem moeda. Fica a mais pra você."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/arredonda_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Deixa a moedinha pra lá, vai."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/arredonda_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Não tem moeda, posso dar um pouquinho a mais?"
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/exato_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Trocadinho! Assim que eu gosto."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/exato_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Certinho."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/exato_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Trocado! Deus te pague."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/exato_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Certinho, obrigada!"
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/engano_obrigada_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Nossa, eu te dei a mais? Obrigada, de verdade!"
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/engano_obrigada_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Opa. Valeu. Isso saía do meu bolso."
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/engano_obrigada_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Gente honesta ainda existe. Obrigada, viu?"
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/engano_obrigada_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Ai, meu Deus, obrigada! Iam descontar de mim."
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/aproxima_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Pode aproximar!"
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/aproxima_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Aproxima."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/aproxima_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Encosta aí que ela lê sozinha."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/aproxima_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Pode encostar aqui em cima, ó."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/aprovado_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Passou! Quer a sua via?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/aprovado_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Passou."
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/aprovado_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Foi. Quer o papelzinho?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/aprovado_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Aprovado! Vai querer a via?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/recusou_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Ih, não passou. Tenta outro?"
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/recusou_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Recusado."
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/recusou_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Não foi, meu bem. Às vezes é a máquina."
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/recusou_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Deu recusado aqui... quer tentar de outro jeito?"
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/pix_mostra_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"O código tá aí na telinha, pode apontar."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/pix_mostra_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Aponta aí."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/pix_mostra_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"É só apontar o celular, que eu aprendi."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/pix_mostra_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Aqui o código! Deixa eu aumentar o brilho."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/pix_caiu_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Caiu aqui! Valeu!"
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/pix_caiu_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Caiu."
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/pix_caiu_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Caiu aqui, tá pago."
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/pix_caiu_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Apareceu aqui, deu certo!"
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/pix_demora_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Tá demorando, né? A internet daqui é uma vergonha."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/pix_demora_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Não caiu ainda. Espera aí do lado."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/pix_demora_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Calma que uma hora vai."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/pix_demora_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Ainda não apareceu... foi mesmo daí?"
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/esperando_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"E aí, decidiu? Tem gente esperando."
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/esperando_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tem gente esperando."
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/esperando_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Sem pressa, mas tem gente atrás, viu?"
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/esperando_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Quer que eu atenda o próximo enquanto você escolhe?"
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/desistiu_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Sem problema, fica pra próxima!"
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/desistiu_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Tá bom."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/desistiu_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Tudo bem, volta com calma."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/desistiu_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Ah, tudo bem! Eu guardo aqui."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/tchau_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Valeu! Amanhã tem mais!"
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/tchau_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Obrigada. Próximo."
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/tchau_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Vai com Deus, meu bem."
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/tchau_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Obrigada! Bom... bom resto de dia!"
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/fechando_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Já fechei, chefe. Amanhã cedo tem."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/fechando_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Fechou."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/fechando_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Já fechamos, meu bem. Cinco e meia tá aberto."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/fechando_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Ai, a gente já fechou. Desculpa!"
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/vai_pagar_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Opa, esse aí você vai pagar no caixa, né?"
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/vai_pagar_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Vai pagar isso?"
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/vai_pagar_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Eu vi, viu? Põe na sacola que a gente resolve."
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/vai_pagar_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Oi, desculpa... esse aí precisa passar no caixa."
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/posso_ajudar_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Tá procurando alguma coisa? Eu te ajudo!"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/posso_ajudar_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Posso ajudar?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/posso_ajudar_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Perdeu alguma coisa aí, meu bem?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/posso_ajudar_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"Oi! Precisa de ajuda?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/volta_aqui_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Ei, volta aqui, você não pagou!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "animada",
+"forca": 3,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/volta_aqui_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Volta aqui!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/volta_aqui_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Você não pagou isso aí!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "antiga",
+"forca": 3,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/volta_aqui_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Espera, você esqueceu de pagar!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "novata",
+"forca": 3,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/nao_entra_mais_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"Você de novo? Aqui não, chefe."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "animada",
+"forca": 1,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/nao_entra_mais_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Você não entra mais aqui."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/nao_entra_mais_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"Eu lembro de você. Pode dar meia-volta."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "antiga",
+"forca": 1,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/nao_entra_mais_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"É... me pediram pra não deixar você entrar."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "novata",
+"forca": 1,
+"quem": "larissa"
+},
+{
+"arq": "balcao/dani/sai_da_minha_casa_animada_f.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"[gritando] Quem é você? Sai! Sai da minha casa!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "animada",
+"forca": 3,
+"quem": "dani"
+},
+{
+"arq": "balcao/rafaella/sai_da_minha_casa_seca_f.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"Sai da minha casa. Agora."
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "seca",
+"forca": 1,
+"quem": "rafaella"
+},
+{
+"arq": "balcao/edna/sai_da_minha_casa_antiga_f.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro! Tem gente aqui dentro! Sai da minha casa!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "antiga",
+"forca": 3,
+"quem": "edna"
+},
+{
+"arq": "balcao/larissa/sai_da_minha_casa_novata_f.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai daqui! Eu já liguei pra polícia!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "novata",
+"forca": 3,
+"quem": "larissa"
+},
+{
+"arq": "balcao/vilaca/bom_dia_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Bom dia, bom dia! Fala comigo."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/bom_dia_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Bom dia. Próximo."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/bom_dia_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Bom dia, meu bem. Dormiu direito?"
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/bom_dia_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Bom dia! Já te atendo, só um minutinho."
+]
+],
+"ev": "balcao",
+"sit": "bom_dia",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/boa_tarde_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Boa tarde! O que vai ser hoje?"
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/boa_tarde_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tarde. Pode falar."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/boa_tarde_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Boa tarde, meu bem."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/boa_tarde_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Boa tarde! Pode pedir comigo mesmo."
+]
+],
+"ev": "balcao",
+"sit": "boa_tarde",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/boa_noite_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Boa noite! Chegou na hora boa."
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/boa_noite_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Boa noite. Tá quase fechando."
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/boa_noite_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Boa noite, meu bem. Tá frio lá fora?"
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/boa_noite_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Boa noite! Ainda tem bastante coisa, viu?"
+]
+],
+"ev": "balcao",
+"sit": "boa_noite",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/o_de_sempre_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Olha quem chegou! O de sempre?"
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/o_de_sempre_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"O de sempre, né."
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/o_de_sempre_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Já sei, já sei. O de sempre."
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/o_de_sempre_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Você vem sempre, né? O mesmo de ontem?"
+]
+],
+"ev": "balcao",
+"sit": "o_de_sempre",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/saiu_agora_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Pega esse que acabou de sair, tá pelando!"
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/saiu_agora_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tá quente. Cuidado a mão."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/saiu_agora_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Saiu do forno agorinha, sente o cheiro."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/saiu_agora_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Ai, tá muito quente! Vou pôr dois saquinhos."
+]
+],
+"ev": "balcao",
+"sit": "saiu_agora",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/pesando_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Deixa eu pesar pra você."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/pesando_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Vou pesar."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/pesando_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Escolhi os mais moreninhos."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/pesando_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Peraí que eu ainda tô pegando o jeito da balança."
+]
+],
+"ev": "balcao",
+"sit": "pesando",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/mais_alguma_coisa_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Que mais, chefe?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/mais_alguma_coisa_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Só isso?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/mais_alguma_coisa_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Mais alguma coisinha, meu bem?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/mais_alguma_coisa_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Vai querer mais alguma coisa?"
+]
+],
+"ev": "balcao",
+"sit": "mais_alguma_coisa",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/acabou_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Ih, esse acabou agora há pouco!"
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/acabou_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Acabou."
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/acabou_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Esse já foi todo, meu bem. Amanhã tem."
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/acabou_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Acho que acabou... é, acabou mesmo. Desculpa!"
+]
+],
+"ev": "balcao",
+"sit": "acabou",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/caixa_total_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Deu esse valor aí no visor. Vai pagar como?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/caixa_total_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tá no visor. Pix, cartão ou dinheiro?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/caixa_total_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Tá aí o total, meu bem. Como vai ser?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/caixa_total_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Prontinho, tá no visor! É Pix ou cartão?"
+]
+],
+"ev": "balcao",
+"sit": "caixa_total",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/nao_tem_menor_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Eita, não tem uma menor, não? Tô sem troco."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/nao_tem_menor_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Não tenho troco pra essa."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/nao_tem_menor_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Ai, você me quebra com essa nota."
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/nao_tem_menor_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Hum, acho que não vai ter troco. Tem trocado?"
+]
+],
+"ev": "balcao",
+"sit": "nao_tem_menor",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/falta_dinheiro_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Tá faltando um pouquinho aí, chefe."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/falta_dinheiro_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Falta."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/falta_dinheiro_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Conta de novo, meu bem, que tá faltando."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/falta_dinheiro_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Desculpa, acho que não deu o valor."
+]
+],
+"ev": "balcao",
+"sit": "falta_dinheiro",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/conta_troco_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Aqui, confere comigo que é pra não ter erro."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/conta_troco_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Seu troco."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/conta_troco_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Conta aí, que eu já enxergo mal."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/conta_troco_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Deixa eu contar de novo... isso. Tá certo."
+]
+],
+"ev": "balcao",
+"sit": "conta_troco",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/arredonda_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Faltou moedinha, arredondei pra você."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/arredonda_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tô sem moeda. Fica a mais pra você."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/arredonda_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Deixa a moedinha pra lá, vai."
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/arredonda_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Não tem moeda, posso dar um pouquinho a mais?"
+]
+],
+"ev": "balcao",
+"sit": "arredonda",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/exato_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Trocadinho! Assim que eu gosto."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/exato_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Certinho."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/exato_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Trocado! Deus te pague."
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/exato_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Certinho, obrigado!"
+]
+],
+"ev": "balcao",
+"sit": "exato",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/engano_obrigada_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Nossa, eu te dei a mais? Obrigado, de verdade!"
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/engano_obrigada_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Opa. Valeu. Isso saía do meu bolso."
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/engano_obrigada_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Gente honesta ainda existe. Obrigado, viu?"
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/engano_obrigada_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Ai, meu Deus, obrigado! Iam descontar de mim."
+]
+],
+"ev": "balcao",
+"sit": "engano_obrigada",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/aproxima_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Pode aproximar!"
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/aproxima_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Aproxima."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/aproxima_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Encosta aí que ela lê sozinha."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/aproxima_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Pode encostar aqui em cima, ó."
+]
+],
+"ev": "balcao",
+"sit": "aproxima",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/aprovado_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Passou! Quer a sua via?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/aprovado_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Passou."
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/aprovado_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Foi. Quer o papelzinho?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/aprovado_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Aprovado! Vai querer a via?"
+]
+],
+"ev": "balcao",
+"sit": "aprovado",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/recusou_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Ih, não passou. Tenta outro?"
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/recusou_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Recusado."
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/recusou_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Não foi, meu bem. Às vezes é a máquina."
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/recusou_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Deu recusado aqui... quer tentar de outro jeito?"
+]
+],
+"ev": "balcao",
+"sit": "recusou",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/pix_mostra_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"O código tá aí na telinha, pode apontar."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/pix_mostra_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Aponta aí."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/pix_mostra_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"É só apontar o celular, que eu aprendi."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/pix_mostra_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Aqui o código! Deixa eu aumentar o brilho."
+]
+],
+"ev": "balcao",
+"sit": "pix_mostra",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/pix_caiu_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Caiu aqui! Valeu!"
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/pix_caiu_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Caiu."
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/pix_caiu_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Caiu aqui, tá pago."
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/pix_caiu_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Apareceu aqui, deu certo!"
+]
+],
+"ev": "balcao",
+"sit": "pix_caiu",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/pix_demora_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Tá demorando, né? A internet daqui é uma vergonha."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/pix_demora_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Não caiu ainda. Espera aí do lado."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/pix_demora_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Calma que uma hora vai."
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/pix_demora_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Ainda não apareceu... foi mesmo daí?"
+]
+],
+"ev": "balcao",
+"sit": "pix_demora",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/esperando_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"E aí, decidiu? Tem gente esperando."
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/esperando_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tem gente esperando."
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/esperando_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Sem pressa, mas tem gente atrás, viu?"
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/esperando_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Quer que eu atenda o próximo enquanto você escolhe?"
+]
+],
+"ev": "balcao",
+"sit": "esperando",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/desistiu_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Sem problema, fica pra próxima!"
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/desistiu_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Tá bom."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/desistiu_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Tudo bem, volta com calma."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/desistiu_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Ah, tudo bem! Eu guardo aqui."
+]
+],
+"ev": "balcao",
+"sit": "desistiu",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/tchau_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Valeu! Amanhã tem mais!"
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/tchau_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Obrigado. Próximo."
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/tchau_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Vai com Deus, meu bem."
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/tchau_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Obrigado! Bom... bom resto de dia!"
+]
+],
+"ev": "balcao",
+"sit": "tchau",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/fechando_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Já fechei, chefe. Amanhã cedo tem."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/fechando_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Fechou."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/fechando_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Já fechamos, meu bem. Cinco e meia tá aberto."
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/fechando_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Ai, a gente já fechou. Desculpa!"
+]
+],
+"ev": "balcao",
+"sit": "fechando",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/vai_pagar_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Opa, esse aí você vai pagar no caixa, né?"
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/vai_pagar_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Vai pagar isso?"
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/vai_pagar_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Eu vi, viu? Põe na sacola que a gente resolve."
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/vai_pagar_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Oi, desculpa... esse aí precisa passar no caixa."
+]
+],
+"ev": "balcao",
+"sit": "vai_pagar",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/posso_ajudar_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Tá procurando alguma coisa? Eu te ajudo!"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/posso_ajudar_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Posso ajudar?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/posso_ajudar_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Perdeu alguma coisa aí, meu bem?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/posso_ajudar_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Oi! Precisa de ajuda?"
+]
+],
+"ev": "balcao",
+"sit": "posso_ajudar",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/volta_aqui_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Ei, volta aqui, você não pagou!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "animada",
+"forca": 3,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/volta_aqui_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Volta aqui!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/volta_aqui_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Você não pagou isso aí!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "antiga",
+"forca": 3,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/volta_aqui_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[gritando] Ei! Espera, você esqueceu de pagar!"
+]
+],
+"ev": "balcao",
+"sit": "volta_aqui",
+"jeito": "novata",
+"forca": 3,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/nao_entra_mais_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"Você de novo? Aqui não, chefe."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "animada",
+"forca": 1,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/nao_entra_mais_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Você não entra mais aqui."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/nao_entra_mais_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"Eu lembro de você. Pode dar meia-volta."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "antiga",
+"forca": 1,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/nao_entra_mais_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"É... me pediram pra não deixar você entrar."
+]
+],
+"ev": "balcao",
+"sit": "nao_entra_mais",
+"jeito": "novata",
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "balcao/vilaca/sai_da_minha_casa_animada_m.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx"
+],
+"linhas": [
+[
+0,
+"[gritando] Quem é você? Sai! Sai da minha casa!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "animada",
+"forca": 3,
+"quem": "vilaca"
+},
+{
+"arq": "balcao/marcusalemao/sai_da_minha_casa_seca_m.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"Sai da minha casa. Agora."
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "seca",
+"forca": 1,
+"quem": "marcusalemao"
+},
+{
+"arq": "balcao/francisco/sai_da_minha_casa_antiga_m.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[gritando] Socorro! Tem gente aqui dentro! Sai da minha casa!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "antiga",
+"forca": 3,
+"quem": "francisco"
+},
+{
+"arq": "balcao/gabriel/sai_da_minha_casa_novata_m.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai daqui! Eu já liguei pra polícia!"
+]
+],
+"ev": "balcao",
+"sit": "sai_da_minha_casa",
+"jeito": "novata",
+"forca": 3,
+"quem": "gabriel"
+},
+{
+"arq": "amostra/ana-a/ana_f_passa_0.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Hoje a loja não parou um minuto, eu nem almocei direito."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "ana",
+"forca": 1,
+"quem": "ana-a"
+},
+{
+"arq": "amostra/ana-a/ana_f_insulto3_0.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai catar o que fazer, garoto!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "ana",
+"forca": 3,
+"quem": "ana-a"
+},
+{
+"arq": "amostra/ana-b/ana_f_passa_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"Hoje a loja não parou um minuto, eu nem almocei direito."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "ana",
+"forca": 1,
+"quem": "ana-b"
+},
+{
+"arq": "amostra/ana-b/ana_f_insulto3_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai catar o que fazer, garoto!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "ana",
+"forca": 3,
+"quem": "ana-b"
+},
+{
+"arq": "amostra/osvaldo-a/osvaldo_m_passa_0.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"Aqui tinha um casarão. Bem aqui. Derrubaram tudo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "osvaldo",
+"forca": 1,
+"quem": "osvaldo-a"
+},
+{
+"arq": "amostra/osvaldo-a/osvaldo_m_insulto3_0.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"[gritando] Some da minha frente, moleque!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "osvaldo",
+"forca": 3,
+"quem": "osvaldo-a"
+},
+{
+"arq": "amostra/osvaldo-b/osvaldo_m_passa_0.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"Aqui tinha um casarão. Bem aqui. Derrubaram tudo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "osvaldo",
+"forca": 1,
+"quem": "osvaldo-b"
+},
+{
+"arq": "amostra/osvaldo-b/osvaldo_m_insulto3_0.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[gritando] Some da minha frente, moleque!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "osvaldo",
+"forca": 3,
+"quem": "osvaldo-b"
+},
+{
+"arq": "amostra/zefa-a/zefa_f_passa_2.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"Tá um sol de rachar, e não tem uma sombra nessa calçada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "zefa",
+"forca": 1,
+"quem": "zefa-a"
+},
+{
+"arq": "amostra/zefa-a/zefa_f_insulto3_0.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[gritando] Me respeite, que eu tenho idade pra ser sua avó!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "zefa",
+"forca": 3,
+"quem": "zefa-a"
+},
+{
+"arq": "amostra/zefa-b/zefa_f_passa_2.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"Tá um sol de rachar, e não tem uma sombra nessa calçada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "zefa",
+"forca": 1,
+"quem": "zefa-b"
+},
+{
+"arq": "amostra/zefa-b/zefa_f_insulto3_0.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"[gritando] Me respeite, que eu tenho idade pra ser sua avó!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "zefa",
+"forca": 3,
+"quem": "zefa-b"
+},
+{
+"arq": "amostra/jussara-a/jussara_f_passa_2.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"Hoje foi pesado, viu? Mas deu tudo certo, graças a Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "jussara",
+"forca": 1,
+"quem": "jussara-a"
+},
+{
+"arq": "amostra/jussara-a/jussara_f_insulto3_0.opus",
+"vozes": [
+"eabgQyq9no9rW5ZiGiaZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Chega! Chega, rapaz! Acabou!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "jussara",
+"forca": 3,
+"quem": "jussara-a"
+},
+{
+"arq": "amostra/jussara-b/jussara_f_passa_2.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Hoje foi pesado, viu? Mas deu tudo certo, graças a Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "jussara",
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "amostra/jussara-b/jussara_f_insulto3_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[gritando] Chega! Chega, rapaz! Acabou!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "jussara",
+"forca": 3,
+"quem": "jussara-b"
+},
+{
+"arq": "amostra/edvan-a/edvan_m_passa_0.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"Eu trabalhei na obra desse prédio aí. Dois anos."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "edvan",
+"forca": 1,
+"quem": "edvan-a"
+},
+{
+"arq": "amostra/edvan-a/edvan_m_insulto3_0.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"[gritando] Pois venha! Venha, que eu tô parado bem aqui!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "edvan",
+"forca": 3,
+"quem": "edvan-a"
+},
+{
+"arq": "amostra/edvan-b/edvan_m_passa_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Eu trabalhei na obra desse prédio aí. Dois anos."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "edvan",
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "amostra/edvan-b/edvan_m_insulto3_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[gritando] Pois venha! Venha, que eu tô parado bem aqui!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "edvan",
+"forca": 3,
+"quem": "edvan-b"
+},
+{
+"arq": "amostra/severino-a/severino_m_passa_1.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"O pessoal do oitavo mudou ontem. Foi embora de noite."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "severino",
+"forca": 1,
+"quem": "severino-a"
+},
+{
+"arq": "amostra/severino-a/severino_m_insulto3_0.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"[gritando] Pra fora! Pra fora, agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "severino",
+"forca": 3,
+"quem": "severino-a"
+},
+{
+"arq": "amostra/severino-b/severino_m_passa_1.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"O pessoal do oitavo mudou ontem. Foi embora de noite."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "severino",
+"forca": 1,
+"quem": "severino-b"
+},
+{
+"arq": "amostra/severino-b/severino_m_insulto3_0.opus",
+"vozes": [
+"QSVsrNX0l9F1lo09N6DO"
+],
+"linhas": [
+[
+0,
+"[gritando] Pra fora! Pra fora, agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "severino",
+"forca": 3,
+"quem": "severino-b"
+},
+{
+"arq": "amostra/lourdes-a/lourdes_f_passa_2.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"Tem aluno meu que vem sem comer. Isso acaba com a gente."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes-a"
+},
+{
+"arq": "amostra/lourdes-a/lourdes_f_insulto3_0.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"[gritando] Silêncio! Agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "lourdes",
+"forca": 3,
+"quem": "lourdes-a"
+},
+{
+"arq": "amostra/lourdes-b/lourdes_f_passa_2.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"Tem aluno meu que vem sem comer. Isso acaba com a gente."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes-b"
+},
+{
+"arq": "amostra/lourdes-b/lourdes_f_insulto3_0.opus",
+"vozes": [
+"mmTLZX6tO1YdiYVoUVN5"
+],
+"linhas": [
+[
+0,
+"[gritando] Silêncio! Agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "lourdes",
+"forca": 3,
+"quem": "lourdes-b"
+},
+{
+"arq": "amostra/geraldo-a/geraldo_m_passa_0.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"Quarenta ano de praça. Conheço essa cidade toda."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "geraldo",
+"forca": 1,
+"quem": "geraldo-a"
+},
+{
+"arq": "amostra/geraldo-a/geraldo_m_insulto3_0.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"[gritando] Desce do meu carro! Desce!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "geraldo",
+"forca": 3,
+"quem": "geraldo-a"
+},
+{
+"arq": "amostra/geraldo-b/geraldo_m_passa_0.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Quarenta ano de praça. Conheço essa cidade toda."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "geraldo",
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "amostra/geraldo-b/geraldo_m_insulto3_0.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[gritando] Desce do meu carro! Desce!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "geraldo",
+"forca": 3,
+"quem": "geraldo-b"
+},
+{
+"arq": "amostra/renata-a/renata_f_passa_0.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b"
+],
+"linhas": [
+[
+0,
+"O caminhão do palco tá parado na marginal até agora."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "renata",
+"forca": 1,
+"quem": "renata-a"
+},
+{
+"arq": "amostra/renata-a/renata_f_insulto3_0.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b"
+],
+"linhas": [
+[
+0,
+"[gritando] Vaza daqui! Vaza!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "renata",
+"forca": 3,
+"quem": "renata-a"
+},
+{
+"arq": "amostra/renata-b/renata_f_passa_0.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"O caminhão do palco tá parado na marginal até agora."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "renata",
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "amostra/renata-b/renata_f_insulto3_0.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[gritando] Vaza daqui! Vaza!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "renata",
+"forca": 3,
+"quem": "renata-b"
+},
+{
+"arq": "amostra/nilton-a/nilton_m_passa_2.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"Cheguei aqui em oitenta e nove. Era pra ficar um mês."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "nilton",
+"forca": 1,
+"quem": "nilton-a"
+},
+{
+"arq": "amostra/nilton-a/nilton_m_insulto3_0.opus",
+"vozes": [
+"hhrmk2WJxNWyi9iMaMFt"
+],
+"linhas": [
+[
+0,
+"[gritando] Aí, chega! Chega! Sai daqui!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "nilton",
+"forca": 3,
+"quem": "nilton-a"
+},
+{
+"arq": "amostra/nilton-b/nilton_m_passa_2.opus",
+"vozes": [
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"Cheguei aqui em oitenta e nove. Era pra ficar um mês."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "nilton",
+"forca": 1,
+"quem": "nilton-b"
+},
+{
+"arq": "amostra/nilton-b/nilton_m_insulto3_0.opus",
+"vozes": [
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"[gritando] Aí, chega! Chega! Sai daqui!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "nilton",
+"forca": 3,
+"quem": "nilton-b"
+},
+{
+"arq": "amostra/mauricio-a/mauricio_m_passa_0.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Bah, esse vento encanado entre os prédio parece o de casa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "mauricio",
+"forca": 1,
+"quem": "mauricio-a"
+},
+{
+"arq": "amostra/mauricio-a/mauricio_m_insulto3_0.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"[gritando] Tu vai te arrepender disso, rapaz! Vem cá!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "mauricio",
+"forca": 3,
+"quem": "mauricio-a"
+},
+{
+"arq": "amostra/mauricio-b/mauricio_m_passa_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"Bah, esse vento encanado entre os prédio parece o de casa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "mauricio",
+"forca": 1,
+"quem": "mauricio-b"
+},
+{
+"arq": "amostra/mauricio-b/mauricio_m_insulto3_0.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[gritando] Tu vai te arrepender disso, rapaz! Vem cá!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "mauricio",
+"forca": 3,
+"quem": "mauricio-b"
+},
+{
+"arq": "amostra/manu-a/manu_f_passa_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"Eu queria filmar isso. Essa luz batendo no ônibus, sabe?"
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu-a"
+},
+{
+"arq": "amostra/manu-a/manu_f_insulto3_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gritando] Me deixa em paz!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "manu",
+"forca": 3,
+"quem": "manu-a"
+},
+{
+"arq": "amostra/manu-b/manu_f_passa_0.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"Eu queria filmar isso. Essa luz batendo no ônibus, sabe?"
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu-b"
+},
+{
+"arq": "amostra/manu-b/manu_f_insulto3_0.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"[gritando] Me deixa em paz!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "manu",
+"forca": 3,
+"quem": "manu-b"
+},
+{
+"arq": "amostra/socorro-a/socorro_f_passa_1.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ"
+],
+"linhas": [
+[
+0,
+"O aluguel subiu de novo. Não sei como a gente aguenta."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "socorro",
+"forca": 1,
+"quem": "socorro-a"
+},
+{
+"arq": "amostra/socorro-a/socorro_f_insulto3_0.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai-te embora daqui! Vai!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "socorro",
+"forca": 3,
+"quem": "socorro-a"
+},
+{
+"arq": "amostra/iago-a/iago_m_passa_1.opus",
+"vozes": [
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Fiquei doze horas na frente do computador hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "iago",
+"forca": 1,
+"quem": "iago-a"
+},
+{
+"arq": "amostra/iago-a/iago_m_insulto3_0.opus",
+"vozes": [
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai fora, mano! Sai fora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "iago",
+"forca": 3,
+"quem": "iago-a"
+},
+{
+"arq": "amostra/iago-b/iago_m_passa_1.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"Fiquei doze horas na frente do computador hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "iago",
+"forca": 1,
+"quem": "iago-b"
+},
+{
+"arq": "amostra/iago-b/iago_m_insulto3_0.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai fora, mano! Sai fora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "iago",
+"forca": 3,
+"quem": "iago-b"
+},
+{
+"arq": "amostra/ruben-a/ruben_m_passa_1.opus",
+"vozes": [
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"Vinte anos que eu estou aqui. Meus filhos nasceram aqui."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "ruben",
+"forca": 1,
+"quem": "ruben-a"
+},
+{
+"arq": "amostra/ruben-a/ruben_m_insulto3_0.opus",
+"vozes": [
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai embora! Vai embora daqui!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "ruben",
+"forca": 3,
+"quem": "ruben-a"
+},
+{
+"arq": "amostra/jean-a/jean_m_passa_0.opus",
+"vozes": [
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"Dei aula desde as sete. Ainda tenho uma turma à noite."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "jean",
+"forca": 1,
+"quem": "jean-a"
+},
+{
+"arq": "amostra/jean-a/jean_m_insulto3_0.opus",
+"vozes": [
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"[gritando] Basta! Basta, eu disse!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "jean",
+"forca": 3,
+"quem": "jean-a"
+},
+{
+"arq": "amostra/jean-b/jean_m_passa_0.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Dei aula desde as sete. Ainda tenho uma turma à noite."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "jean",
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "amostra/jean-b/jean_m_insulto3_0.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[gritando] Basta! Basta, eu disse!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "jean",
+"forca": 3,
+"quem": "jean-b"
+},
+{
+"arq": "amostra/sunhee-a/sunhee_f_passa_0.opus",
+"vozes": [
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"Quarenta anos com a mesma loja. Na mesma rua."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "sunhee",
+"forca": 1,
+"quem": "sunhee-a"
+},
+{
+"arq": "amostra/sunhee-a/sunhee_f_insulto3_0.opus",
+"vozes": [
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai da minha porta!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "sunhee",
+"forca": 3,
+"quem": "sunhee-a"
+},
+{
+"arq": "amostra/sunhee-b/sunhee_f_passa_0.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Quarenta anos com a mesma loja. Na mesma rua."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "sunhee",
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "amostra/sunhee-b/sunhee_f_insulto3_0.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai! Sai da minha porta!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "sunhee",
+"forca": 3,
+"quem": "sunhee-b"
+},
+{
+"arq": "amostra/emeka-a/emeka_m_passa_1.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"Hoje vendi bem. Tecido de festa, muito tecido de festa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "emeka",
+"forca": 1,
+"quem": "emeka-a"
+},
+{
+"arq": "amostra/emeka-a/emeka_m_insulto3_0.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"[gritando] Chega! Não fala mais comigo!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "emeka",
+"forca": 3,
+"quem": "emeka-a"
+},
+{
+"arq": "amostra/emeka-b/emeka_m_passa_1.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Hoje vendi bem. Tecido de festa, muito tecido de festa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "emeka",
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "amostra/emeka-b/emeka_m_insulto3_0.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[gritando] Chega! Não fala mais comigo!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "emeka",
+"forca": 3,
+"quem": "emeka-b"
+},
+{
+"arq": "amostra/yuli-a/yuli_f_passa_0.opus",
+"vozes": [
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Eu sou dentista. Aqui, por enquanto, eu sirvo mesa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "yuli",
+"forca": 1,
+"quem": "yuli-a"
+},
+{
+"arq": "amostra/yuli-a/yuli_f_insulto3_0.opus",
+"vozes": [
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"[gritando] Não me toca! Não me toca!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "yuli",
+"forca": 3,
+"quem": "yuli-a"
+},
+{
+"arq": "amostra/yuli-b/yuli_f_passa_0.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"Eu sou dentista. Aqui, por enquanto, eu sirvo mesa."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "yuli",
+"forca": 1,
+"quem": "yuli-b"
+},
+{
+"arq": "amostra/yuli-b/yuli_f_insulto3_0.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Não me toca! Não me toca!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "yuli",
+"forca": 3,
+"quem": "yuli-b"
+},
+{
+"arq": "amostra/tiao-a/tiao_m_passa_1.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"De manhã cedo essa avenida é minha. Limpinha."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "tiao",
+"forca": 1,
+"quem": "tiao-a"
+},
+{
+"arq": "amostra/tiao-a/tiao_m_insulto3_0.opus",
+"vozes": [
+"tgNw6tiDA4uX31lHaLu8"
+],
+"linhas": [
+[
+0,
+"[gritando] Respeita! Eu sou gente!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "tiao",
+"forca": 3,
+"quem": "tiao-a"
+},
+{
+"arq": "amostra/tiao-b/tiao_m_passa_1.opus",
+"vozes": [
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"De manhã cedo essa avenida é minha. Limpinha."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "tiao",
+"forca": 1,
+"quem": "tiao-b"
+},
+{
+"arq": "amostra/tiao-b/tiao_m_insulto3_0.opus",
+"vozes": [
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"[gritando] Respeita! Eu sou gente!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "tiao",
+"forca": 3,
+"quem": "tiao-b"
+},
+{
+"arq": "amostra/solange-a/solange_f_passa_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"Meu descanso é de quinze minutos. Mal dá pro café."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "solange",
+"forca": 1,
+"quem": "solange-a"
+},
+{
+"arq": "amostra/solange-a/solange_f_insulto3_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[gritando] Desce! Desce agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "solange",
+"forca": 3,
+"quem": "solange-a"
+},
+{
+"arq": "amostra/solange-b/solange_f_passa_2.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D"
+],
+"linhas": [
+[
+0,
+"Meu descanso é de quinze minutos. Mal dá pro café."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "solange",
+"forca": 1,
+"quem": "solange-b"
+},
+{
+"arq": "amostra/solange-b/solange_f_insulto3_0.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D"
+],
+"linhas": [
+[
+0,
+"[gritando] Desce! Desce agora!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "solange",
+"forca": 3,
+"quem": "solange-b"
+},
+{
+"arq": "amostra/helena-a/helena_f_passa_0.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"Saí da reunião agora. Quatro horas sem parar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "helena",
+"forca": 1,
+"quem": "helena-a"
+},
+{
+"arq": "amostra/helena-a/helena_f_insulto3_0.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"[gritando] Tira a mão de mim!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "helena",
+"forca": 3,
+"quem": "helena-a"
+},
+{
+"arq": "amostra/helena-b/helena_f_passa_0.opus",
+"vozes": [
+"9LwXyqQB0mUwtLRsS227"
+],
+"linhas": [
+[
+0,
+"Saí da reunião agora. Quatro horas sem parar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "helena",
+"forca": 1,
+"quem": "helena-b"
+},
+{
+"arq": "amostra/helena-b/helena_f_insulto3_0.opus",
+"vozes": [
+"9LwXyqQB0mUwtLRsS227"
+],
+"linhas": [
+[
+0,
+"[gritando] Tira a mão de mim!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "helena",
+"forca": 3,
+"quem": "helena-b"
+},
+{
+"arq": "amostra/caue-a/caue_m_passa_2.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Mano, viu o corrimão novo ali? Dá pra andar, hein."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "caue",
+"forca": 1,
+"quem": "caue-a"
+},
+{
+"arq": "amostra/caue-a/caue_m_insulto3_0.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"[gritando] Vem, então! Vem!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "caue",
+"forca": 3,
+"quem": "caue-a"
+},
+{
+"arq": "amostra/caue-b/caue_m_passa_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"Mano, viu o corrimão novo ali? Dá pra andar, hein."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "caue",
+"forca": 1,
+"quem": "caue-b"
+},
+{
+"arq": "amostra/caue-b/caue_m_insulto3_0.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gritando] Vem, então! Vem!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "caue",
+"forca": 3,
+"quem": "caue-b"
+},
+{
+"arq": "amostra/dirceu-a/dirceu_m_passa_2.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"De noite dá pra ouvir tudo. Até passo na outra calçada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu-a"
+},
+{
+"arq": "amostra/dirceu-a/dirceu_m_insulto3_0.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"[gritando] Parado! Não chega perto!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "dirceu",
+"forca": 3,
+"quem": "dirceu-a"
+},
+{
+"arq": "amostra/dirceu-b/dirceu_m_passa_2.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"De noite dá pra ouvir tudo. Até passo na outra calçada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 2,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu-b"
+},
+{
+"arq": "amostra/dirceu-b/dirceu_m_insulto3_0.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"[gritando] Parado! Não chega perto!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "dirceu",
+"forca": 3,
+"quem": "dirceu-b"
+},
+{
+"arq": "amostra/cleide-a/cleide_f_passa_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"Meu filho passou na escola técnica. Graças a Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "cleide",
+"forca": 1,
+"quem": "cleide-a"
+},
+{
+"arq": "amostra/cleide-a/cleide_f_insulto3_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[gritando] Saia da frente da minha banca!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "cleide",
+"forca": 3,
+"quem": "cleide-a"
+},
+{
+"arq": "amostra/cleide-b/cleide_f_passa_1.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"Meu filho passou na escola técnica. Graças a Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 1,
+"jeito": "cleide",
+"forca": 1,
+"quem": "cleide-b"
+},
+{
+"arq": "amostra/cleide-b/cleide_f_insulto3_0.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"[gritando] Saia da frente da minha banca!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "cleide",
+"forca": 3,
+"quem": "cleide-b"
+},
+{
+"arq": "amostra/wesley-a/wesley_m_passa_0.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"Doze horas rodando. E ainda falta pra fechar o dia."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "wesley",
+"forca": 1,
+"quem": "wesley-a"
+},
+{
+"arq": "amostra/wesley-a/wesley_m_insulto3_0.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"[gritando] Vem falar aqui fora, então! Vem!"
+]
+],
+"ev": "gente",
+"sit": "insulto3",
+"n": 0,
+"jeito": "wesley",
+"forca": 3,
+"quem": "wesley-a"
+},
+{
+"arq": "reacao/will/dor_m_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando de dor] Aaai!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/dor_m_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gemendo] Ai... ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/susto_m_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[assustado] Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/esforco_m_3.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnf!"
+]
+],
+"ev": "reacao",
+"sit": "esforco",
+"n": 3,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/riso_m_4.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[rindo] Ha, ha, ha!"
+]
+],
+"ev": "reacao",
+"sit": "riso",
+"n": 4,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/tosse_m_5.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[tossindo] Cof, cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 5,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/panico_m_6.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[gritando] Aaah!"
+]
+],
+"ev": "reacao",
+"sit": "panico",
+"n": 6,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/will/choro_m_7.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[chorando]"
+]
+],
+"ev": "reacao",
+"sit": "choro",
+"n": 7,
+"forca": 2,
+"quem": "will"
+},
+{
+"arq": "reacao/larissa/dor_f_0.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[gritando de dor] Aaai!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/dor_f_1.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[gemendo] Ai... ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/susto_f_2.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[assustada] Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/esforco_f_3.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnf!"
+]
+],
+"ev": "reacao",
+"sit": "esforco",
+"n": 3,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/riso_f_4.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[rindo] Ha, ha, ha!"
+]
+],
+"ev": "reacao",
+"sit": "riso",
+"n": 4,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/tosse_f_5.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[tossindo] Cof, cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 5,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/panico_f_6.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[gritando] Aaah!"
+]
+],
+"ev": "reacao",
+"sit": "panico",
+"n": 6,
+"forca": 2,
+"quem": "larissa"
+},
+{
+"arq": "reacao/larissa/choro_f_7.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y"
+],
+"linhas": [
+[
+0,
+"[chorando]"
+]
+],
+"ev": "reacao",
+"sit": "choro",
+"n": 7,
+"forca": 2,
+"quem": "larissa"
+}
+]

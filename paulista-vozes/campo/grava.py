@@ -37,7 +37,7 @@ def req(caminho, corpo=None, binario=False):
 
 def plano():
     s = req('/v1/user').get('subscription', {})
-    return {k: s.get(k) for k in ('tier', 'status', 'character_limit', 'character_count', 'next_character_count_reset_unix', 'can_extend_character_limit', 'allowed_to_extend_character_limit', 'max_character_limit_extension')}
+    return {k: s.get(k) for k in ('tier', 'status', 'character_limit', 'character_count', 'next_character_count_reset_unix', 'can_extend_character_limit', 'allowed_to_extend_character_limit', 'max_character_limit_extension', 'voice_slots_used', 'voice_limit')}
 
 
 livre = lambda s: int(s['character_limit'] or 0) - int(s['character_count'] or 0)
@@ -109,7 +109,8 @@ def faz(t):
         with trava:
             man[base + '.opus'] = {'h': marca(t), **{k: v for k, v in t.items() if k != 'arq'}, **ex, **({'tr': tr} if tr else {})}; conta['ok'] += 1; conta['letras'] += sum(len(x) for _, x in t['linhas']); n = conta['ok']
             if n % 40 == 0:
-                salva(MAN, man); s = livre(plano()); gasto = antes - s; print(f'{n} prontos, gasto {gasto}, restam {s}', flush=True)
+                salva(MAN, man); pl = plano(); s = livre(pl); gasto = antes - s; print(f'{n} prontos, gasto {gasto}, restam {s}, vagas de voz {pl["voice_slots_used"]} de {pl["voice_limit"]}', flush=True)
+                if (pl['voice_slots_used'] or 0) > vagas and pl['voice_slots_used'] >= (pl['voice_limit'] or 0): print('PAROU: acabaram as vagas de voz.'); para.set()
                 if gasto > teto or s < reserva + 300: print('PAROU: teto ou reserva.'); para.set()
                 if n % 120 == 0: git_salva()
     except Exception as e:  # noqa: BLE001
@@ -121,7 +122,7 @@ def faz(t):
 if __name__ == '__main__':
     ped = le('/tmp/PEDIDO.json') or le(P('PEDIDO.json'))      # o pedido e o do proprio disparo, nao o mais novo da branch
     if ped.get('ler_biblioteca'): print('vozes lidas', le_biblioteca())
-    if ped['modo'] == 'confere': print('so conferencia de arquivos que ja existem, sem credito'); sys.exit(0)
+    if ped['modo'] in ('confere', 'medir', 'previas'): print('so conferencia de arquivos que ja existem, sem credito'); sys.exit(0)
     if ped['modo'] == 'lista': print('vozes lidas', le_biblioteca()); sys.exit(0)
     if not CHAVE: print('Falta o segredo ELEVENLABS_API_KEY neste repositorio.'); anota('conferência falhou', ['O segredo `ELEVENLABS_API_KEY` não existe neste repositório. Nada foi gerado.']); sys.exit(1)
     try:
@@ -134,7 +135,7 @@ if __name__ == '__main__':
     fila = le(P(ped['fila'])); ruins = {v for t in fila for v in t['vozes'] if v not in pode or v in nunca}
     if ruins: print('Voz fora do elenco, nada foi gerado:', ruins); sys.exit(1)
     fila = [t for t in fila if not (man.get(t['arq'], {}).get('h') == marca(t) and os.path.exists(os.path.join(ARQ, t['arq'])))]
-    total = sum(len(x) for t in fila for _, x in t['linhas']); s = plano(); antes = livre(s); teto = int(ped['teto']); reserva = max(500, int(ped['reserva'])); est = int(total * CUSTO)
+    total = sum(len(x) for t in fila for _, x in t['linhas']); s = plano(); antes = livre(s); vagas = s['voice_slots_used'] or 0; teto = int(ped['teto']); reserva = max(500, int(ped['reserva'])); est = int(total * CUSTO)
     print(f"Arquivos: {len(fila)}. Letras: {total}. Custo previsto, com folga: {est}. Restam {antes}. Reserva {reserva}. Teto {teto}.", flush=True)
     if s['allowed_to_extend_character_limit']: print('AVISO: a conta aceita passar do limite pagando. Esta rodada nunca chega la: a reserva nao e tocada.')
     motivo = 'passou do prazo' if time.time() > PRAZO else 'não cabe com a reserva' if est > antes - reserva else 'passa do teto da rodada' if est > teto else 'falta confirmar' if ped.get('confirmar') != 'sim' else 'nada novo na fila' if not fila else ''
@@ -142,6 +143,6 @@ if __name__ == '__main__':
     try:
         with ThreadPoolExecutor(int(ped.get('juntos', 3))) as ex: list(ex.map(faz, fila))
     finally:
-        salva(MAN, man); time.sleep(5); dep = livre(plano()); g = antes - dep
-        anota(f"gravação: {ped['fila']}", [f"{conta['ok']} arquivos, {conta['letras']} letras, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
+        salva(MAN, man); time.sleep(5); pl = plano(); dep = livre(pl); g = antes - dep
+        anota(f"gravação: {ped['fila']}", [f"{conta['ok']} arquivos, {conta['letras']} letras, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**.", f"Vagas de voz na conta: {vagas} antes, {pl['voice_slots_used']} depois, limite {pl['voice_limit']}."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
         print(conta, 'gasto', g, 'restam', dep)
