@@ -1,0 +1,691 @@
+[
+{
+"arq": "ciclo/dirceu-b/desmanche-oficina_m_limpou_1.opus",
+"vozes": [
+"khDw9lXS12bb00ZnFRac"
+],
+"linhas": [
+[
+0,
+"Tirei. Agora dá pra conversar."
+]
+],
+"ev": "desmanche",
+"sit": "limpou",
+"n": 1,
+"dono": "oficina",
+"forca": 1,
+"quem": "dirceu-b",
+"toma": 1
+},
+{
+"arq": "ciclo/edvan-b/fregues_m_conversa_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Hoje atrasei tudo."
+]
+],
+"ev": "fregues",
+"sit": "conversa",
+"n": 0,
+"forca": 1,
+"quem": "edvan-b",
+"toma": 1
+},
+{
+"arq": "jeito/dirceu/dirceu_m_curta_0.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"Hum-hum."
+]
+],
+"ev": "gente",
+"sit": "curta",
+"n": 0,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu",
+"toma": 1
+},
+{
+"arq": "jeito/lourdes/lourdes_f_passa_0.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"Ainda tenho oitenta provas pra corrigir hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 0,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes",
+"toma": 1
+},
+{
+"arq": "jeito/manu/manu_f_curta_0.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"Tri."
+]
+],
+"ev": "gente",
+"sit": "curta",
+"n": 0,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu",
+"toma": 1
+},
+{
+"arq": "jeito/wesley/wesley_m_curta_0.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"Vixe."
+]
+],
+"ev": "gente",
+"sit": "curta",
+"n": 0,
+"jeito": "wesley",
+"forca": 1,
+"quem": "wesley",
+"toma": 1
+},
+{
+"arq": "conversa/conv_76.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz",
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"Vendeu bem hoje?"
+],
+[
+1,
+"De manhã sim, depois parou."
+],
+[
+0,
+"Aqui na loja também."
+],
+[
+1,
+"Sexta melhora."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "ana+cleide",
+"forca": 1,
+"quem": "ana+cleide"
+},
+{
+"arq": "conversa/conv_77.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO",
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"A obra lá termina quando?"
+],
+[
+1,
+"Falaram março. Eu acho que maio."
+],
+[
+0,
+"O pessoal do prédio tá reclamando do barulho."
+],
+[
+1,
+"Eu sei. Oito horas a gente para."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "edvan+severino",
+"forca": 1,
+"quem": "edvan+severino"
+},
+{
+"arq": "conversa/conv_78.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND",
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"Seu filho passou de ano?"
+],
+[
+1,
+"Passou, mas ficou em matemática."
+],
+[
+0,
+"Precisando de aula, me fala."
+],
+[
+1,
+"Vou falar com ele, obrigada."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "lourdes+helena",
+"forca": 1,
+"quem": "lourdes+helena"
+},
+{
+"arq": "conversa/conv_79.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP",
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Você tá estudando ainda?"
+],
+[
+1,
+"Todo dia, depois do trabalho."
+],
+[
+0,
+"Quando é a prova?"
+],
+[
+1,
+"Em março. Falta pouco."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "jussara+yuli",
+"forca": 1,
+"quem": "jussara+yuli"
+},
+{
+"arq": "conversa/conv_80.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA",
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Tu é daqui mesmo?"
+],
+[
+1,
+"Não, vim faz um ano."
+],
+[
+0,
+"E tá gostando?"
+],
+[
+1,
+"Tô me acostumando."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "mauricio+iago",
+"forca": 1,
+"quem": "mauricio+iago"
+},
+{
+"arq": "conversa/conv_81.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C",
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"O senhor melhorou da perna?"
+],
+[
+1,
+"Melhorei um pouco."
+],
+[
+0,
+"Tá tomando o remédio direito?"
+],
+[
+1,
+"Tomando eu tô. Direito, não sei."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "zefa+osvaldo",
+"forca": 1,
+"quem": "zefa+osvaldo"
+},
+{
+"arq": "conversa/conv_82.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b",
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Você consegue ajudar na montagem sábado?"
+],
+[
+1,
+"Consigo. Que horas?"
+],
+[
+0,
+"Sete da manhã."
+],
+[
+1,
+"Beleza, eu vou direto."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "renata+caue",
+"forca": 1,
+"quem": "renata+caue"
+},
+{
+"arq": "conversa/conv_83.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz",
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"Chegou o algodão que você pediu."
+],
+[
+1,
+"Quantos rolos?"
+],
+[
+0,
+"Doze. Posso separar?"
+],
+[
+1,
+"Separa, eu passo à tarde."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "emeka+ruben",
+"forca": 1,
+"quem": "emeka+ruben"
+},
+{
+"arq": "conversa/conv_84.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ",
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"Tu ainda faz entrega de noite?"
+],
+[
+1,
+"Faço, até meia-noite."
+],
+[
+0,
+"Então me passa teu número."
+],
+[
+1,
+"Passo agora, anota aí."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "socorro+wesley",
+"forca": 1,
+"quem": "socorro+wesley"
+},
+{
+"arq": "conversa/conv_85.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6",
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"Fez frio essa noite."
+],
+[
+1,
+"Fez. O pessoal da igreja trouxe cobertor."
+],
+[
+0,
+"Se precisar de café, eu tenho."
+],
+[
+1,
+"Aceito, sim. Obrigado."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "dirceu+tiao",
+"forca": 1,
+"quem": "dirceu+tiao"
+},
+{
+"arq": "conversa/conv_86.opus",
+"vozes": [
+"PznTnBc8X6pvixs9UkQm",
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Você sabe se o posto abre amanhã?"
+],
+[
+1,
+"Abre, mas só até meio-dia."
+],
+[
+0,
+"Preciso levar o documento?"
+],
+[
+1,
+"Leva, e a carteirinha também."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "clt+jussara",
+"forca": 1,
+"quem": "clt+jussara"
+},
+{
+"arq": "conversa/conv_87.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM",
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"A senhora viu o meu e-mail?"
+],
+[
+1,
+"Vi. Está bom, só mude a última página."
+],
+[
+0,
+"Mudo hoje ainda."
+],
+[
+1,
+"Pode ser amanhã cedo."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "escritorio+helena",
+"forca": 1,
+"quem": "escritorio+helena"
+},
+{
+"arq": "conversa/conv_88.opus",
+"vozes": [
+"4PNBmCCUBwRktp7B7R1y",
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Tá precisando de gente na sua loja?"
+],
+[
+1,
+"Acho que sim, pro fim de ano."
+],
+[
+0,
+"Posso levar o currículo?"
+],
+[
+1,
+"Leva comigo, eu entrego pra ela."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "quebrada+ana",
+"forca": 1,
+"quem": "quebrada+ana"
+},
+{
+"arq": "conversa/conv_89.opus",
+"vozes": [
+"VTOydm0boYf1E4rUz1Qx",
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"Você ainda faz ponto na praça?"
+],
+[
+1,
+"Faço, desde cedo."
+],
+[
+0,
+"Vou precisar de uma corrida na quinta."
+],
+[
+1,
+"Me liga na véspera."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "mooca+geraldo",
+"forca": 1,
+"quem": "mooca+geraldo"
+},
+{
+"arq": "conversa/conv_90.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz",
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"Você que tava filmando ontem?"
+],
+[
+1,
+"Era eu, sim."
+],
+[
+0,
+"Ficou bom?"
+],
+[
+1,
+"Não vi ainda, tenho medo de ver."
+]
+],
+"ev": "conversa",
+"sit": "rua",
+"n": 0,
+"jeito": "augusta+manu",
+"forca": 1,
+"quem": "augusta+manu"
+},
+{
+"arq": "conversa/conv_91.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D",
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"Você tá esperando o de Santo Amaro?"
+],
+[
+1,
+"Tô. A senhora sabe se vem?"
+],
+[
+0,
+"Vem, mas desviou por causa da obra."
+],
+[
+1,
+"Então eu ando até o outro ponto."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "solange+clt",
+"forca": 1,
+"quem": "solange+clt"
+},
+{
+"arq": "conversa/conv_92.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND",
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Moço, me ajuda a ver o número daquele ali?"
+],
+[
+1,
+"É o que vai pro Ipiranga."
+],
+[
+0,
+"Então não é o meu."
+],
+[
+1,
+"O próximo já aparece, tá ali atrás."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "lourdes+quebrada",
+"forca": 1,
+"quem": "lourdes+quebrada"
+},
+{
+"arq": "conversa/conv_93.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp",
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"Esse ônibus aceita levar o skate?"
+],
+[
+1,
+"Aceita, se segurar na mão."
+],
+[
+0,
+"Valeu."
+],
+[
+1,
+"Só não fica na porta."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "caue+augusta",
+"forca": 1,
+"quem": "caue+augusta"
+},
+{
+"arq": "jeito/ana/ana_f_passa_3.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Meu pé tá me matando dentro desse sapato."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "ana",
+"forca": 1,
+"quem": "ana"
+}
+]

@@ -1,0 +1,2070 @@
+[
+{
+"arq": "conversa/conv_94.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi",
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Seu carro quebrou?"
+],
+[
+1,
+"Tá na oficina até sexta."
+],
+[
+0,
+"E como faz pra trabalhar?"
+],
+[
+1,
+"Hoje eu fui de ônibus mesmo."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "wesley+ana",
+"forca": 1,
+"quem": "wesley+ana"
+},
+{
+"arq": "conversa/conv_95.opus",
+"vozes": [
+"FrCDCQwye0euHmliGxP9",
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"A senhora também vai pro Brás?"
+],
+[
+1,
+"Vou, fazer compra."
+],
+[
+0,
+"Então a gente desce junto."
+],
+[
+1,
+"Que bom, eu não gosto de ir só."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "dona+zefa",
+"forca": 1,
+"quem": "dona+zefa"
+},
+{
+"arq": "conversa/conv_96.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE",
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"Tem jeito de ir sem trocar de ônibus?"
+],
+[
+1,
+"Desse ponto, não."
+],
+[
+0,
+"E do outro lado?"
+],
+[
+1,
+"Do outro lado tem um direto."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "geraldo+severino",
+"forca": 1,
+"quem": "geraldo+severino"
+},
+{
+"arq": "conversa/conv_97.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA",
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Tá funcionando a internet aí?"
+],
+[
+1,
+"Tá lenta."
+],
+[
+0,
+"A minha nem abre o mapa."
+],
+[
+1,
+"Usa a minha, eu ligo aqui."
+]
+],
+"ev": "conversa",
+"sit": "ponto",
+"n": 0,
+"jeito": "escritorio+iago",
+"forca": 1,
+"quem": "escritorio+iago"
+},
+{
+"arq": "conversa/conv_98.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz",
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Cuidado que ali vem virando."
+],
+[
+1,
+"Eu vi."
+],
+[
+0,
+"Eles não olham."
+],
+[
+1,
+"Não olham mesmo."
+]
+],
+"ev": "conversa",
+"sit": "sinal",
+"n": 0,
+"jeito": "ana+caue",
+"forca": 1,
+"quem": "ana+caue"
+},
+{
+"arq": "conversa/conv_99.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA",
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Moça, me dá o braço pra atravessar?"
+],
+[
+1,
+"Claro. Vamos com calma."
+],
+[
+0,
+"O tempo aqui é curto."
+],
+[
+1,
+"Eu seguro o trânsito, fica tranquilo."
+]
+],
+"ev": "conversa",
+"sit": "sinal",
+"n": 0,
+"jeito": "osvaldo+jussara",
+"forca": 1,
+"quem": "osvaldo+jussara"
+},
+{
+"arq": "conversa/conv_100.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi",
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"Esse cruzamento é complicado."
+],
+[
+1,
+"Todo dia tem batida aqui."
+],
+[
+0,
+"Ontem teve?"
+],
+[
+1,
+"Teve, de moto."
+]
+],
+"ev": "conversa",
+"sit": "sinal",
+"n": 0,
+"jeito": "wesley+emeka",
+"forca": 1,
+"quem": "wesley+emeka"
+},
+{
+"arq": "conversa/conv_101.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND",
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"Está muito pesada essa bolsa?"
+],
+[
+1,
+"Um pouco."
+],
+[
+0,
+"Deixa eu levar uma."
+],
+[
+1,
+"Obrigada. Só até o outro lado."
+]
+],
+"ev": "conversa",
+"sit": "sinal",
+"n": 0,
+"jeito": "lourdes+sunhee",
+"forca": 1,
+"quem": "lourdes+sunhee"
+},
+{
+"arq": "conversa/conv_102.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8",
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"Vai levar o carregador?"
+],
+[
+1,
+"Vou. Ele é rápido?"
+],
+[
+0,
+"É desse mais grosso aqui."
+],
+[
+1,
+"Então quero esse."
+]
+],
+"ev": "conversa",
+"sit": "camelo",
+"n": 0,
+"jeito": "cleide+escritorio",
+"forca": 1,
+"quem": "cleide+escritorio"
+},
+{
+"arq": "conversa/conv_103.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8",
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"Capa de chuva, moço?"
+],
+[
+1,
+"Quanto custa?"
+],
+[
+0,
+"Dez. Serve por cima da mochila."
+],
+[
+1,
+"Perfeito, vou levar."
+]
+],
+"ev": "conversa",
+"sit": "camelo",
+"n": 0,
+"jeito": "cleide+jean",
+"forca": 1,
+"quem": "cleide+jean"
+},
+{
+"arq": "conversa/conv_104.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8",
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Boa tarde, meu bem. Pilha, isqueiro?"
+],
+[
+1,
+"Pilha pequena, tu tem?"
+],
+[
+0,
+"Tenho, cartela com quatro."
+],
+[
+1,
+"Me dá duas."
+]
+],
+"ev": "conversa",
+"sit": "camelo",
+"n": 0,
+"jeito": "cleide+mauricio",
+"forca": 1,
+"quem": "cleide+mauricio"
+},
+{
+"arq": "conversa/conv_105.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8",
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"Essa toalha é boa, minha senhora."
+],
+[
+1,
+"Solta tinta?"
+],
+[
+0,
+"Solta não. A primeira vez lava separada."
+],
+[
+1,
+"Então me dê a azul."
+]
+],
+"ev": "conversa",
+"sit": "camelo",
+"n": 0,
+"jeito": "cleide+zefa",
+"forca": 1,
+"quem": "cleide+zefa"
+},
+{
+"arq": "conversa/conv_106.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE",
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Moça, onde é que entra no museu?"
+],
+[
+1,
+"Ali embaixo, perto da escada."
+],
+[
+0,
+"Precisa comprar antes?"
+],
+[
+1,
+"Acho que dá pra comprar na hora."
+]
+],
+"ev": "conversa",
+"sit": "museu",
+"n": 0,
+"jeito": "geraldo+ana",
+"forca": 1,
+"quem": "geraldo+ana"
+},
+{
+"arq": "conversa/conv_107.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ",
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"Mano, tem lugar pra guardar mala lá?"
+],
+[
+1,
+"No museu tem um guarda-volumes."
+],
+[
+0,
+"É pago?"
+],
+[
+1,
+"Não que eu saiba."
+]
+],
+"ev": "conversa",
+"sit": "museu",
+"n": 0,
+"jeito": "socorro+escritorio",
+"forca": 1,
+"quem": "socorro+escritorio"
+},
+{
+"arq": "conversa/conv_108.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T",
+"PznTnBc8X6pvixs9UkQm"
+],
+"linhas": [
+[
+0,
+"A senhora sabe se idoso paga?"
+],
+[
+1,
+"Meia, eu acho."
+],
+[
+0,
+"Tá certo. Vou perguntar lá."
+],
+[
+1,
+"Leva a identidade."
+]
+],
+"ev": "conversa",
+"sit": "museu",
+"n": 0,
+"jeito": "severino+clt",
+"forca": 1,
+"quem": "severino+clt"
+},
+{
+"arq": "conversa/conv_109.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz",
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Tem lugar aberto a essa hora?"
+],
+[
+1,
+"A lanchonete da esquina fica até tarde."
+],
+[
+0,
+"Tá cheia?"
+],
+[
+1,
+"Agora não."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "ana+caue",
+"forca": 1,
+"quem": "ana+caue"
+},
+{
+"arq": "conversa/conv_110.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p",
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"Você prefere sentar dentro ou fora?"
+],
+[
+1,
+"Fora, se não chover."
+],
+[
+0,
+"Vai chover."
+],
+[
+1,
+"Então dentro."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "helena+nilton",
+"forca": 1,
+"quem": "helena+nilton"
+},
+{
+"arq": "conversa/conv_111.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO",
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Tu come baião?"
+],
+[
+1,
+"Como, claro."
+],
+[
+0,
+"Tem um lugar aqui perto que faz direito."
+],
+[
+1,
+"Bora, tô sem almoço."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "edvan+iago",
+"forca": 1,
+"quem": "edvan+iago"
+},
+{
+"arq": "conversa/conv_112.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b",
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Você come churrasco todo dia?"
+],
+[
+1,
+"Todo dia não. Quase."
+],
+[
+0,
+"Hoje eu queria um peixe."
+],
+[
+1,
+"Pode ser, eu topo."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "renata+mauricio",
+"forca": 1,
+"quem": "renata+mauricio"
+},
+{
+"arq": "conversa/conv_113.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND",
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"Vamos tomar um café?"
+],
+[
+1,
+"Vamos. Com pão de queijo."
+],
+[
+0,
+"Aqui não é igual ao de lá."
+],
+[
+1,
+"Não é, mas mata a vontade."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "lourdes+geraldo",
+"forca": 1,
+"quem": "lourdes+geraldo"
+},
+{
+"arq": "conversa/conv_114.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz",
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Você já provou a comida da minha terra?"
+],
+[
+1,
+"Ainda não. É muito apimentada?"
+],
+[
+0,
+"Um pouco. Eu peço sem."
+],
+[
+1,
+"Pode pedir com, eu aguento."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "emeka+yuli",
+"forca": 1,
+"quem": "emeka+yuli"
+},
+{
+"arq": "conversa/conv_115.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D",
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"Tem quanto tempo de almoço?"
+],
+[
+1,
+"Quarenta minutos."
+],
+[
+0,
+"Dá pra ir no prato feito."
+],
+[
+1,
+"Dá, se não tiver fila."
+]
+],
+"ev": "conversa",
+"sit": "comida",
+"n": 0,
+"jeito": "solange+edvan",
+"forca": 1,
+"quem": "solange+edvan"
+},
+{
+"arq": "jeito/ana/ana_f_passa_4.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Se eu sair às seis eu chego em casa às oito."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "ana",
+"forca": 1,
+"quem": "ana"
+},
+{
+"arq": "jeito/ana/ana_f_passa_5.opus",
+"vozes": [
+"LN9HWLkjLbIiKmQp8liz"
+],
+"linhas": [
+[
+0,
+"Amanhã é minha folga. Vou dormir até tarde."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "ana",
+"forca": 1,
+"quem": "ana"
+},
+{
+"arq": "jeito/osvaldo/osvaldo_m_passa_3.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"Minha filha falou pra esperar aqui na porta."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "osvaldo",
+"forca": 1,
+"quem": "osvaldo"
+},
+{
+"arq": "jeito/osvaldo/osvaldo_m_passa_4.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"Eu vinha muito aqui com a minha mulher."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "osvaldo",
+"forca": 1,
+"quem": "osvaldo"
+},
+{
+"arq": "jeito/osvaldo/osvaldo_m_passa_5.opus",
+"vozes": [
+"362PVGN0qz9gh4Hb4qdA"
+],
+"linhas": [
+[
+0,
+"Tá tudo mudado. Eu nem sei mais onde pega o ônibus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "osvaldo",
+"forca": 1,
+"quem": "osvaldo"
+},
+{
+"arq": "jeito/zefa/zefa_f_passa_3.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"Preciso comprar arroz antes que feche."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "zefa",
+"forca": 1,
+"quem": "zefa"
+},
+{
+"arq": "jeito/zefa/zefa_f_passa_4.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"Hoje eu não sento desde as cinco."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "zefa",
+"forca": 1,
+"quem": "zefa"
+},
+{
+"arq": "jeito/zefa/zefa_f_passa_5.opus",
+"vozes": [
+"9K5K6kEHsM7u8gMJHU9C"
+],
+"linhas": [
+[
+0,
+"Meu neto vem jantar. Vou fazer o que ele gosta."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "zefa",
+"forca": 1,
+"quem": "zefa"
+},
+{
+"arq": "jeito/jussara/jussara_f_passa_3.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Eu preciso de um banho e de silêncio."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "jussara",
+"forca": 1,
+"quem": "jussara"
+},
+{
+"arq": "jeito/jussara/jussara_f_passa_4.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Amanhã eu dobro. Não sei como, mas eu dobro."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "jussara",
+"forca": 1,
+"quem": "jussara"
+},
+{
+"arq": "jeito/jussara/jussara_f_passa_5.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Tomara que ainda tenha metrô."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "jussara",
+"forca": 1,
+"quem": "jussara"
+},
+{
+"arq": "jeito/edvan/edvan_m_passa_3.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"Semana que vem começa outra obra, lá na zona sul."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "edvan",
+"forca": 1,
+"quem": "edvan"
+},
+{
+"arq": "jeito/edvan/edvan_m_passa_4.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"Meus dedos tão tudo rachado do cimento."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "edvan",
+"forca": 1,
+"quem": "edvan"
+},
+{
+"arq": "jeito/edvan/edvan_m_passa_5.opus",
+"vozes": [
+"BbljysVaBxL76YAmLikO"
+],
+"linhas": [
+[
+0,
+"Segunda eu mando dinheiro pra mãe."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "edvan",
+"forca": 1,
+"quem": "edvan"
+},
+{
+"arq": "jeito/severino/severino_m_passa_3.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"Trocaram a fechadura e ninguém me avisou."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "severino",
+"forca": 1,
+"quem": "severino"
+},
+{
+"arq": "jeito/severino/severino_m_passa_4.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"O elevador parou de novo. Terceira vez no mês."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "severino",
+"forca": 1,
+"quem": "severino"
+},
+{
+"arq": "jeito/severino/severino_m_passa_5.opus",
+"vozes": [
+"cbaZLMqOjXT0XcuvXw4T"
+],
+"linhas": [
+[
+0,
+"Hoje eu saio às dez, se o outro chegar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "severino",
+"forca": 1,
+"quem": "severino"
+},
+{
+"arq": "jeito/lourdes/lourdes_f_passa_3.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"Esqueci os óculos na escola, meu Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes"
+},
+{
+"arq": "jeito/lourdes/lourdes_f_passa_4.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"A reunião de pais é amanhã."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes"
+},
+{
+"arq": "jeito/lourdes/lourdes_f_passa_5.opus",
+"vozes": [
+"f9bIZ86icwYeMIwU7aND"
+],
+"linhas": [
+[
+0,
+"Eu gosto daqui quando tá vazio assim."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "lourdes",
+"forca": 1,
+"quem": "lourdes"
+},
+{
+"arq": "jeito/geraldo/geraldo_m_passa_3.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"Vou parar mais cedo hoje. A vista tá cansada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "geraldo",
+"forca": 1,
+"quem": "geraldo"
+},
+{
+"arq": "jeito/geraldo/geraldo_m_passa_4.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"O carro tá pedindo revisão."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "geraldo",
+"forca": 1,
+"quem": "geraldo"
+},
+{
+"arq": "jeito/geraldo/geraldo_m_passa_5.opus",
+"vozes": [
+"NgMOW3xwiErtFOiAovrE"
+],
+"linhas": [
+[
+0,
+"Naquela esquina tinha um ponto bom."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "geraldo",
+"forca": 1,
+"quem": "geraldo"
+},
+{
+"arq": "jeito/renata/renata_f_passa_3.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b"
+],
+"linhas": [
+[
+0,
+"Falta confirmar o som, a luz e o banheiro."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "renata",
+"forca": 1,
+"quem": "renata"
+},
+{
+"arq": "jeito/renata/renata_f_passa_4.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b"
+],
+"linhas": [
+[
+0,
+"Eu preciso comer alguma coisa agora."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "renata",
+"forca": 1,
+"quem": "renata"
+},
+{
+"arq": "jeito/renata/renata_f_passa_5.opus",
+"vozes": [
+"0cbJtWrvYRsXFL9VQf9b"
+],
+"linhas": [
+[
+0,
+"Se ele não responder em dez minutos, eu ligo pra outro."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "renata",
+"forca": 1,
+"quem": "renata"
+},
+{
+"arq": "jeito/nilton/nilton_m_passa_3.opus",
+"vozes": [
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"Hoje eu toco às nove, na rua de trás."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "nilton",
+"forca": 1,
+"quem": "nilton"
+},
+{
+"arq": "jeito/nilton/nilton_m_passa_4.opus",
+"vozes": [
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"Troquei as cordas ontem. Já tá desafinando."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "nilton",
+"forca": 1,
+"quem": "nilton"
+},
+{
+"arq": "jeito/nilton/nilton_m_passa_5.opus",
+"vozes": [
+"ybT9EL9NMy8gLjKo6TCr"
+],
+"linhas": [
+[
+0,
+"Tem noite que a gente toca pra três pessoas."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "nilton",
+"forca": 1,
+"quem": "nilton"
+},
+{
+"arq": "jeito/mauricio/mauricio_m_passa_3.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Meu voo é às nove. Não sei se dá tempo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "mauricio",
+"forca": 1,
+"quem": "mauricio"
+},
+{
+"arq": "jeito/mauricio/mauricio_m_passa_4.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Bah, esqueci o carregador no hotel."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "mauricio",
+"forca": 1,
+"quem": "mauricio"
+},
+{
+"arq": "jeito/mauricio/mauricio_m_passa_5.opus",
+"vozes": [
+"S6JRAR6bdDn0imFzAhjA"
+],
+"linhas": [
+[
+0,
+"Faz três dias que eu não falo direito com a família."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "mauricio",
+"forca": 1,
+"quem": "mauricio"
+},
+{
+"arq": "jeito/manu/manu_f_passa_3.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"Preciso devolver o equipamento até as sete."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu"
+},
+{
+"arq": "jeito/manu/manu_f_passa_4.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"Minha mãe acha que eu tô comendo bem."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu"
+},
+{
+"arq": "jeito/manu/manu_f_passa_5.opus",
+"vozes": [
+"EsbcEfYoTFrRNrRCVEHp"
+],
+"linhas": [
+[
+0,
+"A bateria acabou bem na melhor hora."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "manu",
+"forca": 1,
+"quem": "manu"
+},
+{
+"arq": "jeito/socorro/socorro_f_passa_3.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ"
+],
+"linhas": [
+[
+0,
+"Amanhã chega o peixe. Tomara que chegue cedo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "socorro",
+"forca": 1,
+"quem": "socorro"
+},
+{
+"arq": "jeito/socorro/socorro_f_passa_4.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ"
+],
+"linhas": [
+[
+0,
+"A moça da cozinha faltou de novo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "socorro",
+"forca": 1,
+"quem": "socorro"
+},
+{
+"arq": "jeito/socorro/socorro_f_passa_5.opus",
+"vozes": [
+"Fy0y2P2qP6NrsDcvbxmJ"
+],
+"linhas": [
+[
+0,
+"Hoje eu fecho às onze, se Deus quiser."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "socorro",
+"forca": 1,
+"quem": "socorro"
+},
+{
+"arq": "jeito/iago/iago_m_passa_3.opus",
+"vozes": [
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Tô devendo uma ligação pra minha vó."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "iago",
+"forca": 1,
+"quem": "iago"
+},
+{
+"arq": "jeito/iago/iago_m_passa_4.opus",
+"vozes": [
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Meu ombro tá travado de tanto ficar sentado."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "iago",
+"forca": 1,
+"quem": "iago"
+},
+{
+"arq": "jeito/iago/iago_m_passa_5.opus",
+"vozes": [
+"EssZfj8lCAGMndC5qRKO"
+],
+"linhas": [
+[
+0,
+"Aqui escurece cedo demais."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "iago",
+"forca": 1,
+"quem": "iago"
+},
+{
+"arq": "jeito/ruben/ruben_m_passa_3.opus",
+"vozes": [
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"Uma máquina quebrou bem hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "ruben",
+"forca": 1,
+"quem": "ruben"
+},
+{
+"arq": "jeito/ruben/ruben_m_passa_4.opus",
+"vozes": [
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"Preciso pagar a turma até sexta."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "ruben",
+"forca": 1,
+"quem": "ruben"
+},
+{
+"arq": "jeito/ruben/ruben_m_passa_5.opus",
+"vozes": [
+"3wMlqziAdnfHfuk4XY9k"
+],
+"linhas": [
+[
+0,
+"Meu filho quer estudar engenharia."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "ruben",
+"forca": 1,
+"quem": "ruben"
+},
+{
+"arq": "jeito/jean/jean_m_passa_3.opus",
+"vozes": [
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"O frio daqui entra no osso."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "jean",
+"forca": 1,
+"quem": "jean"
+},
+{
+"arq": "jeito/jean/jean_m_passa_4.opus",
+"vozes": [
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"Preciso corrigir as redações ainda hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "jean",
+"forca": 1,
+"quem": "jean"
+},
+{
+"arq": "jeito/jean/jean_m_passa_5.opus",
+"vozes": [
+"o7g0i2WCUnyMgGVcALaE"
+],
+"linhas": [
+[
+0,
+"Um aluno meu conseguiu a bolsa. Que alegria."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "jean",
+"forca": 1,
+"quem": "jean"
+},
+{
+"arq": "jeito/sunhee/sunhee_f_passa_3.opus",
+"vozes": [
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"A rua era mais calma antes."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "sunhee",
+"forca": 1,
+"quem": "sunhee"
+},
+{
+"arq": "jeito/sunhee/sunhee_f_passa_4.opus",
+"vozes": [
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"Vou fechar mais cedo. Vai chover."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "sunhee",
+"forca": 1,
+"quem": "sunhee"
+},
+{
+"arq": "jeito/sunhee/sunhee_f_passa_5.opus",
+"vozes": [
+"qNaZx6wRiQJf4VSKTneI"
+],
+"linhas": [
+[
+0,
+"Meu joelho dói quando esfria."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "sunhee",
+"forca": 1,
+"quem": "sunhee"
+},
+{
+"arq": "jeito/emeka/emeka_m_passa_3.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"O aluguel da loja sobe em janeiro."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "emeka",
+"forca": 1,
+"quem": "emeka"
+},
+{
+"arq": "jeito/emeka/emeka_m_passa_4.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"Preciso buscar meu filho às cinco."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "emeka",
+"forca": 1,
+"quem": "emeka"
+},
+{
+"arq": "jeito/emeka/emeka_m_passa_5.opus",
+"vozes": [
+"ideEOMYLgcyF9rr94ycz"
+],
+"linhas": [
+[
+0,
+"Hoje faltou troco o dia inteiro."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "emeka",
+"forca": 1,
+"quem": "emeka"
+},
+{
+"arq": "jeito/yuli/yuli_f_passa_3.opus",
+"vozes": [
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Faltam só duas matérias pra revisar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "yuli",
+"forca": 1,
+"quem": "yuli"
+},
+{
+"arq": "jeito/yuli/yuli_f_passa_4.opus",
+"vozes": [
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Meu irmão chegou bem. Graças a Deus."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "yuli",
+"forca": 1,
+"quem": "yuli"
+},
+{
+"arq": "jeito/yuli/yuli_f_passa_5.opus",
+"vozes": [
+"fqf2iY1NwgXWQDrrPZjv"
+],
+"linhas": [
+[
+0,
+"Hoje um cliente me agradeceu em espanhol."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "yuli",
+"forca": 1,
+"quem": "yuli"
+},
+{
+"arq": "jeito/tiao/tiao_m_passa_3.opus",
+"vozes": [
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"Vou subir a rua antes que o sol esquente."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "tiao",
+"forca": 1,
+"quem": "tiao"
+},
+{
+"arq": "jeito/tiao/tiao_m_passa_4.opus",
+"vozes": [
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"Tem um prédio ali que separa tudo direitinho."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "tiao",
+"forca": 1,
+"quem": "tiao"
+},
+{
+"arq": "jeito/tiao/tiao_m_passa_5.opus",
+"vozes": [
+"sNOgqySaECh2Vh5sDQNY"
+],
+"linhas": [
+[
+0,
+"Consertei a roda com arame. Tá aguentando."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "tiao",
+"forca": 1,
+"quem": "tiao"
+},
+{
+"arq": "jeito/solange/solange_f_passa_3.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D"
+],
+"linhas": [
+[
+0,
+"Se não chover, eu chego no horário."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "solange",
+"forca": 1,
+"quem": "solange"
+},
+{
+"arq": "jeito/solange/solange_f_passa_4.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D"
+],
+"linhas": [
+[
+0,
+"Trocaram minha linha sem perguntar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "solange",
+"forca": 1,
+"quem": "solange"
+},
+{
+"arq": "jeito/solange/solange_f_passa_5.opus",
+"vozes": [
+"4RyYr3owp1gnOgHKTs6D"
+],
+"linhas": [
+[
+0,
+"Hoje eu quero só um banho e a minha cama."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "solange",
+"forca": 1,
+"quem": "solange"
+},
+{
+"arq": "jeito/helena/helena_f_passa_3.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"Preciso remarcar o médico. De novo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "helena",
+"forca": 1,
+"quem": "helena"
+},
+{
+"arq": "jeito/helena/helena_f_passa_4.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"Meu motorista está preso no túnel."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "helena",
+"forca": 1,
+"quem": "helena"
+},
+{
+"arq": "jeito/helena/helena_f_passa_5.opus",
+"vozes": [
+"BQzELs93jJsUOf5rCb9p"
+],
+"linhas": [
+[
+0,
+"Amanhã eu viajo cedo. Ainda não fiz a mala."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "helena",
+"forca": 1,
+"quem": "helena"
+},
+{
+"arq": "jeito/caue/caue_m_passa_3.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Tô sem crédito, mano."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "caue",
+"forca": 1,
+"quem": "caue"
+},
+{
+"arq": "jeito/caue/caue_m_passa_4.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Tenho prova amanhã e nem abri o caderno."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "caue",
+"forca": 1,
+"quem": "caue"
+},
+{
+"arq": "jeito/caue/caue_m_passa_5.opus",
+"vozes": [
+"8KoOqokYEtaOaWYjC7vp"
+],
+"linhas": [
+[
+0,
+"Se der tempo eu passo na pista antes."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "caue",
+"forca": 1,
+"quem": "caue"
+},
+{
+"arq": "jeito/dirceu/dirceu_m_passa_3.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"O portão de trás tá com a trava ruim."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu"
+},
+{
+"arq": "jeito/dirceu/dirceu_m_passa_4.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"Falta uma hora pra trocar o turno."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu"
+},
+{
+"arq": "jeito/dirceu/dirceu_m_passa_5.opus",
+"vozes": [
+"hwnuNyWkl9DjdTFykrN6"
+],
+"linhas": [
+[
+0,
+"Hoje a rua tá mais parada."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "dirceu",
+"forca": 1,
+"quem": "dirceu"
+},
+{
+"arq": "jeito/cleide/cleide_f_passa_3.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"Preciso repor a água amanhã cedo."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "cleide",
+"forca": 1,
+"quem": "cleide"
+},
+{
+"arq": "jeito/cleide/cleide_f_passa_4.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"Tá todo mundo passando sem parar hoje."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "cleide",
+"forca": 1,
+"quem": "cleide"
+},
+{
+"arq": "jeito/cleide/cleide_f_passa_5.opus",
+"vozes": [
+"ltwuRv7ECcYttSkIv4p8"
+],
+"linhas": [
+[
+0,
+"Meu menino me ajuda no sábado."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "cleide",
+"forca": 1,
+"quem": "cleide"
+},
+{
+"arq": "jeito/wesley/wesley_m_passa_3.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"Preciso calibrar o pneu antes de voltar."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 3,
+"jeito": "wesley",
+"forca": 1,
+"quem": "wesley"
+},
+{
+"arq": "jeito/wesley/wesley_m_passa_4.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"Hoje eu paro às dez, sem falta."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 4,
+"jeito": "wesley",
+"forca": 1,
+"quem": "wesley"
+},
+{
+"arq": "jeito/wesley/wesley_m_passa_5.opus",
+"vozes": [
+"M6aJV5tF670ePQwE8Afi"
+],
+"linhas": [
+[
+0,
+"O último passageiro foi lá pra Guarulhos."
+]
+],
+"ev": "gente",
+"sit": "passa",
+"n": 5,
+"jeito": "wesley",
+"forca": 1,
+"quem": "wesley"
+}
+]

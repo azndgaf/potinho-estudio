@@ -1,0 +1,2313 @@
+[
+{
+"arq": "reage/edvan-b/batida_viu_m_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[assustado] Nossa Senhora! Você viu isso?"
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 0,
+"forca": 2,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/batida_viu_f_1.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Foi em cheio. Deu pra ouvir lá do outro lado."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 1,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/batida_viu_m_2.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[gritando] Tem gente dentro! Vai lá ver!"
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 2,
+"forca": 3,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/batida_viu_f_3.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"Ele nem freou. Eu tava olhando."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 3,
+"forca": 1,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/batida_viu_m_4.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[preocupado] Será que machucou alguém?"
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 4,
+"forca": 2,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/batida_viu_f_5.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"O outro furou o sinal, eu vi daqui."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 5,
+"forca": 1,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/batida_viu_m_6.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[assustado] Meu Deus, o barulho..."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 6,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/batida_viu_f_7.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"Ninguém mexe em quem tá dentro. Espera o socorro."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 7,
+"forca": 1,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/batida_viu_m_8.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Mais um. Toda semana tem batida aqui."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 8,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/batida_viu_f_9.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[assustada] Eu ia atravessar agora. Agora!"
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 9,
+"forca": 2,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/batida_viu_m_10.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Anota a hora, que vão perguntar."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 10,
+"forca": 1,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/batida_viu_f_11.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Tira foto antes de mexer nos carros."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 11,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/batida_viu_m_12.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"Saiu gente andando, graças a Deus."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 12,
+"forca": 1,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/batida_viu_f_13.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Tá vazando alguma coisa ali embaixo do carro."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 13,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/batida_viu_m_14.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[nervoso] Quase pegou em mim. Quase."
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 14,
+"forca": 2,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/batida_viu_f_15.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"Desliga a chave! Alguém desliga a chave desse carro!"
+]
+],
+"ev": "reage",
+"sit": "batida_viu",
+"n": 15,
+"forca": 1,
+"quem": "lucinda"
+},
+{
+"arq": "reage/marcusalemao/batida_dentro_m_0.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[gemendo] Ai... o cinto pegou aqui no peito."
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 0,
+"forca": 2,
+"quem": "marcusalemao"
+},
+{
+"arq": "reage/bianca/batida_dentro_f_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[atordoada] Eu bati? Eu bati em quem?"
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 1,
+"forca": 2,
+"quem": "bianca"
+},
+{
+"arq": "reage/rafael/batida_dentro_m_2.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[tremendo] Calma. Mexe a mão... mexe o pé... tá."
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 2,
+"forca": 2,
+"quem": "rafael"
+},
+{
+"arq": "reage/marcusalemao/batida_dentro_m_3.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[com dor] Meu pescoço... não consigo virar."
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 3,
+"forca": 2,
+"quem": "marcusalemao"
+},
+{
+"arq": "reage/bianca/batida_dentro_f_4.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[assustada] De onde saiu esse carro?"
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 4,
+"forca": 2,
+"quem": "bianca"
+},
+{
+"arq": "reage/rafael/batida_dentro_m_5.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[ofegante] Tô bem. Eu acho que tô bem."
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 5,
+"forca": 2,
+"quem": "rafael"
+},
+{
+"arq": "reage/marcusalemao/batida_dentro_m_6.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[gemendo] Bati a testa. Tá sangrando?"
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 6,
+"forca": 2,
+"quem": "marcusalemao"
+},
+{
+"arq": "reage/bianca/batida_dentro_f_7.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[nervosa] A porta não abre. A porta não abre!"
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 7,
+"forca": 2,
+"quem": "bianca"
+},
+{
+"arq": "reage/rafael/batida_dentro_m_8.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[atordoado] Tá tudo zunindo..."
+]
+],
+"ev": "reage",
+"sit": "batida_dentro",
+"n": 8,
+"forca": 2,
+"quem": "rafael"
+},
+{
+"arq": "reage/jean-b/fogo_comeco_m_0.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Tá sentindo esse cheiro de queimado?"
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 0,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/fogo_comeco_f_1.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"Ô, tá saindo fumaça do seu carro!"
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 1,
+"forca": 1,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/fogo_comeco_m_2.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[preocupado] Isso aí não é vapor não, é fumaça."
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 2,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/fogo_comeco_f_3.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[gritando] Não abre o capô! Vai subir chama!"
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 3,
+"forca": 3,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/fogo_comeco_m_4.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Olha embaixo, olha embaixo! Tá pingando fogo."
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 4,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/fogo_comeco_f_5.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Alguém aí tem extintor?"
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 5,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/fogo_comeco_m_6.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"[assustado] Pegou fogo. Pegou fogo mesmo."
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 6,
+"forca": 2,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/fogo_comeco_f_7.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"Encosta e desce. Desce agora, larga tudo."
+]
+],
+"ev": "reage",
+"sit": "fogo_comeco",
+"n": 7,
+"forca": 1,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/fogo_aviso_m_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[gritando] Sai de perto! Sai de perto do carro!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 0,
+"forca": 3,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/fogo_aviso_f_1.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[gritando] Vai pra trás! Todo mundo pra trás!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 1,
+"forca": 3,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/fogo_aviso_m_2.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[gritando] O tanque! Olha o tanque!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 2,
+"forca": 3,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/fogo_aviso_f_3.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"[gritando] Larga isso, vai queimar a mão!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 3,
+"forca": 3,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/fogo_aviso_m_4.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[gritando] Tem alguém aí dentro? Tem alguém?"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 4,
+"forca": 3,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/fogo_aviso_f_5.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[gritando] Corre! Atravessa, atravessa!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 5,
+"forca": 3,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/fogo_aviso_m_6.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[tossindo] Não respira isso, não. Cobre o rosto."
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 6,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/fogo_aviso_f_7.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[gritando] Tira as crianças daqui!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 7,
+"forca": 3,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/fogo_aviso_m_8.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[nervoso] Tá quente daqui. Dá pra sentir daqui."
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 8,
+"forca": 2,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/fogo_aviso_f_9.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[gritando] Fecha a rua! Não deixa passar ninguém!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 9,
+"forca": 3,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/fogo_aviso_m_10.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"[gritando] Apaga por baixo! Mira embaixo!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 10,
+"forca": 3,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/fogo_aviso_f_11.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[gritando] Tá passando pro carro do lado!"
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 11,
+"forca": 3,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/fogo_aviso_m_12.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[assustado] Os vidros vão estourar, sai daí."
+]
+],
+"ev": "reage",
+"sit": "fogo_aviso",
+"n": 12,
+"forca": 2,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/marcusalemao/fogo_dono_m_0.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[desesperado] Meu carro! Não, não, não..."
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 0,
+"forca": 3,
+"quem": "marcusalemao"
+},
+{
+"arq": "reage/bianca/fogo_dono_f_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[gritando] Minha bolsa tá lá dentro!"
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 1,
+"forca": 3,
+"quem": "bianca"
+},
+{
+"arq": "reage/rafael/fogo_dono_m_2.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[desesperado] Alguém me ajuda a apagar!"
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 2,
+"forca": 3,
+"quem": "rafael"
+},
+{
+"arq": "reage/marcusalemao/fogo_dono_m_3.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[chorando] Eu ainda tô pagando esse carro."
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 3,
+"forca": 2,
+"quem": "marcusalemao"
+},
+{
+"arq": "reage/bianca/fogo_dono_f_4.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[tossindo] Consegui sair. Consegui sair."
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 4,
+"forca": 2,
+"quem": "bianca"
+},
+{
+"arq": "reage/rafael/fogo_dono_m_5.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[nervoso] Ele tava esquentando desde a Consolação..."
+]
+],
+"ev": "reage",
+"sit": "fogo_dono",
+"n": 5,
+"forca": 2,
+"quem": "rafael"
+},
+{
+"arq": "reage/renata-b/fogo_liga_f_0.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Bombeiro? Tem um carro pegando fogo aqui na avenida."
+]
+],
+"ev": "reage",
+"sit": "fogo_liga",
+"n": 0,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/fogo_liga_m_1.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Alô, cento e noventa e três? É incêndio, em carro. Tem gente perto."
+]
+],
+"ev": "reage",
+"sit": "fogo_liga",
+"n": 1,
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/fogo_liga_f_2.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"Não sei se tem gente dentro, moça. O fogo tá alto."
+]
+],
+"ev": "reage",
+"sit": "fogo_liga",
+"n": 2,
+"forca": 1,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/fogo_liga_m_3.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Eles tão vindo. Falaram pra ninguém chegar perto."
+]
+],
+"ev": "reage",
+"sit": "fogo_liga",
+"n": 3,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/fogo_fim_f_0.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"Acabou com tudo. Não sobrou nem o banco."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 0,
+"forca": 1,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/fogo_fim_m_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[aliviado] Pelo menos não tinha ninguém."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 1,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/fogo_fim_f_2.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"Não encosta que a lata ainda tá quente."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 2,
+"forca": 1,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/fogo_fim_m_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Esse cheiro vai ficar na roupa o dia inteiro."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 3,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/fogo_fim_f_4.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"Queimou até o asfalto, olha lá."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 4,
+"forca": 1,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/fogo_fim_m_5.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Foi muito rápido. Dois minutos, se tanto."
+]
+],
+"ev": "reage",
+"sit": "fogo_fim",
+"n": 5,
+"forca": 1,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/estouro_f_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[assustada] Ai! Foi pneu? Foi pneu, né?"
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 0,
+"forca": 2,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/estouro_m_1.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[gritando] Estourou! Abaixa!"
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 1,
+"forca": 3,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/estouro_f_2.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[assustada] Que estrondo... meu coração."
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 2,
+"forca": 2,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/estouro_m_3.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[gritando] Vidro! Cuidado com o vidro!"
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 3,
+"forca": 3,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/estouro_f_4.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"Achei que era tiro. Juro que achei."
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 4,
+"forca": 1,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/estouro_m_5.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[tremendo] Minhas pernas tão bambas."
+]
+],
+"ev": "reage",
+"sit": "estouro",
+"n": 5,
+"forca": 2,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/susto_f_0.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[assustada] Ai, que susto!"
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/susto_m_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[assustado] Jesus!"
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/susto_f_2.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[puxando o ar] Hhh... nossa."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/susto_m_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[irritado] Precisa disso? Tem gente idosa aqui."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/susto_f_4.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[assustada] Que foi isso?"
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 4,
+"forca": 2,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/susto_m_5.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Essa freada foi feia."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 5,
+"forca": 1,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/susto_f_6.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[aliviada] Ufa. Achei que ia bater."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 6,
+"forca": 2,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/susto_m_7.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[assustado] Eita! Quase!"
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 7,
+"forca": 2,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/susto_f_8.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Meu coração veio na boca agora."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 8,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/susto_m_9.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[nervoso] Um dia desses acontece uma desgraça aqui."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 9,
+"forca": 2,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/susto_f_10.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"[assustada] Nossa, eu gelei."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 10,
+"forca": 2,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/susto_m_11.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"[irritado] Tá louco? Quer matar alguém?"
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 11,
+"forca": 2,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/susto_f_12.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[suspirando] Tá tudo bem. Foi só barulho."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 12,
+"forca": 2,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/susto_m_13.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[assustado] Quase derrubei tudo aqui."
+]
+],
+"ev": "reage",
+"sit": "susto",
+"n": 13,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/queda_viu_f_0.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"Opa, opa! Machucou?"
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 0,
+"forca": 1,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/queda_viu_m_1.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"Dá a mão aqui. Devagar."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 1,
+"forca": 1,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/queda_viu_f_2.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[preocupada] Não levanta ainda. Fica um pouquinho aí."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 2,
+"forca": 2,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/queda_viu_m_3.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"Bateu a cabeça? Olha pra mim."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 3,
+"forca": 1,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/queda_viu_f_4.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[assustada] Caiu feio, hein. Fica quieto aí."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 4,
+"forca": 2,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/edvan-b/queda_viu_m_5.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[gritando] Segura o trânsito! Tem gente no chão!"
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 5,
+"forca": 3,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/queda_viu_f_6.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"Consegue mexer a perna?"
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 6,
+"forca": 1,
+"quem": "renata-b"
+},
+{
+"arq": "reage/gabriel/queda_viu_m_7.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"Tem água aqui, ó. Bebe um gole."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 7,
+"forca": 1,
+"quem": "gabriel"
+},
+{
+"arq": "reage/lucinda/queda_viu_f_8.opus",
+"vozes": [
+"fs3nd19KF2GO2hLTzkBm"
+],
+"linhas": [
+[
+0,
+"Quer que eu avise alguém da família?"
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 8,
+"forca": 1,
+"quem": "lucinda"
+},
+{
+"arq": "reage/jean-b/queda_viu_m_9.opus",
+"vozes": [
+"uOTaQ3KfK7rOT2MpeNyr"
+],
+"linhas": [
+[
+0,
+"Respira fundo. Já passou o pior."
+]
+],
+"ev": "reage",
+"sit": "queda_viu",
+"n": 9,
+"forca": 1,
+"quem": "jean-b"
+},
+{
+"arq": "reage/monica/queda_moto_viu_f_0.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[gritando] Não tira o capacete! Deixa o capacete!"
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 0,
+"forca": 3,
+"quem": "monica"
+},
+{
+"arq": "reage/geraldo-b/queda_moto_viu_m_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"Alguém tira a moto do meio da rua."
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 1,
+"forca": 1,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/tatiana/queda_moto_viu_f_2.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[assustada] Voou longe. Eu vi voando."
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 2,
+"forca": 2,
+"quem": "tatiana"
+},
+{
+"arq": "reage/emeka-b/queda_moto_viu_m_3.opus",
+"vozes": [
+"t5u10n1XaSOPUv2E0CJ5"
+],
+"linhas": [
+[
+0,
+"[gritando] Desliga a moto, tá vazando gasolina!"
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 3,
+"forca": 3,
+"quem": "emeka-b"
+},
+{
+"arq": "reage/sunhee-b/queda_moto_viu_f_4.opus",
+"vozes": [
+"ZjAPD4f11zlnEnZpKDgo"
+],
+"linhas": [
+[
+0,
+"[preocupada] Tá consciente? Fala o seu nome pra mim."
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 4,
+"forca": 2,
+"quem": "sunhee-b"
+},
+{
+"arq": "reage/betinho/queda_moto_viu_m_5.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"O carro abriu a porta e pegou em cheio."
+]
+],
+"ev": "reage",
+"sit": "queda_moto_viu",
+"n": 5,
+"forca": 1,
+"quem": "betinho"
+},
+{
+"arq": "reage/jussara-b/caiu_f_0.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[gemendo] Ai, minhas costas..."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 0,
+"forca": 2,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/gabriel/caiu_m_1.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[com dor] Ralei a mão toda."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 1,
+"forca": 2,
+"quem": "gabriel"
+},
+{
+"arq": "reage/monica/caiu_f_2.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[irritada] Tá, tá, eu levanto sozinha."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 2,
+"forca": 2,
+"quem": "monica"
+},
+{
+"arq": "reage/edvan-b/caiu_m_3.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[ofegante] Só um minuto. Deixa eu respirar."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 3,
+"forca": 2,
+"quem": "edvan-b"
+},
+{
+"arq": "reage/renata-b/caiu_f_4.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[com dor] Acho que torci o pé."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 4,
+"forca": 2,
+"quem": "renata-b"
+},
+{
+"arq": "reage/geraldo-b/caiu_m_5.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[envergonhado] Tô bem, gente. Foi só o susto."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 5,
+"forca": 2,
+"quem": "geraldo-b"
+},
+{
+"arq": "reage/jussara-b/caiu_f_6.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[gemendo] Ai, meu cotovelo."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 6,
+"forca": 2,
+"quem": "jussara-b"
+},
+{
+"arq": "reage/gabriel/caiu_m_7.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[nervoso] Você não me viu, não?"
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 7,
+"forca": 2,
+"quem": "gabriel"
+},
+{
+"arq": "reage/monica/caiu_f_8.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[com dor] Devagar... devagar que tá doendo."
+]
+],
+"ev": "reage",
+"sit": "caiu",
+"n": 8,
+"forca": 2,
+"quem": "monica"
+},
+{
+"arq": "reage/iago-b/queda_moto_m_0.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[com dor] Ai, meu joelho... ai."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 0,
+"forca": 2,
+"quem": "iago-b"
+},
+{
+"arq": "reage/yuli-b/queda_moto_f_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[ofegante] O chão tava liso. Escorregou do nada."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 1,
+"forca": 2,
+"quem": "yuli-b"
+},
+{
+"arq": "reage/caue-b/queda_moto_m_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[irritado] Olha o que você fez com a minha moto!"
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 2,
+"forca": 2,
+"quem": "caue-b"
+},
+{
+"arq": "reage/manu-a/queda_moto_f_3.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[gemendo] Meu ombro. Não puxa, não puxa."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 3,
+"forca": 2,
+"quem": "manu-a"
+},
+{
+"arq": "reage/iago-b/queda_moto_m_4.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[atordoado] Cadê a moto? Ela tá ligada?"
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 4,
+"forca": 2,
+"quem": "iago-b"
+},
+{
+"arq": "reage/yuli-b/queda_moto_f_5.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[aliviada] Tô inteira. O capacete segurou."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 5,
+"forca": 2,
+"quem": "yuli-b"
+},
+{
+"arq": "reage/caue-b/queda_moto_m_6.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[com dor] Ralou tudo, ó. A calça já era."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 6,
+"forca": 2,
+"quem": "caue-b"
+},
+{
+"arq": "reage/manu-a/queda_moto_f_7.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[nervosa] Você abriu a porta sem olhar!"
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 7,
+"forca": 2,
+"quem": "manu-a"
+},
+{
+"arq": "reage/iago-b/queda_moto_m_8.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[ofegante] Calma, eu levanto. Me dá um segundo."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 8,
+"forca": 2,
+"quem": "iago-b"
+},
+{
+"arq": "reage/yuli-b/queda_moto_f_9.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[com dor] Acho que quebrei o dedo."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 9,
+"forca": 2,
+"quem": "yuli-b"
+},
+{
+"arq": "reage/caue-b/queda_moto_m_10.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[irritado] Me fechou e foi embora. Viu a placa?"
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 10,
+"forca": 2,
+"quem": "caue-b"
+},
+{
+"arq": "reage/manu-a/queda_moto_f_11.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[tremendo] Passou um carro do lado da minha cabeça."
+]
+],
+"ev": "reage",
+"sit": "queda_moto",
+"n": 11,
+"forca": 2,
+"quem": "manu-a"
+},
+{
+"arq": "esforco/edvan-b/tosse_m_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[tossindo] Cof, cof... cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 0,
+"forca": 2,
+"quem": "edvan-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/edvan-b/grito_m_0.opus",
+"vozes": [
+"SAA76GSoxwYgqvFLpT5j"
+],
+"linhas": [
+[
+0,
+"[gritando de susto] Aaah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 0,
+"forca": 3,
+"quem": "edvan-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/renata-b/tosse_f_1.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[engasgando com fumaça] Hhh... cof, cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 1,
+"forca": 2,
+"quem": "renata-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/renata-b/grito_f_1.opus",
+"vozes": [
+"F29zjlh5Wug425uW3MAD"
+],
+"linhas": [
+[
+0,
+"[gritando apavorada] Aaai! Aah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 1,
+"forca": 3,
+"quem": "renata-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/gabriel/tosse_m_2.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[tossindo muito] Cof! Cof, cof... ai."
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 2,
+"forca": 2,
+"quem": "gabriel",
+"dono": "rua"
+},
+{
+"arq": "esforco/gabriel/grito_m_2.opus",
+"vozes": [
+"BECjFqjKpX1jVslC0trK"
+],
+"linhas": [
+[
+0,
+"[grito curto] Ah! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 2,
+"forca": 3,
+"quem": "gabriel",
+"dono": "rua"
+},
+{
+"arq": "esforco/monica/tosse_f_0.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[tossindo] Cof, cof... cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 0,
+"forca": 2,
+"quem": "monica",
+"dono": "rua"
+},
+{
+"arq": "esforco/monica/grito_f_0.opus",
+"vozes": [
+"YLbVGkIB1qwI47brsSiF"
+],
+"linhas": [
+[
+0,
+"[gritando de susto] Aaah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 0,
+"forca": 3,
+"quem": "monica",
+"dono": "rua"
+},
+{
+"arq": "esforco/geraldo-b/tosse_m_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[engasgando com fumaça] Hhh... cof, cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 1,
+"forca": 2,
+"quem": "geraldo-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/geraldo-b/grito_m_1.opus",
+"vozes": [
+"75FhDGLofkNSQ8G4Htts"
+],
+"linhas": [
+[
+0,
+"[gritando apavorado] Aaai! Aah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 1,
+"forca": 3,
+"quem": "geraldo-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/jussara-b/tosse_f_2.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[tossindo muito] Cof! Cof, cof... ai."
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 2,
+"forca": 2,
+"quem": "jussara-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/jussara-b/grito_f_2.opus",
+"vozes": [
+"VNaz9wbhLsh3lLuHzAVP"
+],
+"linhas": [
+[
+0,
+"[grito curto] Ah! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 2,
+"forca": 3,
+"quem": "jussara-b",
+"dono": "rua"
+},
+{
+"arq": "esforco/betinho/tosse_m_0.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"[tossindo] Cof, cof... cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 0,
+"forca": 2,
+"quem": "betinho",
+"dono": "rua"
+},
+{
+"arq": "esforco/betinho/grito_m_0.opus",
+"vozes": [
+"YTrpcDXt3fIRTDzyUzZM"
+],
+"linhas": [
+[
+0,
+"[gritando de susto] Aaah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 0,
+"forca": 3,
+"quem": "betinho",
+"dono": "rua"
+},
+{
+"arq": "esforco/tatiana/tosse_f_1.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[engasgando com fumaça] Hhh... cof, cof!"
+]
+],
+"ev": "reacao",
+"sit": "tosse",
+"n": 1,
+"forca": 2,
+"quem": "tatiana",
+"dono": "rua"
+},
+{
+"arq": "esforco/tatiana/grito_f_1.opus",
+"vozes": [
+"l5wTjEH1vxiX3OmxRV3i"
+],
+"linhas": [
+[
+0,
+"[gritando apavorada] Aaai! Aah!"
+]
+],
+"ev": "reacao",
+"sit": "grito",
+"n": 1,
+"forca": 3,
+"quem": "tatiana",
+"dono": "rua"
+}
+]

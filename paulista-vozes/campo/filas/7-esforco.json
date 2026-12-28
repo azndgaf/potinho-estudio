@@ -1,0 +1,3296 @@
+[
+{
+"arq": "esforco/davi/puxa_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... hah!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/puxa_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[puxando com força] Hmmmf!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/puxa_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hngh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/puxa_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[puxando peso] Nnn... ahh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 3,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/empurra_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[empurrando com força] Hmpf!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/empurra_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... ah!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/empurra_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/carrega_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[levantando peso] Hff... hnn!"
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/carrega_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[voz presa de esforço] Nnnh... pronto."
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/carrega_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[largando o peso] Hah... ufa."
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/sobe_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[subindo um muro, esforço] Hnn... hup!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/sobe_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[tomando impulso] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/sobe_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[esforço longo] Nnnngh... hah!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/sobe_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[esforço no limite] Aah... hnnn!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 3,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pousa_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[caindo de pé] Hff!"
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pousa_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[impacto no chão] Uff!"
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pousa_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[aterrissando] Hmpf! Ai..."
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/susto_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[susto, puxando o ar] Hhh! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/susto_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[assustado] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/susto_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[levando um susto] Ai, meu Deus!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/susto_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[assustado] Ei! Ei!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tranco_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[jogado para a frente] Uh!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tranco_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[tranco no corpo] Ôpa... hff."
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tranco_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[impacto leve] Mmf!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pancada_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[pancada na cabeça] Agh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 0,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pancada_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[batendo o rosto] Ugh... ai!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 1,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pancada_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/pancada_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[levando um soco] Ungh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 3,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[gemendo de dor] Aaai... ssss..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[dor forte] Aaagh!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_mao_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[dor na mão] Ai! Ssss... minha mão."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 0,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_mao_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[dor rápida] Tss! Ai!"
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 1,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/dor_mao_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[sacudindo a mão] Ai, ai... ssss."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 2,
+"forca": 2,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tonto_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[tonto, fraco] Mmmh... minha cabeça..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 0,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tonto_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[atordoado] Ah... que que foi isso..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 1,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tonto_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[tonto, respirando] Hhh... calma... calma..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 2,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/tonto_m_3.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/ofega_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[ofegante] Hah... hah... hah... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 0,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/ofega_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[recuperando o fôlego] Hhh... hhh... ai..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 1,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/ofega_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[sem fôlego] Hah... peraí... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 2,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/cai_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[caindo no chão] Ah! Uff..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 0,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/cai_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[queda] Ai! Hnn..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 1,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/cai_m_2.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[batendo no asfalto] Agh... ai, meu joelho."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 2,
+"forca": 3,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/alivio_m_0.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[aliviado] Hhh... ufa."
+]
+],
+"ev": "reacao",
+"sit": "alivio",
+"n": 0,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/davi/alivio_m_1.opus",
+"vozes": [
+"hlq7K86mwNAjLpvQ9uMz"
+],
+"linhas": [
+[
+0,
+"[soltando o ar] Hahh... tá bom... passou."
+]
+],
+"ev": "reacao",
+"sit": "alivio",
+"n": 1,
+"forca": 1,
+"quem": "davi",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/puxa_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... hah!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/puxa_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[puxando com força] Hmmmf!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/puxa_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hngh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/puxa_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[puxando peso] Nnn... ahh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 3,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/empurra_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[empurrando com força] Hmpf!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/empurra_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... ah!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/empurra_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/carrega_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[levantando peso] Hff... hnn!"
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/carrega_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[voz presa de esforço] Nnnh... pronto."
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/carrega_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[largando o peso] Hah... ufa."
+]
+],
+"ev": "reacao",
+"sit": "carrega",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/sobe_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[subindo um muro, esforço] Hnn... hup!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/sobe_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[tomando impulso] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/sobe_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[esforço longo] Nnnngh... hah!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/sobe_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[esforço no limite] Aah... hnnn!"
+]
+],
+"ev": "reacao",
+"sit": "sobe",
+"n": 3,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pousa_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[caindo de pé] Hff!"
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pousa_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[impacto no chão] Uff!"
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pousa_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[aterrissando] Hmpf! Ai..."
+]
+],
+"ev": "reacao",
+"sit": "pousa",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/susto_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[susto, puxando o ar] Hhh! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/susto_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[assustada] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/susto_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[levando um susto] Ai, meu Deus!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/susto_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[assustada] Ei! Ei!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tranco_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[jogada para a frente] Uh!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tranco_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[tranco no corpo] Ôpa... hff."
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tranco_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[impacto leve] Mmf!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pancada_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[pancada na cabeça] Agh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 0,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pancada_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[batendo o rosto] Ugh... ai!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 1,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pancada_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/pancada_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[levando um soco] Ungh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 3,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[gemendo de dor] Aaai... ssss..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[dor forte] Aaagh!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_mao_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[dor na mão] Ai! Ssss... minha mão."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 0,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_mao_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[dor rápida] Tss! Ai!"
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 1,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/dor_mao_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[sacudindo a mão] Ai, ai... ssss."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 2,
+"forca": 2,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tonto_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[tonta, fraco] Mmmh... minha cabeça..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 0,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tonto_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[atordoada] Ah... que que foi isso..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tonto_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[tonta, respirando] Hhh... calma... calma..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 2,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/tonto_f_3.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/ofega_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[ofegante] Hah... hah... hah... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 0,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/ofega_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[recuperando o fôlego] Hhh... hhh... ai..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/ofega_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[sem fôlego] Hah... peraí... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 2,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/cai_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[caindo no chão] Ah! Uff..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 0,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/cai_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[queda] Ai! Hnn..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 1,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/cai_f_2.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[batendo no asfalto] Agh... ai, meu joelho."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 2,
+"forca": 3,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/alivio_f_0.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[aliviada] Hhh... ufa."
+]
+],
+"ev": "reacao",
+"sit": "alivio",
+"n": 0,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/cleide-a/alivio_f_1.opus",
+"vozes": [
+"qzHwNMyj54EyR0Wl0DiD"
+],
+"linhas": [
+[
+0,
+"[soltando o ar] Hahh... tá bom... passou."
+]
+],
+"ev": "reacao",
+"sit": "alivio",
+"n": 1,
+"forca": 1,
+"quem": "cleide-a",
+"dono": "jogador"
+},
+{
+"arq": "esforco/francisco/resiste_m_0.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[se debatendo] Nnn! Solta! Me solta!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 0,
+"forca": 3,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/francisco/cai_m_1.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[queda] Ai! Hnn..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 1,
+"forca": 3,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/francisco/pancada_m_2.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/francisco/tonto_m_3.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/francisco/dor_m_0.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/francisco/susto_m_1.opus",
+"vozes": [
+"lsVACC2oLz8DkxKi13l5"
+],
+"linhas": [
+[
+0,
+"[assustado] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "francisco",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/resiste_f_1.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[sendo puxada] Ai! Meu braço!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 1,
+"forca": 3,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/cai_f_2.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[batendo no asfalto] Agh... ai, meu joelho."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 2,
+"forca": 3,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/pancada_f_3.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[levando um soco] Ungh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 3,
+"forca": 3,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/tonto_f_0.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[tonta, fraco] Mmmh... minha cabeça..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 0,
+"forca": 1,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/dor_f_1.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[gemendo de dor] Aaai... ssss..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/roberta/susto_f_2.opus",
+"vozes": [
+"RGymW84CSmfVugnA5tvA"
+],
+"linhas": [
+[
+0,
+"[levando um susto] Ai, meu Deus!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "roberta",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/resiste_f_2.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[agarrada ao volante] Não! Nnngh... não!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 2,
+"forca": 3,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/cai_f_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[caindo no chão] Ah! Uff..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 0,
+"forca": 3,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/pancada_f_0.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[pancada na cabeça] Agh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 0,
+"forca": 3,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/tonto_f_1.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[atordoada] Ah... que que foi isso..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 1,
+"forca": 1,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/dor_f_2.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[dor forte] Aaagh!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 2,
+"forca": 2,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/ana-b/susto_f_3.opus",
+"vozes": [
+"xMGbstDe7gGBMg3DqxOc"
+],
+"linhas": [
+[
+0,
+"[assustada] Ei! Ei!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "ana-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/resiste_m_3.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[lutando, sem ar] Hnn! Sai! Sai!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 3,
+"forca": 3,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/cai_m_1.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[queda] Ai! Hnn..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 1,
+"forca": 3,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/pancada_m_1.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[batendo o rosto] Ugh... ai!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 1,
+"forca": 3,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/tonto_m_2.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[tonto, respirando] Hhh... calma... calma..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 2,
+"forca": 1,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/dor_m_3.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/iago-b/susto_m_0.opus",
+"vozes": [
+"JNI7HKGyqNaHqfihNoCi"
+],
+"linhas": [
+[
+0,
+"[susto, puxando o ar] Hhh! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "iago-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/resiste_f_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[se debatendo] Nnn! Solta! Me solta!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 0,
+"forca": 3,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/cai_f_2.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[batendo no asfalto] Agh... ai, meu joelho."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 2,
+"forca": 3,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/pancada_f_2.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/tonto_f_3.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/dor_f_0.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/manu-a/susto_f_1.opus",
+"vozes": [
+"MLAEAegxkMReslK34j8T"
+],
+"linhas": [
+[
+0,
+"[assustada] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "manu-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/resiste_m_1.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[sendo puxado] Ai! Meu braço!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 1,
+"forca": 3,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/cai_m_0.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[caindo no chão] Ah! Uff..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 0,
+"forca": 3,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/pancada_m_3.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[levando um soco] Ungh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 3,
+"forca": 3,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/tonto_m_0.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[tonto, fraco] Mmmh... minha cabeça..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 0,
+"forca": 1,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/dor_m_1.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[gemendo de dor] Aaai... ssss..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/caue-b/susto_m_2.opus",
+"vozes": [
+"E9a8LlXPNWtyvvSoZzrb"
+],
+"linhas": [
+[
+0,
+"[levando um susto] Ai, meu Deus!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 2,
+"forca": 2,
+"quem": "caue-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/resiste_f_2.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[agarrada ao volante] Não! Nnngh... não!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 2,
+"forca": 3,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/cai_f_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[queda] Ai! Hnn..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 1,
+"forca": 3,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/pancada_f_0.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[pancada na cabeça] Agh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 0,
+"forca": 3,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/tonto_f_1.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[atordoada] Ah... que que foi isso..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 1,
+"forca": 1,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/dor_f_2.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[dor forte] Aaagh!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 2,
+"forca": 2,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/yuli-b/susto_f_3.opus",
+"vozes": [
+"bfzeMrk4OVi07v1gHaGo"
+],
+"linhas": [
+[
+0,
+"[assustada] Ei! Ei!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "yuli-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/resiste_m_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[lutando, sem ar] Hnn! Sai! Sai!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 3,
+"forca": 3,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/cai_m_2.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[batendo no asfalto] Agh... ai, meu joelho."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 2,
+"forca": 3,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/pancada_m_1.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[batendo o rosto] Ugh... ai!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 1,
+"forca": 3,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/tonto_m_2.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[tonto, respirando] Hhh... calma... calma..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 2,
+"forca": 1,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/dor_m_3.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/osvaldo-b/susto_m_0.opus",
+"vozes": [
+"zoe2cQFqDDW4DteHDEWI"
+],
+"linhas": [
+[
+0,
+"[susto, puxando o ar] Hhh! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "osvaldo-b",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/resiste_f_0.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[se debatendo] Nnn! Solta! Me solta!"
+]
+],
+"ev": "reacao",
+"sit": "resiste",
+"n": 0,
+"forca": 3,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/cai_f_0.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[caindo no chão] Ah! Uff..."
+]
+],
+"ev": "reacao",
+"sit": "cai",
+"n": 0,
+"forca": 3,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/pancada_f_2.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/tonto_f_3.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/dor_f_0.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/zefa-a/susto_f_1.opus",
+"vozes": [
+"tafm7ExcoJRarAhYvRDv"
+],
+"linhas": [
+[
+0,
+"[assustada] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "zefa-a",
+"dono": "vitima"
+},
+{
+"arq": "esforco/will/puxa_m_0.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... hah!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 0,
+"forca": 2,
+"quem": "will",
+"dono": "policia"
+},
+{
+"arq": "esforco/will/empurra_m_1.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... ah!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 1,
+"forca": 2,
+"quem": "will",
+"dono": "policia"
+},
+{
+"arq": "esforco/will/ofega_m_2.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[sem fôlego] Hah... peraí... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 2,
+"forca": 1,
+"quem": "will",
+"dono": "policia"
+},
+{
+"arq": "esforco/will/dor_m_3.opus",
+"vozes": [
+"6TTixGON25Rq6y6JrW7V"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "will",
+"dono": "policia"
+},
+{
+"arq": "esforco/fabio/puxa_m_1.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[puxando com força] Hmmmf!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 1,
+"forca": 2,
+"quem": "fabio",
+"dono": "policia"
+},
+{
+"arq": "esforco/fabio/empurra_m_2.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 2,
+"forca": 2,
+"quem": "fabio",
+"dono": "policia"
+},
+{
+"arq": "esforco/fabio/ofega_m_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[ofegante] Hah... hah... hah... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 0,
+"forca": 1,
+"quem": "fabio",
+"dono": "policia"
+},
+{
+"arq": "esforco/fabio/dor_m_0.opus",
+"vozes": [
+"r8HSMCtN8enikEaw40jM"
+],
+"linhas": [
+[
+0,
+"[dor] Ai! Ai, ai..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 0,
+"forca": 2,
+"quem": "fabio",
+"dono": "policia"
+},
+{
+"arq": "esforco/rafaella/puxa_f_2.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hngh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 2,
+"forca": 2,
+"quem": "rafaella",
+"dono": "policia"
+},
+{
+"arq": "esforco/rafaella/empurra_f_0.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[empurrando com força] Hmpf!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 0,
+"forca": 2,
+"quem": "rafaella",
+"dono": "policia"
+},
+{
+"arq": "esforco/rafaella/ofega_f_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[recuperando o fôlego] Hhh... hhh... ai..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 1,
+"forca": 1,
+"quem": "rafaella",
+"dono": "policia"
+},
+{
+"arq": "esforco/rafaella/dor_f_1.opus",
+"vozes": [
+"J7YJHN3HA03m6jg4lzBk"
+],
+"linhas": [
+[
+0,
+"[gemendo de dor] Aaai... ssss..."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 1,
+"forca": 2,
+"quem": "rafaella",
+"dono": "policia"
+},
+{
+"arq": "esforco/mauricio-b/puxa_m_3.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[puxando peso] Nnn... ahh!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 3,
+"forca": 2,
+"quem": "mauricio-b",
+"dono": "policia"
+},
+{
+"arq": "esforco/mauricio-b/empurra_m_1.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... ah!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 1,
+"forca": 2,
+"quem": "mauricio-b",
+"dono": "policia"
+},
+{
+"arq": "esforco/mauricio-b/ofega_m_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[sem fôlego] Hah... peraí... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 2,
+"forca": 1,
+"quem": "mauricio-b",
+"dono": "policia"
+},
+{
+"arq": "esforco/mauricio-b/dor_m_2.opus",
+"vozes": [
+"aTj4VBfbinmNWWCoROJZ"
+],
+"linhas": [
+[
+0,
+"[dor forte] Aaagh!"
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 2,
+"forca": 2,
+"quem": "mauricio-b",
+"dono": "policia"
+},
+{
+"arq": "esforco/solange-a/puxa_f_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[fazendo força] Hnnn... hah!"
+]
+],
+"ev": "reacao",
+"sit": "puxa",
+"n": 0,
+"forca": 2,
+"quem": "solange-a",
+"dono": "policia"
+},
+{
+"arq": "esforco/solange-a/empurra_f_2.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[esforço curto] Hup!"
+]
+],
+"ev": "reacao",
+"sit": "empurra",
+"n": 2,
+"forca": 2,
+"quem": "solange-a",
+"dono": "policia"
+},
+{
+"arq": "esforco/solange-a/ofega_f_0.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[ofegante] Hah... hah... hah... hah..."
+]
+],
+"ev": "reacao",
+"sit": "ofega",
+"n": 0,
+"forca": 1,
+"quem": "solange-a",
+"dono": "policia"
+},
+{
+"arq": "esforco/solange-a/dor_f_3.opus",
+"vozes": [
+"B2J9b1PGBDt65GMZeYtU"
+],
+"linhas": [
+[
+0,
+"[dor contida] Mmmh... ai."
+]
+],
+"ev": "reacao",
+"sit": "dor",
+"n": 3,
+"forca": 2,
+"quem": "solange-a",
+"dono": "policia"
+},
+{
+"arq": "esforco/marcusalemao/tranco_m_0.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[jogado para a frente] Uh!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 0,
+"forca": 2,
+"quem": "marcusalemao",
+"dono": "motorista"
+},
+{
+"arq": "esforco/marcusalemao/pancada_m_1.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[batendo o rosto] Ugh... ai!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 1,
+"forca": 3,
+"quem": "marcusalemao",
+"dono": "motorista"
+},
+{
+"arq": "esforco/marcusalemao/tonto_m_2.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[tonto, respirando] Hhh... calma... calma..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 2,
+"forca": 1,
+"quem": "marcusalemao",
+"dono": "motorista"
+},
+{
+"arq": "esforco/marcusalemao/susto_m_3.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[assustado] Ei! Ei!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 3,
+"forca": 2,
+"quem": "marcusalemao",
+"dono": "motorista"
+},
+{
+"arq": "esforco/marcusalemao/dor_mao_m_1.opus",
+"vozes": [
+"5IjRROLPhTcQfWNFH7GD"
+],
+"linhas": [
+[
+0,
+"[dor rápida] Tss! Ai!"
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 1,
+"forca": 2,
+"quem": "marcusalemao",
+"dono": "motorista"
+},
+{
+"arq": "esforco/rafael/tranco_m_1.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[tranco no corpo] Ôpa... hff."
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 1,
+"forca": 2,
+"quem": "rafael",
+"dono": "motorista"
+},
+{
+"arq": "esforco/rafael/pancada_m_2.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[pancada forte, sem ar] Uhh... hhh..."
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 2,
+"forca": 3,
+"quem": "rafael",
+"dono": "motorista"
+},
+{
+"arq": "esforco/rafael/tonto_m_3.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[voltando a si] Mmh... tô sangrando?"
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 3,
+"forca": 1,
+"quem": "rafael",
+"dono": "motorista"
+},
+{
+"arq": "esforco/rafael/susto_m_0.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[susto, puxando o ar] Hhh! Ah!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 0,
+"forca": 2,
+"quem": "rafael",
+"dono": "motorista"
+},
+{
+"arq": "esforco/rafael/dor_mao_m_2.opus",
+"vozes": [
+"OnbWuebEBkyajRrZM9LQ"
+],
+"linhas": [
+[
+0,
+"[sacudindo a mão] Ai, ai... ssss."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 2,
+"forca": 2,
+"quem": "rafael",
+"dono": "motorista"
+},
+{
+"arq": "esforco/bianca/tranco_f_2.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[impacto leve] Mmf!"
+]
+],
+"ev": "reacao",
+"sit": "tranco",
+"n": 2,
+"forca": 2,
+"quem": "bianca",
+"dono": "motorista"
+},
+{
+"arq": "esforco/bianca/pancada_f_3.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[levando um soco] Ungh!"
+]
+],
+"ev": "reacao",
+"sit": "pancada",
+"n": 3,
+"forca": 3,
+"quem": "bianca",
+"dono": "motorista"
+},
+{
+"arq": "esforco/bianca/tonto_f_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[tonta, fraco] Mmmh... minha cabeça..."
+]
+],
+"ev": "reacao",
+"sit": "tonto",
+"n": 0,
+"forca": 1,
+"quem": "bianca",
+"dono": "motorista"
+},
+{
+"arq": "esforco/bianca/susto_f_1.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[assustada] Opa!"
+]
+],
+"ev": "reacao",
+"sit": "susto",
+"n": 1,
+"forca": 2,
+"quem": "bianca",
+"dono": "motorista"
+},
+{
+"arq": "esforco/bianca/dor_mao_f_0.opus",
+"vozes": [
+"HReOQZPV9tH5iTEnSbGo"
+],
+"linhas": [
+[
+0,
+"[dor na mão] Ai! Ssss... minha mão."
+]
+],
+"ev": "reacao",
+"sit": "dor_mao",
+"n": 0,
+"forca": 2,
+"quem": "bianca",
+"dono": "motorista"
+}
+]

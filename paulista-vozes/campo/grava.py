@@ -107,7 +107,7 @@ def le_historico(desde):
             HIST.setdefault(k, h['history_item_id'])
         depois = d.get('last_history_item_id')
         if not d.get('has_more') or not depois: break
-    print('historico:', n, 'itens lidos', flush=True)
+    print('historico:', n, 'itens lidos', flush=True); return n
 
 
 def do_historico(t):
@@ -163,8 +163,8 @@ if __name__ == '__main__':
     if ruins: print('Voz fora do elenco, nada foi gerado:', ruins); sys.exit(1)
     fila = [t for t in fila if not (man.get(t['arq'], {}).get('h') == marca(t) and os.path.exists(os.path.join(ARQ, t['arq'])))]
     so_historico = bool(ped.get('so_historico'))
-    try: le_historico(ped.get('historico_desde', 1798426800))      # 28/12/2026 00h de Brasilia
-    except Exception as e: print('o historico nao abriu:', str(e)[:200])      # noqa: BLE001
+    try: hist = f"Histórico do serviço: {le_historico(ped.get('historico_desde', 1798426800))} itens lidos."      # desde 28/12/2026 00h de Brasilia
+    except Exception as e: hist = 'O histórico não abriu: ' + str(e)[:200]; print(hist)      # noqa: BLE001
     tem = lambda t: not t.get('toma') and chave([t['vozes'][q] for q, _ in t['linhas']], [x for _, x in t['linhas']]) in HIST
     print('ja pagos e guardados no historico:', sum(map(tem, fila)), 'de', len(fila), flush=True)
     total = 0 if so_historico else sum(len(x) for t in fila if not tem(t) for _, x in t['linhas']); s = plano(); antes = livre(s); vagas = s['voice_slots_used'] or 0; teto = int(ped['teto']); reserva = max(500, int(ped['reserva'])); est = int(total * CUSTO)
@@ -176,5 +176,5 @@ if __name__ == '__main__':
         with ThreadPoolExecutor(int(ped.get('juntos', 3))) as ex: list(ex.map(faz, fila))
     finally:
         salva(MAN, man); time.sleep(5); pl = plano(); dep = livre(pl); g = antes - dep
-        anota(f"gravação: {ped['fila']}", [f"{conta['ok']} arquivos ({achou[0]} vieram do histórico, sem gastar), {conta['letras']} letras pagas, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**.", f"Vagas de voz na conta: {vagas} antes, {pl['voice_slots_used']} depois, limite {pl['voice_limit']}."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
+        anota(f"gravação: {ped['fila']}", [hist, f"{conta['ok']} arquivos ({achou[0]} vieram do histórico, sem gastar), {conta['letras']} letras pagas, {conta['erro']} falhas, {conta['fora']} ficaram para outra rodada.", f"Gasto: **{g}** créditos ({g / max(1, conta['letras']):.2f} por letra). **Restam {dep}**.", f"Vagas de voz na conta: {vagas} antes, {pl['voice_slots_used']} depois, limite {pl['voice_limit']}."] + [f'Falhou `{a}`: {b[:120]}' for a, b in erros[:8]])
         print(conta, 'gasto', g, 'restam', dep)

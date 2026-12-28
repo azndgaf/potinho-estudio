@@ -1,0 +1,9 @@
+{
+ "rodada": 17,
+ "modo": "grava",
+ "fila": "filas/7-esforco.json",
+ "confirmar": "sim",
+ "teto": 2743,
+ "reserva": 6900,
+ "juntos": 3
+}

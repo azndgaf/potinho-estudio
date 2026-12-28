@@ -1,10 +1,9 @@
 {
- "rodada": 12,
+ "rodada": 14,
  "modo": "grava",
  "fila": "filas/3-conversas.json",
- "so_historico": true,
  "confirmar": "sim",
- "teto": 100,
- "reserva": 13140,
+ "teto": 4300,
+ "reserva": 6900,
  "juntos": 3
 }

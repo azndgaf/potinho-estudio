@@ -34803,5 +34803,3665 @@
     8.24
    ]
   ]
+ },
+ "esforco/davi/puxa_m_2.opus": {
+  "h": "66ba90c99e5b",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hngh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.41,
+  "d": 1.4
+ },
+ "esforco/davi/puxa_m_1.opus": {
+  "h": "1ae75ba5a32c",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando com força] Hmmmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.6,
+  "d": 1.17
+ },
+ "esforco/davi/puxa_m_0.opus": {
+  "h": "d5516384b607",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.33,
+  "d": 1.83
+ },
+ "esforco/davi/puxa_m_3.opus": {
+  "h": "60a9f1643bc3",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando peso] Nnn... ahh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 3,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.02,
+  "d": 1.8
+ },
+ "esforco/davi/empurra_m_0.opus": {
+  "h": "6a14c62976f4",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[empurrando com força] Hmpf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.32,
+  "d": 0.89
+ },
+ "esforco/davi/empurra_m_1.opus": {
+  "h": "957ffadf852d",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.57,
+  "d": 1.9
+ },
+ "esforco/davi/empurra_m_2.opus": {
+  "h": "09d45d3a0650",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.72,
+  "d": 1.03
+ },
+ "esforco/davi/carrega_m_0.opus": {
+  "h": "759f8d1149ef",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levantando peso] Hff... hnn!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.82,
+  "d": 1.95
+ },
+ "esforco/davi/carrega_m_1.opus": {
+  "h": "8ca1115470a8",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voz presa de esforço] Nnnh... pronto."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.46,
+  "d": 1.99
+ },
+ "esforco/davi/carrega_m_2.opus": {
+  "h": "c02023c9371d",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[largando o peso] Hah... ufa."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.54,
+  "d": 2.21
+ },
+ "esforco/davi/sobe_m_0.opus": {
+  "h": "3d080ee1d135",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[subindo um muro, esforço] Hnn... hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.88,
+  "d": 2.14
+ },
+ "esforco/davi/sobe_m_1.opus": {
+  "h": "685693e478ee",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tomando impulso] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 0.99,
+  "d": 0.58
+ },
+ "esforco/davi/sobe_m_2.opus": {
+  "h": "89a7ccc1a7d8",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço longo] Nnnngh... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.29,
+  "d": 3.21
+ },
+ "esforco/davi/sobe_m_3.opus": {
+  "h": "582b52957bf0",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço no limite] Aah... hnnn!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 3,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.32,
+  "d": 2.87
+ },
+ "esforco/davi/pousa_m_0.opus": {
+  "h": "ba5d267ac85f",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo de pé] Hff!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.16,
+  "d": 1.48
+ },
+ "esforco/davi/pousa_m_2.opus": {
+  "h": "33691fc4ed4a",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[aterrissando] Hmpf! Ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.93,
+  "d": 1.63
+ },
+ "esforco/davi/pousa_m_1.opus": {
+  "h": "30c66fdcc5a4",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impacto no chão] Uff!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.09,
+  "d": 2.17
+ },
+ "esforco/davi/susto_m_0.opus": {
+  "h": "646ad7527554",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[susto, puxando o ar] Hhh! Ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.43,
+  "d": 2.34
+ },
+ "esforco/davi/susto_m_1.opus": {
+  "h": "9376c3f69f74",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustado] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.19,
+  "d": 1.22
+ },
+ "esforco/davi/susto_m_2.opus": {
+  "h": "7de80e1e1070",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um susto] Ai, meu Deus!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 0.93,
+  "d": 1.75
+ },
+ "esforco/davi/susto_m_3.opus": {
+  "h": "ec0829f6663d",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustado] Ei! Ei!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 3,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 0.66,
+  "d": 1.47
+ },
+ "esforco/davi/tranco_m_0.opus": {
+  "h": "518d060102dc",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[jogado para a frente] Uh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 0.79,
+  "d": 1.45
+ },
+ "esforco/davi/tranco_m_2.opus": {
+  "h": "b44e7b9d3728",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impacto leve] Mmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.93,
+  "d": 1.12
+ },
+ "esforco/davi/tranco_m_1.opus": {
+  "h": "12d21f3f5c42",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tranco no corpo] Ôpa... hff."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.24,
+  "d": 2.81
+ },
+ "esforco/davi/pancada_m_1.opus": {
+  "h": "9b1ddb41bb38",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo o rosto] Ugh... ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 1,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.24,
+  "d": 2.44
+ },
+ "esforco/davi/pancada_m_2.opus": {
+  "h": "ee9a38332e77",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.86,
+  "d": 2.95
+ },
+ "esforco/davi/pancada_m_0.opus": {
+  "h": "5895790fe512",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada na cabeça] Agh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 0,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.46,
+  "d": 1.66
+ },
+ "esforco/davi/pancada_m_3.opus": {
+  "h": "642ffa0628fc",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um soco] Ungh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 3,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.27,
+  "d": 1.05
+ },
+ "esforco/davi/dor_m_0.opus": {
+  "h": "e8247cb3d2cd",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.54,
+  "d": 2.52
+ },
+ "esforco/davi/dor_m_1.opus": {
+  "h": "74cf42d56472",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gemendo de dor] Aaai... ssss..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.82,
+  "d": 2.91
+ },
+ "esforco/davi/dor_m_2.opus": {
+  "h": "b4ece5865bef",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor forte] Aaagh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 0.79,
+  "d": 2.06
+ },
+ "esforco/davi/dor_m_3.opus": {
+  "h": "eccec697cb02",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.57,
+  "d": 1.72
+ },
+ "esforco/davi/dor_mao_m_0.opus": {
+  "h": "85474ac9633c",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor na mão] Ai! Ssss... minha mão."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 0,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.34,
+  "d": 2.86
+ },
+ "esforco/davi/dor_mao_m_1.opus": {
+  "h": "2607db207f31",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor rápida] Tss! Ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 1,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.06,
+  "d": 1.08
+ },
+ "esforco/davi/dor_mao_m_2.opus": {
+  "h": "de60db130df0",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sacudindo a mão] Ai, ai... ssss."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 2,
+  "forca": 2,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 3.47,
+  "d": 3.27
+ },
+ "esforco/davi/tonto_m_0.opus": {
+  "h": "42bc7e7a423c",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, fraco] Mmmh... minha cabeça..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 0,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 4,
+  "d": 2.33
+ },
+ "esforco/davi/tonto_m_1.opus": {
+  "h": "641fb196f6dd",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[atordoado] Ah... que que foi isso..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 1,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.45,
+  "d": 2.87
+ },
+ "esforco/davi/tonto_m_2.opus": {
+  "h": "fc2250b15f0e",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, respirando] Hhh... calma... calma..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 2,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 4,
+  "d": 3.23
+ },
+ "esforco/davi/tonto_m_3.opus": {
+  "h": "0747bcc9e944",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.04,
+  "d": 2.39
+ },
+ "esforco/davi/ofega_m_0.opus": {
+  "h": "37e19fedb232",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[ofegante] Hah... hah... hah... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 0,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 4,
+  "d": 3.65
+ },
+ "esforco/davi/ofega_m_2.opus": {
+  "h": "0a758a9dffa3",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sem fôlego] Hah... peraí... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 2,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.88,
+  "d": 3.06
+ },
+ "esforco/davi/ofega_m_1.opus": {
+  "h": "862104064a22",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[recuperando o fôlego] Hhh... hhh... ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 1,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 4,
+  "d": 3.72
+ },
+ "esforco/davi/cai_m_0.opus": {
+  "h": "82aac2df3d70",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo no chão] Ah! Uff..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 0,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.11,
+  "d": 2.95
+ },
+ "esforco/davi/cai_m_1.opus": {
+  "h": "a839c0fb2cd3",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[queda] Ai! Hnn..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 1,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.5,
+  "d": 1.56
+ },
+ "esforco/davi/alivio_m_0.opus": {
+  "h": "758567edf344",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[aliviado] Hhh... ufa."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "alivio",
+  "n": 0,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 2.63,
+  "d": 1.63
+ },
+ "esforco/davi/cai_m_2.opus": {
+  "h": "7b308ce2d2d3",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo no asfalto] Agh... ai, meu joelho."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 2,
+  "forca": 3,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 1.58,
+  "d": 3.16
+ },
+ "esforco/davi/alivio_m_1.opus": {
+  "h": "417e330842b9",
+  "vozes": [
+   "hlq7K86mwNAjLpvQ9uMz"
+  ],
+  "linhas": [
+   [
+    0,
+    "[soltando o ar] Hahh... tá bom... passou."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "alivio",
+  "n": 1,
+  "forca": 1,
+  "quem": "davi",
+  "dono": "jogador",
+  "g": 3.63,
+  "d": 3.25
+ },
+ "esforco/cleide-a/puxa_f_1.opus": {
+  "h": "36235f5630c9",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando com força] Hmmmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.57,
+  "d": 1.98
+ },
+ "esforco/cleide-a/puxa_f_0.opus": {
+  "h": "4cac7b816c17",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.24,
+  "d": 1.75
+ },
+ "esforco/cleide-a/puxa_f_2.opus": {
+  "h": "82b20f418fea",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hngh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.4,
+  "d": 1.27
+ },
+ "esforco/cleide-a/empurra_f_0.opus": {
+  "h": "2f38ddb76fe7",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[empurrando com força] Hmpf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.32,
+  "d": 1.48
+ },
+ "esforco/cleide-a/puxa_f_3.opus": {
+  "h": "79623b065377",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando peso] Nnn... ahh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 3,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.7,
+  "d": 2.65
+ },
+ "esforco/cleide-a/empurra_f_2.opus": {
+  "h": "90fbfc17832a",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.58,
+  "d": 1.1
+ },
+ "esforco/cleide-a/empurra_f_1.opus": {
+  "h": "8a819ceed050",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.21,
+  "d": 1.91
+ },
+ "esforco/cleide-a/carrega_f_0.opus": {
+  "h": "b1ef91ecd2a8",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levantando peso] Hff... hnn!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.32,
+  "d": 2.92
+ },
+ "esforco/cleide-a/carrega_f_1.opus": {
+  "h": "697cf1aeeaae",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voz presa de esforço] Nnnh... pronto."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.07,
+  "d": 1.89
+ },
+ "esforco/cleide-a/carrega_f_2.opus": {
+  "h": "17f6c8627d5e",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[largando o peso] Hah... ufa."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "carrega",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.57,
+  "d": 2.4
+ },
+ "esforco/cleide-a/sobe_f_0.opus": {
+  "h": "21f72a77ac04",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[subindo um muro, esforço] Hnn... hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.68,
+  "d": 2.44
+ },
+ "esforco/cleide-a/sobe_f_1.opus": {
+  "h": "4c59e3d6e828",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tomando impulso] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.7,
+  "d": 0.6
+ },
+ "esforco/cleide-a/sobe_f_2.opus": {
+  "h": "bc0e22828306",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço longo] Nnnngh... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.2,
+  "d": 3.02
+ },
+ "esforco/cleide-a/pousa_f_0.opus": {
+  "h": "65687b172e10",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo de pé] Hff!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.64,
+  "d": 1.2
+ },
+ "esforco/cleide-a/sobe_f_3.opus": {
+  "h": "db857d841671",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço no limite] Aah... hnnn!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "sobe",
+  "n": 3,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.78,
+  "d": 3.17
+ },
+ "esforco/cleide-a/pousa_f_1.opus": {
+  "h": "000808c5f9c6",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impacto no chão] Uff!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.64,
+  "d": 1.64
+ },
+ "esforco/cleide-a/pousa_f_2.opus": {
+  "h": "5e4c43ada5aa",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[aterrissando] Hmpf! Ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pousa",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.29,
+  "d": 1.63
+ },
+ "esforco/cleide-a/susto_f_0.opus": {
+  "h": "ced24672e582",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[susto, puxando o ar] Hhh! Ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.32,
+  "d": 1.94
+ },
+ "esforco/cleide-a/susto_f_1.opus": {
+  "h": "f5d5cb520d25",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.91,
+  "d": 1.21
+ },
+ "esforco/cleide-a/susto_f_2.opus": {
+  "h": "e2659f9e5dca",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um susto] Ai, meu Deus!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.89,
+  "d": 1.92
+ },
+ "esforco/cleide-a/tranco_f_0.opus": {
+  "h": "8eb11f3523b5",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[jogada para a frente] Uh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.79,
+  "d": 0.6
+ },
+ "esforco/cleide-a/susto_f_3.opus": {
+  "h": "ade26cd5ca4d",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Ei! Ei!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 3,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.51,
+  "d": 1.65
+ },
+ "esforco/cleide-a/tranco_f_2.opus": {
+  "h": "5a3e83d1fa5b",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impacto leve] Mmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.41,
+  "d": 0.8
+ },
+ "esforco/cleide-a/pancada_f_0.opus": {
+  "h": "81284e791501",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada na cabeça] Agh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 0,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.82,
+  "d": 1.23
+ },
+ "esforco/cleide-a/tranco_f_1.opus": {
+  "h": "8f414a27206a",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tranco no corpo] Ôpa... hff."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.16,
+  "d": 2.59
+ },
+ "esforco/cleide-a/pancada_f_1.opus": {
+  "h": "9011153b98d6",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo o rosto] Ugh... ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 1,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.7,
+  "d": 2.21
+ },
+ "esforco/cleide-a/pancada_f_2.opus": {
+  "h": "7fd13c67aeca",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.6,
+  "d": 2.63
+ },
+ "esforco/cleide-a/pancada_f_3.opus": {
+  "h": "a215207a007d",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um soco] Ungh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 3,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.17,
+  "d": 1.74
+ },
+ "esforco/cleide-a/dor_f_0.opus": {
+  "h": "1243dbd1d524",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.21,
+  "d": 2.05
+ },
+ "esforco/cleide-a/dor_f_2.opus": {
+  "h": "334d37d7dad4",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor forte] Aaagh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 0.85,
+  "d": 2.08
+ },
+ "esforco/cleide-a/dor_f_1.opus": {
+  "h": "4d36d5b6f5cd",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gemendo de dor] Aaai... ssss..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.75,
+  "d": 2.75
+ },
+ "esforco/cleide-a/dor_mao_f_1.opus": {
+  "h": "beb94676cb66",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor rápida] Tss! Ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 1,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.58,
+  "d": 1.19
+ },
+ "esforco/cleide-a/dor_f_3.opus": {
+  "h": "0aa5feec9174",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.2,
+  "d": 2.58
+ },
+ "esforco/cleide-a/dor_mao_f_0.opus": {
+  "h": "36b7ab9d721c",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor na mão] Ai! Ssss... minha mão."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 0,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.2,
+  "d": 2.94
+ },
+ "esforco/cleide-a/tonto_f_0.opus": {
+  "h": "02c4a37937fe",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonta, fraco] Mmmh... minha cabeça..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 0,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.47,
+  "d": 2.29
+ },
+ "esforco/cleide-a/dor_mao_f_2.opus": {
+  "h": "417553c5f6d4",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sacudindo a mão] Ai, ai... ssss."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 2,
+  "forca": 2,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 4,
+  "d": 3.21
+ },
+ "esforco/cleide-a/tonto_f_1.opus": {
+  "h": "7d6a3e3b8559",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[atordoada] Ah... que que foi isso..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 1,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.72,
+  "d": 2.31
+ },
+ "esforco/cleide-a/tonto_f_3.opus": {
+  "h": "dfc2ac9cff27",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.09,
+  "d": 2.07
+ },
+ "esforco/cleide-a/tonto_f_2.opus": {
+  "h": "2fa3b7d96e88",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonta, respirando] Hhh... calma... calma..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 2,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.63,
+  "d": 3.11
+ },
+ "esforco/cleide-a/ofega_f_0.opus": {
+  "h": "ae78a888ea36",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[ofegante] Hah... hah... hah... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 0,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.59,
+  "d": 3.45
+ },
+ "esforco/cleide-a/ofega_f_1.opus": {
+  "h": "902e4d59b7c8",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[recuperando o fôlego] Hhh... hhh... ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 1,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 4,
+  "d": 3.35
+ },
+ "esforco/cleide-a/ofega_f_2.opus": {
+  "h": "6d5bb6137907",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sem fôlego] Hah... peraí... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 2,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.69,
+  "d": 3.13
+ },
+ "esforco/cleide-a/cai_f_0.opus": {
+  "h": "2a67e43e054c",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo no chão] Ah! Uff..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 0,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.11,
+  "d": 2.16
+ },
+ "esforco/cleide-a/cai_f_1.opus": {
+  "h": "a5c95b4c6719",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[queda] Ai! Hnn..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 1,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 1.48,
+  "d": 1.92
+ },
+ "esforco/cleide-a/alivio_f_0.opus": {
+  "h": "0586bdc93009",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[aliviada] Hhh... ufa."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "alivio",
+  "n": 0,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.6,
+  "d": 1.72
+ },
+ "esforco/cleide-a/cai_f_2.opus": {
+  "h": "b3f1bb16d61a",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo no asfalto] Agh... ai, meu joelho."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 2,
+  "forca": 3,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 2.57,
+  "d": 3.47
+ },
+ "esforco/francisco/cai_m_1.opus": {
+  "h": "a87423e22168",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[queda] Ai! Hnn..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 1,
+  "forca": 3,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 1.38,
+  "d": 1.85
+ },
+ "esforco/cleide-a/alivio_f_1.opus": {
+  "h": "98c04730eca1",
+  "vozes": [
+   "qzHwNMyj54EyR0Wl0DiD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[soltando o ar] Hahh... tá bom... passou."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "alivio",
+  "n": 1,
+  "forca": 1,
+  "quem": "cleide-a",
+  "dono": "jogador",
+  "g": 3.55,
+  "d": 3.42
+ },
+ "esforco/francisco/resiste_m_0.opus": {
+  "h": "ea69b42fc982",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[se debatendo] Nnn! Solta! Me solta!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 0,
+  "forca": 3,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 0.65,
+  "d": 2.75
+ },
+ "esforco/francisco/pancada_m_2.opus": {
+  "h": "de4e3e2826a9",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 0.92,
+  "d": 2.33
+ },
+ "esforco/francisco/tonto_m_3.opus": {
+  "h": "c9c1f2053460",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 1.72,
+  "d": 2.23
+ },
+ "esforco/francisco/dor_m_0.opus": {
+  "h": "37046285ec64",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 1.24,
+  "d": 2.1
+ },
+ "esforco/francisco/susto_m_1.opus": {
+  "h": "391dac1e62d7",
+  "vozes": [
+   "lsVACC2oLz8DkxKi13l5"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustado] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "francisco",
+  "dono": "vitima",
+  "g": 0.78,
+  "d": 1.15
+ },
+ "esforco/roberta/resiste_f_1.opus": {
+  "h": "1500c9320fc7",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sendo puxada] Ai! Meu braço!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 1,
+  "forca": 3,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 1.15,
+  "d": 1.99
+ },
+ "esforco/roberta/cai_f_2.opus": {
+  "h": "1d68967f39a3",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo no asfalto] Agh... ai, meu joelho."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 2,
+  "forca": 3,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 2.11,
+  "d": 3.12
+ },
+ "esforco/roberta/pancada_f_3.opus": {
+  "h": "5e9454838c76",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um soco] Ungh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 3,
+  "forca": 3,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 1.46,
+  "d": 1.2
+ },
+ "esforco/roberta/tonto_f_0.opus": {
+  "h": "bd6753456a39",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonta, fraco] Mmmh... minha cabeça..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 0,
+  "forca": 1,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 3.27,
+  "d": 2.38
+ },
+ "esforco/roberta/dor_f_1.opus": {
+  "h": "bed58306408b",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gemendo de dor] Aaai... ssss..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 1,
+  "forca": 2,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 3.02,
+  "d": 2.02
+ },
+ "esforco/roberta/susto_f_2.opus": {
+  "h": "ea9b7dc6c126",
+  "vozes": [
+   "RGymW84CSmfVugnA5tvA"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um susto] Ai, meu Deus!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 2,
+  "forca": 2,
+  "quem": "roberta",
+  "dono": "vitima",
+  "g": 1.06,
+  "d": 1.71
+ },
+ "esforco/ana-b/resiste_f_2.opus": {
+  "h": "b8f7fdeab449",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[agarrada ao volante] Não! Nnngh... não!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 2,
+  "forca": 3,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 0.63,
+  "d": 2.8
+ },
+ "esforco/ana-b/pancada_f_0.opus": {
+  "h": "6830ff58e307",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada na cabeça] Agh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 0,
+  "forca": 3,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 1.01,
+  "d": 1.52
+ },
+ "esforco/ana-b/cai_f_0.opus": {
+  "h": "8408e2c24fc8",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo no chão] Ah! Uff..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 0,
+  "forca": 3,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 1.17,
+  "d": 2.19
+ },
+ "esforco/ana-b/susto_f_3.opus": {
+  "h": "5b00177410df",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Ei! Ei!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 3,
+  "forca": 2,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 0.67,
+  "d": 1.82
+ },
+ "esforco/ana-b/dor_f_2.opus": {
+  "h": "9b5d3c7b6560",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor forte] Aaagh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 2,
+  "forca": 2,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 0.68,
+  "d": 1.96
+ },
+ "esforco/ana-b/tonto_f_1.opus": {
+  "h": "2b68b90d8356",
+  "vozes": [
+   "xMGbstDe7gGBMg3DqxOc"
+  ],
+  "linhas": [
+   [
+    0,
+    "[atordoada] Ah... que que foi isso..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 1,
+  "forca": 1,
+  "quem": "ana-b",
+  "dono": "vitima",
+  "g": 1.64,
+  "d": 3.17
+ },
+ "esforco/iago-b/cai_m_1.opus": {
+  "h": "ec58331759b0",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[queda] Ai! Hnn..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 1,
+  "forca": 3,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 3.67,
+  "d": 1.84
+ },
+ "esforco/iago-b/resiste_m_3.opus": {
+  "h": "7da3c42bb85f",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[lutando, sem ar] Hnn! Sai! Sai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 3,
+  "forca": 3,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 1.15,
+  "d": 2.23
+ },
+ "esforco/iago-b/pancada_m_1.opus": {
+  "h": "268b832774fb",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo o rosto] Ugh... ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 1,
+  "forca": 3,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 3.31,
+  "d": 2.88
+ },
+ "esforco/iago-b/dor_m_3.opus": {
+  "h": "7bfd2c1e08f6",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 4,
+  "d": 1.55
+ },
+ "esforco/iago-b/tonto_m_2.opus": {
+  "h": "ae83b27c0b8c",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, respirando] Hhh... calma... calma..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 2,
+  "forca": 1,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 4,
+  "d": 3.06
+ },
+ "esforco/iago-b/susto_m_0.opus": {
+  "h": "aaef3a860c13",
+  "vozes": [
+   "JNI7HKGyqNaHqfihNoCi"
+  ],
+  "linhas": [
+   [
+    0,
+    "[susto, puxando o ar] Hhh! Ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 0,
+  "forca": 2,
+  "quem": "iago-b",
+  "dono": "vitima",
+  "g": 2.99,
+  "d": 1.89
+ },
+ "esforco/manu-a/pancada_f_2.opus": {
+  "h": "cb0f4118d2ed",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 1.0,
+  "d": 2.68
+ },
+ "esforco/manu-a/resiste_f_0.opus": {
+  "h": "9dca66ed4178",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[se debatendo] Nnn! Solta! Me solta!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 0,
+  "forca": 3,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 0.45,
+  "d": 2.97
+ },
+ "esforco/manu-a/cai_f_2.opus": {
+  "h": "801032a1fffb",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo no asfalto] Agh... ai, meu joelho."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 2,
+  "forca": 3,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 1.6,
+  "d": 3.98
+ },
+ "esforco/manu-a/susto_f_1.opus": {
+  "h": "f833b934d775",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 0.84,
+  "d": 1.26
+ },
+ "esforco/manu-a/dor_f_0.opus": {
+  "h": "d1ae63a0e35c",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 1.43,
+  "d": 2.08
+ },
+ "esforco/manu-a/tonto_f_3.opus": {
+  "h": "3163f8c89263",
+  "vozes": [
+   "MLAEAegxkMReslK34j8T"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "manu-a",
+  "dono": "vitima",
+  "g": 2.54,
+  "d": 2.6
+ },
+ "esforco/caue-b/pancada_m_3.opus": {
+  "h": "fde120efaa06",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um soco] Ungh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 3,
+  "forca": 3,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 0.8,
+  "d": 1.14
+ },
+ "esforco/caue-b/cai_m_0.opus": {
+  "h": "ed401bee7b16",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo no chão] Ah! Uff..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 0,
+  "forca": 3,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 1.12,
+  "d": 2.56
+ },
+ "esforco/caue-b/resiste_m_1.opus": {
+  "h": "e6a9b8edb018",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sendo puxado] Ai! Meu braço!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 1,
+  "forca": 3,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 0.75,
+  "d": 2.77
+ },
+ "esforco/caue-b/susto_m_2.opus": {
+  "h": "946ce7280192",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um susto] Ai, meu Deus!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 2,
+  "forca": 2,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 0.84,
+  "d": 1.71
+ },
+ "esforco/caue-b/tonto_m_0.opus": {
+  "h": "55270ab638f3",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, fraco] Mmmh... minha cabeça..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 0,
+  "forca": 1,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 4,
+  "d": 2.44
+ },
+ "esforco/caue-b/dor_m_1.opus": {
+  "h": "6c0a1d0c8e09",
+  "vozes": [
+   "E9a8LlXPNWtyvvSoZzrb"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gemendo de dor] Aaai... ssss..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 1,
+  "forca": 2,
+  "quem": "caue-b",
+  "dono": "vitima",
+  "g": 1.2,
+  "d": 2.79
+ },
+ "esforco/yuli-b/cai_f_1.opus": {
+  "h": "c2cccec5a6f5",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[queda] Ai! Hnn..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 1,
+  "forca": 3,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 1.38,
+  "d": 2.0
+ },
+ "esforco/yuli-b/resiste_f_2.opus": {
+  "h": "05ee3b059ec2",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[agarrada ao volante] Não! Nnngh... não!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 2,
+  "forca": 3,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 0.69,
+  "d": 2.96
+ },
+ "esforco/yuli-b/pancada_f_0.opus": {
+  "h": "dc360aa2b06c",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada na cabeça] Agh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 0,
+  "forca": 3,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 0.79,
+  "d": 2.26
+ },
+ "esforco/yuli-b/tonto_f_1.opus": {
+  "h": "14b450476bab",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[atordoada] Ah... que que foi isso..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 1,
+  "forca": 1,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 1.08,
+  "d": 2.86
+ },
+ "esforco/yuli-b/dor_f_2.opus": {
+  "h": "3a0a93f49c0a",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor forte] Aaagh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 2,
+  "forca": 2,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 0.61,
+  "d": 1.21
+ },
+ "esforco/yuli-b/susto_f_3.opus": {
+  "h": "d6232af93976",
+  "vozes": [
+   "bfzeMrk4OVi07v1gHaGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Ei! Ei!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 3,
+  "forca": 2,
+  "quem": "yuli-b",
+  "dono": "vitima",
+  "g": 0.7,
+  "d": 1.89
+ },
+ "esforco/osvaldo-b/resiste_m_3.opus": {
+  "h": "2cc4d79e14ec",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[lutando, sem ar] Hnn! Sai! Sai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 3,
+  "forca": 3,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 0.4,
+  "d": 2.35
+ },
+ "esforco/osvaldo-b/cai_m_2.opus": {
+  "h": "acfd22a7fc14",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo no asfalto] Agh... ai, meu joelho."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 2,
+  "forca": 3,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 0.66,
+  "d": 3.28
+ },
+ "esforco/osvaldo-b/pancada_m_1.opus": {
+  "h": "ed08ddea5ffb",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo o rosto] Ugh... ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 1,
+  "forca": 3,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 0.66,
+  "d": 3.12
+ },
+ "esforco/osvaldo-b/dor_m_3.opus": {
+  "h": "7ef9f5946fbe",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 0.64,
+  "d": 1.74
+ },
+ "esforco/osvaldo-b/tonto_m_2.opus": {
+  "h": "ea6101c90323",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, respirando] Hhh... calma... calma..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 2,
+  "forca": 1,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 1.46,
+  "d": 2.96
+ },
+ "esforco/osvaldo-b/susto_m_0.opus": {
+  "h": "2428c3ae11b8",
+  "vozes": [
+   "zoe2cQFqDDW4DteHDEWI"
+  ],
+  "linhas": [
+   [
+    0,
+    "[susto, puxando o ar] Hhh! Ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 0,
+  "forca": 2,
+  "quem": "osvaldo-b",
+  "dono": "vitima",
+  "g": 0.66,
+  "d": 2.33
+ },
+ "esforco/zefa-a/resiste_f_0.opus": {
+  "h": "d6da62443863",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[se debatendo] Nnn! Solta! Me solta!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "resiste",
+  "n": 0,
+  "forca": 3,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 0.56,
+  "d": 2.77
+ },
+ "esforco/zefa-a/cai_f_0.opus": {
+  "h": "1e72ee005c22",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[caindo no chão] Ah! Uff..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "cai",
+  "n": 0,
+  "forca": 3,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 1.64,
+  "d": 2.02
+ },
+ "esforco/zefa-a/pancada_f_2.opus": {
+  "h": "b165fbcb9c85",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 1.55,
+  "d": 3.31
+ },
+ "esforco/zefa-a/tonto_f_3.opus": {
+  "h": "103d7f772eca",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 1.66,
+  "d": 2.08
+ },
+ "esforco/zefa-a/dor_f_0.opus": {
+  "h": "245145965fc0",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 1.86,
+  "d": 2.62
+ },
+ "esforco/zefa-a/susto_f_1.opus": {
+  "h": "441e876c0544",
+  "vozes": [
+   "tafm7ExcoJRarAhYvRDv"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "zefa-a",
+  "dono": "vitima",
+  "g": 0.62,
+  "d": 1.09
+ },
+ "esforco/will/puxa_m_0.opus": {
+  "h": "d768b5b15551",
+  "vozes": [
+   "6TTixGON25Rq6y6JrW7V"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 0,
+  "forca": 2,
+  "quem": "will",
+  "dono": "policia",
+  "g": 0.72,
+  "d": 1.78
+ },
+ "esforco/will/empurra_m_1.opus": {
+  "h": "550398c52e3c",
+  "vozes": [
+   "6TTixGON25Rq6y6JrW7V"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 1,
+  "forca": 2,
+  "quem": "will",
+  "dono": "policia",
+  "g": 0.76,
+  "d": 1.89
+ },
+ "esforco/will/ofega_m_2.opus": {
+  "h": "e92b37f7fc99",
+  "vozes": [
+   "6TTixGON25Rq6y6JrW7V"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sem fôlego] Hah... peraí... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 2,
+  "forca": 1,
+  "quem": "will",
+  "dono": "policia",
+  "g": 1.36,
+  "d": 2.5
+ },
+ "esforco/will/dor_m_3.opus": {
+  "h": "8658229d967b",
+  "vozes": [
+   "6TTixGON25Rq6y6JrW7V"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "will",
+  "dono": "policia",
+  "g": 1.07,
+  "d": 2.46
+ },
+ "esforco/fabio/puxa_m_1.opus": {
+  "h": "bbd0fba4a891",
+  "vozes": [
+   "r8HSMCtN8enikEaw40jM"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando com força] Hmmmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 1,
+  "forca": 2,
+  "quem": "fabio",
+  "dono": "policia",
+  "g": 0.93,
+  "d": 1.82
+ },
+ "esforco/fabio/empurra_m_2.opus": {
+  "h": "68cb34bcb0a1",
+  "vozes": [
+   "r8HSMCtN8enikEaw40jM"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 2,
+  "forca": 2,
+  "quem": "fabio",
+  "dono": "policia",
+  "g": 1.27,
+  "d": 1.35
+ },
+ "esforco/fabio/ofega_m_0.opus": {
+  "h": "410486cc8cc6",
+  "vozes": [
+   "r8HSMCtN8enikEaw40jM"
+  ],
+  "linhas": [
+   [
+    0,
+    "[ofegante] Hah... hah... hah... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 0,
+  "forca": 1,
+  "quem": "fabio",
+  "dono": "policia",
+  "g": 4,
+  "d": 3.34
+ },
+ "esforco/fabio/dor_m_0.opus": {
+  "h": "297aca64bfc8",
+  "vozes": [
+   "r8HSMCtN8enikEaw40jM"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor] Ai! Ai, ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "fabio",
+  "dono": "policia",
+  "g": 2.99,
+  "d": 2.06
+ },
+ "esforco/rafaella/puxa_f_2.opus": {
+  "h": "021d2eebe051",
+  "vozes": [
+   "J7YJHN3HA03m6jg4lzBk"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hngh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 2,
+  "forca": 2,
+  "quem": "rafaella",
+  "dono": "policia",
+  "g": 1.58,
+  "d": 1.43
+ },
+ "esforco/rafaella/empurra_f_0.opus": {
+  "h": "926ca1ecc548",
+  "vozes": [
+   "J7YJHN3HA03m6jg4lzBk"
+  ],
+  "linhas": [
+   [
+    0,
+    "[empurrando com força] Hmpf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 0,
+  "forca": 2,
+  "quem": "rafaella",
+  "dono": "policia",
+  "g": 1.14,
+  "d": 1.72
+ },
+ "esforco/rafaella/dor_f_1.opus": {
+  "h": "dbe4e252814b",
+  "vozes": [
+   "J7YJHN3HA03m6jg4lzBk"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gemendo de dor] Aaai... ssss..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 1,
+  "forca": 2,
+  "quem": "rafaella",
+  "dono": "policia",
+  "g": 2.09,
+  "d": 2.19
+ },
+ "esforco/rafaella/ofega_f_1.opus": {
+  "h": "0e2c12dde504",
+  "vozes": [
+   "J7YJHN3HA03m6jg4lzBk"
+  ],
+  "linhas": [
+   [
+    0,
+    "[recuperando o fôlego] Hhh... hhh... ai..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 1,
+  "forca": 1,
+  "quem": "rafaella",
+  "dono": "policia",
+  "g": 4,
+  "d": 4.1
+ },
+ "esforco/mauricio-b/puxa_m_3.opus": {
+  "h": "51cb249f97a5",
+  "vozes": [
+   "aTj4VBfbinmNWWCoROJZ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[puxando peso] Nnn... ahh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 3,
+  "forca": 2,
+  "quem": "mauricio-b",
+  "dono": "policia",
+  "g": 0.4,
+  "d": 1.97
+ },
+ "esforco/mauricio-b/empurra_m_1.opus": {
+  "h": "e49a550c4ffd",
+  "vozes": [
+   "aTj4VBfbinmNWWCoROJZ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 1,
+  "forca": 2,
+  "quem": "mauricio-b",
+  "dono": "policia",
+  "g": 0.38,
+  "d": 1.94
+ },
+ "esforco/mauricio-b/dor_m_2.opus": {
+  "h": "2830c1026180",
+  "vozes": [
+   "aTj4VBfbinmNWWCoROJZ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor forte] Aaagh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 2,
+  "forca": 2,
+  "quem": "mauricio-b",
+  "dono": "policia",
+  "g": 0.32,
+  "d": 1.1
+ },
+ "esforco/mauricio-b/ofega_m_2.opus": {
+  "h": "59fc83c71829",
+  "vozes": [
+   "aTj4VBfbinmNWWCoROJZ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sem fôlego] Hah... peraí... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 2,
+  "forca": 1,
+  "quem": "mauricio-b",
+  "dono": "policia",
+  "g": 0.67,
+  "d": 2.46
+ },
+ "esforco/solange-a/puxa_f_0.opus": {
+  "h": "f5e6104996db",
+  "vozes": [
+   "B2J9b1PGBDt65GMZeYtU"
+  ],
+  "linhas": [
+   [
+    0,
+    "[fazendo força] Hnnn... hah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "puxa",
+  "n": 0,
+  "forca": 2,
+  "quem": "solange-a",
+  "dono": "policia",
+  "g": 0.56,
+  "d": 1.85
+ },
+ "esforco/solange-a/empurra_f_2.opus": {
+  "h": "336a3b7fb794",
+  "vozes": [
+   "B2J9b1PGBDt65GMZeYtU"
+  ],
+  "linhas": [
+   [
+    0,
+    "[esforço curto] Hup!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "empurra",
+  "n": 2,
+  "forca": 2,
+  "quem": "solange-a",
+  "dono": "policia",
+  "g": 0.72,
+  "d": 1.12
+ },
+ "esforco/solange-a/ofega_f_0.opus": {
+  "h": "69b906d1eacd",
+  "vozes": [
+   "B2J9b1PGBDt65GMZeYtU"
+  ],
+  "linhas": [
+   [
+    0,
+    "[ofegante] Hah... hah... hah... hah..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "ofega",
+  "n": 0,
+  "forca": 1,
+  "quem": "solange-a",
+  "dono": "policia",
+  "g": 1.23,
+  "d": 3.19
+ },
+ "esforco/marcusalemao/tranco_m_0.opus": {
+  "h": "b26c923f44fd",
+  "vozes": [
+   "5IjRROLPhTcQfWNFH7GD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[jogado para a frente] Uh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 0,
+  "forca": 2,
+  "quem": "marcusalemao",
+  "dono": "motorista",
+  "g": 0.61,
+  "d": 1.42
+ },
+ "esforco/solange-a/dor_f_3.opus": {
+  "h": "51e0770d4d27",
+  "vozes": [
+   "B2J9b1PGBDt65GMZeYtU"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor contida] Mmmh... ai."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor",
+  "n": 3,
+  "forca": 2,
+  "quem": "solange-a",
+  "dono": "policia",
+  "g": 0.71,
+  "d": 2.55
+ },
+ "esforco/marcusalemao/susto_m_3.opus": {
+  "h": "b2adb6463f7c",
+  "vozes": [
+   "5IjRROLPhTcQfWNFH7GD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustado] Ei! Ei!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 3,
+  "forca": 2,
+  "quem": "marcusalemao",
+  "dono": "motorista",
+  "g": 0.56,
+  "d": 1.46
+ },
+ "esforco/marcusalemao/pancada_m_1.opus": {
+  "h": "ad54c2ba5f6a",
+  "vozes": [
+   "5IjRROLPhTcQfWNFH7GD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[batendo o rosto] Ugh... ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 1,
+  "forca": 3,
+  "quem": "marcusalemao",
+  "dono": "motorista",
+  "g": 1.64,
+  "d": 2.33
+ },
+ "esforco/marcusalemao/tonto_m_2.opus": {
+  "h": "8e2361d72671",
+  "vozes": [
+   "5IjRROLPhTcQfWNFH7GD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonto, respirando] Hhh... calma... calma..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 2,
+  "forca": 1,
+  "quem": "marcusalemao",
+  "dono": "motorista",
+  "g": 4,
+  "d": 3.29
+ },
+ "esforco/marcusalemao/dor_mao_m_1.opus": {
+  "h": "c8efaa3fdc47",
+  "vozes": [
+   "5IjRROLPhTcQfWNFH7GD"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor rápida] Tss! Ai!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 1,
+  "forca": 2,
+  "quem": "marcusalemao",
+  "dono": "motorista",
+  "g": 1.14,
+  "d": 1.14
+ },
+ "esforco/rafael/tranco_m_1.opus": {
+  "h": "92a9870155ae",
+  "vozes": [
+   "OnbWuebEBkyajRrZM9LQ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tranco no corpo] Ôpa... hff."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 1,
+  "forca": 2,
+  "quem": "rafael",
+  "dono": "motorista",
+  "g": 2.32,
+  "d": 2.55
+ },
+ "esforco/rafael/pancada_m_2.opus": {
+  "h": "5966622a7cc8",
+  "vozes": [
+   "OnbWuebEBkyajRrZM9LQ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[pancada forte, sem ar] Uhh... hhh..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 2,
+  "forca": 3,
+  "quem": "rafael",
+  "dono": "motorista",
+  "g": 0.76,
+  "d": 2.67
+ },
+ "esforco/rafael/tonto_m_3.opus": {
+  "h": "b03b1f819bb6",
+  "vozes": [
+   "OnbWuebEBkyajRrZM9LQ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[voltando a si] Mmh... tô sangrando?"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 3,
+  "forca": 1,
+  "quem": "rafael",
+  "dono": "motorista",
+  "g": 1.3,
+  "d": 2.08
+ },
+ "esforco/rafael/susto_m_0.opus": {
+  "h": "753caa757f11",
+  "vozes": [
+   "OnbWuebEBkyajRrZM9LQ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[susto, puxando o ar] Hhh! Ah!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 0,
+  "forca": 2,
+  "quem": "rafael",
+  "dono": "motorista",
+  "g": 1.11,
+  "d": 2.17
+ },
+ "esforco/rafael/dor_mao_m_2.opus": {
+  "h": "20ebad1439a1",
+  "vozes": [
+   "OnbWuebEBkyajRrZM9LQ"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sacudindo a mão] Ai, ai... ssss."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 2,
+  "forca": 2,
+  "quem": "rafael",
+  "dono": "motorista",
+  "g": 2.72,
+  "d": 3.36
+ },
+ "esforco/bianca/pancada_f_3.opus": {
+  "h": "376451926c80",
+  "vozes": [
+   "HReOQZPV9tH5iTEnSbGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[levando um soco] Ungh!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "pancada",
+  "n": 3,
+  "forca": 3,
+  "quem": "bianca",
+  "dono": "motorista",
+  "g": 1.2,
+  "d": 1.9
+ },
+ "esforco/bianca/tranco_f_2.opus": {
+  "h": "dda8f10ec1ae",
+  "vozes": [
+   "HReOQZPV9tH5iTEnSbGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impacto leve] Mmf!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tranco",
+  "n": 2,
+  "forca": 2,
+  "quem": "bianca",
+  "dono": "motorista",
+  "g": 1.76,
+  "d": 1.96
+ },
+ "esforco/bianca/susto_f_1.opus": {
+  "h": "bee143a8bcc9",
+  "vozes": [
+   "HReOQZPV9tH5iTEnSbGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[assustada] Opa!"
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "susto",
+  "n": 1,
+  "forca": 2,
+  "quem": "bianca",
+  "dono": "motorista",
+  "g": 1.12,
+  "d": 0.95
+ },
+ "esforco/bianca/tonto_f_0.opus": {
+  "h": "f3bf7b83628c",
+  "vozes": [
+   "HReOQZPV9tH5iTEnSbGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tonta, fraco] Mmmh... minha cabeça..."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "tonto",
+  "n": 0,
+  "forca": 1,
+  "quem": "bianca",
+  "dono": "motorista",
+  "g": 3.05,
+  "d": 3.02
+ },
+ "esforco/bianca/dor_mao_f_0.opus": {
+  "h": "a678c685c363",
+  "vozes": [
+   "HReOQZPV9tH5iTEnSbGo"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dor na mão] Ai! Ssss... minha mão."
+   ]
+  ],
+  "ev": "reacao",
+  "sit": "dor_mao",
+  "n": 0,
+  "forca": 2,
+  "quem": "bianca",
+  "dono": "motorista",
+  "g": 1.7,
+  "d": 3.03
  }
 }
