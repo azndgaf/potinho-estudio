@@ -1,6 +1,12 @@
 # Saldo do ElevenLabs
 Mais novo em cima. Horario de Brasilia.
 
+## 28/12/2026 19h39 · gravação: filas/8-reage.json
+- O histórico não abriu: 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission speech_history_read to execute this operation.","status":"missing_permissio
+- 135 arquivos (0 vieram do histórico, sem gastar), 5122 letras pagas, 0 falhas, 0 ficaram para outra rodada.
+- Gasto: **627** créditos (0.12 por letra). **Restam 12356**.
+- Vagas de voz na conta: 0 antes, 0 depois, limite 30.
+
 ## 28/12/2026 19h33 · gravação: filas/7-esforco.json
 - O histórico não abriu: 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission speech_history_read to execute this operation.","status":"missing_permissio
 - 183 arquivos (0 vieram do histórico, sem gastar), 5286 letras pagas, 0 falhas, 0 ficaram para outra rodada.
