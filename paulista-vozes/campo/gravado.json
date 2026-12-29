@@ -41044,5 +41044,741 @@
   "dono": "rua",
   "g": 1.41,
   "d": 3.16
+ },
+ "teste/lax/ameaca.opus": {
+  "h": "54e6e0e1bf15",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ameaca",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.14,
+  "d": 2.96
+ },
+ "teste/lax/panico.opus": {
+  "h": "e8a1a2fc8b79",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "panico",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.82,
+  "d": 2.87
+ },
+ "teste/lax/chamando.opus": {
+  "h": "f8c6c6fcc195",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "chamando",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.94,
+  "d": 3.42
+ },
+ "teste/lax/raiva.opus": {
+  "h": "dabb48cf6c6f",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[furious, yelling] Eu confiei em você, porra! Confiei!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "raiva",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.74,
+  "d": 2.79
+ },
+ "teste/lax/carinho.opus": {
+  "h": "25693afd2fb5",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "carinho",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.46,
+  "d": 4.08
+ },
+ "teste/lax/ironia.opus": {
+  "h": "a5cb302e7a35",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ironia",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.22,
+  "d": 4.78
+ },
+ "teste/lax/pensamento.opus": {
+  "h": "914de84d3ac9",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "pensamento",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.62,
+  "d": 3.64
+ },
+ "teste/lax/dor.opus": {
+  "h": "f9c0b3322a49",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "lax",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.92,
+  "d": 4.88
+ },
+ "teste/samuel/chamando.opus": {
+  "h": "5794c236ec1c",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "chamando",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.72,
+  "d": 3.38
+ },
+ "teste/samuel/ameaca.opus": {
+  "h": "b68e132e3f69",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ameaca",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.14,
+  "d": 2.96
+ },
+ "teste/samuel/panico.opus": {
+  "h": "71b6a3926197",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "panico",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.59,
+  "d": 2.9
+ },
+ "teste/samuel/ironia.opus": {
+  "h": "0c1e08bb7167",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ironia",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.05,
+  "d": 4.79
+ },
+ "teste/samuel/raiva.opus": {
+  "h": "6bfe61f624c5",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[furious, yelling] Eu confiei em você, porra! Confiei!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "raiva",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.45,
+  "d": 2.94
+ },
+ "teste/samuel/carinho.opus": {
+  "h": "b07db47dcf4d",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "carinho",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.97,
+  "d": 4.18
+ },
+ "teste/samuel/dor.opus": {
+  "h": "cb2a5ab3a121",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.51,
+  "d": 4.95
+ },
+ "teste/samuel/pensamento.opus": {
+  "h": "caef2a9f3d91",
+  "vozes": [
+   "ZuAGiRm0Fie0Ta0vrqjW"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "pensamento",
+  "n": 0,
+  "forca": 2,
+  "quem": "samuel",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.95,
+  "d": 3.98
+ },
+ "teste/thiago/ameaca.opus": {
+  "h": "9fcc476eb907",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ameaca",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.32,
+  "d": 2.82
+ },
+ "teste/thiago/chamando.opus": {
+  "h": "8ee51b2fdc95",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "chamando",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.22,
+  "d": 3.4
+ },
+ "teste/thiago/panico.opus": {
+  "h": "0b53b9a1128e",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "panico",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.82,
+  "d": 2.96
+ },
+ "teste/thiago/ironia.opus": {
+  "h": "ed284593f55c",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ironia",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.43,
+  "d": 4.18
+ },
+ "teste/thiago/carinho.opus": {
+  "h": "c8206f11b1d8",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "carinho",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.79,
+  "d": 4.1
+ },
+ "teste/thiago/raiva.opus": {
+  "h": "b209670b9c01",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[furious, yelling] Eu confiei em você, porra! Confiei!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "raiva",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.85,
+  "d": 2.81
+ },
+ "teste/thiago/pensamento.opus": {
+  "h": "3beb4dd5b6b4",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "pensamento",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 3.27,
+  "d": 3.81
+ },
+ "teste/thiago/dor.opus": {
+  "h": "640823791625",
+  "vozes": [
+   "GkOWEMc35cVKPaAHV58z"
+  ],
+  "linhas": [
+   [
+    0,
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "thiago",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.24,
+  "d": 4.89
+ },
+ "teste/bah/chamando.opus": {
+  "h": "9eb003f56140",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "chamando",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.79,
+  "d": 3.75
+ },
+ "teste/bah/ameaca.opus": {
+  "h": "075b035ca964",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dead calm, threatening] Vou falar uma vez só. Solta ele."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ameaca",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.32,
+  "d": 2.94
+ },
+ "teste/bah/panico.opus": {
+  "h": "a893fa3f1bcf",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "panico",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.64,
+  "d": 3.18
+ },
+ "teste/bah/raiva.opus": {
+  "h": "031bccd1f525",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[furious, yelling] Eu confiei em você, porra! Confiei!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "raiva",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.6,
+  "d": 3.19
+ },
+ "teste/bah/ironia.opus": {
+  "h": "3930db1bdb84",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "ironia",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.7,
+  "d": 4.83
+ },
+ "teste/bah/carinho.opus": {
+  "h": "03b7d4943ad5",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, voice breaking] Ei... olha pra mim. Acabou. A gente saiu de lá. Tá?"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "carinho",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.51,
+  "d": 4.96
+ },
+ "teste/bah/pensamento.opus": {
+  "h": "63e2ed35df43",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
+   ]
+  ],
+  "ev": "teste",
+  "sit": "pensamento",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.6,
+  "d": 3.94
+ },
+ "teste/bah/dor.opus": {
+  "h": "11df4b564f40",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+   ]
+  ],
+  "ev": "teste",
+  "sit": "dor",
+  "n": 0,
+  "forca": 2,
+  "quem": "bah",
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.76,
+  "d": 5.25
  }
 }

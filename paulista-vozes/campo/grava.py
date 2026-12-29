@@ -159,7 +159,9 @@ if __name__ == '__main__':
     if ped.get('conferir_antes'): conferencia()
     os.makedirs(ORIG, exist_ok=True); os.makedirs(ARQ, exist_ok=True); man = le(MAN, {})
     pode = {v['id'] for v in le(P('elenco.json'), {'vozes': []})['vozes'] if v['estado'] in ('aprovada pelo Victor', 'aprovada', 'em teste')}; nunca = set(le(P('nunca.json'), {}).values())
-    fila = le(P(ped['fila'])); ruins = {v for t in fila for v in t['vozes'] if v not in pode or v in nunca}
+    fila = le(P(ped['fila']))
+    if ped.get('liberadas') and all(t['arq'].startswith('teste/') and t.get('ev') == 'teste' for t in fila): nunca -= set(ped['liberadas'])      # so para teste de protagonista, com o sim do Victor; na rua a lista continua valendo
+    ruins = {v for t in fila for v in t['vozes'] if v not in pode or v in nunca}
     if ruins: print('Voz fora do elenco, nada foi gerado:', ruins); sys.exit(1)
     fila = [t for t in fila if not (man.get(t['arq'], {}).get('h') == marca(t) and os.path.exists(os.path.join(ARQ, t['arq'])))]
     so_historico = bool(ped.get('so_historico'))

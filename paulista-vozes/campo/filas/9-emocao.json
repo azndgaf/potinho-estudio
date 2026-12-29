@@ -7,7 +7,7 @@
   "linhas": [
    [
     0,
-    "[calling out across a noisy street, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
    ]
   ],
   "ev": "teste",
@@ -28,7 +28,7 @@
   "linhas": [
    [
     0,
-    "[low, dead calm, threatening] Vou falar uma vez só. Solta ela."
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
    ]
   ],
   "ev": "teste",
@@ -49,7 +49,7 @@
   "linhas": [
    [
     0,
-    "[panicked, out of breath, shouting] Corre! Corre, corre! Não olha pra trás!"
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
    ]
   ],
   "ev": "teste",
@@ -70,7 +70,7 @@
   "linhas": [
    [
     0,
-    "[dry, amused, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
    ]
   ],
   "ev": "teste",
@@ -91,7 +91,7 @@
   "linhas": [
    [
     0,
-    "[tender, voice almost breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
    ]
   ],
   "ev": "teste",
@@ -133,7 +133,7 @@
   "linhas": [
    [
     0,
-    "[in pain, breathing through his teeth] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
    ]
   ],
   "ev": "teste",
@@ -154,7 +154,7 @@
   "linhas": [
    [
     0,
-    "[thinking to himself, tired, bitter smile] Cinquenta reais... e o mês nem começou."
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
    ]
   ],
   "ev": "teste",
@@ -175,7 +175,7 @@
   "linhas": [
    [
     0,
-    "[calling out across a noisy street, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
    ]
   ],
   "ev": "teste",
@@ -196,7 +196,7 @@
   "linhas": [
    [
     0,
-    "[low, dead calm, threatening] Vou falar uma vez só. Solta ela."
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
    ]
   ],
   "ev": "teste",
@@ -217,7 +217,7 @@
   "linhas": [
    [
     0,
-    "[panicked, out of breath, shouting] Corre! Corre, corre! Não olha pra trás!"
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
    ]
   ],
   "ev": "teste",
@@ -238,7 +238,7 @@
   "linhas": [
    [
     0,
-    "[dry, amused, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
    ]
   ],
   "ev": "teste",
@@ -259,7 +259,7 @@
   "linhas": [
    [
     0,
-    "[tender, voice almost breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
    ]
   ],
   "ev": "teste",
@@ -301,7 +301,7 @@
   "linhas": [
    [
     0,
-    "[in pain, breathing through his teeth] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
    ]
   ],
   "ev": "teste",
@@ -322,7 +322,7 @@
   "linhas": [
    [
     0,
-    "[thinking to himself, tired, bitter smile] Cinquenta reais... e o mês nem começou."
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
    ]
   ],
   "ev": "teste",
@@ -343,7 +343,7 @@
   "linhas": [
    [
     0,
-    "[calling out across a noisy street, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
    ]
   ],
   "ev": "teste",
@@ -364,7 +364,7 @@
   "linhas": [
    [
     0,
-    "[low, dead calm, threatening] Vou falar uma vez só. Solta ela."
+    "[dead calm, threatening] Vou falar uma vez só. Solta ela."
    ]
   ],
   "ev": "teste",
@@ -385,7 +385,7 @@
   "linhas": [
    [
     0,
-    "[panicked, out of breath, shouting] Corre! Corre, corre! Não olha pra trás!"
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
    ]
   ],
   "ev": "teste",
@@ -406,7 +406,7 @@
   "linhas": [
    [
     0,
-    "[dry, amused, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
    ]
   ],
   "ev": "teste",
@@ -427,7 +427,7 @@
   "linhas": [
    [
     0,
-    "[tender, voice almost breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
+    "[tender, voice breaking] Ei... olha pra mim. Cê tá segura agora. Tá?"
    ]
   ],
   "ev": "teste",
@@ -469,7 +469,7 @@
   "linhas": [
    [
     0,
-    "[in pain, breathing through his teeth] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
    ]
   ],
   "ev": "teste",
@@ -490,7 +490,7 @@
   "linhas": [
    [
     0,
-    "[thinking to himself, tired, bitter smile] Cinquenta reais... e o mês nem começou."
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
    ]
   ],
   "ev": "teste",
@@ -511,7 +511,7 @@
   "linhas": [
    [
     0,
-    "[calling out across a noisy street, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
+    "[calling out, teasing] Ô, meu! Cê vai ficar aí parado... ou vai entrar?"
    ]
   ],
   "ev": "teste",
@@ -532,7 +532,7 @@
   "linhas": [
    [
     0,
-    "[low, dead calm, threatening] Vou falar uma vez só. Solta ele."
+    "[dead calm, threatening] Vou falar uma vez só. Solta ele."
    ]
   ],
   "ev": "teste",
@@ -553,7 +553,7 @@
   "linhas": [
    [
     0,
-    "[panicked, out of breath, shouting] Corre! Corre, corre! Não olha pra trás!"
+    "[panicked, shouting] Corre! Corre, corre! Não olha pra trás!"
    ]
   ],
   "ev": "teste",
@@ -574,7 +574,7 @@
   "linhas": [
    [
     0,
-    "[dry, amused, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
+    "[dry, half laughing] Ah, que beleza. Mais um que quer morrer hoje."
    ]
   ],
   "ev": "teste",
@@ -595,7 +595,7 @@
   "linhas": [
    [
     0,
-    "[tender, voice almost breaking] Ei... olha pra mim. Acabou. A gente saiu de lá. Tá?"
+    "[tender, voice breaking] Ei... olha pra mim. Acabou. A gente saiu de lá. Tá?"
    ]
   ],
   "ev": "teste",
@@ -637,7 +637,7 @@
   "linhas": [
    [
     0,
-    "[in pain, breathing through her teeth] Ai... tá pegando fogo... não, não encosta. Não encosta!"
+    "[in pain, gasping] Ai... tá pegando fogo... não, não encosta. Não encosta!"
    ]
   ],
   "ev": "teste",
@@ -658,7 +658,7 @@
   "linhas": [
    [
     0,
-    "[thinking to herself, tired, bitter smile] Cinquenta reais... e o mês nem começou."
+    "[tired, bitter smile] Cinquenta reais... e o mês nem começou."
    ]
   ],
   "ev": "teste",
