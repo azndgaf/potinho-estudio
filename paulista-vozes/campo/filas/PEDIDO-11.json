@@ -1,0 +1,14 @@
+{
+ "rodada": 21,
+ "modo": "grava",
+ "fila": "filas/11-refaz.json",
+ "confirmar": "sim",
+ "teto": 824,
+ "reserva": 5500,
+ "juntos": 3,
+ "liberadas": [
+  "EeTjZnu1OfgjhGKT6ywY",
+  "Elem61ktaoH7KEkgpgSF"
+ ],
+ "autorizado": "Victor, 29/12/2026 1h52, pediu para refazer 8 falas dos protagonistas"
+}

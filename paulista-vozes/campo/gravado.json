@@ -44680,5 +44680,629 @@
   },
   "g": 1.0,
   "d": 2.93
+ },
+ "protagonista/ela/carro_toma_2_c.opus": {
+  "h": "155ea7f4bb7d",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[firm, impatient] Vai, desce. Sem gracinha. Anda."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 2,
+  "versao": "c",
+  "quem": "ela",
+  "texto": "Vai, desce. Sem gracinha. Anda.",
+  "tom": "firm, impatient",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.81,
+  "d": 2.93
+ },
+ "protagonista/ela/carro_toma_2_a.opus": {
+  "h": "731a7a1d5b34",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, steady, menacing] Desce devagar. Isso. Agora anda."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 2,
+  "versao": "a",
+  "quem": "ela",
+  "texto": "Desce devagar. Isso. Agora anda.",
+  "tom": "low, steady, menacing",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 2.95,
+  "d": 3.81
+ },
+ "protagonista/ela/carro_toma_2_b.opus": {
+  "h": "978ed4b44738",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tense, trying to sound in control] Desce. Devagar... isso. Agora vai andando."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 2,
+  "versao": "b",
+  "quem": "ela",
+  "texto": "Desce. Devagar... isso. Agora vai andando.",
+  "tom": "tense, trying to sound in control",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.33,
+  "d": 4.49
+ },
+ "protagonista/ele/carro_abre_1_b.opus": {
+  "h": "c1a2fbf4f1f3",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low voice, impatient, struggling with something] Qual é, colabora. Abre logo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_abre",
+  "n": 1,
+  "versao": "b",
+  "quem": "ele",
+  "texto": "Qual é, colabora. Abre logo.",
+  "tom": "low voice, impatient, struggling with something",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.4,
+  "d": 2.67
+ },
+ "protagonista/ele/carro_abre_1_a.opus": {
+  "h": "d56d5a00667d",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[muttering under his breath, concentrated] Vamo... vamo... abre, vai."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_abre",
+  "n": 1,
+  "versao": "a",
+  "quem": "ele",
+  "texto": "Vamo... vamo... abre, vai.",
+  "tom": "muttering under his breath, concentrated",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  },
+  "g": 1.74,
+  "d": 2.56
+ },
+ "protagonista/ele/carro_abre_1_c.opus": {
+  "h": "5d9c1708559a",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[quiet, then satisfied] Quase... quase... aí. Abriu."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_abre",
+  "n": 1,
+  "versao": "c",
+  "quem": "ele",
+  "texto": "Quase... quase... aí. Abriu.",
+  "tom": "quiet, then satisfied",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.84,
+  "d": 4.68
+ },
+ "protagonista/ela/carro_bate_1_a.opus": {
+  "h": "7189ebbeca78",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[groaning, dazed, slow] Ai... minha cabeça. Que que foi isso?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 1,
+  "versao": "a",
+  "quem": "ela",
+  "texto": "Ai... minha cabeça. Que que foi isso?",
+  "tom": "groaning, dazed, slow",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 2.29,
+  "d": 4.59
+ },
+ "protagonista/ela/carro_bate_1_b.opus": {
+  "h": "f2ea828e46a7",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[short scream, then breathing hard] Aah! ...Tá. Tá, eu tô viva."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 1,
+  "versao": "b",
+  "quem": "ela",
+  "texto": "Aah! ...Tá. Tá, eu tô viva.",
+  "tom": "short scream, then breathing hard",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.92,
+  "d": 4.95
+ },
+ "protagonista/ela/carro_bate_1_c.opus": {
+  "h": "ade47b031e2b",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shaken, voice trembling] Nossa... nossa senhora. Tá todo mundo bem?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 1,
+  "versao": "c",
+  "quem": "ela",
+  "texto": "Nossa... nossa senhora. Tá todo mundo bem?",
+  "tom": "shaken, voice trembling",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.55,
+  "d": 3.87
+ },
+ "protagonista/ele/insulta_1_a.opus": {
+  "h": "75f4569f0618",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[annoyed, dismissive] Ah, vai se catar, vai."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 1,
+  "versao": "a",
+  "quem": "ele",
+  "texto": "Ah, vai se catar, vai.",
+  "tom": "annoyed, dismissive",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.17,
+  "d": 1.84
+ },
+ "protagonista/ele/insulta_1_b.opus": {
+  "h": "9f1225dce4b8",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[irritated, raising his voice] Vai encher outro, mano! Me deixa!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 1,
+  "versao": "b",
+  "quem": "ele",
+  "texto": "Vai encher outro, mano! Me deixa!",
+  "tom": "irritated, raising his voice",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.71,
+  "d": 2.38
+ },
+ "protagonista/ele/insulta_1_c.opus": {
+  "h": "6bb5a0f8c998",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sarcastic, tired] Cê é chato assim sempre ou hoje caprichou?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 1,
+  "versao": "c",
+  "quem": "ele",
+  "texto": "Cê é chato assim sempre ou hoje caprichou?",
+  "tom": "sarcastic, tired",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 0.89,
+  "d": 2.96
+ },
+ "protagonista/ele/insulta_2_a.opus": {
+  "h": "8e062081e5c5",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[angry, loud] Qual é o teu problema, caralho?!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 2,
+  "versao": "a",
+  "quem": "ele",
+  "texto": "Qual é o teu problema, caralho?!",
+  "tom": "angry, loud",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.57,
+  "d": 1.88
+ },
+ "protagonista/ele/insulta_2_b.opus": {
+  "h": "771475f3ec6b",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[exploding with anger] Vai tomar no cu, porra! Sai da minha frente!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 2,
+  "versao": "b",
+  "quem": "ele",
+  "texto": "Vai tomar no cu, porra! Sai da minha frente!",
+  "tom": "exploding with anger",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.65,
+  "d": 2.78
+ },
+ "protagonista/ele/policia_escapa_1_a.opus": {
+  "h": "c5e02e6557be",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panting, relieved] Caralho... despistei."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_escapa",
+  "n": 1,
+  "versao": "a",
+  "quem": "ele",
+  "texto": "Caralho... despistei.",
+  "tom": "panting, relieved",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 1.32,
+  "d": 3.97
+ },
+ "protagonista/ele/insulta_2_c.opus": {
+  "h": "29b20db8e3df",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[cold, contemptuous] Olha o tamanho do palhaço que me aparece."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 2,
+  "versao": "c",
+  "quem": "ele",
+  "texto": "Olha o tamanho do palhaço que me aparece.",
+  "tom": "cold, contemptuous",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.26,
+  "d": 2.92
+ },
+ "protagonista/ele/policia_escapa_1_b.opus": {
+  "h": "8076cd6611e9",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[out of breath, quiet laugh] Foi por pouco. Foi por muito pouco."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_escapa",
+  "n": 1,
+  "versao": "b",
+  "quem": "ele",
+  "texto": "Foi por pouco. Foi por muito pouco.",
+  "tom": "out of breath, quiet laugh",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.48,
+  "d": 4.46
+ },
+ "protagonista/ela/levanta_1_a.opus": {
+  "h": "8427ed4d2722",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[in pain, determined] Levanta. Vai, levanta."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "levanta",
+  "n": 1,
+  "versao": "a",
+  "quem": "ela",
+  "texto": "Levanta. Vai, levanta.",
+  "tom": "in pain, determined",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.92,
+  "d": 2.85
+ },
+ "protagonista/ele/policia_escapa_1_c.opus": {
+  "h": "1719e6e744a8",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[exhaling, exhausted] Acho que perderam. Respira... respira."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_escapa",
+  "n": 1,
+  "versao": "c",
+  "quem": "ele",
+  "texto": "Acho que perderam. Respira... respira.",
+  "tom": "exhaling, exhausted",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.46,
+  "d": 4.84
+ },
+ "protagonista/ela/levanta_1_b.opus": {
+  "h": "3410c61e863c",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gritted teeth, pushing herself up] Não vai ser hoje. Não vai ser aqui."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "levanta",
+  "n": 1,
+  "versao": "b",
+  "quem": "ela",
+  "texto": "Não vai ser hoje. Não vai ser aqui.",
+  "tom": "gritted teeth, pushing herself up",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  },
+  "g": 0.91,
+  "d": 4.05
+ },
+ "protagonista/ele/medo_1_a.opus": {
+  "h": "53e67a4f384e",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, tense, slow] Tem alguém aqui."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "medo",
+  "n": 1,
+  "versao": "a",
+  "quem": "ele",
+  "texto": "Tem alguém aqui.",
+  "tom": "low, tense, slow",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  },
+  "g": 1.76,
+  "d": 1.47
+ },
+ "protagonista/ela/levanta_1_c.opus": {
+  "h": "9d298e090b36",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[breathing hard, stubborn] Já caí pior. Bora. De pé."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "levanta",
+  "n": 1,
+  "versao": "c",
+  "quem": "ela",
+  "texto": "Já caí pior. Bora. De pé.",
+  "tom": "breathing hard, stubborn",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 0.93,
+  "d": 3.55
+ },
+ "protagonista/ele/medo_1_c.opus": {
+  "h": "50f112df01cb",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[scared, swallowing hard] Não tô sozinho aqui dentro, não."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "medo",
+  "n": 1,
+  "versao": "c",
+  "quem": "ele",
+  "texto": "Não tô sozinho aqui dentro, não.",
+  "tom": "scared, swallowing hard",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 1.26,
+  "d": 2.88
+ },
+ "protagonista/ele/medo_1_b.opus": {
+  "h": "476803032f36",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[nervous, hushed, but voiced] Ouvi alguma coisa. Quieto... quieto."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "medo",
+  "n": 1,
+  "versao": "b",
+  "quem": "ele",
+  "texto": "Ouvi alguma coisa. Quieto... quieto.",
+  "tom": "nervous, hushed, but voiced",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.3,
+   "similarity_boost": 0.75
+  },
+  "g": 2.37,
+  "d": 3.21
  }
 }
