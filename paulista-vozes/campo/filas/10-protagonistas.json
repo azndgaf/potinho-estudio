@@ -1,0 +1,2670 @@
+[
+ {
+  "arq": "protagonista/ele/chuva_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[muttering, cold] Hoje vai lavar até a alma, viu."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "chuva",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Hoje vai lavar até a alma, viu.",
+  "tom": "muttering, cold",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/chuva_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sighing, amused] Tênis novo... tinha que ser hoje."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "chuva",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Tênis novo... tinha que ser hoje.",
+  "tom": "sighing, amused",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/noite_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[quiet, content] Augusta de madrugada. Ninguém dorme nessa porra."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "noite",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Augusta de madrugada. Ninguém dorme nessa porra.",
+  "tom": "quiet, content",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/loja_entra_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[friendly, relaxed] Opa. Boa noite, chefe."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "loja_entra",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Opa. Boa noite, chefe.",
+  "tom": "friendly, relaxed",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/compra_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[casual, warm] Só isso aqui. Valeu, hein. Bom trampo aí."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "compra",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Só isso aqui. Valeu, hein. Bom trampo aí.",
+  "tom": "casual, warm",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/sem_dinheiro_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[embarrassed, chuckling] Putz... faltou. Deixa a laranja, vai. Fica pra próxima."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sem_dinheiro",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Putz... faltou. Deixa a laranja, vai. Fica pra próxima.",
+  "tom": "embarrassed, chuckling",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/porta_fechada_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[flat, tired] Fechado. Claro que tá fechado."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "porta_fechada",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Fechado. Claro que tá fechado.",
+  "tom": "flat, tired",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/vidro_mao_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sharp pain, through teeth] Ssss... ai, caralho! Minha mão."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_mao",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Ssss... ai, caralho! Minha mão.",
+  "tom": "sharp pain, through teeth",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/vidro_quebrou_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, tense] Agora todo mundo ouviu. Vai, vai."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_quebrou",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Agora todo mundo ouviu. Vai, vai.",
+  "tom": "whispering, tense",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/vidro_piso_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, wincing] Devagar... tem vidro em tudo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_piso",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Devagar... tem vidro em tudo.",
+  "tom": "whispering, wincing",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/caco_pega_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, out of breath] Serve isso aqui mesmo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_pega",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Serve isso aqui mesmo.",
+  "tom": "low, out of breath",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/caco_corta_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[hissing in pain] Tá me cortando também... merda."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_corta",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Tá me cortando também... merda.",
+  "tom": "hissing in pain",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/caco_larga_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gasping, pained] Não dá... não dá mais pra segurar."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_larga",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Não dá... não dá mais pra segurar.",
+  "tom": "gasping, pained",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/sangra_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shaky, trying to stay calm] Tá saindo muito. Aperta. Aperta aí."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sangra",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Tá saindo muito. Aperta. Aperta aí.",
+  "tom": "shaky, trying to stay calm",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/tontura_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[weak, slurring, frightened] Tá tudo rodando... não dorme, não dorme."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "tontura",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Tá tudo rodando... não dorme, não dorme.",
+  "tom": "weak, slurring, frightened",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/uma_mao_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gritted teeth, focused] Uma mão só. Vai ter que dar."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "uma_mao",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Uma mão só. Vai ter que dar.",
+  "tom": "gritted teeth, focused",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/curativo_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[exhaling, relieved] Isso. Respira. Já tomei pior."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "curativo",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Isso. Respira. Já tomei pior.",
+  "tom": "exhaling, relieved",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_abre_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, focused] Abre, vai... bonitinha. Abre."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_abre",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Abre, vai... bonitinha. Abre.",
+  "tom": "whispering, focused",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_toma_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[commanding, sharp] Desce do carro. Agora. Deixa a chave."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Desce do carro. Agora. Deixa a chave.",
+  "tom": "commanding, sharp",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_toma_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[cold, controlled] Ninguém precisa se machucar. Só desce."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Ninguém precisa se machucar. Só desce.",
+  "tom": "cold, controlled",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_crianca_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[startled, softening] Opa... tem criança aí. Não, não. Pode ir. Vai com Deus."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_crianca",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Opa... tem criança aí. Não, não. Pode ir. Vai com Deus.",
+  "tom": "startled, softening",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_gosta_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[impressed, half laughing] Olha o ronco disso, mano."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_gosta",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Olha o ronco disso, mano.",
+  "tom": "impressed, half laughing",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_bate_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[jolted, groaning] Uh! Ai, meu pescoço..."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Uh! Ai, meu pescoço...",
+  "tom": "jolted, groaning",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/carro_bate_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[angry, frustrated] Porra, eu acabei de pegar!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Porra, eu acabei de pegar!",
+  "tom": "angry, frustrated",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/quase_atropela_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shouting, startled] Ô! Tá cego, irmão?!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "quase_atropela",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Ô! Tá cego, irmão?!",
+  "tom": "shouting, startled",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/bike_corrente_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[dry, amused] Corrente dupla. Esse aí mora em São Paulo faz tempo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "bike_corrente",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Corrente dupla. Esse aí mora em São Paulo faz tempo.",
+  "tom": "dry, amused",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/bike_pega_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[half laughing, guilty] Desculpa aí, parceiro. Te devolvo. Mentira."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "bike_pega",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Desculpa aí, parceiro. Te devolvo. Mentira.",
+  "tom": "half laughing, guilty",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/corre_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panting hard] Vai... vai... só mais uma quadra..."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "corre",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Vai... vai... só mais uma quadra...",
+  "tom": "panting hard",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/corre_fim_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[exhausted, wheezing] Preciso... parar de... comer dogão."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "corre_fim",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Preciso... parar de... comer dogão.",
+  "tom": "exhausted, wheezing",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/cai_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[winded, grunting] Hnf! Caí feio... caí feio."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "cai",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Hnf! Caí feio... caí feio.",
+  "tom": "winded, grunting",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/levanta_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[groaning, stubborn] Tá inteiro. Tá inteiro. Levanta."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "levanta",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Tá inteiro. Tá inteiro. Levanta.",
+  "tom": "groaning, stubborn",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/policia_ve_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, alarmed] Viatura. Anda normal. Não olha."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_ve",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Viatura. Anda normal. Não olha.",
+  "tom": "whispering, alarmed",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/policia_foge_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shouting, breathless] Não fui eu! Não fui eu, porra!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_foge",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Não fui eu! Não fui eu, porra!",
+  "tom": "shouting, breathless",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/policia_escapa_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[breathing hard, relieved laugh] Foi. Passou... nossa, passou."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_escapa",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Foi. Passou... nossa, passou.",
+  "tom": "breathing hard, relieved laugh",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/policia_rende_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[scared, voice cracking] Calma! Calma. Tô com a mão pra cima, ó."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_rende",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Calma! Calma. Tô com a mão pra cima, ó.",
+  "tom": "scared, voice cracking",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/conversa_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[warm, easygoing] E aí, meu. Tudo em paz?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 1,
+  "quem": "ele",
+  "texto": "E aí, meu. Tudo em paz?",
+  "tom": "warm, easygoing",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/conversa_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[curious, friendly] Cê é daqui? Cara, essa rua mudou, né."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Cê é daqui? Cara, essa rua mudou, né.",
+  "tom": "curious, friendly",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/conversa_3.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[amused, conspiratorial] Cê viu o cara do gato? Colou cartaz até no poste."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 3,
+  "quem": "ele",
+  "texto": "Cê viu o cara do gato? Colou cartaz até no poste.",
+  "tom": "amused, conspiratorial",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/conversa_ouve_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[softly, listening] Hum. É foda. Imagino."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa_ouve",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Hum. É foda. Imagino.",
+  "tom": "softly, listening",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/apazigua_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[calm, hands open] Ei, ei. Tá tudo certo. Ninguém quer briga aqui."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "apazigua",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Ei, ei. Tá tudo certo. Ninguém quer briga aqui.",
+  "tom": "calm, hands open",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/desculpa_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sincere, awkward] Foi mal. De verdade. Não te vi."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "desculpa",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Foi mal. De verdade. Não te vi.",
+  "tom": "sincere, awkward",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/desculpa_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[ashamed, quiet] Eu passei do ponto. Desculpa, tá?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "desculpa",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Eu passei do ponto. Desculpa, tá?",
+  "tom": "ashamed, quiet",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/despede_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[warm, casual] Falou. Se cuida nessa chuva, hein."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "despede",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Falou. Se cuida nessa chuva, hein.",
+  "tom": "warm, casual",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/insulta_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[annoyed, mocking] Vai encher o saco de outro, vai, ô mala."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Vai encher o saco de outro, vai, ô mala.",
+  "tom": "annoyed, mocking",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/insulta_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[loud, fed up] Cê acordou só pra me irritar, foi, seu animal?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Cê acordou só pra me irritar, foi, seu animal?",
+  "tom": "loud, fed up",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/provocado_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, warning] Fala de novo. Mais perto."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "provocado",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Fala de novo. Mais perto.",
+  "tom": "low, warning",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/briga_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[snarling, breathless] Vem! Vem então!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "briga",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Vem! Vem então!",
+  "tom": "snarling, breathless",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/briga_ganha_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panting, cold] Fica no chão. É melhor pra você."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "briga_ganha",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Fica no chão. É melhor pra você.",
+  "tom": "panting, cold",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/ameaca_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[very low, dead calm] Eu não vou repetir."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "ameaca",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Eu não vou repetir.",
+  "tom": "very low, dead calm",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/socorre_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[urgent, worried] Ei! Ei, fica comigo. Olha pra mim. Já tão vindo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "socorre",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Ei! Ei, fica comigo. Olha pra mim. Já tão vindo.",
+  "tom": "urgent, worried",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/socorre_fone_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[urgent, stammering] Manda alguém na Augusta. Rápido, ele... ele não tá bem."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "socorre_fone",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Manda alguém na Augusta. Rápido, ele... ele não tá bem.",
+  "tom": "urgent, stammering",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/medo_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[barely audible, trembling] Tem gente aqui dentro."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "medo",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Tem gente aqui dentro.",
+  "tom": "barely audible, trembling",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/arrepende_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[broken, quiet] O que que eu fiz... o que que eu fiz, meu Deus."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "arrepende",
+  "n": 1,
+  "quem": "ele",
+  "texto": "O que que eu fiz... o que que eu fiz, meu Deus.",
+  "tom": "broken, quiet",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/orelhao_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[surprised laugh] Isso aqui ainda funciona?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "orelhao",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Isso aqui ainda funciona?",
+  "tom": "surprised laugh",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/orelhao_cartao_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[laughing under breath] Olha essa letra... \"carinho sem pressa\". Tá bom, viu."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "orelhao_cartao",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Olha essa letra... \"carinho sem pressa\". Tá bom, viu.",
+  "tom": "laughing under breath",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/liga_ela_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, tired] Oi, vida... não, tá tudo bem. Já tô indo. Não me espera acordada."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "liga_ela",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Oi, vida... não, tá tudo bem. Já tô indo. Não me espera acordada.",
+  "tom": "tender, tired",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/liga_ela_2.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[hiding something, uneasy] Tô só com o Kauan. Não, é rapidinho. Confia."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "liga_ela",
+  "n": 2,
+  "quem": "ele",
+  "texto": "Tô só com o Kauan. Não, é rapidinho. Confia.",
+  "tom": "hiding something, uneasy",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ele/sozinho_1.opus",
+  "vozes": [
+   "EeTjZnu1OfgjhGKT6ywY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[bitter, soft] Só até juntar um dinheiro. Só até lá."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sozinho",
+  "n": 1,
+  "quem": "ele",
+  "texto": "Só até juntar um dinheiro. Só até lá.",
+  "tom": "bitter, soft",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/chuva_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[laughing, shivering] Ai, que gelo! Minha franja já era."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "chuva",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai, que gelo! Minha franja já era.",
+  "tom": "laughing, shivering",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/chuva_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[soft, nostalgic] Chuva em Diadema tinha outro cheiro."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "chuva",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Chuva em Diadema tinha outro cheiro.",
+  "tom": "soft, nostalgic",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/noite_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[quiet wonder] Olha isso. Tudo aceso. E ninguém sabe meu nome."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "noite",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Olha isso. Tudo aceso. E ninguém sabe meu nome.",
+  "tom": "quiet wonder",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/loja_entra_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[bright, tired] Oi, moço! Ainda tá aberto, né?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "loja_entra",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Oi, moço! Ainda tá aberto, né?",
+  "tom": "bright, tired",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/compra_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[playful, haggling] Faz um descontinho, vai. Essa manga já viveu muito."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "compra",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Faz um descontinho, vai. Essa manga já viveu muito.",
+  "tom": "playful, haggling",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/sem_dinheiro_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[embarrassed, quick] Ai... deu ruim. Tira o suco. Não, tira a maçã também."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sem_dinheiro",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai... deu ruim. Tira o suco. Não, tira a maçã também.",
+  "tom": "embarrassed, quick",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/porta_fechada_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[annoyed, rattling] Ah, não. Abre, vai... droga."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "porta_fechada",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ah, não. Abre, vai... droga.",
+  "tom": "annoyed, rattling",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/vidro_mao_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[cry of pain, then hissing] Aai! Ai, ai, ai... burra, burra, burra."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_mao",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Aai! Ai, ai, ai... burra, burra, burra.",
+  "tom": "cry of pain, then hissing",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/vidro_quebrou_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[breathless, half laughing in panic] Meu Deus, que barulho! Entra, entra!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_quebrou",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Meu Deus, que barulho! Entra, entra!",
+  "tom": "breathless, half laughing in panic",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/vidro_piso_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, very careful] Pisa leve... pisa leve."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "vidro_piso",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Pisa leve... pisa leve.",
+  "tom": "whispering, very careful",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/caco_pega_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[trembling, fierce] Chega perto pra você ver."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_pega",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Chega perto pra você ver.",
+  "tom": "trembling, fierce",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/caco_corta_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[crying out, stubborn] Ai! Não solta. Não solta."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_corta",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai! Não solta. Não solta.",
+  "tom": "crying out, stubborn",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/caco_larga_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sobbing breath] Minha mão... não fecha mais..."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "caco_larga",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Minha mão... não fecha mais...",
+  "tom": "sobbing breath",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/sangra_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panicking, whispering] É muito sangue. É muito sangue. Pensa. Pensa."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sangra",
+  "n": 1,
+  "quem": "ela",
+  "texto": "É muito sangue. É muito sangue. Pensa. Pensa.",
+  "tom": "panicking, whispering",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/tontura_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[faint, slow] Fica acordada... fala alguma coisa... fala."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "tontura",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Fica acordada... fala alguma coisa... fala.",
+  "tom": "faint, slow",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/uma_mao_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shaky, determined] Eu consigo com essa. Eu consigo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "uma_mao",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Eu consigo com essa. Eu consigo.",
+  "tom": "shaky, determined",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/curativo_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[teary, small laugh] Pronto. Ó... ficou horrível. Mas parou."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "curativo",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Pronto. Ó... ficou horrível. Mas parou.",
+  "tom": "teary, small laugh",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_abre_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, impatient] Vai, vai, vai... por favor, vai."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_abre",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Vai, vai, vai... por favor, vai.",
+  "tom": "whispering, impatient",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_toma_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[yelling, urgent] Sai do carro! Sai, sai, sai! Deixa a chave!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Sai do carro! Sai, sai, sai! Deixa a chave!",
+  "tom": "yelling, urgent",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_toma_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[cold, firm] Desce devagar. Isso. Agora anda."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_toma",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Desce devagar. Isso. Agora anda.",
+  "tom": "cold, firm",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_crianca_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shocked, gentle] Ai, não... tem um bebê. Vai. Vai embora, moça. Desculpa."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_crianca",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai, não... tem um bebê. Vai. Vai embora, moça. Desculpa.",
+  "tom": "shocked, gentle",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_gosta_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[delighted] Ai, banco de couro! Eu mereço, vai."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_gosta",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai, banco de couro! Eu mereço, vai.",
+  "tom": "delighted",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_bate_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[scream, then dazed] Aah! Tá... tá todo mundo vivo?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Aah! Tá... tá todo mundo vivo?",
+  "tom": "scream, then dazed",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/carro_bate_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[furious] Eu buzinei! Eu buzinei, seu louco!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "carro_bate",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Eu buzinei! Eu buzinei, seu louco!",
+  "tom": "furious",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/quase_atropela_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[screaming, furious] Olha por onde anda! Quer me matar?!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "quase_atropela",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Olha por onde anda! Quer me matar?!",
+  "tom": "screaming, furious",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/bike_corrente_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[disappointed, teasing] Nossa, tá presa até no pensamento."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "bike_corrente",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Nossa, tá presa até no pensamento.",
+  "tom": "disappointed, teasing",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/bike_pega_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[giggling, nervous] Faz dez anos que eu não ando nisso. Segura!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "bike_pega",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Faz dez anos que eu não ando nisso. Segura!",
+  "tom": "giggling, nervous",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/corre_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[running, terrified breaths] Não para... não para... não para..."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "corre",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Não para... não para... não para...",
+  "tom": "running, terrified breaths",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/corre_fim_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gasping, laughing] Espera... espera... eu vou morrer aqui."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "corre_fim",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Espera... espera... eu vou morrer aqui.",
+  "tom": "gasping, laughing",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/cai_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[yelp, winded] Ai! Meu joelho..."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "cai",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai! Meu joelho...",
+  "tom": "yelp, winded",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/levanta_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gritted, angry at herself] Levanta, menina. Você já levantou de coisa pior."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "levanta",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Levanta, menina. Você já levantou de coisa pior.",
+  "tom": "gritted, angry at herself",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/policia_ve_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering fast, tense] Polícia. Sorri. Continua andando."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_ve",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Polícia. Sorri. Continua andando.",
+  "tom": "whispering fast, tense",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/policia_foge_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[shouting, breathless] Eu não fiz nada! Me deixa em paz!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_foge",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Eu não fiz nada! Me deixa em paz!",
+  "tom": "shouting, breathless",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/policia_escapa_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[laughing in relief, shaking] Não acredito... não acredito que deu certo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_escapa",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Não acredito... não acredito que deu certo.",
+  "tom": "laughing in relief, shaking",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/policia_rende_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[terrified, pleading] Tá bom! Tá bom! Não atira, pelo amor de Deus!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "policia_rende",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Tá bom! Tá bom! Não atira, pelo amor de Deus!",
+  "tom": "terrified, pleading",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/conversa_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[cheerful, curious] Oi! Desculpa, cê sabe que horas passa o ônibus?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Oi! Desculpa, cê sabe que horas passa o ônibus?",
+  "tom": "cheerful, curious",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/conversa_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[warm, joking] Adorei seu casaco. É sério! Onde cê achou?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Adorei seu casaco. É sério! Onde cê achou?",
+  "tom": "warm, joking",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/conversa_3.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gossiping, amused] Diz que o gato do cartaz chama Pastel. Pastel, gente!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa",
+  "n": 3,
+  "quem": "ela",
+  "texto": "Diz que o gato do cartaz chama Pastel. Pastel, gente!",
+  "tom": "gossiping, amused",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/conversa_ouve_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[gentle, understanding] Ah... eu sei como é. Sei mesmo."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "conversa_ouve",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ah... eu sei como é. Sei mesmo.",
+  "tom": "gentle, understanding",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/apazigua_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[soothing, slow] Calma. Respira. Olha pra mim. Tá tudo bem."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "apazigua",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Calma. Respira. Olha pra mim. Tá tudo bem.",
+  "tom": "soothing, slow",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/desculpa_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sincere, hurried] Ai, desculpa! Machucou? Deixa eu ver."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "desculpa",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ai, desculpa! Machucou? Deixa eu ver.",
+  "tom": "sincere, hurried",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/desculpa_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[guilty, soft] Eu não devia ter falado assim. Desculpa."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "desculpa",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Eu não devia ter falado assim. Desculpa.",
+  "tom": "guilty, soft",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/despede_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[warm, smiling] Tchau! Vai pela luz, tá? Vai com cuidado."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "despede",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Tchau! Vai pela luz, tá? Vai com cuidado.",
+  "tom": "warm, smiling",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/insulta_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[sarcastic, sweet] Nossa, que simpatia. Fez curso ou nasceu assim?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Nossa, que simpatia. Fez curso ou nasceu assim?",
+  "tom": "sarcastic, sweet",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/insulta_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[exploding, fed up] Ah, vai catar coquinho, seu folgado! Vai!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "insulta",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Ah, vai catar coquinho, seu folgado! Vai!",
+  "tom": "exploding, fed up",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/provocado_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[quiet, dangerous] Ninguém fala assim comigo. Não mais."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "provocado",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Ninguém fala assim comigo. Não mais.",
+  "tom": "quiet, dangerous",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/briga_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[screaming, fierce] Encosta em mim de novo! Encosta!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "briga",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Encosta em mim de novo! Encosta!",
+  "tom": "screaming, fierce",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/briga_ganha_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[panting, voice shaking] Acabou. Acabou... fica aí."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "briga_ganha",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Acabou. Acabou... fica aí.",
+  "tom": "panting, voice shaking",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/ameaca_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whisper, ice cold] Eu cresci com um cara pior que você. Pensa bem."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "ameaca",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Eu cresci com um cara pior que você. Pensa bem.",
+  "tom": "whisper, ice cold",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/socorre_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[frantic, caring] Moço! Moço, me ouve! Aperta minha mão. Isso."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "socorre",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Moço! Moço, me ouve! Aperta minha mão. Isso.",
+  "tom": "frantic, caring",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/socorre_fone_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[crying, urgent] Por favor, manda uma ambulância! Rua Augusta! Anda!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "socorre_fone",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Por favor, manda uma ambulância! Rua Augusta! Anda!",
+  "tom": "crying, urgent",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/medo_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[barely breathing, whisper] Não respira. Não respira."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "medo",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Não respira. Não respira.",
+  "tom": "barely breathing, whisper",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/arrepende_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[crying quietly] Eu virei isso? Foi pra isso que eu saí de casa?"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "arrepende",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Eu virei isso? Foi pra isso que eu saí de casa?",
+  "tom": "crying quietly",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/orelhao_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[amused, tender] Minha mãe me ligava de um desses."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "orelhao",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Minha mãe me ligava de um desses.",
+  "tom": "amused, tender",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/orelhao_cartao_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[bursting into laughter] \"Atendo em domicílio e em duas línguas\". Que currículo!"
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "orelhao_cartao",
+  "n": 1,
+  "quem": "ela",
+  "texto": "\"Atendo em domicílio e em duas línguas\". Que currículo!",
+  "tom": "bursting into laughter",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/liga_ele_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[tender, worried] Oi... cê jantou? Tá, volta logo. A casa fica grande sem você."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "liga_ele",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Oi... cê jantou? Tá, volta logo. A casa fica grande sem você.",
+  "tom": "tender, worried",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/liga_ele_2.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[suspicious, hurt] Que barulho é esse? Você tá com o Kauan, né. Me fala."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "liga_ele",
+  "n": 2,
+  "quem": "ela",
+  "texto": "Que barulho é esse? Você tá com o Kauan, né. Me fala.",
+  "tom": "suspicious, hurt",
+  "pensa": false,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "protagonista/ela/sozinho_1.opus",
+  "vozes": [
+   "Elem61ktaoH7KEkgpgSF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[firm, holding back tears] Eu não volto pra lá. Nunca mais."
+   ]
+  ],
+  "ev": "protagonista",
+  "sit": "sozinho",
+  "n": 1,
+  "quem": "ela",
+  "texto": "Eu não volto pra lá. Nunca mais.",
+  "tom": "firm, holding back tears",
+  "pensa": true,
+  "ajuste": {
+   "stability": 0.25,
+   "similarity_boost": 0.75
+  }
+ }
+]

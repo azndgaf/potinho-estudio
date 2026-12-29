@@ -161,6 +161,8 @@ if __name__ == '__main__':
     pode = {v['id'] for v in le(P('elenco.json'), {'vozes': []})['vozes'] if v['estado'] in ('aprovada pelo Victor', 'aprovada', 'em teste')}; nunca = set(le(P('nunca.json'), {}).values())
     fila = le(P(ped['fila']))
     if ped.get('liberadas') and all(t['arq'].startswith('teste/') and t.get('ev') == 'teste' for t in fila): nunca -= set(ped['liberadas'])      # so para teste de protagonista, com o sim do Victor; na rua a lista continua valendo
+    DOIS = {'ele': 'EeTjZnu1OfgjhGKT6ywY', 'ela': 'Elem61ktaoH7KEkgpgSF'}      # Victor aprovou de ouvido em 29/12: so os dois protagonistas, cada um com a sua voz
+    if ped.get('liberadas') and all(t.get('ev') == 'protagonista' and t['arq'].startswith(f"protagonista/{t.get('quem')}/") and t['vozes'] == [DOIS.get(t.get('quem'))] for t in fila): nunca -= set(ped['liberadas']) & set(DOIS.values())
     ruins = {v for t in fila for v in t['vozes'] if v not in pode or v in nunca}
     if ruins: print('Voz fora do elenco, nada foi gerado:', ruins); sys.exit(1)
     fila = [t for t in fila if not (man.get(t['arq'], {}).get('h') == marca(t) and os.path.exists(os.path.join(ARQ, t['arq'])))]

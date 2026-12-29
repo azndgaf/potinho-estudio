@@ -1,0 +1,14 @@
+{
+ "rodada": 20,
+ "modo": "grava",
+ "fila": "filas/10-protagonistas.json",
+ "confirmar": "sim",
+ "teto": 3386,
+ "reserva": 5500,
+ "juntos": 3,
+ "liberadas": [
+  "EeTjZnu1OfgjhGKT6ywY",
+  "Elem61ktaoH7KEkgpgSF"
+ ],
+ "autorizado": "Victor, 29/12/2026 1h17, aprovou de ouvido as duas vozes atuais com emoção; só para os dois protagonistas"
+}
