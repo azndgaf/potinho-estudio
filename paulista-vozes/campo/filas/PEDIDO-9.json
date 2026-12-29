@@ -1,0 +1,9 @@
+{
+ "rodada": 19,
+ "modo": "grava",
+ "fila": "filas/9-emocao.json",
+ "confirmar": "sim",
+ "teto": 1124,
+ "reserva": 9000,
+ "juntos": 3
+}

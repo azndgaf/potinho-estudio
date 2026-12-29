@@ -121,7 +121,7 @@ def faz(t):
         fmt = os.environ.get('FORMATO', 'mp3_44100_192'); tr = None; velho = do_historico(t)
         if velho: mp3 = velho
         elif so_historico: conta['fora'] += 1; return
-        elif len(t['vozes']) == 1: mp3 = req(f"/v1/text-to-speech/{t['vozes'][0]}?output_format={fmt}", {'text': t['linhas'][0][1], 'model_id': MODELO, 'language_code': 'pt'}, True)
+        elif len(t['vozes']) == 1: mp3 = req(f"/v1/text-to-speech/{t['vozes'][0]}?output_format={fmt}", {'text': t['linhas'][0][1], 'model_id': MODELO, 'language_code': 'pt', **({'voice_settings': t['ajuste']} if t.get('ajuste') else {})}, True)
         else:
             r = req(f'/v1/text-to-dialogue/with-timestamps?output_format={fmt}', {'inputs': [{'text': x, 'voice_id': t['vozes'][q]} for q, x in t['linhas']], 'model_id': MODELO, 'language_code': 'pt'}); mp3 = base64.b64decode(r['audio_base64'])
             tr = [[s['dialogue_input_index'], round(s['start_time_seconds'], 3), round(s['end_time_seconds'], 3)] for s in (r.get('voice_segments') or []) if s.get('dialogue_input_index') is not None]

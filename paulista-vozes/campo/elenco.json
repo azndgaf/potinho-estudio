@@ -2454,6 +2454,54 @@
    "serve": "wesley",
    "uso": "pessoa",
    "sotaque_no_rotulo": "goiano"
+  },
+  {
+   "nome": "Lax Whisper",
+   "id": "EeTjZnu1OfgjhGKT6ywY",
+   "sexo": "m",
+   "idade": "",
+   "sotaque": "",
+   "timbre": "",
+   "energia": "",
+   "estado": "em teste",
+   "medidas": {},
+   "nota": "só protagonista; teste de emoção de 28/12"
+  },
+  {
+   "nome": "Samuel - Young Brazilian",
+   "id": "ZuAGiRm0Fie0Ta0vrqjW",
+   "sexo": "m",
+   "idade": "",
+   "sotaque": "",
+   "timbre": "",
+   "energia": "",
+   "estado": "em teste",
+   "medidas": {},
+   "nota": "só protagonista; teste de emoção de 28/12"
+  },
+  {
+   "nome": "Thiago - Natural",
+   "id": "GkOWEMc35cVKPaAHV58z",
+   "sexo": "m",
+   "idade": "",
+   "sotaque": "",
+   "timbre": "",
+   "energia": "",
+   "estado": "em teste",
+   "medidas": {},
+   "nota": "só protagonista; teste de emoção de 28/12"
+  },
+  {
+   "nome": "Bah",
+   "id": "Elem61ktaoH7KEkgpgSF",
+   "sexo": "f",
+   "idade": "",
+   "sotaque": "",
+   "timbre": "",
+   "energia": "",
+   "estado": "em teste",
+   "medidas": {},
+   "nota": "só protagonista; teste de emoção de 28/12"
   }
  ]
 }
