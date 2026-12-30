@@ -1,0 +1,247 @@
+{
+ "chunks": [
+  {
+   "text": "[Intro]\n{clean guitar riff, then drums and distortion kick in}",
+   "duration_ms": 11400,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "instrumental"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Verse 1]\nSeu moletom ficou no meu sofá\nCheira a cigarro e a protetor solar\nA cidade inteira foi dormir mais cedo\nE eu decorei teu nome só de medo",
+   "duration_ms": 17100,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "clean arpeggiated guitar",
+    "tense verse"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Pre-Chorus]\nSe a última balsa for embora\nDiz que esqueceu alguma coisa, e demora",
+   "duration_ms": 8600,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "building tension"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Chorus]\nFica! Nem que seja até chover\nNem que seja pra dizer que não dá mais\nFica! Eu nunca soube te perder\nE o mar aqui não deixa nada em paz",
+   "duration_ms": 17100,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "wall of distorted guitars",
+    "gang backing vocals",
+    "explosive anthemic chorus"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Verse 2]\nGuardei o ingresso do show que não teve gente\nA banda acabou, mas ainda toca na mente\nOs prédios tortos da avenida entortaram mais\nAcho que é o peso de quem fica pra trás",
+   "duration_ms": 17100,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "clean arpeggiated guitar",
+    "tense verse"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Pre-Chorus]\nSe a última balsa for embora\nDiz que esqueceu alguma coisa, e demora",
+   "duration_ms": 8600,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "building tension"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Chorus]\nFica! Nem que seja até chover\nNem que seja pra dizer que não dá mais\nFica! Eu nunca soube te perder\nE o mar aqui não deixa nada em paz",
+   "duration_ms": 17100,
+   "positive_styles": [
+    "emo",
+    "melodic hardcore",
+    "168 BPM",
+    "major key",
+    "early 2000s independent rock",
+    "two electric guitars",
+    "picked bass",
+    "fast live drums",
+    "raw cheap-studio recording",
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "wall of distorted guitars",
+    "gang backing vocals",
+    "explosive anthemic chorus"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Outro]\nFica... a última balsa já vai",
+   "duration_ms": 12000,
+   "positive_styles": [
+    "Brazilian Portuguese vocals",
+    "young male vocalist",
+    "voice cracks and rasps at line endings",
+    "clear diction",
+    "heartfelt",
+    "only voice and clean electric guitar",
+    "no drums",
+    "intimate",
+    "natural ending"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "polished pop production",
+    "heavy autotune",
+    "European Portuguese accent",
+    "growled vocals",
+    "synthesizers",
+    "corporate music"
+   ],
+   "context_adherence": "high"
+  }
+ ]
+}

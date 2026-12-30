@@ -1,0 +1,176 @@
+{
+ "chunks": [
+  {
+   "text": "[Intro]\n{distant train passing, then the beat drops in}",
+   "duration_ms": 10800,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "instrumental",
+    "distant commuter train ambience"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Verse 1]\nQuatro e meia, a rua ainda deve sono pra mim\nCachorro late, a chave gira, a laje pinga no jardim\nMinha mãe deixou café e um recado no papel:\n\"Leva blusa, filho, hoje não tem estrela no céu\"\nDesço a viela contando degrau pra não cair\nO busão já vem cheio de quem não pode dormir\nCatraca canta, eu encosto a testa no vidro gelado\nSão Paulo acende uma por uma do outro lado",
+   "duration_ms": 27000,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "Brazilian Portuguese rap vocals",
+    "male vocalist around 30",
+    "São Paulo accent",
+    "calm conversational delivery",
+    "clear diction",
+    "dry close vocal"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Chorus]\nPrimeiro trem, leva eu\nLeva o sonho que ninguém me deu\nSe a cidade é grande, eu também cresci\nSaí do fim da linha, e a linha começa aqui",
+   "duration_ms": 21600,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "Brazilian Portuguese rap vocals",
+    "male vocalist around 30",
+    "São Paulo accent",
+    "calm conversational delivery",
+    "clear diction",
+    "dry close vocal",
+    "melodic half-sung hook",
+    "very quiet female backing vocal",
+    "Brazilian Portuguese vocals"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Verse 2]\nMe chamaram de longe, eu chamo de raiz\nRepresa no fundo, fumaça, moleque feliz\nTem pipa no fio, tem panela, tem louvor, tem som\nCada janela é um mundo, cada mundo tem um dom\nJá vi dinheiro fácil sentar na mesa e sorrir\nCobrou no outro mês quem não tinha pra onde ir\nEu fico com o troco certo e a mão que já calejou\nQuem sobe devagar conhece o degrau que pisou",
+   "duration_ms": 27000,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "Brazilian Portuguese rap vocals",
+    "male vocalist around 30",
+    "São Paulo accent",
+    "calm conversational delivery",
+    "clear diction",
+    "dry close vocal"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Chorus]\nPrimeiro trem, leva eu\nLeva o sonho que ninguém me deu\nSe a cidade é grande, eu também cresci\nSaí do fim da linha, e a linha começa aqui",
+   "duration_ms": 21600,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "Brazilian Portuguese rap vocals",
+    "male vocalist around 30",
+    "São Paulo accent",
+    "calm conversational delivery",
+    "clear diction",
+    "dry close vocal",
+    "melodic half-sung hook",
+    "very quiet female backing vocal",
+    "Brazilian Portuguese vocals"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  },
+  {
+   "text": "[Outro]\n{beat strips down to electric piano and vinyl crackle, natural ending}",
+   "duration_ms": 7000,
+   "positive_styles": [
+    "boom bap hip hop",
+    "89 BPM",
+    "minor key",
+    "dusty electric piano with vinyl crackle",
+    "round upright bass",
+    "dry snappy snare",
+    "warm lo-fi mix",
+    "instrumental",
+    "natural ending"
+   ],
+   "negative_styles": [
+    "announcer voice",
+    "shouting",
+    "heavy autotune",
+    "European Portuguese accent",
+    "trap hi-hats",
+    "EDM",
+    "glossy corporate music"
+   ],
+   "context_adherence": "high"
+  }
+ ]
+}

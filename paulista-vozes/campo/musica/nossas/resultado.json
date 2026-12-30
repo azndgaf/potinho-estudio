@@ -1,0 +1,54 @@
+{
+ "faixas": {
+  "primeiro-trem": {
+   "modelo": "music_v2_5",
+   "quando": "29/12/2026 22h53",
+   "plano": "creator",
+   "song_id": "mv4FuaF9YJOG0h2sYaWg",
+   "bytes": 1840736,
+   "pedidos_ms": 115000,
+   "previsto": 1725,
+   "creditos": 1581,
+   "saldo_antes": 6281,
+   "saldo_depois": 4700
+  },
+  "ultima-balsa": {
+   "modelo": "music_v2_5",
+   "quando": "29/12/2026 22h55",
+   "plano": "creator",
+   "song_id": "ncvDn6TRx6ueW1Dd8ctB",
+   "bytes": 1745859,
+   "pedidos_ms": 109000,
+   "previsto": 1635,
+   "creditos": 1499,
+   "saldo_antes": 4700,
+   "saldo_depois": 3201
+  }
+ },
+ "rodadas": [
+  {
+   "quando": "29/12/2026 22h53",
+   "pedido": {
+    "rodada": 1,
+    "faixas": [
+     "primeiro-trem",
+     "ultima-balsa"
+    ],
+    "modelo": "music_v2_5",
+    "teto": 3700,
+    "reserva": 2400,
+    "por_minuto": 900
+   },
+   "passos": [
+    "Saldo antes: 6281. Plano creator, active. Cobranca extra ligada: False.",
+    "primeiro-trem: 115 s, previsto 1725 creditos. Gerando uma variante.",
+    "primeiro-trem: gravada, 1840736 bytes.",
+    "primeiro-trem: custou 1581. Restam 4700.",
+    "ultima-balsa: 109 s, previsto 1635 creditos. Gerando uma variante.",
+    "ultima-balsa: gravada, 1745859 bytes.",
+    "ultima-balsa: custou 1499. Restam 3201.",
+    "Saldo depois: 3201. Gasto da rodada: 3080."
+   ]
+  }
+ ]
+}
