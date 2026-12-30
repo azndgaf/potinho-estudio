@@ -1,6 +1,9 @@
 # Saldo do ElevenLabs
 Mais novo em cima. Horario de Brasilia.
 
+## 30/12/2026 00h35 · rodada não rodou
+- filas/12-subsolo.json: falta confirmar. 0 letras, restam 2474 créditos.
+
 ## 30/12/2026 00h33 · gravação: filas/12-subsolo.json
 - O histórico não abriu: 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission speech_history_read to execute this operation.","status":"missing_permissio
 - 15 arquivos (0 vieram do histórico, sem gastar), 1658 letras pagas, 0 falhas, 0 ficaram para outra rodada.
