@@ -1,0 +1,332 @@
+[
+ {
+  "arq": "radio/subsolo/00_abre.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, close to the microphone, unhurried, late night] Meia-noite e pouco. ... Você desceu a escada certa. ... Aqui é o Quase Nada, na Subsolo. Eu falo pouco. ... Ela fala o resto."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "abre",
+  "n": 0,
+  "quem": "quase-nada",
+  "texto": "Meia-noite e pouco. Você desceu a escada certa. Aqui é o Quase Nada, na Subsolo. Eu falo pouco. Ela fala o resto.",
+  "tom": "low, dry, close to the microphone, unhurried, late night",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/01_bebado.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, deadpan] Portão Enferrujado. Range assim de propósito. ... A próxima chegou andando torto."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "bebado",
+  "n": 1,
+  "quem": "quase-nada",
+  "texto": "Portão Enferrujado. Range assim de propósito. A próxima chegou andando torto.",
+  "tom": "low, dry, deadpan",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/02_linha.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, slightly bored] Freguês Bêbado. ... Chegou em casa? Não sei. ... Tem gente na linha. Fala."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "linha",
+  "n": 2,
+  "quem": "quase-nada",
+  "texto": "Freguês Bêbado. Chegou em casa? Não sei. Tem gente na linha. Fala.",
+  "tom": "low, dry, slightly bored",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/03_ouvinte.opus",
+  "vozes": [
+   "8KoOqokYEtaOaWYjC7vp"
+  ],
+  "linhas": [
+   [
+    0,
+    "[excited, on the phone, talking fast, laughing] Quase Nada! Caraca, consegui! Aqui é o Jorginho, do Capão! Ô, manda um alô de um minuto aí pra minha mãe, pro pessoal do lava-rápido, e pro meu primo que tá preso... no trânsito!"
+   ]
+  ],
+  "ev": "radio",
+  "sit": "ouvinte",
+  "n": 3,
+  "quem": "jorginho",
+  "texto": "Quase Nada! Caraca, consegui! Aqui é o Jorginho, do Capão! Ô, manda um alô de um minuto aí pra minha mãe, pro pessoal do lava-rápido, e pro meu primo que tá presono trânsito!",
+  "tom": "excited, on the phone, talking fast, laughing",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/04_alo.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, deadpan, long pause] ... Alô, Jorginho."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "alo",
+  "n": 4,
+  "quem": "quase-nada",
+  "texto": "Alô, Jorginho.",
+  "tom": "low, dry, deadpan, long pause",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/05_ouvinte2.opus",
+  "vozes": [
+   "8KoOqokYEtaOaWYjC7vp"
+  ],
+  "linhas": [
+   [
+    0,
+    "[on the phone, confused, disappointed] Ué... só isso?"
+   ]
+  ],
+  "ev": "radio",
+  "sit": "ouvinte2",
+  "n": 5,
+  "quem": "jorginho",
+  "texto": "Uésó isso?",
+  "tom": "on the phone, confused, disappointed",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/06_alo2.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, deadpan] Hoje eu tô falante. ... Lata de Sardinha."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "alo2",
+  "n": 6,
+  "quem": "quase-nada",
+  "texto": "Hoje eu tô falante. Lata de Sardinha.",
+  "tom": "low, dry, deadpan",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/07_anuncio.opus",
+  "vozes": [
+   "wTABSOIKENuRDeLiHYDF"
+  ],
+  "linhas": [
+   [
+    0,
+    "[energetic radio commercial announcer, big smile] Quatro da manhã e o olho não abre? Madrugadeiro! O café que acorda antes do galo... e acorda o galo! Madrugadeiro. Desde mil novecentos e quarenta e oito, forte assim."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "anuncio",
+  "n": 7,
+  "quem": "anuncio",
+  "texto": "Quatro da manhã e o olho não abre? Madrugadeiro! O café que acorda antes do galoe acorda o galo! Madrugadeiro. Desde mil novecentos e quarenta e oito, forte assim.",
+  "tom": "energetic radio commercial announcer, big smile",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/08_anuncio2.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, deadpan] É café. ... Acorda."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "anuncio2",
+  "n": 8,
+  "quem": "quase-nada",
+  "texto": "É café. Acorda.",
+  "tom": "low, dry, deadpan",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/09_chuva.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, almost whispering, listening to the rain] Tá chovendo lá em cima. ... Deixei o microfone na janela. ... Cimento Fresco. Não pisa."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "chuva",
+  "n": 9,
+  "quem": "quase-nada",
+  "texto": "Tá chovendo lá em cima. Deixei o microfone na janela. Cimento Fresco. Não pisa.",
+  "tom": "low, almost whispering, listening to the rain",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/10_estreia.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, dry, slightly proud, hiding it] Agora, estreia. Saiu do porão hoje. Ninguém ouviu ainda. ... Nem a minha mãe. ... Fim de Feira."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "estreia",
+  "n": 10,
+  "quem": "quase-nada",
+  "texto": "Agora, estreia. Saiu do porão hoje. Ninguém ouviu ainda. Nem a minha mãe. Fim de Feira.",
+  "tom": "low, dry, slightly proud, hiding it",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/11_recado.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, amused, dry] O DJ Boleto me mandou um áudio de onze minutos. ... Respondi: tá."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "recado",
+  "n": 11,
+  "quem": "quase-nada",
+  "texto": "O DJ Boleto me mandou um áudio de onze minutos. Respondi: tá.",
+  "tom": "low, amused, dry",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/12_fim.opus",
+  "vozes": [
+   "sNOgqySaECh2Vh5sDQNY"
+  ],
+  "linhas": [
+   [
+    0,
+    "[low, warm, tired, close to the microphone] Você ainda tá aí. ... Bom. ... Marquise, pra quem vai pra casa andando. Vai pela sombra."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "fim",
+  "n": 12,
+  "quem": "quase-nada",
+  "texto": "Você ainda tá aí. Bom. Marquise, pra quem vai pra casa andando. Vai pela sombra.",
+  "tom": "low, warm, tired, close to the microphone",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/13_vinheta.opus",
+  "vozes": [
+   "l5wTjEH1vxiX3OmxRV3i"
+  ],
+  "linhas": [
+   [
+    0,
+    "[deep, velvety, slow, seductive radio jingle voice] Subsolo. ... Só batida."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "vinheta",
+  "n": 13,
+  "quem": "vinheta",
+  "texto": "Subsolo. Só batida.",
+  "tom": "deep, velvety, slow, seductive radio jingle voice",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ },
+ {
+  "arq": "radio/subsolo/14_vinheta2.opus",
+  "vozes": [
+   "l5wTjEH1vxiX3OmxRV3i"
+  ],
+  "linhas": [
+   [
+    0,
+    "[whispering, very close, slow] Desce... mais um pouco. ... Subsolo."
+   ]
+  ],
+  "ev": "radio",
+  "sit": "vinheta2",
+  "n": 14,
+  "quem": "vinheta",
+  "texto": "Descemais um pouco. Subsolo.",
+  "tom": "whispering, very close, slow",
+  "ajuste": {
+   "stability": 0.35,
+   "similarity_boost": 0.75
+  }
+ }
+]
